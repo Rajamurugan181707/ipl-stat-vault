@@ -1,0 +1,52 @@
+name: Auto-Update IPL Stats & Deploy
+
+on:
+  schedule:
+    # Runs daily at 02:00 UTC (07:30 AM IST) to pick up newly played IPL matches
+    - cron: '0 2 * * *'
+  workflow_dispatch: # Allows manual one-click trigger from GitHub Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  update-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch latest Cricsheet IPL dataset & rebuild SQLite DB
+        run: python backend/ingest.py --force
+
+      - name: Regenerate static JSON analytics
+        run: python backend/dump_static.py
+
+      - name: Commit updated stats data (if changed)
+        run: |
+          git config user.name "IPL Stat Vault Bot"
+          git config user.email "actions@github.com"
+          git add frontend/data/
+          if git diff --staged --quiet; then
+            echo "No new match data found since last run."
+          else
+            git commit -m "chore(data): auto-update IPL stats from Cricsheet ($(date -u +'%Y-%m-%d'))"
+            git push
+          fi
+
+      - name: Deploy updated website to Netlify
+        if: ${{ secrets.NETLIFY_AUTH_TOKEN != '' }}
+        uses: nwtgck/actions-netlify@v3.0
+        with:
+          publish-dir: './frontend'
+          production-deploy: true
+          deploy-message: "Auto-update IPL stats ($(date -u +'%Y-%m-%d'))"
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: '576bdff9-7f2c-4d56-bd07-0716787939e6'
