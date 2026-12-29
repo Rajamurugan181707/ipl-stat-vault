@@ -1,0 +1,216 @@
+{
+  "name": "MM Ali",
+  "overall": {
+    "runs": 1167,
+    "matches": 59,
+    "fours": 95,
+    "sixes": 67,
+    "balls": 835,
+    "dismissals": 51,
+    "fifties": 6,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2018",
+      "runs": 77,
+      "matches": 4,
+      "fours": 4,
+      "sixes": 6,
+      "balls": 46,
+      "dismissals": 4,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 220,
+      "matches": 10,
+      "fours": 16,
+      "sixes": 17,
+      "balls": 133,
+      "dismissals": 6,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 12,
+      "matches": 3,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 16,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 357,
+      "matches": 15,
+      "fours": 31,
+      "sixes": 19,
+      "balls": 260,
+      "dismissals": 14,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 244,
+      "matches": 10,
+      "fours": 24,
+      "sixes": 11,
+      "balls": 177,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 124,
+      "matches": 10,
+      "fours": 12,
+      "sixes": 6,
+      "balls": 91,
+      "dismissals": 7,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 128,
+      "matches": 5,
+      "fours": 7,
+      "sixes": 8,
+      "balls": 98,
+      "dismissals": 5,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 5,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 14,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 204,
+      "matches": 9,
+      "balls": 152,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 163,
+      "matches": 8,
+      "balls": 116,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 161,
+      "matches": 6,
+      "balls": 92,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 121,
+      "matches": 5,
+      "balls": 80,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 116,
+      "matches": 7,
+      "balls": 91,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 110,
+      "matches": 6,
+      "balls": 79,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 88,
+      "matches": 6,
+      "balls": 74,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 84,
+      "matches": 3,
+      "balls": 55,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 79,
+      "matches": 4,
+      "balls": 62,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 36,
+      "matches": 3,
+      "balls": 26,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 4,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 1,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 34,
+      "bowler": "S Kaul"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 7,
+      "bowler": "R Ashwin"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 5,
+      "bowler": "S Lamichhane"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 5,
+      "bowler": "JJ Bumrah"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2,
+      "bowler": "S Gopal"
+    }
+  ]
+}

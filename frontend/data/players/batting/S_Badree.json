@@ -1,0 +1,73 @@
+{
+  "name": "S Badree",
+  "overall": {
+    "runs": 13,
+    "matches": 5,
+    "fours": 0,
+    "sixes": 0,
+    "balls": 23,
+    "dismissals": 5,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2017",
+      "runs": 13,
+      "matches": 5,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 23,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 8,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 3,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 2,
+      "matches": 2,
+      "balls": 8,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 0,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "bowled",
+      "count": 3,
+      "bowler": "JD Unadkat"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "CR Woakes"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "RA Jadeja"
+    }
+  ]
+}

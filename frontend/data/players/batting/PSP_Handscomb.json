@@ -1,0 +1,42 @@
+{
+  "name": "PSP Handscomb",
+  "overall": {
+    "runs": 6,
+    "matches": 1,
+    "fours": 0,
+    "sixes": 0,
+    "balls": 12,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "runs": 6,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 12,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 6,
+      "matches": 1,
+      "balls": 12,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "Harbhajan Singh"
+    }
+  ]
+}

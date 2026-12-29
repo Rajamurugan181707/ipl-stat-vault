@@ -1,0 +1,145 @@
+{
+  "name": "RG Sharma",
+  "overall": {
+    "wickets": 15,
+    "matches": 32,
+    "runs_conceded": 453,
+    "balls": 339,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 25,
+      "balls": 24
+    },
+    {
+      "season": "2009",
+      "matches": 12,
+      "wickets": 11,
+      "runs_conceded": 161,
+      "balls": 138
+    },
+    {
+      "season": "2009/10",
+      "matches": 9,
+      "wickets": 2,
+      "runs_conceded": 153,
+      "balls": 114
+    },
+    {
+      "season": "2011",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 53,
+      "balls": 24
+    },
+    {
+      "season": "2012",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 16,
+      "balls": 6
+    },
+    {
+      "season": "2013",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 6,
+      "balls": 8
+    },
+    {
+      "season": "2014",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 26,
+      "balls": 18
+    },
+    {
+      "season": "2021",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 13,
+      "balls": 7
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 54,
+      "balls": 42
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 7,
+      "wickets": 4,
+      "runs_conceded": 112,
+      "balls": 86
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 43,
+      "balls": 42
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 5,
+      "wickets": 2,
+      "runs_conceded": 87,
+      "balls": 66
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 44,
+      "balls": 31
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 63,
+      "balls": 42
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 5,
+      "balls": 6
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 4,
+      "wickets": 0,
+      "runs_conceded": 45,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 8
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

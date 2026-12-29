@@ -1,0 +1,81 @@
+{
+  "name": "I Udana",
+  "overall": {
+    "wickets": 8,
+    "matches": 10,
+    "runs_conceded": 282,
+    "balls": 174,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2020/21",
+      "matches": 10,
+      "wickets": 8,
+      "runs_conceded": 282,
+      "balls": 174
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 84,
+      "balls": 42
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 45,
+      "balls": 24
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 20,
+      "balls": 18
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 25,
+      "balls": 18
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 64,
+      "balls": 36
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 30,
+      "balls": 24
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 14,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    }
+  ]
+}

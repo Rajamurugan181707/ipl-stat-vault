@@ -1,0 +1,82 @@
+{
+  "name": "OF Smith",
+  "overall": {
+    "runs": 51,
+    "matches": 6,
+    "fours": 1,
+    "sixes": 5,
+    "balls": 44,
+    "dismissals": 3,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "runs": 51,
+      "matches": 6,
+      "fours": 1,
+      "sixes": 5,
+      "balls": 44,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 25,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 13,
+      "matches": 1,
+      "balls": 15,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 9,
+      "matches": 1,
+      "balls": 12,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 3,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 1,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 2,
+      "bowler": "CJ Jordan"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "Umran Malik"
+    }
+  ]
+}

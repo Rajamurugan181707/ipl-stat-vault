@@ -1,0 +1,54 @@
+{
+  "name": "P Parameswaran",
+  "overall": {
+    "runs": 1,
+    "matches": 2,
+    "fours": 0,
+    "sixes": 0,
+    "balls": 2,
+    "dismissals": 0,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2011",
+      "runs": 1,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 1,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 1,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 1,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": []
+}

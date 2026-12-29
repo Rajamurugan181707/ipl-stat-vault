@@ -1,0 +1,198 @@
+{
+  "name": "MK Lomror",
+  "overall": {
+    "runs": 527,
+    "matches": 35,
+    "fours": 33,
+    "sixes": 30,
+    "balls": 373,
+    "dismissals": 29,
+    "fifties": 1,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2018",
+      "runs": 20,
+      "matches": 2,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 21,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 8,
+      "matches": 1,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 3,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 59,
+      "matches": 3,
+      "fours": 2,
+      "sixes": 3,
+      "balls": 54,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 94,
+      "matches": 4,
+      "fours": 3,
+      "sixes": 6,
+      "balls": 73,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 86,
+      "matches": 5,
+      "fours": 7,
+      "sixes": 4,
+      "balls": 57,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 135,
+      "matches": 10,
+      "fours": 9,
+      "sixes": 8,
+      "balls": 97,
+      "dismissals": 8,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 125,
+      "matches": 10,
+      "fours": 9,
+      "sixes": 9,
+      "balls": 68,
+      "dismissals": 8,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 121,
+      "matches": 6,
+      "balls": 84,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 73,
+      "matches": 5,
+      "balls": 39,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 66,
+      "matches": 4,
+      "balls": 55,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 50,
+      "matches": 2,
+      "balls": 43,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 50,
+      "matches": 3,
+      "balls": 26,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 49,
+      "matches": 4,
+      "balls": 35,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 42,
+      "matches": 3,
+      "balls": 33,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 38,
+      "matches": 2,
+      "balls": 21,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 17,
+      "matches": 2,
+      "balls": 11,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 12,
+      "matches": 3,
+      "balls": 17,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 9,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 21,
+      "bowler": "S Kaul"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3,
+      "bowler": "K Kartikeya"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2,
+      "bowler": "YS Chahal"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "Naveen-ul-Haq"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "SP Narine"
+    }
+  ]
+}

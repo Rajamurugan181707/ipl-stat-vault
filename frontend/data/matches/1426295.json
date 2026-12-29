@@ -1,0 +1,407 @@
+{
+  "info": {
+    "id": 1426295,
+    "season": "2024",
+    "date": "2024-05-08",
+    "team1": "Lucknow Super Giants",
+    "team2": "Sunrisers Hyderabad",
+    "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+    "city": "Hyderabad",
+    "toss_winner": "Lucknow Super Giants",
+    "toss_decision": "bat",
+    "winner": "Sunrisers Hyderabad",
+    "outcome_by_runs": null,
+    "outcome_by_wickets": 10,
+    "outcome_result": null,
+    "player_of_match": "TM Head"
+  },
+  "squads": {
+    "Lucknow Super Giants": [
+      "A Badoni",
+      "DJ Hooda",
+      "K Gowtham",
+      "KH Pandya",
+      "KL Rahul",
+      "MP Stoinis",
+      "N Pooran",
+      "Naveen-ul-Haq",
+      "Q de Kock",
+      "Ravi Bishnoi",
+      "Yash Thakur"
+    ],
+    "Sunrisers Hyderabad": [
+      "Abdul Samad",
+      "Abhishek Sharma",
+      "B Kumar",
+      "H Klaasen",
+      "JD Unadkat",
+      "Nithish Kumar Reddy",
+      "PJ Cummins",
+      "Sanvir Singh",
+      "Shahbaz Ahmed",
+      "T Natarajan",
+      "TM Head",
+      "V Viyaskanth"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "KL Rahul",
+          "runs": 29,
+          "balls": 33,
+          "fours": 1,
+          "sixes": 1,
+          "dismissal": "c T Natarajan b PJ Cummins",
+          "strike_rate": 87.88
+        },
+        {
+          "batter": "Q de Kock",
+          "runs": 2,
+          "balls": 5,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c Nithish Kumar Reddy b B Kumar",
+          "strike_rate": 40.0
+        },
+        {
+          "batter": "MP Stoinis",
+          "runs": 3,
+          "balls": 5,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c Sanvir Singh b B Kumar",
+          "strike_rate": 60.0
+        },
+        {
+          "batter": "KH Pandya",
+          "runs": 24,
+          "balls": 21,
+          "fours": 0,
+          "sixes": 2,
+          "dismissal": "run out (PJ Cummins)",
+          "strike_rate": 114.29
+        },
+        {
+          "batter": "N Pooran",
+          "runs": 48,
+          "balls": 26,
+          "fours": 6,
+          "sixes": 1,
+          "dismissal": "not out",
+          "strike_rate": 184.62
+        },
+        {
+          "batter": "A Badoni",
+          "runs": 55,
+          "balls": 30,
+          "fours": 9,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 183.33
+        }
+      ],
+      "2": [
+        {
+          "batter": "Abhishek Sharma",
+          "runs": 75,
+          "balls": 28,
+          "fours": 8,
+          "sixes": 6,
+          "dismissal": "not out",
+          "strike_rate": 267.86
+        },
+        {
+          "batter": "TM Head",
+          "runs": 89,
+          "balls": 30,
+          "fours": 8,
+          "sixes": 8,
+          "dismissal": "not out",
+          "strike_rate": 296.67
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "B Kumar",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 12,
+          "wickets": 2,
+          "economy": 3.0
+        },
+        {
+          "bowler": "PJ Cummins",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 47,
+          "wickets": 1,
+          "economy": 11.75
+        },
+        {
+          "bowler": "Shahbaz Ahmed",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 9,
+          "wickets": 0,
+          "economy": 4.5
+        },
+        {
+          "bowler": "V Viyaskanth",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 27,
+          "wickets": 0,
+          "economy": 6.75
+        },
+        {
+          "bowler": "JD Unadkat",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 19,
+          "wickets": 0,
+          "economy": 9.5
+        },
+        {
+          "bowler": "T Natarajan",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 50,
+          "wickets": 0,
+          "economy": 12.5
+        }
+      ],
+      "2": [
+        {
+          "bowler": "K Gowtham",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 29,
+          "wickets": 0,
+          "economy": 14.5
+        },
+        {
+          "bowler": "Yash Thakur",
+          "overs": "2.4",
+          "maidens": 0,
+          "runs": 47,
+          "wickets": 0,
+          "economy": 17.62
+        },
+        {
+          "bowler": "Ravi Bishnoi",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 34,
+          "wickets": 0,
+          "economy": 17.0
+        },
+        {
+          "bowler": "Naveen-ul-Haq",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 37,
+          "wickets": 0,
+          "economy": 18.5
+        },
+        {
+          "bowler": "A Badoni",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 19,
+          "wickets": 0,
+          "economy": 19.0
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 3,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 1,
+        "penalty": 0,
+        "total": 4
+      },
+      "2": {
+        "wides": 2,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 1,
+        "penalty": 0,
+        "total": 3
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 165,
+        "wickets": 4,
+        "overs": "20.0"
+      },
+      "2": {
+        "runs": 167,
+        "wickets": 0,
+        "overs": "9.4"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 3,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 13,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 15,
+        "wickets": 1
+      },
+      {
+        "over": 4,
+        "runs": 20,
+        "wickets": 1
+      },
+      {
+        "over": 5,
+        "runs": 23,
+        "wickets": 2
+      },
+      {
+        "over": 6,
+        "runs": 27,
+        "wickets": 2
+      },
+      {
+        "over": 7,
+        "runs": 30,
+        "wickets": 2
+      },
+      {
+        "over": 8,
+        "runs": 45,
+        "wickets": 2
+      },
+      {
+        "over": 9,
+        "runs": 49,
+        "wickets": 2
+      },
+      {
+        "over": 10,
+        "runs": 57,
+        "wickets": 3
+      },
+      {
+        "over": 11,
+        "runs": 65,
+        "wickets": 3
+      },
+      {
+        "over": 12,
+        "runs": 69,
+        "wickets": 4
+      },
+      {
+        "over": 13,
+        "runs": 73,
+        "wickets": 4
+      },
+      {
+        "over": 14,
+        "runs": 90,
+        "wickets": 4
+      },
+      {
+        "over": 15,
+        "runs": 102,
+        "wickets": 4
+      },
+      {
+        "over": 16,
+        "runs": 112,
+        "wickets": 4
+      },
+      {
+        "over": 17,
+        "runs": 126,
+        "wickets": 4
+      },
+      {
+        "over": 18,
+        "runs": 131,
+        "wickets": 4
+      },
+      {
+        "over": 19,
+        "runs": 146,
+        "wickets": 4
+      },
+      {
+        "over": 20,
+        "runs": 165,
+        "wickets": 4
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 8,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 25,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 47,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 64,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 87,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 107,
+        "wickets": 0
+      },
+      {
+        "over": 7,
+        "runs": 126,
+        "wickets": 0
+      },
+      {
+        "over": 8,
+        "runs": 143,
+        "wickets": 0
+      },
+      {
+        "over": 9,
+        "runs": 157,
+        "wickets": 0
+      },
+      {
+        "over": 10,
+        "runs": 167,
+        "wickets": 0
+      }
+    ]
+  }
+}

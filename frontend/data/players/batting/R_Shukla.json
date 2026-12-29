@@ -1,0 +1,74 @@
+{
+  "name": "R Shukla",
+  "overall": {
+    "runs": 19,
+    "matches": 4,
+    "fours": 2,
+    "sixes": 0,
+    "balls": 23,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "runs": 1,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 2,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 18,
+      "matches": 3,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 21,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 14,
+      "matches": 1,
+      "balls": 12,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 2,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 2,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 1,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "KK Cooper"
+    }
+  ]
+}

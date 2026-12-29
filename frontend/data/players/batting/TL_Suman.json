@@ -1,0 +1,169 @@
+{
+  "name": "TL Suman",
+  "overall": {
+    "runs": 676,
+    "matches": 39,
+    "fours": 55,
+    "sixes": 26,
+    "balls": 575,
+    "dismissals": 30,
+    "fifties": 2,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "runs": 237,
+      "matches": 12,
+      "fours": 18,
+      "sixes": 8,
+      "balls": 190,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 307,
+      "matches": 14,
+      "fours": 23,
+      "sixes": 12,
+      "balls": 257,
+      "dismissals": 8,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 65,
+      "matches": 6,
+      "fours": 5,
+      "sixes": 5,
+      "balls": 51,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 15,
+      "matches": 2,
+      "fours": 1,
+      "sixes": 1,
+      "balls": 19,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 52,
+      "matches": 5,
+      "fours": 8,
+      "sixes": 0,
+      "balls": 58,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 111,
+      "matches": 5,
+      "balls": 95,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 106,
+      "matches": 6,
+      "balls": 90,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 94,
+      "matches": 5,
+      "balls": 80,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 86,
+      "matches": 5,
+      "balls": 71,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 84,
+      "matches": 5,
+      "balls": 71,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 69,
+      "matches": 4,
+      "balls": 61,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 59,
+      "matches": 5,
+      "balls": 55,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 36,
+      "matches": 1,
+      "balls": 16,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 19,
+      "matches": 2,
+      "balls": 22,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 12,
+      "matches": 1,
+      "balls": 14,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 22,
+      "bowler": "PJ Sangwan"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 3,
+      "bowler": "AB Agarkar"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3,
+      "bowler": "RR Powar"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "KV Sharma"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2,
+      "bowler": "Harbhajan Singh"
+    }
+  ]
+}

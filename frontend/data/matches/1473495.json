@@ -1,0 +1,199 @@
+{
+  "info": {
+    "id": 1473495,
+    "season": "2025",
+    "date": "2025-05-08",
+    "team1": "Punjab Kings",
+    "team2": "Delhi Capitals",
+    "venue": "Himachal Pradesh Cricket Association Stadium, Dharamsala",
+    "city": "Dharamsala",
+    "toss_winner": "Punjab Kings",
+    "toss_decision": "bat",
+    "winner": null,
+    "outcome_by_runs": null,
+    "outcome_by_wickets": null,
+    "outcome_result": "no result",
+    "player_of_match": null
+  },
+  "squads": {
+    "Delhi Capitals": [
+      "AR Patel",
+      "Abishek Porel",
+      "F du Plessis",
+      "KL Rahul",
+      "Kuldeep Yadav",
+      "M Tiwari",
+      "MA Starc",
+      "PVD Chameera",
+      "Sameer Rizvi",
+      "T Natarajan",
+      "T Stubbs"
+    ],
+    "Punjab Kings": [
+      "Arshdeep Singh",
+      "Azmatullah Omarzai",
+      "JP Inglis",
+      "M Jansen",
+      "MP Stoinis",
+      "N Wadhera",
+      "P Simran Singh",
+      "Priyansh Arya",
+      "SS Iyer",
+      "Shashank Singh",
+      "YS Chahal"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "Priyansh Arya",
+          "runs": 70,
+          "balls": 34,
+          "fours": 5,
+          "sixes": 6,
+          "dismissal": "c M Tiwari b T Natarajan",
+          "strike_rate": 205.88
+        },
+        {
+          "batter": "P Simran Singh",
+          "runs": 50,
+          "balls": 28,
+          "fours": 7,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 178.57
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "MA Starc",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 23,
+          "wickets": 0,
+          "economy": 11.5
+        },
+        {
+          "bowler": "PVD Chameera",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 27,
+          "wickets": 0,
+          "economy": 13.5
+        },
+        {
+          "bowler": "AR Patel",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 25,
+          "wickets": 0,
+          "economy": 12.5
+        },
+        {
+          "bowler": "T Natarajan",
+          "overs": "1.1",
+          "maidens": 0,
+          "runs": 4,
+          "wickets": 1,
+          "economy": 3.43
+        },
+        {
+          "bowler": "Kuldeep Yadav",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 29,
+          "wickets": 0,
+          "economy": 14.5
+        },
+        {
+          "bowler": "M Tiwari",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 14,
+          "wickets": 0,
+          "economy": 14.0
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 1,
+        "noballs": 1,
+        "byes": 0,
+        "legbyes": 0,
+        "penalty": 0,
+        "total": 2
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 122,
+        "wickets": 1,
+        "overs": "10.1"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 11,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 20,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 32,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 50,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 65,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 69,
+        "wickets": 0
+      },
+      {
+        "over": 7,
+        "runs": 79,
+        "wickets": 0
+      },
+      {
+        "over": 8,
+        "runs": 89,
+        "wickets": 0
+      },
+      {
+        "over": 9,
+        "runs": 103,
+        "wickets": 0
+      },
+      {
+        "over": 10,
+        "runs": 122,
+        "wickets": 0
+      },
+      {
+        "over": 11,
+        "runs": 122,
+        "wickets": 1
+      }
+    ],
+    "2": []
+  }
+}

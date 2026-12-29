@@ -1,0 +1,142 @@
+{
+  "name": "S Kaul",
+  "overall": {
+    "runs": 20,
+    "matches": 9,
+    "fours": 1,
+    "sixes": 0,
+    "balls": 36,
+    "dismissals": 3,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "runs": 7,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 9,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 2,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 2,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 2,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 3,
+      "matches": 3,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 14,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 1,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 8,
+      "matches": 2,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 8,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 7,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 7,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 3,
+      "matches": 4,
+      "balls": 17,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 2,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 1,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 0,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "Mustafizur Rahman"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "Mustafizur Rahman"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "AS Joseph"
+    }
+  ]
+}

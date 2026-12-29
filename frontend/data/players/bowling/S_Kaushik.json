@@ -1,0 +1,77 @@
+{
+  "name": "S Kaushik",
+  "overall": {
+    "wickets": 6,
+    "matches": 10,
+    "runs_conceded": 297,
+    "balls": 204,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "matches": 7,
+      "wickets": 6,
+      "runs_conceded": 192,
+      "balls": 138
+    },
+    {
+      "season": "2017",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 105,
+      "balls": 66
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 20,
+      "balls": 24
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 76,
+      "balls": 72
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 29,
+      "balls": 24
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 86,
+      "balls": 36
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 32,
+      "balls": 18
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 54,
+      "balls": 30
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6
+    }
+  ]
+}

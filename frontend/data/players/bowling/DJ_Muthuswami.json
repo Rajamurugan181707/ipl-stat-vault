@@ -1,0 +1,74 @@
+{
+  "name": "DJ Muthuswami",
+  "overall": {
+    "wickets": 4,
+    "matches": 6,
+    "runs_conceded": 101,
+    "balls": 84,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2015",
+      "matches": 6,
+      "wickets": 4,
+      "runs_conceded": 101,
+      "balls": 84
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 18,
+      "balls": 18
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 7,
+      "balls": 12
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 18,
+      "balls": 18
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 20,
+      "balls": 12
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 14,
+      "balls": 6
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 24,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    }
+  ]
+}

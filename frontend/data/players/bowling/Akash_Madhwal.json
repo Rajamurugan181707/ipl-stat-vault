@@ -1,0 +1,131 @@
+{
+  "name": "Akash Madhwal",
+  "overall": {
+    "wickets": 24,
+    "matches": 17,
+    "runs_conceded": 590,
+    "balls": 352,
+    "four_w": 1,
+    "five_w": 1
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "matches": 8,
+      "wickets": 15,
+      "runs_conceded": 219,
+      "balls": 153
+    },
+    {
+      "season": "2024",
+      "matches": 5,
+      "wickets": 5,
+      "runs_conceded": 205,
+      "balls": 109
+    },
+    {
+      "season": "2025",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 166,
+      "balls": 90
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 2,
+      "wickets": 5,
+      "runs_conceded": 35,
+      "balls": 45
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 2,
+      "wickets": 5,
+      "runs_conceded": 83,
+      "balls": 48
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 4,
+      "runs_conceded": 37,
+      "balls": 24
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 70,
+      "balls": 48
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 20,
+      "balls": 24
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 131,
+      "balls": 61
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 57,
+      "balls": 24
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 23,
+      "balls": 12
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 39,
+      "balls": 24
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 50,
+      "balls": 18
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 45,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 12
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 7
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 4
+    },
+    {
+      "wicket_kind": "retired out",
+      "count": 1
+    }
+  ]
+}

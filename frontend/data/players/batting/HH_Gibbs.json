@@ -1,0 +1,142 @@
+{
+  "name": "HH Gibbs",
+  "overall": {
+    "runs": 886,
+    "matches": 36,
+    "fours": 83,
+    "sixes": 31,
+    "balls": 807,
+    "dismissals": 31,
+    "fifties": 6,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 167,
+      "matches": 9,
+      "fours": 17,
+      "sixes": 8,
+      "balls": 153,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009",
+      "runs": 371,
+      "matches": 14,
+      "fours": 32,
+      "sixes": 12,
+      "balls": 331,
+      "dismissals": 11,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 267,
+      "matches": 10,
+      "fours": 26,
+      "sixes": 9,
+      "balls": 235,
+      "dismissals": 9,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 81,
+      "matches": 3,
+      "fours": 8,
+      "sixes": 2,
+      "balls": 88,
+      "dismissals": 2,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 224,
+      "matches": 7,
+      "balls": 218,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 192,
+      "matches": 7,
+      "balls": 155,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 150,
+      "matches": 6,
+      "balls": 140,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 113,
+      "matches": 5,
+      "balls": 116,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 102,
+      "matches": 4,
+      "balls": 80,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 53,
+      "matches": 4,
+      "balls": 54,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 52,
+      "matches": 3,
+      "balls": 44,
+      "dismissals": 3
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 16,
+      "bowler": "PP Chawla"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 7,
+      "bowler": "A Mishra"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 3,
+      "bowler": "Z Khan"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3,
+      "bowler": "P Kumar"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2,
+      "bowler": "A Kumble"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "MS Gony"
+    }
+  ]
+}

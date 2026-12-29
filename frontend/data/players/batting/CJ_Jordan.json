@@ -1,0 +1,161 @@
+{
+  "name": "CJ Jordan",
+  "overall": {
+    "runs": 81,
+    "matches": 12,
+    "fours": 3,
+    "sixes": 3,
+    "balls": 77,
+    "dismissals": 9,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "runs": 3,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 4,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 1,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 29,
+      "matches": 4,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 31,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 32,
+      "matches": 2,
+      "fours": 1,
+      "sixes": 3,
+      "balls": 21,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 11,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 8,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 6,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 12,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 30,
+      "matches": 2,
+      "balls": 19,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 16,
+      "matches": 3,
+      "balls": 19,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 13,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 7,
+      "matches": 2,
+      "balls": 9,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 5,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 4,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 4,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 2,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6,
+      "bowler": "MP Stoinis"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "TA Boult"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "NM Coulter-Nile"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "M Prasidh Krishna"
+    }
+  ]
+}

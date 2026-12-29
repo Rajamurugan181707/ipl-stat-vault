@@ -1,0 +1,138 @@
+{
+  "name": "LS Livingstone",
+  "overall": {
+    "wickets": 13,
+    "matches": 27,
+    "runs_conceded": 469,
+    "balls": 312,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 13,
+      "balls": 6
+    },
+    {
+      "season": "2022",
+      "matches": 12,
+      "wickets": 6,
+      "runs_conceded": 202,
+      "balls": 138
+    },
+    {
+      "season": "2023",
+      "matches": 5,
+      "wickets": 2,
+      "runs_conceded": 94,
+      "balls": 42
+    },
+    {
+      "season": "2024",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 84,
+      "balls": 72
+    },
+    {
+      "season": "2025",
+      "matches": 5,
+      "wickets": 2,
+      "runs_conceded": 76,
+      "balls": 54
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 81,
+      "balls": 54
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 58,
+      "balls": 51
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 41,
+      "balls": 30
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 35,
+      "balls": 30
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 63,
+      "balls": 36
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 42,
+      "balls": 18
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 44,
+      "balls": 36
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 28,
+      "balls": 18
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 23,
+      "balls": 12
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 54,
+      "balls": 27
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 8
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1
+    }
+  ]
+}

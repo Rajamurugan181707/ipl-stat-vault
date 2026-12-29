@@ -1,0 +1,126 @@
+{
+  "name": "ST Jayasuriya",
+  "overall": {
+    "runs": 768,
+    "matches": 30,
+    "fours": 84,
+    "sixes": 39,
+    "balls": 532,
+    "dismissals": 28,
+    "fifties": 4,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 514,
+      "matches": 14,
+      "fours": 57,
+      "sixes": 31,
+      "balls": 309,
+      "dismissals": 12,
+      "fifties": 2,
+      "hundreds": 1
+    },
+    {
+      "season": "2009",
+      "runs": 221,
+      "matches": 12,
+      "fours": 23,
+      "sixes": 7,
+      "balls": 192,
+      "dismissals": 12,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 33,
+      "matches": 4,
+      "fours": 4,
+      "sixes": 1,
+      "balls": 31,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 190,
+      "matches": 4,
+      "balls": 96,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 166,
+      "matches": 5,
+      "balls": 128,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 124,
+      "matches": 4,
+      "balls": 67,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 107,
+      "matches": 4,
+      "balls": 69,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 96,
+      "matches": 5,
+      "balls": 94,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 60,
+      "matches": 4,
+      "balls": 51,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 25,
+      "matches": 4,
+      "balls": 27,
+      "dismissals": 4
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 19,
+      "bowler": "MS Gony"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 5,
+      "bowler": "S Sreesanth"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2,
+      "bowler": "I Sharma"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "Z Khan"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "B Lee"
+    }
+  ]
+}

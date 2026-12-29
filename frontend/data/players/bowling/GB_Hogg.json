@@ -1,0 +1,124 @@
+{
+  "name": "GB Hogg",
+  "overall": {
+    "wickets": 23,
+    "matches": 21,
+    "runs_conceded": 570,
+    "balls": 458,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2012",
+      "matches": 9,
+      "wickets": 10,
+      "runs_conceded": 253,
+      "balls": 216
+    },
+    {
+      "season": "2013",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 31,
+      "balls": 20
+    },
+    {
+      "season": "2015",
+      "matches": 6,
+      "wickets": 9,
+      "runs_conceded": 144,
+      "balls": 126
+    },
+    {
+      "season": "2016",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 142,
+      "balls": 96
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 5,
+      "wickets": 7,
+      "runs_conceded": 148,
+      "balls": 114
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 3,
+      "wickets": 6,
+      "runs_conceded": 65,
+      "balls": 72
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 81,
+      "balls": 60
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 17,
+      "balls": 24
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 98,
+      "balls": 72
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 51,
+      "balls": 44
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 19,
+      "balls": 12
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 58,
+      "balls": 36
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 33,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 11
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 5
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2
+    }
+  ]
+}

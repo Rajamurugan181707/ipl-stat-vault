@@ -1,0 +1,121 @@
+{
+  "name": "PV Tambe",
+  "overall": {
+    "wickets": 28,
+    "matches": 33,
+    "runs_conceded": 853,
+    "balls": 660,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 88,
+      "balls": 66
+    },
+    {
+      "season": "2014",
+      "matches": 13,
+      "wickets": 15,
+      "runs_conceded": 356,
+      "balls": 294
+    },
+    {
+      "season": "2015",
+      "matches": 10,
+      "wickets": 7,
+      "runs_conceded": 266,
+      "balls": 204
+    },
+    {
+      "season": "2016",
+      "matches": 7,
+      "wickets": 5,
+      "runs_conceded": 143,
+      "balls": 96
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 6,
+      "wickets": 6,
+      "runs_conceded": 182,
+      "balls": 120
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 3,
+      "wickets": 5,
+      "runs_conceded": 72,
+      "balls": 60
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 6,
+      "wickets": 4,
+      "runs_conceded": 134,
+      "balls": 126
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 100,
+      "balls": 66
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 114,
+      "balls": 90
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 33,
+      "balls": 24
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 121,
+      "balls": 90
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 97,
+      "balls": 84
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 14
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 5
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 3
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 3
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3
+    }
+  ]
+}

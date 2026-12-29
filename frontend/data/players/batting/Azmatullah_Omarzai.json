@@ -1,0 +1,106 @@
+{
+  "name": "Azmatullah Omarzai",
+  "overall": {
+    "runs": 151,
+    "matches": 11,
+    "fours": 11,
+    "sixes": 10,
+    "balls": 101,
+    "dismissals": 10,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "runs": 42,
+      "matches": 4,
+      "fours": 2,
+      "sixes": 2,
+      "balls": 33,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 57,
+      "matches": 5,
+      "fours": 6,
+      "sixes": 3,
+      "balls": 41,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 52,
+      "matches": 2,
+      "fours": 3,
+      "sixes": 5,
+      "balls": 27,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 55,
+      "matches": 2,
+      "balls": 28,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 33,
+      "matches": 3,
+      "balls": 24,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 21,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 16,
+      "matches": 1,
+      "balls": 15,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 13,
+      "matches": 1,
+      "balls": 10,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 11,
+      "matches": 1,
+      "balls": 10,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 2,
+      "matches": 2,
+      "balls": 5,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 10,
+      "bowler": "G Coetzee"
+    }
+  ]
+}

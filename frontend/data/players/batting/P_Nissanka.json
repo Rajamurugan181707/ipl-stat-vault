@@ -1,0 +1,108 @@
+{
+  "name": "P Nissanka",
+  "overall": {
+    "runs": 278,
+    "matches": 10,
+    "fours": 33,
+    "sixes": 12,
+    "balls": 175,
+    "dismissals": 10,
+    "fifties": 2,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "runs": 278,
+      "matches": 10,
+      "fours": 33,
+      "sixes": 12,
+      "balls": 175,
+      "dismissals": 10,
+      "fifties": 2,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 62,
+      "matches": 1,
+      "balls": 33,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 60,
+      "matches": 2,
+      "balls": 39,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 50,
+      "matches": 1,
+      "balls": 29,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 44,
+      "matches": 1,
+      "balls": 30,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 41,
+      "matches": 1,
+      "balls": 24,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 11,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 8,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 1,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 1,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 7,
+      "bowler": "Prince Yadav"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "B Kumar"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "AS Roy"
+    }
+  ]
+}

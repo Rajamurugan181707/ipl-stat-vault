@@ -1,0 +1,42 @@
+{
+  "name": "MS Bhandage",
+  "overall": {
+    "runs": 1,
+    "matches": 1,
+    "fours": 0,
+    "sixes": 0,
+    "balls": 4,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2025",
+      "runs": 1,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 4,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Punjab Kings",
+      "runs": 1,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "M Jansen"
+    }
+  ]
+}

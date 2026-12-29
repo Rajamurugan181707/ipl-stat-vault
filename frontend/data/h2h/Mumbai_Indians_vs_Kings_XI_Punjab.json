@@ -1,0 +1,274 @@
+{
+  "team1": "Kings XI Punjab",
+  "team2": "Mumbai Indians",
+  "total_matches": 26,
+  "t1_wins": 11,
+  "t2_wins": 14,
+  "draws": 1,
+  "t1_avg": 167.4,
+  "t2_avg": 163.9,
+  "t1_max": 230,
+  "t2_max": 223,
+  "matches_list": [
+    {
+      "id": 1216517,
+      "season": "2020/21",
+      "date": "2020-10-18",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": null,
+      "outcome_result": "tie",
+      "outcome_by_runs": null,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1216503,
+      "season": "2020/21",
+      "date": "2020-10-01",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 48,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1178399,
+      "season": "2019",
+      "date": "2019-04-10",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 1175364,
+      "season": "2019",
+      "date": "2019-03-30",
+      "venue": "Punjab Cricket Association IS Bindra Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1136610,
+      "season": "2018",
+      "date": "2018-05-16",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 3,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136594,
+      "season": "2018",
+      "date": "2018-05-04",
+      "venue": "Holkar Cricket Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1082641,
+      "season": "2017",
+      "date": "2017-05-11",
+      "venue": "Wankhede Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 7,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1082612,
+      "season": "2017",
+      "date": "2017-04-20",
+      "venue": "Holkar Cricket Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 980985,
+      "season": "2016",
+      "date": "2016-05-13",
+      "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 980941,
+      "season": "2016",
+      "date": "2016-04-25",
+      "venue": "Punjab Cricket Association IS Bindra Stadium, Mohali",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 25,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829775,
+      "season": "2015",
+      "date": "2015-05-03",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 23,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829717,
+      "season": "2015",
+      "date": "2015-04-12",
+      "venue": "Wankhede Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 18,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 734025,
+      "season": "2014",
+      "date": "2014-05-21",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 733973,
+      "season": "2014",
+      "date": "2014-05-03",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 598066,
+      "season": "2013",
+      "date": "2013-05-18",
+      "venue": "Himachal Pradesh Cricket Association Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 50,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598037,
+      "season": "2013",
+      "date": "2013-04-29",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 4,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548339,
+      "season": "2012",
+      "date": "2012-04-25",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 548334,
+      "season": "2012",
+      "date": "2012-04-22",
+      "venue": "Wankhede Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 501251,
+      "season": "2011",
+      "date": "2011-05-10",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 76,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501237,
+      "season": "2011",
+      "date": "2011-05-02",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 23,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419146,
+      "season": "2009/10",
+      "date": "2010-04-09",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 419132,
+      "season": "2009/10",
+      "date": "2010-03-30",
+      "venue": "Brabourne Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 392222,
+      "season": "2009",
+      "date": "2009-05-12",
+      "venue": "SuperSport Park",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 392200,
+      "season": "2009",
+      "date": "2009-04-29",
+      "venue": "Kingsmead",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 3,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 336028,
+      "season": "2007/08",
+      "date": "2008-05-21",
+      "venue": "Wankhede Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 1,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 335991,
+      "season": "2007/08",
+      "date": "2008-04-25",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 66,
+      "outcome_by_wickets": null
+    }
+  ]
+}

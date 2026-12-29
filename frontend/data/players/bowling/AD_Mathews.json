@@ -1,0 +1,134 @@
+{
+  "name": "AD Mathews",
+  "overall": {
+    "wickets": 27,
+    "matches": 44,
+    "runs_conceded": 1079,
+    "balls": 791,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 31,
+      "balls": 14
+    },
+    {
+      "season": "2009/10",
+      "matches": 12,
+      "wickets": 8,
+      "runs_conceded": 314,
+      "balls": 225
+    },
+    {
+      "season": "2012",
+      "matches": 9,
+      "wickets": 7,
+      "runs_conceded": 192,
+      "balls": 156
+    },
+    {
+      "season": "2013",
+      "matches": 10,
+      "wickets": 5,
+      "runs_conceded": 240,
+      "balls": 186
+    },
+    {
+      "season": "2015",
+      "matches": 10,
+      "wickets": 7,
+      "runs_conceded": 246,
+      "balls": 180
+    },
+    {
+      "season": "2017",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 56,
+      "balls": 30
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 7,
+      "wickets": 7,
+      "runs_conceded": 150,
+      "balls": 116
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 7,
+      "wickets": 4,
+      "runs_conceded": 207,
+      "balls": 150
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 6,
+      "wickets": 4,
+      "runs_conceded": 132,
+      "balls": 108
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 106,
+      "balls": 81
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 100,
+      "balls": 60
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 6,
+      "wickets": 2,
+      "runs_conceded": 134,
+      "balls": 108
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 52,
+      "balls": 48
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 124,
+      "balls": 78
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 74,
+      "balls": 42
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 20
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 6
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    }
+  ]
+}

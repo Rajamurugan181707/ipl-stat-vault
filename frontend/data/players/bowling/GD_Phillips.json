@@ -1,0 +1,63 @@
+{
+  "name": "GD Phillips",
+  "overall": {
+    "wickets": 2,
+    "matches": 4,
+    "runs_conceded": 40,
+    "balls": 30,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2021",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 20,
+      "balls": 12
+    },
+    {
+      "season": "2023",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 20,
+      "balls": 18
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 10,
+      "balls": 12
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 17,
+      "balls": 6
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 10,
+      "balls": 6
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 3,
+      "balls": 6
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 2
+    }
+  ]
+}

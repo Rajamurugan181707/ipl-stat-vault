@@ -1,0 +1,42 @@
+{
+  "name": "Mohammad Ashraful",
+  "overall": {
+    "runs": 2,
+    "matches": 1,
+    "fours": 0,
+    "sixes": 0,
+    "balls": 10,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "runs": 2,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 10,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 2,
+      "matches": 1,
+      "balls": 10,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "PJ Sangwan"
+    }
+  ]
+}

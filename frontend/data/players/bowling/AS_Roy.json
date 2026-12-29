@@ -1,0 +1,142 @@
+{
+  "name": "AS Roy",
+  "overall": {
+    "wickets": 15,
+    "matches": 22,
+    "runs_conceded": 479,
+    "balls": 323,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 11,
+      "balls": 12
+    },
+    {
+      "season": "2022",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 55,
+      "balls": 42
+    },
+    {
+      "season": "2023",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 65,
+      "balls": 48
+    },
+    {
+      "season": "2024",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 60,
+      "balls": 34
+    },
+    {
+      "season": "2025",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 27,
+      "balls": 24
+    },
+    {
+      "season": "2026",
+      "matches": 12,
+      "wickets": 9,
+      "runs_conceded": 261,
+      "balls": 163
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 4,
+      "wickets": 6,
+      "runs_conceded": 100,
+      "balls": 84
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 50,
+      "balls": 36
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 78,
+      "balls": 54
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 50,
+      "balls": 40
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 48,
+      "balls": 30
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 42,
+      "balls": 30
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 36,
+      "balls": 12
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 21,
+      "balls": 13
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 54,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 9
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "RJ Gleeson",
+  "overall": {
+    "wickets": 2,
+    "matches": 3,
+    "runs_conceded": 110,
+    "balls": 68,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 71,
+      "balls": 47
+    },
+    {
+      "season": "2025",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 39,
+      "balls": 21
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Punjab Kings",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 71,
+      "balls": 47
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 39,
+      "balls": 21
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

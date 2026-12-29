@@ -1,0 +1,42 @@
+{
+  "name": "Sachin Baby",
+  "overall": {
+    "wickets": 2,
+    "matches": 2,
+    "runs_conceded": 8,
+    "balls": 10,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 8,
+      "balls": 10
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 4,
+      "balls": 4
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 4,
+      "balls": 6
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 2
+    }
+  ]
+}

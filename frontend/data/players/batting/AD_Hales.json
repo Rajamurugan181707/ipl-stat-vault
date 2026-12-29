@@ -1,0 +1,73 @@
+{
+  "name": "AD Hales",
+  "overall": {
+    "runs": 148,
+    "matches": 6,
+    "fours": 13,
+    "sixes": 6,
+    "balls": 118,
+    "dismissals": 6,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2018",
+      "runs": 148,
+      "matches": 6,
+      "fours": 13,
+      "sixes": 6,
+      "balls": 118,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 59,
+      "matches": 2,
+      "balls": 41,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 45,
+      "matches": 1,
+      "balls": 39,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 42,
+      "matches": 2,
+      "balls": 29,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 2,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3,
+      "bowler": "K Gowtham"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2,
+      "bowler": "A Mishra"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "HV Patel"
+    }
+  ]
+}

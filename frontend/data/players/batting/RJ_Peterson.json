@@ -1,0 +1,75 @@
+{
+  "name": "RJ Peterson",
+  "overall": {
+    "runs": 32,
+    "matches": 5,
+    "fours": 3,
+    "sixes": 1,
+    "balls": 30,
+    "dismissals": 3,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2012",
+      "runs": 32,
+      "matches": 5,
+      "fours": 3,
+      "sixes": 1,
+      "balls": 30,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 16,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 13,
+      "matches": 1,
+      "balls": 14,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 2,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 1,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 0,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "M Morkel"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "A Nehra"
+    }
+  ]
+}

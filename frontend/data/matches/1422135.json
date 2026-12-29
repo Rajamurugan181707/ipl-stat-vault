@@ -1,0 +1,529 @@
+{
+  "info": {
+    "id": 1422135,
+    "season": "2024",
+    "date": "2024-04-04",
+    "team1": "Gujarat Titans",
+    "team2": "Punjab Kings",
+    "venue": "Narendra Modi Stadium, Ahmedabad",
+    "city": "Ahmedabad",
+    "toss_winner": "Punjab Kings",
+    "toss_decision": "field",
+    "winner": "Punjab Kings",
+    "outcome_by_runs": null,
+    "outcome_by_wickets": 3,
+    "outcome_result": null,
+    "player_of_match": "Shashank Singh"
+  },
+  "squads": {
+    "Gujarat Titans": [
+      "Azmatullah Omarzai",
+      "B Sai Sudharsan",
+      "DG Nalkande",
+      "KS Williamson",
+      "MM Sharma",
+      "Noor Ahmad",
+      "R Tewatia",
+      "Rashid Khan",
+      "Shubman Gill",
+      "UT Yadav",
+      "V Shankar",
+      "WP Saha"
+    ],
+    "Punjab Kings": [
+      "Arshdeep Singh",
+      "Ashutosh Sharma",
+      "HV Patel",
+      "Harpreet Brar",
+      "JM Bairstow",
+      "JM Sharma",
+      "K Rabada",
+      "P Simran Singh",
+      "S Dhawan",
+      "SM Curran",
+      "Shashank Singh",
+      "Sikandar Raza"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "WP Saha",
+          "runs": 11,
+          "balls": 13,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "c S Dhawan b K Rabada",
+          "strike_rate": 84.62
+        },
+        {
+          "batter": "Shubman Gill",
+          "runs": 89,
+          "balls": 48,
+          "fours": 6,
+          "sixes": 4,
+          "dismissal": "not out",
+          "strike_rate": 185.42
+        },
+        {
+          "batter": "KS Williamson",
+          "runs": 26,
+          "balls": 22,
+          "fours": 4,
+          "sixes": 0,
+          "dismissal": "c JM Bairstow b Harpreet Brar",
+          "strike_rate": 118.18
+        },
+        {
+          "batter": "B Sai Sudharsan",
+          "runs": 33,
+          "balls": 19,
+          "fours": 6,
+          "sixes": 0,
+          "dismissal": "c JM Sharma b HV Patel",
+          "strike_rate": 173.68
+        },
+        {
+          "batter": "V Shankar",
+          "runs": 8,
+          "balls": 10,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c Harpreet Brar b K Rabada",
+          "strike_rate": 80.0
+        },
+        {
+          "batter": "R Tewatia",
+          "runs": 23,
+          "balls": 8,
+          "fours": 3,
+          "sixes": 1,
+          "dismissal": "not out",
+          "strike_rate": 287.5
+        }
+      ],
+      "2": [
+        {
+          "batter": "S Dhawan",
+          "runs": 1,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "b UT Yadav",
+          "strike_rate": 50.0
+        },
+        {
+          "batter": "JM Bairstow",
+          "runs": 22,
+          "balls": 13,
+          "fours": 4,
+          "sixes": 0,
+          "dismissal": "b Noor Ahmad",
+          "strike_rate": 169.23
+        },
+        {
+          "batter": "P Simran Singh",
+          "runs": 35,
+          "balls": 24,
+          "fours": 5,
+          "sixes": 1,
+          "dismissal": "c MM Sharma b Noor Ahmad",
+          "strike_rate": 145.83
+        },
+        {
+          "batter": "SM Curran",
+          "runs": 5,
+          "balls": 8,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c KS Williamson b Azmatullah Omarzai",
+          "strike_rate": 62.5
+        },
+        {
+          "batter": "Sikandar Raza",
+          "runs": 15,
+          "balls": 16,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c WP Saha b MM Sharma",
+          "strike_rate": 93.75
+        },
+        {
+          "batter": "Shashank Singh",
+          "runs": 61,
+          "balls": 29,
+          "fours": 6,
+          "sixes": 4,
+          "dismissal": "not out",
+          "strike_rate": 210.34
+        },
+        {
+          "batter": "JM Sharma",
+          "runs": 16,
+          "balls": 8,
+          "fours": 0,
+          "sixes": 2,
+          "dismissal": "c DG Nalkande b Rashid Khan",
+          "strike_rate": 200.0
+        },
+        {
+          "batter": "Ashutosh Sharma",
+          "runs": 31,
+          "balls": 17,
+          "fours": 3,
+          "sixes": 1,
+          "dismissal": "c Rashid Khan b DG Nalkande",
+          "strike_rate": 182.35
+        },
+        {
+          "batter": "Harpreet Brar",
+          "runs": 1,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 50.0
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "Harpreet Brar",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 33,
+          "wickets": 1,
+          "economy": 8.25
+        },
+        {
+          "bowler": "Arshdeep Singh",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 33,
+          "wickets": 0,
+          "economy": 8.25
+        },
+        {
+          "bowler": "K Rabada",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 44,
+          "wickets": 2,
+          "economy": 11.0
+        },
+        {
+          "bowler": "SM Curran",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 18,
+          "wickets": 0,
+          "economy": 9.0
+        },
+        {
+          "bowler": "HV Patel",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 44,
+          "wickets": 1,
+          "economy": 11.0
+        },
+        {
+          "bowler": "Sikandar Raza",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 22,
+          "wickets": 0,
+          "economy": 11.0
+        }
+      ],
+      "2": [
+        {
+          "bowler": "Azmatullah Omarzai",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 41,
+          "wickets": 1,
+          "economy": 10.25
+        },
+        {
+          "bowler": "UT Yadav",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 35,
+          "wickets": 1,
+          "economy": 11.67
+        },
+        {
+          "bowler": "Rashid Khan",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 40,
+          "wickets": 1,
+          "economy": 10.0
+        },
+        {
+          "bowler": "Noor Ahmad",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 32,
+          "wickets": 2,
+          "economy": 8.0
+        },
+        {
+          "bowler": "MM Sharma",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 38,
+          "wickets": 1,
+          "economy": 9.5
+        },
+        {
+          "bowler": "DG Nalkande",
+          "overs": "0.5",
+          "maidens": 0,
+          "runs": 6,
+          "wickets": 1,
+          "economy": 7.2
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 4,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 5,
+        "penalty": 0,
+        "total": 9
+      },
+      "2": {
+        "wides": 5,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 8,
+        "penalty": 0,
+        "total": 13
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 199,
+        "wickets": 4,
+        "overs": "20.0"
+      },
+      "2": {
+        "runs": 200,
+        "wickets": 7,
+        "overs": "19.5"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 7,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 18,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 29,
+        "wickets": 1
+      },
+      {
+        "over": 4,
+        "runs": 35,
+        "wickets": 1
+      },
+      {
+        "over": 5,
+        "runs": 41,
+        "wickets": 1
+      },
+      {
+        "over": 6,
+        "runs": 52,
+        "wickets": 1
+      },
+      {
+        "over": 7,
+        "runs": 57,
+        "wickets": 1
+      },
+      {
+        "over": 8,
+        "runs": 65,
+        "wickets": 1
+      },
+      {
+        "over": 9,
+        "runs": 75,
+        "wickets": 2
+      },
+      {
+        "over": 10,
+        "runs": 83,
+        "wickets": 2
+      },
+      {
+        "over": 11,
+        "runs": 91,
+        "wickets": 2
+      },
+      {
+        "over": 12,
+        "runs": 105,
+        "wickets": 2
+      },
+      {
+        "over": 13,
+        "runs": 119,
+        "wickets": 2
+      },
+      {
+        "over": 14,
+        "runs": 123,
+        "wickets": 3
+      },
+      {
+        "over": 15,
+        "runs": 134,
+        "wickets": 3
+      },
+      {
+        "over": 16,
+        "runs": 141,
+        "wickets": 3
+      },
+      {
+        "over": 17,
+        "runs": 153,
+        "wickets": 3
+      },
+      {
+        "over": 18,
+        "runs": 166,
+        "wickets": 4
+      },
+      {
+        "over": 19,
+        "runs": 186,
+        "wickets": 4
+      },
+      {
+        "over": 20,
+        "runs": 199,
+        "wickets": 4
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 13,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 19,
+        "wickets": 1
+      },
+      {
+        "over": 3,
+        "runs": 27,
+        "wickets": 1
+      },
+      {
+        "over": 4,
+        "runs": 39,
+        "wickets": 1
+      },
+      {
+        "over": 5,
+        "runs": 48,
+        "wickets": 1
+      },
+      {
+        "over": 6,
+        "runs": 54,
+        "wickets": 2
+      },
+      {
+        "over": 7,
+        "runs": 61,
+        "wickets": 2
+      },
+      {
+        "over": 8,
+        "runs": 68,
+        "wickets": 3
+      },
+      {
+        "over": 9,
+        "runs": 73,
+        "wickets": 4
+      },
+      {
+        "over": 10,
+        "runs": 83,
+        "wickets": 4
+      },
+      {
+        "over": 11,
+        "runs": 100,
+        "wickets": 4
+      },
+      {
+        "over": 12,
+        "runs": 110,
+        "wickets": 4
+      },
+      {
+        "over": 13,
+        "runs": 119,
+        "wickets": 5
+      },
+      {
+        "over": 14,
+        "runs": 131,
+        "wickets": 5
+      },
+      {
+        "over": 15,
+        "runs": 138,
+        "wickets": 5
+      },
+      {
+        "over": 16,
+        "runs": 153,
+        "wickets": 6
+      },
+      {
+        "over": 17,
+        "runs": 159,
+        "wickets": 6
+      },
+      {
+        "over": 18,
+        "runs": 175,
+        "wickets": 6
+      },
+      {
+        "over": 19,
+        "runs": 193,
+        "wickets": 6
+      },
+      {
+        "over": 20,
+        "runs": 200,
+        "wickets": 7
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "LB Williams",
+  "overall": {
+    "wickets": 1,
+    "matches": 2,
+    "runs_conceded": 71,
+    "balls": 37,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 71,
+      "balls": 37
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 37,
+      "balls": 19
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 34,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1
+    }
+  ]
+}

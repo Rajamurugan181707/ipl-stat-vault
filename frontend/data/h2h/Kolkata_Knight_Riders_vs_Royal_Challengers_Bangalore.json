@@ -1,0 +1,334 @@
+{
+  "team1": "Kolkata Knight Riders",
+  "team2": "Royal Challengers Bangalore",
+  "total_matches": 32,
+  "t1_wins": 18,
+  "t2_wins": 14,
+  "draws": 0,
+  "t1_avg": 157.1,
+  "t2_avg": 148.2,
+  "t1_max": 222,
+  "t2_max": 213,
+  "matches_list": [
+    {
+      "id": 1359510,
+      "season": "2023",
+      "date": "2023-04-26",
+      "venue": "M Chinnaswamy Stadium, Bengaluru",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 21,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359483,
+      "season": "2023",
+      "date": "2023-04-06",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 81,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304052,
+      "season": "2022",
+      "date": "2022-03-30",
+      "venue": "Dr DY Patil Sports Academy, Mumbai",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 1254115,
+      "season": "2021",
+      "date": "2021-10-11",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1254087,
+      "season": "2021",
+      "date": "2021-09-20",
+      "venue": "Zayed Cricket Stadium, Abu Dhabi",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 1254067,
+      "season": "2021",
+      "date": "2021-04-18",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 38,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1216494,
+      "season": "2020/21",
+      "date": "2020-10-21",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1216540,
+      "season": "2020/21",
+      "date": "2020-10-12",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 82,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1178410,
+      "season": "2019",
+      "date": "2019-04-19",
+      "venue": "Eden Gardens",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 10,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1175372,
+      "season": "2019",
+      "date": "2019-04-05",
+      "venue": "M.Chinnaswamy Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1136589,
+      "season": "2018",
+      "date": "2018-04-29",
+      "venue": "M.Chinnaswamy Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1136563,
+      "season": "2018",
+      "date": "2018-04-08",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1082636,
+      "season": "2017",
+      "date": "2017-05-07",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1082617,
+      "season": "2017",
+      "date": "2017-04-23",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 82,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 980995,
+      "season": "2016",
+      "date": "2016-05-16",
+      "venue": "Eden Gardens",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 980959,
+      "season": "2016",
+      "date": "2016-05-02",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 829771,
+      "season": "2015",
+      "date": "2015-05-02",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 829713,
+      "season": "2015",
+      "date": "2015-04-11",
+      "venue": "Eden Gardens",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 734027,
+      "season": "2014",
+      "date": "2014-05-22",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 30,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 729299,
+      "season": "2014",
+      "date": "2014-04-24",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 2,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598057,
+      "season": "2013",
+      "date": "2013-05-12",
+      "venue": "JSCA International Stadium Complex",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 598008,
+      "season": "2013",
+      "date": "2013-04-11",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 548344,
+      "season": "2012",
+      "date": "2012-04-28",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 47,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548315,
+      "season": "2012",
+      "date": "2012-04-10",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 42,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501255,
+      "season": "2011",
+      "date": "2011-05-14",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 501222,
+      "season": "2011",
+      "date": "2011-04-22",
+      "venue": "Eden Gardens",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 419148,
+      "season": "2009/10",
+      "date": "2010-04-10",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 419109,
+      "season": "2009/10",
+      "date": "2010-03-14",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 392221,
+      "season": "2009",
+      "date": "2009-05-12",
+      "venue": "SuperSport Park",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 392199,
+      "season": "2009",
+      "date": "2009-04-29",
+      "venue": "Kingsmead",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 336010,
+      "season": "2007/08",
+      "date": "2008-05-08",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 5,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 335982,
+      "season": "2007/08",
+      "date": "2008-04-18",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 140,
+      "outcome_by_wickets": null
+    }
+  ]
+}

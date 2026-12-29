@@ -1,0 +1,72 @@
+{
+  "name": "HR Shokeen",
+  "overall": {
+    "runs": 66,
+    "matches": 5,
+    "fours": 9,
+    "sixes": 0,
+    "balls": 65,
+    "dismissals": 3,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "runs": 43,
+      "matches": 2,
+      "fours": 5,
+      "sixes": 0,
+      "balls": 48,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 23,
+      "matches": 3,
+      "fours": 4,
+      "sixes": 0,
+      "balls": 17,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 61,
+      "matches": 3,
+      "balls": 61,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 5,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 2,
+      "bowler": "DJ Bravo"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "MM Ali"
+    }
+  ]
+}

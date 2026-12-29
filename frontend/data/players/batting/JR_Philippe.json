@@ -1,0 +1,73 @@
+{
+  "name": "JR Philippe",
+  "overall": {
+    "runs": 78,
+    "matches": 5,
+    "fours": 9,
+    "sixes": 1,
+    "balls": 77,
+    "dismissals": 4,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2020/21",
+      "runs": 78,
+      "matches": 5,
+      "fours": 9,
+      "sixes": 1,
+      "balls": 77,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 33,
+      "matches": 2,
+      "balls": 33,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 33,
+      "matches": 1,
+      "balls": 24,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 12,
+      "matches": 1,
+      "balls": 17,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 0,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 2,
+      "bowler": "Rashid Khan"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "RD Chahar"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "Mohammed Shami"
+    }
+  ]
+}

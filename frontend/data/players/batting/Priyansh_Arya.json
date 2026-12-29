@@ -1,0 +1,114 @@
+{
+  "name": "Priyansh Arya",
+  "overall": {
+    "runs": 909,
+    "matches": 31,
+    "fours": 87,
+    "sixes": 63,
+    "balls": 471,
+    "dismissals": 31,
+    "fifties": 6,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2025",
+      "runs": 545,
+      "matches": 18,
+      "fours": 60,
+      "sixes": 31,
+      "balls": 299,
+      "dismissals": 18,
+      "fifties": 3,
+      "hundreds": 1
+    },
+    {
+      "season": "2026",
+      "runs": 364,
+      "matches": 13,
+      "fours": 27,
+      "sixes": 32,
+      "balls": 172,
+      "dismissals": 13,
+      "fifties": 3,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 175,
+      "matches": 4,
+      "balls": 93,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 165,
+      "matches": 3,
+      "balls": 68,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 119,
+      "matches": 4,
+      "balls": 71,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 102,
+      "matches": 4,
+      "balls": 51,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 94,
+      "matches": 3,
+      "balls": 36,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 91,
+      "matches": 2,
+      "balls": 47,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 69,
+      "matches": 5,
+      "balls": 53,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 56,
+      "matches": 3,
+      "balls": 33,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 38,
+      "matches": 3,
+      "balls": 19,
+      "dismissals": 3
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 28,
+      "bowler": "Rashid Khan"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3,
+      "bowler": "JC Archer"
+    }
+  ]
+}

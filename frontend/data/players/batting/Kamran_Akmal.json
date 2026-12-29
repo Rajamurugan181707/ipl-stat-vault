@@ -1,0 +1,68 @@
+{
+  "name": "Kamran Akmal",
+  "overall": {
+    "runs": 128,
+    "matches": 6,
+    "fours": 13,
+    "sixes": 8,
+    "balls": 78,
+    "dismissals": 4,
+    "fifties": 1,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 128,
+      "matches": 6,
+      "fours": 13,
+      "sixes": 8,
+      "balls": 78,
+      "dismissals": 4,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 59,
+      "matches": 2,
+      "balls": 35,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 39,
+      "matches": 2,
+      "balls": 18,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 18,
+      "matches": 1,
+      "balls": 16,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 12,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3,
+      "bowler": "JR Hopes"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "A Nehra"
+    }
+  ]
+}

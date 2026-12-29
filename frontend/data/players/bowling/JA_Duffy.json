@@ -1,0 +1,67 @@
+{
+  "name": "JA Duffy",
+  "overall": {
+    "wickets": 9,
+    "matches": 6,
+    "runs_conceded": 263,
+    "balls": 144,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "matches": 6,
+      "wickets": 9,
+      "runs_conceded": 263,
+      "balls": 144
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 22,
+      "balls": 24
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 77,
+      "balls": 48
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 58,
+      "balls": 24
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 58,
+      "balls": 24
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 48,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 8
+    },
+    {
+      "wicket_kind": "hit wicket",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "name": "LR Shukla",
+  "overall": {
+    "wickets": 15,
+    "matches": 27,
+    "runs_conceded": 447,
+    "balls": 314,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 9,
+      "wickets": 6,
+      "runs_conceded": 124,
+      "balls": 72
+    },
+    {
+      "season": "2009",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 100,
+      "balls": 84
+    },
+    {
+      "season": "2009/10",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 106,
+      "balls": 72
+    },
+    {
+      "season": "2012",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 12,
+      "balls": 12
+    },
+    {
+      "season": "2013",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 22,
+      "balls": 18
+    },
+    {
+      "season": "2014",
+      "matches": 5,
+      "wickets": 1,
+      "runs_conceded": 83,
+      "balls": 56
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 87,
+      "balls": 72
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 66,
+      "balls": 54
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 14,
+      "balls": 11
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 32,
+      "balls": 19
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 46,
+      "balls": 30
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 5,
+      "wickets": 2,
+      "runs_conceded": 102,
+      "balls": 72
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 28,
+      "balls": 14
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 19,
+      "balls": 12
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 53,
+      "balls": 30
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 7
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

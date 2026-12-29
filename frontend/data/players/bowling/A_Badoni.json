@@ -1,0 +1,106 @@
+{
+  "name": "A Badoni",
+  "overall": {
+    "wickets": 4,
+    "matches": 8,
+    "runs_conceded": 63,
+    "balls": 41,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 11,
+      "balls": 12
+    },
+    {
+      "season": "2023",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 0,
+      "balls": 1
+    },
+    {
+      "season": "2024",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 25,
+      "balls": 12
+    },
+    {
+      "season": "2025",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 13,
+      "balls": 10
+    },
+    {
+      "season": "2026",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 14,
+      "balls": 6
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 4,
+      "balls": 6
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 11,
+      "balls": 12
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 6,
+      "balls": 6
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 19,
+      "balls": 6
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 9,
+      "balls": 4
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 14,
+      "balls": 7
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 1
+    }
+  ]
+}

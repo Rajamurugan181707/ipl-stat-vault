@@ -1,0 +1,70 @@
+{
+  "name": "Ashok Sharma",
+  "overall": {
+    "wickets": 6,
+    "matches": 6,
+    "runs_conceded": 228,
+    "balls": 126,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "matches": 6,
+      "wickets": 6,
+      "runs_conceded": 228,
+      "balls": 126
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 32,
+      "balls": 24
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 45,
+      "balls": 24
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 37,
+      "balls": 24
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 31,
+      "balls": 18
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 38,
+      "balls": 18
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 45,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6
+    }
+  ]
+}

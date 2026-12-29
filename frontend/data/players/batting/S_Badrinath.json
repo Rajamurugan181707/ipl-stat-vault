@@ -1,0 +1,178 @@
+{
+  "name": "S Badrinath",
+  "overall": {
+    "runs": 1441,
+    "matches": 65,
+    "fours": 154,
+    "sixes": 28,
+    "balls": 1212,
+    "dismissals": 46,
+    "fifties": 11,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 192,
+      "matches": 11,
+      "fours": 21,
+      "sixes": 8,
+      "balls": 130,
+      "dismissals": 6,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2009",
+      "runs": 177,
+      "matches": 11,
+      "fours": 20,
+      "sixes": 4,
+      "balls": 164,
+      "dismissals": 9,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 356,
+      "matches": 15,
+      "fours": 41,
+      "sixes": 5,
+      "balls": 303,
+      "dismissals": 11,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 396,
+      "matches": 12,
+      "fours": 38,
+      "sixes": 9,
+      "balls": 313,
+      "dismissals": 6,
+      "fifties": 5,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 196,
+      "matches": 9,
+      "fours": 23,
+      "sixes": 2,
+      "balls": 181,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 124,
+      "matches": 7,
+      "fours": 11,
+      "sixes": 0,
+      "balls": 121,
+      "dismissals": 7,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 321,
+      "matches": 14,
+      "balls": 263,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 245,
+      "matches": 8,
+      "balls": 183,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 199,
+      "matches": 5,
+      "balls": 156,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 185,
+      "matches": 8,
+      "balls": 155,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 154,
+      "matches": 8,
+      "balls": 136,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 115,
+      "matches": 9,
+      "balls": 110,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 103,
+      "matches": 3,
+      "balls": 87,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 87,
+      "matches": 8,
+      "balls": 95,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 32,
+      "matches": 2,
+      "balls": 27,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 31,
+      "bowler": "Shahid Afridi"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 4,
+      "bowler": "RP Singh"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 4,
+      "bowler": "A Kumble"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 3,
+      "bowler": "SK Warne"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 3,
+      "bowler": "SR Watson"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2,
+      "bowler": "R Bhatia"
+    }
+  ]
+}

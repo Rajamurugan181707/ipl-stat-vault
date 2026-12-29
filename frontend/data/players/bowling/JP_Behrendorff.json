@@ -1,0 +1,102 @@
+{
+  "name": "JP Behrendorff",
+  "overall": {
+    "wickets": 19,
+    "matches": 17,
+    "runs_conceded": 552,
+    "balls": 366,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "matches": 5,
+      "wickets": 5,
+      "runs_conceded": 165,
+      "balls": 114
+    },
+    {
+      "season": "2023",
+      "matches": 12,
+      "wickets": 14,
+      "runs_conceded": 387,
+      "balls": 252
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 122,
+      "balls": 66
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 101,
+      "balls": 66
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 23,
+      "balls": 18
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 46,
+      "balls": 42
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 51,
+      "balls": 42
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 102,
+      "balls": 72
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 41,
+      "balls": 18
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 35,
+      "balls": 24
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 31,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 17
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    }
+  ]
+}

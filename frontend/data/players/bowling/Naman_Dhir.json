@@ -1,0 +1,58 @@
+{
+  "name": "Naman Dhir",
+  "overall": {
+    "wickets": 0,
+    "matches": 5,
+    "runs_conceded": 76,
+    "balls": 52,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 55,
+      "balls": 28
+    },
+    {
+      "season": "2025",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 21,
+      "balls": 24
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 17,
+      "balls": 4
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 25,
+      "balls": 18
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 22,
+      "balls": 12
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 12,
+      "balls": 18
+    }
+  ],
+  "dismissals": []
+}

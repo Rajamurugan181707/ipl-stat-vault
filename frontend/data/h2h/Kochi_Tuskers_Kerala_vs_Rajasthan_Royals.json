@@ -1,0 +1,34 @@
+{
+  "team1": "Kochi Tuskers Kerala",
+  "team2": "Rajasthan Royals",
+  "total_matches": 2,
+  "t1_wins": 1,
+  "t2_wins": 1,
+  "draws": 0,
+  "t1_avg": 103.5,
+  "t2_avg": 104.0,
+  "t1_max": 109,
+  "t2_max": 111,
+  "matches_list": [
+    {
+      "id": 501258,
+      "season": "2011",
+      "date": "2011-05-15",
+      "venue": "Holkar Cricket Stadium",
+      "winner": "Kochi Tuskers Kerala",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 501225,
+      "season": "2011",
+      "date": "2011-04-24",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    }
+  ]
+}

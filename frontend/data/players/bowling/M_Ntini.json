@@ -1,0 +1,74 @@
+{
+  "name": "M Ntini",
+  "overall": {
+    "wickets": 7,
+    "matches": 9,
+    "runs_conceded": 242,
+    "balls": 210,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 9,
+      "wickets": 7,
+      "runs_conceded": 242,
+      "balls": 210
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 4,
+      "runs_conceded": 21,
+      "balls": 24
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 23,
+      "balls": 24
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 61,
+      "balls": 48
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 27,
+      "balls": 24
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 81,
+      "balls": 66
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 29,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "bowled",
+      "count": 4
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 3
+    }
+  ]
+}

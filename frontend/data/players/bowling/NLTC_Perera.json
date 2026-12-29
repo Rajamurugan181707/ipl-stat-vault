@@ -1,0 +1,148 @@
+{
+  "name": "NLTC Perera",
+  "overall": {
+    "wickets": 31,
+    "matches": 36,
+    "runs_conceded": 1016,
+    "balls": 698,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2009/10",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 19,
+      "balls": 6
+    },
+    {
+      "season": "2011",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 111,
+      "balls": 84
+    },
+    {
+      "season": "2012",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 27,
+      "balls": 15
+    },
+    {
+      "season": "2013",
+      "matches": 16,
+      "wickets": 19,
+      "runs_conceded": 478,
+      "balls": 358
+    },
+    {
+      "season": "2015",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 55,
+      "balls": 36
+    },
+    {
+      "season": "2016",
+      "matches": 11,
+      "wickets": 9,
+      "runs_conceded": 326,
+      "balls": 199
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 4,
+      "wickets": 5,
+      "runs_conceded": 130,
+      "balls": 84
+    },
+    {
+      "opponent": "Pune Warriors",
+      "matches": 3,
+      "wickets": 5,
+      "runs_conceded": 57,
+      "balls": 54
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 138,
+      "balls": 93
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 100,
+      "balls": 79
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 4,
+      "runs_conceded": 77,
+      "balls": 48
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 84,
+      "balls": 72
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 5,
+      "wickets": 2,
+      "runs_conceded": 117,
+      "balls": 85
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 41,
+      "balls": 24
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 58,
+      "balls": 36
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 30,
+      "balls": 24
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 5,
+      "wickets": 0,
+      "runs_conceded": 184,
+      "balls": 99
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 24
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 6
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    }
+  ]
+}

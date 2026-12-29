@@ -1,0 +1,104 @@
+{
+  "name": "Anureet Singh",
+  "overall": {
+    "runs": 36,
+    "matches": 8,
+    "fours": 2,
+    "sixes": 1,
+    "balls": 47,
+    "dismissals": 4,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2015",
+      "runs": 18,
+      "matches": 6,
+      "fours": 0,
+      "sixes": 1,
+      "balls": 31,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 15,
+      "matches": 1,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 12,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 3,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 4,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 15,
+      "matches": 2,
+      "balls": 14,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 10,
+      "matches": 1,
+      "balls": 20,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 8,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 3,
+      "matches": 2,
+      "balls": 5,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 0,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 0,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3,
+      "bowler": "A Nehra"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "MA Starc"
+    }
+  ]
+}

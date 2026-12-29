@@ -1,0 +1,362 @@
+{
+  "name": "WP Saha",
+  "overall": {
+    "runs": 2934,
+    "matches": 143,
+    "fours": 296,
+    "sixes": 87,
+    "balls": 2300,
+    "dismissals": 118,
+    "fifties": 13,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 159,
+      "matches": 10,
+      "fours": 12,
+      "sixes": 7,
+      "balls": 119,
+      "dismissals": 5,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2009",
+      "runs": 72,
+      "matches": 7,
+      "fours": 3,
+      "sixes": 4,
+      "balls": 41,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 67,
+      "matches": 6,
+      "fours": 9,
+      "sixes": 1,
+      "balls": 53,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 68,
+      "matches": 2,
+      "fours": 2,
+      "sixes": 4,
+      "balls": 63,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 6,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 14,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 70,
+      "matches": 3,
+      "fours": 6,
+      "sixes": 4,
+      "balls": 56,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 362,
+      "matches": 13,
+      "fours": 33,
+      "sixes": 18,
+      "balls": 249,
+      "dismissals": 11,
+      "fifties": 2,
+      "hundreds": 1
+    },
+    {
+      "season": "2015",
+      "runs": 249,
+      "matches": 13,
+      "fours": 16,
+      "sixes": 10,
+      "balls": 197,
+      "dismissals": 12,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 270,
+      "matches": 12,
+      "fours": 29,
+      "sixes": 1,
+      "balls": 212,
+      "dismissals": 11,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 234,
+      "matches": 11,
+      "fours": 20,
+      "sixes": 8,
+      "balls": 187,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 122,
+      "matches": 10,
+      "fours": 17,
+      "sixes": 1,
+      "balls": 102,
+      "dismissals": 8,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 86,
+      "matches": 5,
+      "fours": 13,
+      "sixes": 1,
+      "balls": 53,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 214,
+      "matches": 4,
+      "fours": 24,
+      "sixes": 5,
+      "balls": 153,
+      "dismissals": 2,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 131,
+      "matches": 9,
+      "fours": 7,
+      "sixes": 5,
+      "balls": 140,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 317,
+      "matches": 11,
+      "fours": 40,
+      "sixes": 7,
+      "balls": 259,
+      "dismissals": 9,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 371,
+      "matches": 17,
+      "fours": 47,
+      "sixes": 8,
+      "balls": 287,
+      "dismissals": 16,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 136,
+      "matches": 9,
+      "fours": 18,
+      "sixes": 3,
+      "balls": 115,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 509,
+      "matches": 19,
+      "balls": 380,
+      "dismissals": 17
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 448,
+      "matches": 18,
+      "balls": 357,
+      "dismissals": 13
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 365,
+      "matches": 16,
+      "balls": 301,
+      "dismissals": 12
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 357,
+      "matches": 20,
+      "balls": 291,
+      "dismissals": 17
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 223,
+      "matches": 9,
+      "balls": 152,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 168,
+      "matches": 7,
+      "balls": 119,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 157,
+      "matches": 15,
+      "balls": 119,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 143,
+      "matches": 10,
+      "balls": 119,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 136,
+      "matches": 7,
+      "balls": 108,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 133,
+      "matches": 3,
+      "balls": 91,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 106,
+      "matches": 5,
+      "balls": 97,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 63,
+      "matches": 3,
+      "balls": 49,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 46,
+      "matches": 1,
+      "balls": 33,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 27,
+      "matches": 2,
+      "balls": 26,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 27,
+      "matches": 3,
+      "balls": 24,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 13,
+      "matches": 1,
+      "balls": 15,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 7,
+      "matches": 2,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 6,
+      "matches": 2,
+      "balls": 11,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 73,
+      "bowler": "UT Yadav"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 24,
+      "bowler": "Imran Tahir"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 9,
+      "bowler": "Basil Thampi"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 7,
+      "bowler": "Kuldeep Yadav"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 6,
+      "bowler": "M Markande"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2,
+      "bowler": "NM Coulter-Nile"
+    }
+  ]
+}

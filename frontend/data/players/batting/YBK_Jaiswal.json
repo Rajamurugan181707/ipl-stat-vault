@@ -1,0 +1,191 @@
+{
+  "name": "YBK Jaiswal",
+  "overall": {
+    "runs": 2593,
+    "matches": 82,
+    "fours": 311,
+    "sixes": 110,
+    "balls": 1697,
+    "dismissals": 76,
+    "fifties": 18,
+    "hundreds": 2
+  },
+  "seasons": [
+    {
+      "season": "2020/21",
+      "runs": 40,
+      "matches": 3,
+      "fours": 2,
+      "sixes": 2,
+      "balls": 44,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 249,
+      "matches": 10,
+      "fours": 32,
+      "sixes": 10,
+      "balls": 168,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 258,
+      "matches": 10,
+      "fours": 28,
+      "sixes": 10,
+      "balls": 194,
+      "dismissals": 10,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 625,
+      "matches": 14,
+      "fours": 83,
+      "sixes": 26,
+      "balls": 382,
+      "dismissals": 12,
+      "fifties": 5,
+      "hundreds": 1
+    },
+    {
+      "season": "2024",
+      "runs": 435,
+      "matches": 15,
+      "fours": 54,
+      "sixes": 16,
+      "balls": 279,
+      "dismissals": 14,
+      "fifties": 1,
+      "hundreds": 1
+    },
+    {
+      "season": "2025",
+      "runs": 559,
+      "matches": 14,
+      "fours": 60,
+      "sixes": 28,
+      "balls": 350,
+      "dismissals": 13,
+      "fifties": 6,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 427,
+      "matches": 16,
+      "fours": 52,
+      "sixes": 18,
+      "balls": 280,
+      "dismissals": 14,
+      "fifties": 3,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 400,
+      "matches": 10,
+      "balls": 216,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 389,
+      "matches": 9,
+      "balls": 250,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 307,
+      "matches": 11,
+      "balls": 215,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 304,
+      "matches": 9,
+      "balls": 201,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 272,
+      "matches": 7,
+      "balls": 181,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 241,
+      "matches": 7,
+      "balls": 150,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 199,
+      "matches": 10,
+      "balls": 150,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 196,
+      "matches": 9,
+      "balls": 148,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 182,
+      "matches": 5,
+      "balls": 106,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 103,
+      "matches": 5,
+      "balls": 80,
+      "dismissals": 5
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 56,
+      "bowler": "TA Boult"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 12,
+      "bowler": "MP Stoinis"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 6,
+      "bowler": "DL Chahar"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "Rashid Khan"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "Rashid Khan"
+    }
+  ]
+}

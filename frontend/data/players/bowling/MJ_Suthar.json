@@ -1,0 +1,56 @@
+{
+  "name": "MJ Suthar",
+  "overall": {
+    "wickets": 2,
+    "matches": 4,
+    "runs_conceded": 94,
+    "balls": 48,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 26,
+      "balls": 12
+    },
+    {
+      "season": "2026",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 68,
+      "balls": 36
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 45,
+      "balls": 24
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 22,
+      "balls": 18
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 27,
+      "balls": 6
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 2
+    }
+  ]
+}

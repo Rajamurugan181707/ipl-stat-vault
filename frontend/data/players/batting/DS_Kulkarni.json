@@ -1,0 +1,223 @@
+{
+  "name": "DS Kulkarni",
+  "overall": {
+    "runs": 104,
+    "matches": 20,
+    "fours": 7,
+    "sixes": 2,
+    "balls": 108,
+    "dismissals": 8,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 2,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 16,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009",
+      "runs": 9,
+      "matches": 3,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 17,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 2,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 4,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 10,
+      "matches": 1,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 5,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 35,
+      "matches": 2,
+      "fours": 1,
+      "sixes": 2,
+      "balls": 25,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 4,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 11,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 27,
+      "matches": 5,
+      "fours": 3,
+      "sixes": 0,
+      "balls": 16,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 1,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 2,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 6,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 7,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 5,
+      "matches": 1,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 3,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 3,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 2,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 38,
+      "matches": 2,
+      "balls": 24,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 17,
+      "matches": 5,
+      "balls": 16,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 16,
+      "matches": 4,
+      "balls": 18,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 15,
+      "matches": 4,
+      "balls": 27,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 7,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 6,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 3,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 1,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 1,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "run out",
+      "count": 4,
+      "bowler": "A Nehra"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3,
+      "bowler": "MA Starc"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "MM Patel"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "BA Bhatt"
+    }
+  ]
+}

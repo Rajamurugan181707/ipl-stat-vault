@@ -1,0 +1,42 @@
+{
+  "name": "PWA Mulder",
+  "overall": {
+    "runs": 9,
+    "matches": 1,
+    "fours": 1,
+    "sixes": 0,
+    "balls": 11,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2025",
+      "runs": 9,
+      "matches": 1,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 11,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 9,
+      "matches": 1,
+      "balls": 11,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "MA Starc"
+    }
+  ]
+}

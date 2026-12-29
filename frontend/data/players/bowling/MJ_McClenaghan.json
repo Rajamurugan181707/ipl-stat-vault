@@ -1,0 +1,145 @@
+{
+  "name": "MJ McClenaghan",
+  "overall": {
+    "wickets": 71,
+    "matches": 56,
+    "runs_conceded": 1803,
+    "balls": 1274,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2015",
+      "matches": 12,
+      "wickets": 18,
+      "runs_conceded": 386,
+      "balls": 282
+    },
+    {
+      "season": "2016",
+      "matches": 14,
+      "wickets": 17,
+      "runs_conceded": 436,
+      "balls": 320
+    },
+    {
+      "season": "2017",
+      "matches": 14,
+      "wickets": 19,
+      "runs_conceded": 507,
+      "balls": 324
+    },
+    {
+      "season": "2018",
+      "matches": 11,
+      "wickets": 14,
+      "runs_conceded": 332,
+      "balls": 240
+    },
+    {
+      "season": "2019",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 142,
+      "balls": 108
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 7,
+      "wickets": 11,
+      "runs_conceded": 197,
+      "balls": 159
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 9,
+      "wickets": 11,
+      "runs_conceded": 300,
+      "balls": 198
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 8,
+      "wickets": 10,
+      "runs_conceded": 284,
+      "balls": 186
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 6,
+      "wickets": 8,
+      "runs_conceded": 174,
+      "balls": 132
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 6,
+      "wickets": 8,
+      "runs_conceded": 199,
+      "balls": 138
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 7,
+      "wickets": 7,
+      "runs_conceded": 213,
+      "balls": 162
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 4,
+      "wickets": 6,
+      "runs_conceded": 133,
+      "balls": 95
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 91,
+      "balls": 66
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 40,
+      "balls": 24
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 118,
+      "balls": 72
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 54,
+      "balls": 42
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 58
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 9
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3
+    },
+    {
+      "wicket_kind": "hit wicket",
+      "count": 1
+    }
+  ]
+}

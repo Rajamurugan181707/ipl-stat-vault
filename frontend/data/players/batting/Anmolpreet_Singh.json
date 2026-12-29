@@ -1,0 +1,118 @@
+{
+  "name": "Anmolpreet Singh",
+  "overall": {
+    "runs": 139,
+    "matches": 9,
+    "fours": 19,
+    "sixes": 3,
+    "balls": 115,
+    "dismissals": 9,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2021",
+      "runs": 16,
+      "matches": 1,
+      "fours": 2,
+      "sixes": 1,
+      "balls": 14,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 13,
+      "matches": 2,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 13,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 105,
+      "matches": 4,
+      "fours": 15,
+      "sixes": 2,
+      "balls": 82,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 5,
+      "matches": 2,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 6,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 67,
+      "matches": 2,
+      "balls": 53,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 43,
+      "matches": 3,
+      "balls": 34,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 16,
+      "matches": 2,
+      "balls": 15,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 8,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 5,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6,
+      "bowler": "Kuldeep Yadav"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "KH Pandya"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "A Mishra"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "DL Chahar"
+    }
+  ]
+}

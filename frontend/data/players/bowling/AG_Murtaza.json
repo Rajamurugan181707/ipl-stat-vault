@@ -1,0 +1,99 @@
+{
+  "name": "AG Murtaza",
+  "overall": {
+    "wickets": 9,
+    "matches": 12,
+    "runs_conceded": 313,
+    "balls": 264,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2009/10",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 91,
+      "balls": 72
+    },
+    {
+      "season": "2011",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 117,
+      "balls": 120
+    },
+    {
+      "season": "2012",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 11,
+      "balls": 12
+    },
+    {
+      "season": "2013",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 94,
+      "balls": 60
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 3,
+      "wickets": 6,
+      "runs_conceded": 54,
+      "balls": 72
+    },
+    {
+      "opponent": "Pune Warriors",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 18,
+      "balls": 24
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 61,
+      "balls": 48
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 71,
+      "balls": 36
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 72,
+      "balls": 60
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 37,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

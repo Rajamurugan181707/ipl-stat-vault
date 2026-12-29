@@ -1,0 +1,64 @@
+{
+  "team1": "Gujarat Lions",
+  "team2": "Royal Challengers Bangalore",
+  "total_matches": 5,
+  "t1_wins": 2,
+  "t2_wins": 3,
+  "draws": 0,
+  "t1_avg": 154.2,
+  "t2_avg": 186.8,
+  "t1_max": 192,
+  "t2_max": 248,
+  "matches_list": [
+    {
+      "id": 1082621,
+      "season": "2017",
+      "date": "2017-04-27",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Gujarat Lions",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1082610,
+      "season": "2017",
+      "date": "2017-04-18",
+      "venue": "Saurashtra Cricket Association Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 21,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 981013,
+      "season": "2016",
+      "date": "2016-05-24",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 980987,
+      "season": "2016",
+      "date": "2016-05-14",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 144,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 980937,
+      "season": "2016",
+      "date": "2016-04-24",
+      "venue": "Saurashtra Cricket Association Stadium",
+      "winner": "Gujarat Lions",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    }
+  ]
+}

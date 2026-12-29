@@ -1,0 +1,291 @@
+{
+  "name": "YK Pathan",
+  "overall": {
+    "runs": 3222,
+    "matches": 153,
+    "fours": 263,
+    "sixes": 161,
+    "balls": 2245,
+    "dismissals": 105,
+    "fifties": 14,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 435,
+      "matches": 15,
+      "fours": 43,
+      "sixes": 25,
+      "balls": 243,
+      "dismissals": 12,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2009",
+      "runs": 261,
+      "matches": 13,
+      "fours": 25,
+      "sixes": 14,
+      "balls": 187,
+      "dismissals": 12,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 333,
+      "matches": 14,
+      "fours": 22,
+      "sixes": 24,
+      "balls": 201,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 1
+    },
+    {
+      "season": "2011",
+      "runs": 283,
+      "matches": 11,
+      "fours": 24,
+      "sixes": 13,
+      "balls": 201,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 194,
+      "matches": 16,
+      "fours": 10,
+      "sixes": 7,
+      "balls": 169,
+      "dismissals": 10,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 332,
+      "matches": 16,
+      "fours": 30,
+      "sixes": 15,
+      "balls": 240,
+      "dismissals": 11,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 268,
+      "matches": 12,
+      "fours": 15,
+      "sixes": 20,
+      "balls": 165,
+      "dismissals": 9,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 312,
+      "matches": 12,
+      "fours": 29,
+      "sixes": 12,
+      "balls": 231,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 361,
+      "matches": 13,
+      "fours": 33,
+      "sixes": 13,
+      "balls": 248,
+      "dismissals": 5,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 143,
+      "matches": 11,
+      "fours": 9,
+      "sixes": 6,
+      "balls": 115,
+      "dismissals": 8,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 260,
+      "matches": 13,
+      "fours": 22,
+      "sixes": 11,
+      "balls": 200,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 40,
+      "matches": 7,
+      "fours": 1,
+      "sixes": 1,
+      "balls": 45,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 472,
+      "matches": 22,
+      "balls": 332,
+      "dismissals": 14
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 429,
+      "matches": 19,
+      "balls": 287,
+      "dismissals": 12
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 357,
+      "matches": 22,
+      "balls": 262,
+      "dismissals": 17
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 345,
+      "matches": 19,
+      "balls": 271,
+      "dismissals": 14
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 319,
+      "matches": 19,
+      "balls": 237,
+      "dismissals": 14
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 312,
+      "matches": 9,
+      "balls": 172,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 286,
+      "matches": 11,
+      "balls": 177,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 218,
+      "matches": 10,
+      "balls": 136,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 133,
+      "matches": 8,
+      "balls": 109,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 130,
+      "matches": 5,
+      "balls": 100,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 110,
+      "matches": 3,
+      "balls": 81,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 73,
+      "matches": 2,
+      "balls": 45,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 25,
+      "matches": 2,
+      "balls": 16,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 9,
+      "matches": 1,
+      "balls": 11,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 4,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 76,
+      "bowler": "KH Pandya"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 11,
+      "bowler": "B Kumar"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 11,
+      "bowler": "MM Sharma"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 5,
+      "bowler": "Imran Tahir"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 4,
+      "bowler": "CH Morris"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2,
+      "bowler": "YS Chahal"
+    },
+    {
+      "wicket_kind": "obstructing the field",
+      "count": 1,
+      "bowler": "WD Parnell"
+    }
+  ]
+}

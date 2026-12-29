@@ -1,0 +1,104 @@
+{
+  "team1": "Gujarat Titans",
+  "team2": "Mumbai Indians",
+  "total_matches": 9,
+  "t1_wins": 5,
+  "t2_wins": 4,
+  "draws": 0,
+  "t1_avg": 180.2,
+  "t2_avg": 180.2,
+  "t1_max": 233,
+  "t2_max": 228,
+  "matches_list": [
+    {
+      "id": 1529273,
+      "season": "2026",
+      "date": "2026-04-20",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 99,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473509,
+      "season": "2025",
+      "date": "2025-05-30",
+      "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 20,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473493,
+      "season": "2025",
+      "date": "2025-05-06",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 1473446,
+      "season": "2025",
+      "date": "2025-03-29",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": 36,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1422123,
+      "season": "2024",
+      "date": "2024-03-24",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": 6,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1370352,
+      "season": "2023",
+      "date": "2023-05-26",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": 62,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359531,
+      "season": "2023",
+      "date": "2023-05-12",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 27,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359509,
+      "season": "2023",
+      "date": "2023-04-25",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": 55,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304097,
+      "season": "2022",
+      "date": "2022-05-06",
+      "venue": "Brabourne Stadium, Mumbai",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 5,
+      "outcome_by_wickets": null
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "team1": "Mumbai Indians",
+  "team2": "Royal Challengers Bengaluru",
+  "total_matches": 4,
+  "t1_wins": 1,
+  "t2_wins": 3,
+  "draws": 0,
+  "t1_avg": 199.0,
+  "t2_avg": 206.0,
+  "t1_max": 222,
+  "t2_max": 240,
+  "matches_list": [
+    {
+      "id": 1529297,
+      "season": "2026",
+      "date": "2026-05-10",
+      "venue": "Shaheed Veer Narayan Singh International Stadium, Raipur",
+      "winner": "Royal Challengers Bengaluru",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 2
+    },
+    {
+      "id": 1527693,
+      "season": "2026",
+      "date": "2026-04-12",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Royal Challengers Bengaluru",
+      "outcome_result": null,
+      "outcome_by_runs": 18,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473458,
+      "season": "2025",
+      "date": "2025-04-07",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Royal Challengers Bengaluru",
+      "outcome_result": null,
+      "outcome_by_runs": 12,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1426263,
+      "season": "2024",
+      "date": "2024-04-11",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    }
+  ]
+}

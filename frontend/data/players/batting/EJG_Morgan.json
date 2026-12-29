@@ -1,0 +1,237 @@
+{
+  "name": "EJG Morgan",
+  "overall": {
+    "runs": 1406,
+    "matches": 74,
+    "fours": 112,
+    "sixes": 64,
+    "balls": 1148,
+    "dismissals": 59,
+    "fifties": 5,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009/10",
+      "runs": 35,
+      "matches": 4,
+      "fours": 2,
+      "sixes": 1,
+      "balls": 30,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 137,
+      "matches": 9,
+      "fours": 17,
+      "sixes": 3,
+      "balls": 117,
+      "dismissals": 8,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 307,
+      "matches": 13,
+      "fours": 28,
+      "sixes": 13,
+      "balls": 240,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 187,
+      "matches": 9,
+      "fours": 11,
+      "sixes": 11,
+      "balls": 151,
+      "dismissals": 8,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 123,
+      "matches": 6,
+      "fours": 8,
+      "sixes": 4,
+      "balls": 105,
+      "dismissals": 5,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 65,
+      "matches": 4,
+      "fours": 6,
+      "sixes": 2,
+      "balls": 62,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 419,
+      "matches": 14,
+      "fours": 32,
+      "sixes": 24,
+      "balls": 304,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 133,
+      "matches": 15,
+      "fours": 8,
+      "sixes": 6,
+      "balls": 139,
+      "dismissals": 11,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 256,
+      "matches": 6,
+      "balls": 165,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 223,
+      "matches": 7,
+      "balls": 154,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 176,
+      "matches": 8,
+      "balls": 127,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 132,
+      "matches": 9,
+      "balls": 131,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 119,
+      "matches": 11,
+      "balls": 123,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 115,
+      "matches": 9,
+      "balls": 117,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 100,
+      "matches": 8,
+      "balls": 95,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 76,
+      "matches": 2,
+      "balls": 63,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 66,
+      "matches": 3,
+      "balls": 61,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 61,
+      "matches": 5,
+      "balls": 34,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 49,
+      "matches": 2,
+      "balls": 42,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 15,
+      "matches": 1,
+      "balls": 15,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 14,
+      "matches": 1,
+      "balls": 15,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 4,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 0,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 42,
+      "bowler": "PJ Cummins"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 8,
+      "bowler": "BA Stokes"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 8,
+      "bowler": "Mohammad Nabi"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3,
+      "bowler": "Mohammed Shami"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "SK Raina"
+    }
+  ]
+}

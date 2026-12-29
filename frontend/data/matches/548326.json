@@ -1,0 +1,483 @@
+{
+  "info": {
+    "id": 548326,
+    "season": "2012",
+    "date": "2012-04-17",
+    "team1": "Rajasthan Royals",
+    "team2": "Deccan Chargers",
+    "venue": "Sawai Mansingh Stadium",
+    "city": "Jaipur",
+    "toss_winner": "Deccan Chargers",
+    "toss_decision": "bat",
+    "winner": "Rajasthan Royals",
+    "outcome_by_runs": null,
+    "outcome_by_wickets": 5,
+    "outcome_result": null,
+    "player_of_match": "BJ Hodge"
+  },
+  "squads": {
+    "Deccan Chargers": [
+      "A Mishra",
+      "AA Jhunjhunwala",
+      "Anand Rajan",
+      "Ankit Sharma",
+      "B Chipli",
+      "DT Christian",
+      "DW Steyn",
+      "JP Duminy",
+      "KC Sangakkara",
+      "S Dhawan",
+      "T Mishra"
+    ],
+    "Rajasthan Royals": [
+      "A Singh",
+      "AL Menaria",
+      "AM Rahane",
+      "BJ Hodge",
+      "DH Yagnik",
+      "GB Hogg",
+      "J Botha",
+      "OA Shah",
+      "Pankaj Singh",
+      "R Dravid",
+      "SK Trivedi"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "KC Sangakkara",
+          "runs": 44,
+          "balls": 32,
+          "fours": 5,
+          "sixes": 1,
+          "dismissal": "c DH Yagnik b BJ Hodge",
+          "strike_rate": 137.5
+        },
+        {
+          "batter": "S Dhawan",
+          "runs": 52,
+          "balls": 43,
+          "fours": 8,
+          "sixes": 0,
+          "dismissal": "c BJ Hodge b SK Trivedi",
+          "strike_rate": 120.93
+        },
+        {
+          "batter": "DT Christian",
+          "runs": 29,
+          "balls": 19,
+          "fours": 2,
+          "sixes": 1,
+          "dismissal": "not out",
+          "strike_rate": 152.63
+        },
+        {
+          "batter": "JP Duminy",
+          "runs": 58,
+          "balls": 26,
+          "fours": 3,
+          "sixes": 5,
+          "dismissal": "not out",
+          "strike_rate": 223.08
+        }
+      ],
+      "2": [
+        {
+          "batter": "R Dravid",
+          "runs": 42,
+          "balls": 24,
+          "fours": 7,
+          "sixes": 1,
+          "dismissal": "b DT Christian",
+          "strike_rate": 175.0
+        },
+        {
+          "batter": "AM Rahane",
+          "runs": 44,
+          "balls": 31,
+          "fours": 5,
+          "sixes": 1,
+          "dismissal": "c DT Christian b A Mishra",
+          "strike_rate": 141.94
+        },
+        {
+          "batter": "AL Menaria",
+          "runs": 22,
+          "balls": 20,
+          "fours": 1,
+          "sixes": 1,
+          "dismissal": "c JP Duminy b A Mishra",
+          "strike_rate": 110.0
+        },
+        {
+          "batter": "OA Shah",
+          "runs": 12,
+          "balls": 11,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c AA Jhunjhunwala b A Mishra",
+          "strike_rate": 109.09
+        },
+        {
+          "batter": "BJ Hodge",
+          "runs": 48,
+          "balls": 21,
+          "fours": 6,
+          "sixes": 2,
+          "dismissal": "not out",
+          "strike_rate": 228.57
+        },
+        {
+          "batter": "J Botha",
+          "runs": 14,
+          "balls": 9,
+          "fours": 0,
+          "sixes": 1,
+          "dismissal": "c T Mishra b Anand Rajan",
+          "strike_rate": 155.56
+        },
+        {
+          "batter": "DH Yagnik",
+          "runs": 9,
+          "balls": 3,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 300.0
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "Pankaj Singh",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 37,
+          "wickets": 0,
+          "economy": 12.33
+        },
+        {
+          "bowler": "A Singh",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 55,
+          "wickets": 0,
+          "economy": 13.75
+        },
+        {
+          "bowler": "J Botha",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 29,
+          "wickets": 0,
+          "economy": 7.25
+        },
+        {
+          "bowler": "SK Trivedi",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 27,
+          "wickets": 1,
+          "economy": 6.75
+        },
+        {
+          "bowler": "GB Hogg",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 33,
+          "wickets": 0,
+          "economy": 8.25
+        },
+        {
+          "bowler": "BJ Hodge",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 13,
+          "wickets": 1,
+          "economy": 13.0
+        }
+      ],
+      "2": [
+        {
+          "bowler": "Ankit Sharma",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 33,
+          "wickets": 0,
+          "economy": 8.25
+        },
+        {
+          "bowler": "DW Steyn",
+          "overs": "3.4",
+          "maidens": 0,
+          "runs": 44,
+          "wickets": 0,
+          "economy": 12.0
+        },
+        {
+          "bowler": "DT Christian",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 43,
+          "wickets": 1,
+          "economy": 10.75
+        },
+        {
+          "bowler": "Anand Rajan",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 45,
+          "wickets": 1,
+          "economy": 11.25
+        },
+        {
+          "bowler": "A Mishra",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 32,
+          "wickets": 3,
+          "economy": 8.0
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 11,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 2,
+        "penalty": 0,
+        "total": 13
+      },
+      "2": {
+        "wides": 5,
+        "noballs": 1,
+        "byes": 0,
+        "legbyes": 0,
+        "penalty": 0,
+        "total": 6
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 196,
+        "wickets": 2,
+        "overs": "20.0"
+      },
+      "2": {
+        "runs": 197,
+        "wickets": 5,
+        "overs": "19.4"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 9,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 16,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 26,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 39,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 49,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 57,
+        "wickets": 0
+      },
+      {
+        "over": 7,
+        "runs": 63,
+        "wickets": 0
+      },
+      {
+        "over": 8,
+        "runs": 70,
+        "wickets": 0
+      },
+      {
+        "over": 9,
+        "runs": 77,
+        "wickets": 0
+      },
+      {
+        "over": 10,
+        "runs": 83,
+        "wickets": 0
+      },
+      {
+        "over": 11,
+        "runs": 96,
+        "wickets": 1
+      },
+      {
+        "over": 12,
+        "runs": 105,
+        "wickets": 1
+      },
+      {
+        "over": 13,
+        "runs": 108,
+        "wickets": 1
+      },
+      {
+        "over": 14,
+        "runs": 110,
+        "wickets": 2
+      },
+      {
+        "over": 15,
+        "runs": 119,
+        "wickets": 2
+      },
+      {
+        "over": 16,
+        "runs": 132,
+        "wickets": 2
+      },
+      {
+        "over": 17,
+        "runs": 143,
+        "wickets": 2
+      },
+      {
+        "over": 18,
+        "runs": 160,
+        "wickets": 2
+      },
+      {
+        "over": 19,
+        "runs": 178,
+        "wickets": 2
+      },
+      {
+        "over": 20,
+        "runs": 196,
+        "wickets": 2
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 5,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 17,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 25,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 39,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 50,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 62,
+        "wickets": 1
+      },
+      {
+        "over": 7,
+        "runs": 70,
+        "wickets": 1
+      },
+      {
+        "over": 8,
+        "runs": 74,
+        "wickets": 1
+      },
+      {
+        "over": 9,
+        "runs": 78,
+        "wickets": 1
+      },
+      {
+        "over": 10,
+        "runs": 89,
+        "wickets": 1
+      },
+      {
+        "over": 11,
+        "runs": 101,
+        "wickets": 1
+      },
+      {
+        "over": 12,
+        "runs": 110,
+        "wickets": 2
+      },
+      {
+        "over": 13,
+        "runs": 119,
+        "wickets": 2
+      },
+      {
+        "over": 14,
+        "runs": 123,
+        "wickets": 3
+      },
+      {
+        "over": 15,
+        "runs": 134,
+        "wickets": 3
+      },
+      {
+        "over": 16,
+        "runs": 142,
+        "wickets": 4
+      },
+      {
+        "over": 17,
+        "runs": 159,
+        "wickets": 4
+      },
+      {
+        "over": 18,
+        "runs": 172,
+        "wickets": 4
+      },
+      {
+        "over": 19,
+        "runs": 186,
+        "wickets": 5
+      },
+      {
+        "over": 20,
+        "runs": 197,
+        "wickets": 5
+      }
+    ]
+  }
+}

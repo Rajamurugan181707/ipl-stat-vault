@@ -1,0 +1,116 @@
+{
+  "name": "Pankaj Singh",
+  "overall": {
+    "wickets": 11,
+    "matches": 17,
+    "runs_conceded": 468,
+    "balls": 300,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 5,
+      "wickets": 0,
+      "runs_conceded": 129,
+      "balls": 72
+    },
+    {
+      "season": "2009",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 65,
+      "balls": 42
+    },
+    {
+      "season": "2009/10",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 81,
+      "balls": 48
+    },
+    {
+      "season": "2011",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 23,
+      "balls": 12
+    },
+    {
+      "season": "2012",
+      "matches": 6,
+      "wickets": 7,
+      "runs_conceded": 170,
+      "balls": 126
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 80,
+      "balls": 60
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 73,
+      "balls": 60
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 27,
+      "balls": 24
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 64,
+      "balls": 48
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 79,
+      "balls": 36
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 14,
+      "balls": 6
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 80,
+      "balls": 36
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 51,
+      "balls": 30
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 9
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "D du Preez",
+  "overall": {
+    "runs": 10,
+    "matches": 1,
+    "fours": 0,
+    "sixes": 0,
+    "balls": 13,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "runs": 10,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 13,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 10,
+      "matches": 1,
+      "balls": 13,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "A Singh"
+    }
+  ]
+}

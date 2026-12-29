@@ -1,0 +1,129 @@
+{
+  "name": "RD Rickelton",
+  "overall": {
+    "runs": 836,
+    "matches": 26,
+    "fours": 78,
+    "sixes": 55,
+    "balls": 497,
+    "dismissals": 24,
+    "fifties": 5,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2025",
+      "runs": 388,
+      "matches": 14,
+      "fours": 47,
+      "sixes": 17,
+      "balls": 257,
+      "dismissals": 13,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 448,
+      "matches": 12,
+      "fours": 31,
+      "sixes": 38,
+      "balls": 240,
+      "dismissals": 11,
+      "fifties": 2,
+      "hundreds": 1
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 165,
+      "matches": 3,
+      "balls": 86,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 151,
+      "matches": 3,
+      "balls": 69,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 149,
+      "matches": 3,
+      "balls": 91,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 81,
+      "matches": 3,
+      "balls": 49,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 77,
+      "matches": 3,
+      "balls": 51,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 75,
+      "matches": 3,
+      "balls": 54,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 74,
+      "matches": 3,
+      "balls": 50,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 56,
+      "matches": 3,
+      "balls": 36,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 8,
+      "matches": 2,
+      "balls": 11,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 17,
+      "bowler": "SN Thakur"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 4,
+      "bowler": "KK Ahmed"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "B Muzarabani"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "JR Hazlewood"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "JD Unadkat"
+    }
+  ]
+}

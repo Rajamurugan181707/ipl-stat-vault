@@ -1,0 +1,137 @@
+{
+  "name": "Sameer Rizvi",
+  "overall": {
+    "runs": 424,
+    "matches": 18,
+    "fours": 30,
+    "sixes": 26,
+    "balls": 293,
+    "dismissals": 14,
+    "fifties": 3,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "runs": 51,
+      "matches": 5,
+      "fours": 4,
+      "sixes": 2,
+      "balls": 43,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 121,
+      "matches": 4,
+      "fours": 11,
+      "sixes": 7,
+      "balls": 79,
+      "dismissals": 3,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 252,
+      "matches": 9,
+      "fours": 15,
+      "sixes": 17,
+      "balls": 171,
+      "dismissals": 7,
+      "fifties": 2,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 129,
+      "matches": 2,
+      "balls": 86,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 79,
+      "matches": 2,
+      "balls": 48,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 75,
+      "matches": 3,
+      "balls": 56,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 66,
+      "matches": 3,
+      "balls": 48,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 41,
+      "matches": 1,
+      "balls": 28,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 15,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 14,
+      "matches": 2,
+      "balls": 7,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 3,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 2,
+      "matches": 2,
+      "balls": 4,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 11,
+      "bowler": "MM Sharma"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2,
+      "bowler": "MJ Santner"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "KH Pandya"
+    }
+  ]
+}

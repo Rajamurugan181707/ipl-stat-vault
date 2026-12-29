@@ -1,0 +1,176 @@
+{
+  "name": "R Powell",
+  "overall": {
+    "runs": 555,
+    "matches": 30,
+    "fours": 38,
+    "sixes": 38,
+    "balls": 390,
+    "dismissals": 24,
+    "fifties": 1,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "runs": 250,
+      "matches": 12,
+      "fours": 10,
+      "sixes": 22,
+      "balls": 167,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 7,
+      "matches": 3,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 9,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 103,
+      "matches": 7,
+      "fours": 10,
+      "sixes": 6,
+      "balls": 68,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 5,
+      "matches": 1,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 5,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 190,
+      "matches": 7,
+      "fours": 16,
+      "sixes": 10,
+      "balls": 141,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 100,
+      "matches": 3,
+      "balls": 62,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 87,
+      "matches": 4,
+      "balls": 70,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 79,
+      "matches": 5,
+      "balls": 62,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 67,
+      "matches": 3,
+      "balls": 35,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 61,
+      "matches": 3,
+      "balls": 37,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 47,
+      "matches": 2,
+      "balls": 32,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 47,
+      "matches": 3,
+      "balls": 36,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 34,
+      "matches": 2,
+      "balls": 31,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 17,
+      "matches": 3,
+      "balls": 16,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 16,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 14,
+      "bowler": "Basil Thampi"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 6,
+      "bowler": "Mohammed Shami"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3,
+      "bowler": "Ravi Bishnoi"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "MA Starc"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "RD Chahar"
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "name": "GJ Maxwell",
+  "overall": {
+    "runs": 2820,
+    "matches": 134,
+    "fours": 238,
+    "sixes": 161,
+    "balls": 1818,
+    "dismissals": 114,
+    "fifties": 18,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2012",
+      "runs": 6,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 11,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 36,
+      "matches": 3,
+      "fours": 1,
+      "sixes": 4,
+      "balls": 27,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 552,
+      "matches": 16,
+      "fours": 48,
+      "sixes": 36,
+      "balls": 294,
+      "dismissals": 16,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 146,
+      "matches": 11,
+      "fours": 13,
+      "sixes": 8,
+      "balls": 113,
+      "dismissals": 11,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 179,
+      "matches": 10,
+      "fours": 14,
+      "sixes": 8,
+      "balls": 124,
+      "dismissals": 9,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 310,
+      "matches": 13,
+      "fours": 20,
+      "sixes": 26,
+      "balls": 179,
+      "dismissals": 10,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 169,
+      "matches": 12,
+      "fours": 14,
+      "sixes": 9,
+      "balls": 120,
+      "dismissals": 10,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 108,
+      "matches": 11,
+      "fours": 9,
+      "sixes": 0,
+      "balls": 106,
+      "dismissals": 7,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 513,
+      "matches": 14,
+      "fours": 48,
+      "sixes": 21,
+      "balls": 356,
+      "dismissals": 11,
+      "fifties": 6,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 301,
+      "matches": 13,
+      "fours": 31,
+      "sixes": 15,
+      "balls": 178,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 400,
+      "matches": 14,
+      "fours": 29,
+      "sixes": 31,
+      "balls": 218,
+      "dismissals": 12,
+      "fifties": 5,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 52,
+      "matches": 9,
+      "fours": 6,
+      "sixes": 2,
+      "balls": 43,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 48,
+      "matches": 6,
+      "fours": 5,
+      "sixes": 1,
+      "balls": 49,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 494,
+      "matches": 22,
+      "balls": 356,
+      "dismissals": 19
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 437,
+      "matches": 18,
+      "balls": 273,
+      "dismissals": 16
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 398,
+      "matches": 16,
+      "balls": 252,
+      "dismissals": 13
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 381,
+      "matches": 15,
+      "balls": 202,
+      "dismissals": 13
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 342,
+      "matches": 16,
+      "balls": 234,
+      "dismissals": 13
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 188,
+      "matches": 7,
+      "balls": 130,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 103,
+      "matches": 9,
+      "balls": 81,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 95,
+      "matches": 5,
+      "balls": 62,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 95,
+      "matches": 5,
+      "balls": 57,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 88,
+      "matches": 5,
+      "balls": 45,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 53,
+      "matches": 4,
+      "balls": 34,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 45,
+      "matches": 6,
+      "balls": 35,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 44,
+      "matches": 2,
+      "balls": 23,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 32,
+      "matches": 1,
+      "balls": 14,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 13,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 12,
+      "matches": 2,
+      "balls": 13,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 76,
+      "bowler": "UT Yadav"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 26,
+      "bowler": "JJ Bumrah"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 8,
+      "bowler": "RA Jadeja"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 5,
+      "bowler": "Shivam Mavi"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 3,
+      "bowler": "KH Pandya"
+    }
+  ]
+}

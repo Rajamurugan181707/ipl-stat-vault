@@ -1,0 +1,509 @@
+{
+  "info": {
+    "id": 548344,
+    "season": "2012",
+    "date": "2012-04-28",
+    "team1": "Kolkata Knight Riders",
+    "team2": "Royal Challengers Bangalore",
+    "venue": "Eden Gardens",
+    "city": "Kolkata",
+    "toss_winner": "Kolkata Knight Riders",
+    "toss_decision": "bat",
+    "winner": "Kolkata Knight Riders",
+    "outcome_by_runs": 47,
+    "outcome_by_wickets": null,
+    "outcome_result": null,
+    "player_of_match": "G Gambhir"
+  },
+  "squads": {
+    "Kolkata Knight Riders": [
+      "B Lee",
+      "BB McCullum",
+      "DB Das",
+      "G Gambhir",
+      "Iqbal Abdulla",
+      "JH Kallis",
+      "LR Shukla",
+      "MK Tiwary",
+      "R Bhatia",
+      "SP Narine",
+      "YK Pathan"
+    ],
+    "Royal Challengers Bangalore": [
+      "AB de Villiers",
+      "CH Gayle",
+      "DL Vettori",
+      "HV Patel",
+      "KP Appanna",
+      "MA Agarwal",
+      "R Vinay Kumar",
+      "SS Tiwary",
+      "TM Dilshan",
+      "V Kohli",
+      "Z Khan"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "BB McCullum",
+          "runs": 43,
+          "balls": 37,
+          "fours": 8,
+          "sixes": 0,
+          "dismissal": "b DL Vettori",
+          "strike_rate": 116.22
+        },
+        {
+          "batter": "G Gambhir",
+          "runs": 93,
+          "balls": 51,
+          "fours": 9,
+          "sixes": 5,
+          "dismissal": "c KP Appanna b Z Khan",
+          "strike_rate": 182.35
+        },
+        {
+          "batter": "JH Kallis",
+          "runs": 41,
+          "balls": 27,
+          "fours": 1,
+          "sixes": 3,
+          "dismissal": "c HV Patel b R Vinay Kumar",
+          "strike_rate": 151.85
+        },
+        {
+          "batter": "YK Pathan",
+          "runs": 7,
+          "balls": 4,
+          "fours": 0,
+          "sixes": 1,
+          "dismissal": "c TM Dilshan b R Vinay Kumar",
+          "strike_rate": 175.0
+        },
+        {
+          "batter": "MK Tiwary",
+          "runs": 1,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 100.0
+        }
+      ],
+      "2": [
+        {
+          "batter": "TM Dilshan",
+          "runs": 1,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c R Bhatia b YK Pathan",
+          "strike_rate": 33.33
+        },
+        {
+          "batter": "CH Gayle",
+          "runs": 86,
+          "balls": 58,
+          "fours": 7,
+          "sixes": 6,
+          "dismissal": "c BB McCullum b LR Shukla",
+          "strike_rate": 148.28
+        },
+        {
+          "batter": "V Kohli",
+          "runs": 18,
+          "balls": 19,
+          "fours": 3,
+          "sixes": 0,
+          "dismissal": "lbw b JH Kallis",
+          "strike_rate": 94.74
+        },
+        {
+          "batter": "AB de Villiers",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c LR Shukla b JH Kallis",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "SS Tiwary",
+          "runs": 19,
+          "balls": 22,
+          "fours": 1,
+          "sixes": 1,
+          "dismissal": "c G Gambhir b R Bhatia",
+          "strike_rate": 86.36
+        },
+        {
+          "batter": "MA Agarwal",
+          "runs": 10,
+          "balls": 13,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "b SP Narine",
+          "strike_rate": 76.92
+        },
+        {
+          "batter": "DL Vettori",
+          "runs": 4,
+          "balls": 4,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 100.0
+        },
+        {
+          "batter": "R Vinay Kumar",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 0.0
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "Z Khan",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 48,
+          "wickets": 1,
+          "economy": 12.0
+        },
+        {
+          "bowler": "DL Vettori",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 29,
+          "wickets": 1,
+          "economy": 7.25
+        },
+        {
+          "bowler": "KP Appanna",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 27,
+          "wickets": 0,
+          "economy": 9.0
+        },
+        {
+          "bowler": "R Vinay Kumar",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 31,
+          "wickets": 2,
+          "economy": 7.75
+        },
+        {
+          "bowler": "TM Dilshan",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 19,
+          "wickets": 0,
+          "economy": 9.5
+        },
+        {
+          "bowler": "HV Patel",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 35,
+          "wickets": 0,
+          "economy": 11.67
+        }
+      ],
+      "2": [
+        {
+          "bowler": "YK Pathan",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 19,
+          "wickets": 1,
+          "economy": 4.75
+        },
+        {
+          "bowler": "B Lee",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 34,
+          "wickets": 0,
+          "economy": 8.5
+        },
+        {
+          "bowler": "SP Narine",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 11,
+          "wickets": 1,
+          "economy": 2.75
+        },
+        {
+          "bowler": "JH Kallis",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 31,
+          "wickets": 2,
+          "economy": 7.75
+        },
+        {
+          "bowler": "R Bhatia",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 41,
+          "wickets": 1,
+          "economy": 13.67
+        },
+        {
+          "bowler": "LR Shukla",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 5,
+          "wickets": 1,
+          "economy": 5.0
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 4,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 1,
+        "penalty": 0,
+        "total": 5
+      },
+      "2": {
+        "wides": 2,
+        "noballs": 1,
+        "byes": 0,
+        "legbyes": 2,
+        "penalty": 0,
+        "total": 5
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 190,
+        "wickets": 4,
+        "overs": "20.0"
+      },
+      "2": {
+        "runs": 143,
+        "wickets": 6,
+        "overs": "20.0"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 11,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 13,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 23,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 33,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 40,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 46,
+        "wickets": 0
+      },
+      {
+        "over": 7,
+        "runs": 55,
+        "wickets": 0
+      },
+      {
+        "over": 8,
+        "runs": 65,
+        "wickets": 0
+      },
+      {
+        "over": 9,
+        "runs": 73,
+        "wickets": 0
+      },
+      {
+        "over": 10,
+        "runs": 87,
+        "wickets": 0
+      },
+      {
+        "over": 11,
+        "runs": 96,
+        "wickets": 1
+      },
+      {
+        "over": 12,
+        "runs": 107,
+        "wickets": 1
+      },
+      {
+        "over": 13,
+        "runs": 116,
+        "wickets": 1
+      },
+      {
+        "over": 14,
+        "runs": 121,
+        "wickets": 1
+      },
+      {
+        "over": 15,
+        "runs": 134,
+        "wickets": 1
+      },
+      {
+        "over": 16,
+        "runs": 144,
+        "wickets": 1
+      },
+      {
+        "over": 17,
+        "runs": 160,
+        "wickets": 1
+      },
+      {
+        "over": 18,
+        "runs": 167,
+        "wickets": 1
+      },
+      {
+        "over": 19,
+        "runs": 181,
+        "wickets": 2
+      },
+      {
+        "over": 20,
+        "runs": 190,
+        "wickets": 4
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 2,
+        "wickets": 1
+      },
+      {
+        "over": 2,
+        "runs": 9,
+        "wickets": 1
+      },
+      {
+        "over": 3,
+        "runs": 22,
+        "wickets": 1
+      },
+      {
+        "over": 4,
+        "runs": 31,
+        "wickets": 1
+      },
+      {
+        "over": 5,
+        "runs": 32,
+        "wickets": 1
+      },
+      {
+        "over": 6,
+        "runs": 35,
+        "wickets": 3
+      },
+      {
+        "over": 7,
+        "runs": 38,
+        "wickets": 3
+      },
+      {
+        "over": 8,
+        "runs": 46,
+        "wickets": 3
+      },
+      {
+        "over": 9,
+        "runs": 47,
+        "wickets": 3
+      },
+      {
+        "over": 10,
+        "runs": 56,
+        "wickets": 3
+      },
+      {
+        "over": 11,
+        "runs": 59,
+        "wickets": 3
+      },
+      {
+        "over": 12,
+        "runs": 63,
+        "wickets": 3
+      },
+      {
+        "over": 13,
+        "runs": 78,
+        "wickets": 4
+      },
+      {
+        "over": 14,
+        "runs": 85,
+        "wickets": 4
+      },
+      {
+        "over": 15,
+        "runs": 87,
+        "wickets": 4
+      },
+      {
+        "over": 16,
+        "runs": 98,
+        "wickets": 4
+      },
+      {
+        "over": 17,
+        "runs": 111,
+        "wickets": 4
+      },
+      {
+        "over": 18,
+        "runs": 115,
+        "wickets": 5
+      },
+      {
+        "over": 19,
+        "runs": 138,
+        "wickets": 5
+      },
+      {
+        "over": 20,
+        "runs": 143,
+        "wickets": 6
+      }
+    ]
+  }
+}

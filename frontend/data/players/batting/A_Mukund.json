@@ -1,0 +1,53 @@
+{
+  "name": "A Mukund",
+  "overall": {
+    "runs": 19,
+    "matches": 2,
+    "fours": 1,
+    "sixes": 0,
+    "balls": 22,
+    "dismissals": 2,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 1,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 19,
+      "matches": 1,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 21,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 19,
+      "matches": 2,
+      "balls": 22,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "bowled",
+      "count": 2,
+      "bowler": "Sohail Tanvir"
+    }
+  ]
+}

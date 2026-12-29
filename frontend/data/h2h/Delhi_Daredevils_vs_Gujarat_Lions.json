@@ -1,0 +1,54 @@
+{
+  "team1": "Delhi Daredevils",
+  "team2": "Gujarat Lions",
+  "total_matches": 4,
+  "t1_wins": 3,
+  "t2_wins": 1,
+  "draws": 0,
+  "t1_avg": 183.0,
+  "t2_avg": 181.0,
+  "t1_max": 214,
+  "t2_max": 208,
+  "matches_list": [
+    {
+      "id": 1082640,
+      "season": "2017",
+      "date": "2017-05-10",
+      "venue": "Green Park",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 2
+    },
+    {
+      "id": 1082632,
+      "season": "2017",
+      "date": "2017-05-04",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 980961,
+      "season": "2016",
+      "date": "2016-05-03",
+      "venue": "Saurashtra Cricket Association Stadium",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 980945,
+      "season": "2016",
+      "date": "2016-04-27",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Gujarat Lions",
+      "outcome_result": null,
+      "outcome_by_runs": 1,
+      "outcome_by_wickets": null
+    }
+  ]
+}

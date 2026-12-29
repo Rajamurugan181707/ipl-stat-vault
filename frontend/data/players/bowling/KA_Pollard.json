@@ -1,0 +1,223 @@
+{
+  "name": "KA Pollard",
+  "overall": {
+    "wickets": 69,
+    "matches": 107,
+    "runs_conceded": 2180,
+    "balls": 1488,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2009/10",
+      "matches": 12,
+      "wickets": 15,
+      "runs_conceded": 274,
+      "balls": 222
+    },
+    {
+      "season": "2011",
+      "matches": 16,
+      "wickets": 10,
+      "runs_conceded": 361,
+      "balls": 255
+    },
+    {
+      "season": "2012",
+      "matches": 14,
+      "wickets": 16,
+      "runs_conceded": 350,
+      "balls": 263
+    },
+    {
+      "season": "2013",
+      "matches": 14,
+      "wickets": 10,
+      "runs_conceded": 292,
+      "balls": 186
+    },
+    {
+      "season": "2014",
+      "matches": 12,
+      "wickets": 2,
+      "runs_conceded": 262,
+      "balls": 150
+    },
+    {
+      "season": "2015",
+      "matches": 8,
+      "wickets": 3,
+      "runs_conceded": 120,
+      "balls": 76
+    },
+    {
+      "season": "2016",
+      "matches": 4,
+      "wickets": 0,
+      "runs_conceded": 81,
+      "balls": 36
+    },
+    {
+      "season": "2017",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 30,
+      "balls": 11
+    },
+    {
+      "season": "2020/21",
+      "matches": 11,
+      "wickets": 4,
+      "runs_conceded": 190,
+      "balls": 126
+    },
+    {
+      "season": "2021",
+      "matches": 9,
+      "wickets": 5,
+      "runs_conceded": 95,
+      "balls": 79
+    },
+    {
+      "season": "2022",
+      "matches": 6,
+      "wickets": 4,
+      "runs_conceded": 125,
+      "balls": 84
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 16,
+      "wickets": 14,
+      "runs_conceded": 386,
+      "balls": 265
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 14,
+      "wickets": 12,
+      "runs_conceded": 306,
+      "balls": 186
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 15,
+      "wickets": 11,
+      "runs_conceded": 315,
+      "balls": 222
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 5,
+      "wickets": 7,
+      "runs_conceded": 109,
+      "balls": 84
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 13,
+      "wickets": 5,
+      "runs_conceded": 237,
+      "balls": 159
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 11,
+      "wickets": 5,
+      "runs_conceded": 196,
+      "balls": 146
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 11,
+      "wickets": 4,
+      "runs_conceded": 208,
+      "balls": 144
+    },
+    {
+      "opponent": "Pune Warriors",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 99,
+      "balls": 72
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 19,
+      "balls": 12
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 8,
+      "balls": 12
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 5,
+      "wickets": 2,
+      "runs_conceded": 77,
+      "balls": 49
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 7,
+      "wickets": 1,
+      "runs_conceded": 134,
+      "balls": 96
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 13,
+      "balls": 12
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 30,
+      "balls": 11
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 43,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 53
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 6
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1
+    },
+    {
+      "wicket_kind": "hit wicket",
+      "count": 1
+    }
+  ]
+}

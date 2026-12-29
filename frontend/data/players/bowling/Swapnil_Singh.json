@@ -1,0 +1,120 @@
+{
+  "name": "Swapnil Singh",
+  "overall": {
+    "wickets": 7,
+    "matches": 14,
+    "runs_conceded": 241,
+    "balls": 162,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 29,
+      "balls": 18
+    },
+    {
+      "season": "2017",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 61,
+      "balls": 42
+    },
+    {
+      "season": "2023",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 18,
+      "balls": 12
+    },
+    {
+      "season": "2024",
+      "matches": 7,
+      "wickets": 6,
+      "runs_conceded": 133,
+      "balls": 90
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 40,
+      "balls": 18
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 28,
+      "balls": 18
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 20,
+      "balls": 18
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 31,
+      "balls": 30
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 9,
+      "balls": 6
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 19,
+      "balls": 12
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 33,
+      "balls": 18
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 48,
+      "balls": 30
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 13,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 4
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

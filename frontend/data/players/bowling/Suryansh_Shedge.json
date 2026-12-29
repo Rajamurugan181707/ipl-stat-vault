@@ -1,0 +1,30 @@
+{
+  "name": "Suryansh Shedge",
+  "overall": {
+    "wickets": 0,
+    "matches": 1,
+    "runs_conceded": 40,
+    "balls": 18,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2025",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 40,
+      "balls": 18
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 40,
+      "balls": 18
+    }
+  ],
+  "dismissals": []
+}

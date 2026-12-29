@@ -1,0 +1,42 @@
+{
+  "name": "RS Hangargekar",
+  "overall": {
+    "wickets": 3,
+    "matches": 2,
+    "runs_conceded": 60,
+    "balls": 36,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 60,
+      "balls": 36
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 36,
+      "balls": 24
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 24,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3
+    }
+  ]
+}

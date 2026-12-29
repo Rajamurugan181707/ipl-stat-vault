@@ -1,0 +1,185 @@
+{
+  "name": "SL Malinga",
+  "overall": {
+    "runs": 88,
+    "matches": 20,
+    "fours": 6,
+    "sixes": 5,
+    "balls": 99,
+    "dismissals": 11,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 1,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 1,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 1,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 8,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 1,
+      "balls": 9,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 55,
+      "matches": 6,
+      "fours": 4,
+      "sixes": 3,
+      "balls": 53,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 9,
+      "matches": 6,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 18,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 2,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 4,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 6,
+      "matches": 1,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 10,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 7,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 1,
+      "balls": 3,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Pune Warriors",
+      "runs": 19,
+      "matches": 2,
+      "balls": 17,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 18,
+      "matches": 5,
+      "balls": 22,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 17,
+      "matches": 2,
+      "balls": 23,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 9,
+      "matches": 3,
+      "balls": 10,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 9,
+      "matches": 4,
+      "balls": 17,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 8,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 7,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 1,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "run out",
+      "count": 6,
+      "bowler": "MM Patel"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 5,
+      "bowler": "J Syed Mohammad"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5,
+      "bowler": "A Singh"
+    }
+  ]
+}

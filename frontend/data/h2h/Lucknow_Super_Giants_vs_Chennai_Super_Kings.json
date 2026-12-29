@@ -1,0 +1,94 @@
+{
+  "team1": "Chennai Super Kings",
+  "team2": "Lucknow Super Giants",
+  "total_matches": 8,
+  "t1_wins": 3,
+  "t2_wins": 4,
+  "draws": 1,
+  "t1_avg": 196.6,
+  "t2_avg": 186.4,
+  "t1_max": 217,
+  "t2_max": 213,
+  "matches_list": [
+    {
+      "id": 1529302,
+      "season": "2026",
+      "date": "2026-05-15",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1529296,
+      "season": "2026",
+      "date": "2026-05-10",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1473467,
+      "season": "2025",
+      "date": "2025-04-14",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1426277,
+      "season": "2024",
+      "date": "2024-04-23",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1426272,
+      "season": "2024",
+      "date": "2024-04-19",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1359519,
+      "season": "2023",
+      "date": "2023-05-03",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": null,
+      "outcome_result": "no result",
+      "outcome_by_runs": null,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359480,
+      "season": "2023",
+      "date": "2023-04-03",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 12,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304053,
+      "season": "2022",
+      "date": "2022-03-31",
+      "venue": "Brabourne Stadium, Mumbai",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    }
+  ]
+}

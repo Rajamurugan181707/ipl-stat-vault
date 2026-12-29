@@ -1,0 +1,106 @@
+{
+  "name": "N Burger",
+  "overall": {
+    "wickets": 21,
+    "matches": 18,
+    "runs_conceded": 585,
+    "balls": 363,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "matches": 5,
+      "wickets": 7,
+      "runs_conceded": 145,
+      "balls": 102
+    },
+    {
+      "season": "2026",
+      "matches": 13,
+      "wickets": 14,
+      "runs_conceded": 440,
+      "balls": 261
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 3,
+      "wickets": 6,
+      "runs_conceded": 96,
+      "balls": 60
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 57,
+      "balls": 42
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 47,
+      "balls": 42
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 107,
+      "balls": 63
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 64,
+      "balls": 42
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 70,
+      "balls": 36
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 65,
+      "balls": 42
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 59,
+      "balls": 24
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 20,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 17
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

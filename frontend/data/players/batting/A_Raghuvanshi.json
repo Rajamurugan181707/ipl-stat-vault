@@ -1,0 +1,140 @@
+{
+  "name": "A Raghuvanshi",
+  "overall": {
+    "runs": 885,
+    "matches": 30,
+    "fours": 86,
+    "sixes": 35,
+    "balls": 608,
+    "dismissals": 24,
+    "fifties": 7,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "runs": 163,
+      "matches": 7,
+      "fours": 16,
+      "sixes": 8,
+      "balls": 105,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 300,
+      "matches": 11,
+      "fours": 30,
+      "sixes": 8,
+      "balls": 215,
+      "dismissals": 9,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 422,
+      "matches": 12,
+      "fours": 40,
+      "sixes": 19,
+      "balls": 288,
+      "dismissals": 8,
+      "fifties": 5,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 175,
+      "matches": 4,
+      "balls": 126,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 117,
+      "matches": 3,
+      "balls": 61,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 106,
+      "matches": 4,
+      "balls": 85,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 104,
+      "matches": 3,
+      "balls": 72,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 99,
+      "matches": 3,
+      "balls": 62,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 98,
+      "matches": 5,
+      "balls": 77,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 90,
+      "matches": 3,
+      "balls": 51,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 52,
+      "matches": 3,
+      "balls": 39,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 44,
+      "matches": 2,
+      "balls": 35,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 20,
+      "bowler": "A Nortje"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "Shivang Kumar"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "RA Jadeja"
+    },
+    {
+      "wicket_kind": "obstructing the field",
+      "count": 1,
+      "bowler": "Prince Yadav"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "AR Patel"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "name": "Bipul Sharma",
+  "overall": {
+    "wickets": 17,
+    "matches": 28,
+    "runs_conceded": 572,
+    "balls": 426,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2009/10",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 94,
+      "balls": 60
+    },
+    {
+      "season": "2011",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 78,
+      "balls": 72
+    },
+    {
+      "season": "2012",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 79,
+      "balls": 46
+    },
+    {
+      "season": "2013",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 21,
+      "balls": 24
+    },
+    {
+      "season": "2015",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 50,
+      "balls": 42
+    },
+    {
+      "season": "2016",
+      "matches": 6,
+      "wickets": 3,
+      "runs_conceded": 121,
+      "balls": 84
+    },
+    {
+      "season": "2017",
+      "matches": 7,
+      "wickets": 3,
+      "runs_conceded": 129,
+      "balls": 98
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 84,
+      "balls": 60
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 69,
+      "balls": 48
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 77,
+      "balls": 60
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 32,
+      "balls": 24
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 13,
+      "balls": 12
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 55,
+      "balls": 54
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 61,
+      "balls": 54
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 7,
+      "wickets": 1,
+      "runs_conceded": 94,
+      "balls": 74
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 19,
+      "balls": 12
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 17,
+      "balls": 6
+    },
+    {
+      "opponent": "Pune Warriors",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 40,
+      "balls": 16
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 11,
+      "balls": 6
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 13
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    }
+  ]
+}

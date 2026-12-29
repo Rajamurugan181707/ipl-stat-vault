@@ -1,0 +1,73 @@
+{
+  "name": "RR Sarwan",
+  "overall": {
+    "runs": 73,
+    "matches": 4,
+    "fours": 6,
+    "sixes": 1,
+    "balls": 75,
+    "dismissals": 3,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 73,
+      "matches": 4,
+      "fours": 6,
+      "sixes": 1,
+      "balls": 75,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 31,
+      "matches": 1,
+      "balls": 29,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 20,
+      "matches": 1,
+      "balls": 22,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 15,
+      "matches": 1,
+      "balls": 15,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 7,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 2,
+      "bowler": "A Nehra"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "SB Bangar"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "L Balaji"
+    }
+  ]
+}

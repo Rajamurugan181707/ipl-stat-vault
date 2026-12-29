@@ -1,0 +1,109 @@
+{
+  "name": "KA Jamieson",
+  "overall": {
+    "runs": 77,
+    "matches": 10,
+    "fours": 6,
+    "sixes": 4,
+    "balls": 73,
+    "dismissals": 4,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2021",
+      "runs": 65,
+      "matches": 7,
+      "fours": 5,
+      "sixes": 3,
+      "balls": 55,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 0,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 5,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 12,
+      "matches": 1,
+      "fours": 1,
+      "sixes": 1,
+      "balls": 13,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Punjab Kings",
+      "runs": 16,
+      "matches": 1,
+      "balls": 11,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 16,
+      "matches": 1,
+      "balls": 13,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 15,
+      "matches": 2,
+      "balls": 16,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 12,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 12,
+      "matches": 3,
+      "balls": 18,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 6,
+      "matches": 2,
+      "balls": 6,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "run out",
+      "count": 3,
+      "bowler": "JJ Bumrah"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "KH Pandya"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "JO Holder"
+    }
+  ]
+}

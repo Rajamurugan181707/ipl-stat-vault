@@ -1,0 +1,170 @@
+{
+  "name": "WD Parnell",
+  "overall": {
+    "wickets": 35,
+    "matches": 33,
+    "runs_conceded": 937,
+    "balls": 723,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2011",
+      "matches": 8,
+      "wickets": 9,
+      "runs_conceded": 213,
+      "balls": 176
+    },
+    {
+      "season": "2012",
+      "matches": 6,
+      "wickets": 5,
+      "runs_conceded": 128,
+      "balls": 126
+    },
+    {
+      "season": "2013",
+      "matches": 4,
+      "wickets": 6,
+      "runs_conceded": 137,
+      "balls": 89
+    },
+    {
+      "season": "2014",
+      "matches": 8,
+      "wickets": 6,
+      "runs_conceded": 223,
+      "balls": 181
+    },
+    {
+      "season": "2023",
+      "matches": 7,
+      "wickets": 9,
+      "runs_conceded": 236,
+      "balls": 151
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 4,
+      "wickets": 8,
+      "runs_conceded": 84,
+      "balls": 77
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 6,
+      "wickets": 7,
+      "runs_conceded": 177,
+      "balls": 144
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 107,
+      "balls": 111
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 41,
+      "balls": 24
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 35,
+      "balls": 24
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 74,
+      "balls": 70
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 90,
+      "balls": 68
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 73,
+      "balls": 48
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 32,
+      "balls": 18
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 62,
+      "balls": 30
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 28,
+      "balls": 24
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 73,
+      "balls": 48
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 19,
+      "balls": 18
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 42,
+      "balls": 19
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 26
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3
+    },
+    {
+      "wicket_kind": "obstructing the field",
+      "count": 1
+    },
+    {
+      "wicket_kind": "hit wicket",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "name": "MM Patel",
+  "overall": {
+    "runs": 39,
+    "matches": 12,
+    "fours": 5,
+    "sixes": 0,
+    "balls": 41,
+    "dismissals": 5,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 1,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009",
+      "runs": 33,
+      "matches": 5,
+      "fours": 5,
+      "sixes": 0,
+      "balls": 26,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 4,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 5,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 1,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 2,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 7,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 1,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 24,
+      "matches": 2,
+      "balls": 15,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 9,
+      "matches": 2,
+      "balls": 9,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 5,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 1,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 0,
+      "matches": 2,
+      "balls": 4,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "PP Ojha"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 2,
+      "bowler": "A Kumble"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "BA Bhatt"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "B Kumar"
+    }
+  ]
+}

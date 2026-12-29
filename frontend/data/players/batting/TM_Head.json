@@ -1,0 +1,199 @@
+{
+  "name": "TM Head",
+  "overall": {
+    "runs": 1556,
+    "matches": 52,
+    "fours": 172,
+    "sixes": 78,
+    "balls": 915,
+    "dismissals": 47,
+    "fifties": 10,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "runs": 54,
+      "matches": 3,
+      "fours": 3,
+      "sixes": 2,
+      "balls": 40,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 151,
+      "matches": 7,
+      "fours": 9,
+      "sixes": 6,
+      "balls": 108,
+      "dismissals": 4,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 567,
+      "matches": 15,
+      "fours": 64,
+      "sixes": 32,
+      "balls": 296,
+      "dismissals": 14,
+      "fifties": 4,
+      "hundreds": 1
+    },
+    {
+      "season": "2025",
+      "runs": 374,
+      "matches": 12,
+      "fours": 50,
+      "sixes": 15,
+      "balls": 230,
+      "dismissals": 12,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 410,
+      "matches": 15,
+      "fours": 46,
+      "sixes": 23,
+      "balls": 241,
+      "dismissals": 15,
+      "fifties": 2,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 263,
+      "matches": 7,
+      "balls": 156,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 262,
+      "matches": 7,
+      "balls": 141,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 200,
+      "matches": 6,
+      "balls": 134,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 163,
+      "matches": 5,
+      "balls": 95,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 157,
+      "matches": 5,
+      "balls": 79,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 148,
+      "matches": 3,
+      "balls": 70,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 143,
+      "matches": 3,
+      "balls": 66,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 92,
+      "matches": 5,
+      "balls": 73,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 47,
+      "matches": 4,
+      "balls": 39,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 30,
+      "matches": 1,
+      "balls": 22,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 30,
+      "matches": 2,
+      "balls": 17,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 11,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 6,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 2,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 2,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 36,
+      "bowler": "Rashid Khan"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 9,
+      "bowler": "JD Unadkat"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "Z Khan"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "Mukesh Choudhary"
+    }
+  ]
+}

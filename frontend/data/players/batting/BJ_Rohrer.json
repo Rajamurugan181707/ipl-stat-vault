@@ -1,0 +1,82 @@
+{
+  "name": "BJ Rohrer",
+  "overall": {
+    "runs": 193,
+    "matches": 8,
+    "fours": 21,
+    "sixes": 5,
+    "balls": 141,
+    "dismissals": 7,
+    "fifties": 1,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "runs": 193,
+      "matches": 8,
+      "fours": 21,
+      "sixes": 5,
+      "balls": 141,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 64,
+      "matches": 1,
+      "balls": 40,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 49,
+      "matches": 1,
+      "balls": 29,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 46,
+      "matches": 2,
+      "balls": 42,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 20,
+      "matches": 2,
+      "balls": 22,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 10,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 4,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "bowled",
+      "count": 4,
+      "bowler": "R Rampaul"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 3,
+      "bowler": "JD Unadkat"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "name": "JG Bethell",
+  "overall": {
+    "runs": 163,
+    "matches": 9,
+    "fours": 21,
+    "sixes": 6,
+    "balls": 116,
+    "dismissals": 9,
+    "fifties": 1,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2025",
+      "runs": 67,
+      "matches": 2,
+      "fours": 9,
+      "sixes": 3,
+      "balls": 39,
+      "dismissals": 2,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 96,
+      "matches": 7,
+      "fours": 12,
+      "sixes": 3,
+      "balls": 77,
+      "dismissals": 7,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 55,
+      "matches": 1,
+      "balls": 33,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 32,
+      "matches": 2,
+      "balls": 17,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 27,
+      "matches": 1,
+      "balls": 27,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 19,
+      "matches": 2,
+      "balls": 15,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 15,
+      "matches": 1,
+      "balls": 12,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 11,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 4,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 7,
+      "bowler": "AR Patel"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "Kartik Tyagi"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "Harpreet Brar"
+    }
+  ]
+}

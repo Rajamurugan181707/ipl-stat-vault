@@ -1,0 +1,146 @@
+{
+  "name": "JJ Roy",
+  "overall": {
+    "runs": 614,
+    "matches": 21,
+    "fours": 75,
+    "sixes": 21,
+    "balls": 443,
+    "dismissals": 19,
+    "fifties": 4,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2017",
+      "runs": 59,
+      "matches": 3,
+      "fours": 9,
+      "sixes": 1,
+      "balls": 40,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 120,
+      "matches": 5,
+      "fours": 9,
+      "sixes": 7,
+      "balls": 94,
+      "dismissals": 4,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 150,
+      "matches": 5,
+      "fours": 21,
+      "sixes": 1,
+      "balls": 121,
+      "dismissals": 5,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 285,
+      "matches": 8,
+      "fours": 36,
+      "sixes": 12,
+      "balls": 188,
+      "dismissals": 8,
+      "fifties": 2,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 139,
+      "matches": 3,
+      "balls": 81,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 117,
+      "matches": 4,
+      "balls": 92,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 75,
+      "matches": 3,
+      "balls": 48,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 70,
+      "matches": 2,
+      "balls": 50,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 62,
+      "matches": 3,
+      "balls": 53,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 45,
+      "matches": 1,
+      "balls": 28,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 43,
+      "matches": 1,
+      "balls": 39,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 38,
+      "matches": 1,
+      "balls": 24,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 25,
+      "matches": 3,
+      "balls": 28,
+      "dismissals": 3
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 12,
+      "bowler": "PP Chawla"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5,
+      "bowler": "YS Chahal"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "PP Chawla"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "DT Christian"
+    }
+  ]
+}

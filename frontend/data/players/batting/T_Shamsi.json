@@ -1,0 +1,36 @@
+{
+  "name": "T Shamsi",
+  "overall": {
+    "runs": 2,
+    "matches": 1,
+    "fours": 0,
+    "sixes": 0,
+    "balls": 4,
+    "dismissals": 0,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2021",
+      "runs": 2,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 4,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 2,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": []
+}

@@ -1,0 +1,92 @@
+{
+  "name": "MF Maharoof",
+  "overall": {
+    "wickets": 27,
+    "matches": 20,
+    "runs_conceded": 520,
+    "balls": 420,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 10,
+      "wickets": 15,
+      "runs_conceded": 249,
+      "balls": 216
+    },
+    {
+      "season": "2009",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 65,
+      "balls": 60
+    },
+    {
+      "season": "2009/10",
+      "matches": 7,
+      "wickets": 8,
+      "runs_conceded": 206,
+      "balls": 144
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 6,
+      "wickets": 11,
+      "runs_conceded": 139,
+      "balls": 138
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 124,
+      "balls": 84
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 2,
+      "wickets": 4,
+      "runs_conceded": 75,
+      "balls": 48
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 50,
+      "balls": 60
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 77,
+      "balls": 48
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 55,
+      "balls": 42
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 20
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "team1": "Kochi Tuskers Kerala",
+  "team2": "Kolkata Knight Riders",
+  "total_matches": 2,
+  "t1_wins": 2,
+  "t2_wins": 0,
+  "draws": 0,
+  "t1_avg": 144.0,
+  "t2_avg": 132.5,
+  "t1_max": 156,
+  "t2_max": 139,
+  "matches_list": [
+    {
+      "id": 501242,
+      "season": "2011",
+      "date": "2011-05-05",
+      "venue": "Nehru Stadium",
+      "winner": "Kochi Tuskers Kerala",
+      "outcome_result": null,
+      "outcome_by_runs": 17,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501219,
+      "season": "2011",
+      "date": "2011-04-20",
+      "venue": "Eden Gardens",
+      "winner": "Kochi Tuskers Kerala",
+      "outcome_result": null,
+      "outcome_by_runs": 6,
+      "outcome_by_wickets": null
+    }
+  ]
+}

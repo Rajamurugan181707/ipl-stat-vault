@@ -1,0 +1,87 @@
+{
+  "name": "Misbah-ul-Haq",
+  "overall": {
+    "runs": 117,
+    "matches": 8,
+    "fours": 10,
+    "sixes": 6,
+    "balls": 81,
+    "dismissals": 7,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 117,
+      "matches": 8,
+      "fours": 10,
+      "sixes": 6,
+      "balls": 81,
+      "dismissals": 7,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 47,
+      "matches": 1,
+      "balls": 25,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 37,
+      "matches": 2,
+      "balls": 33,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 29,
+      "matches": 2,
+      "balls": 15,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 4,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 4,
+      "bowler": "DB Ravi Teja"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "PP Chawla"
+    },
+    {
+      "wicket_kind": "hit wicket",
+      "count": 1,
+      "bowler": "S Sreesanth"
+    }
+  ]
+}

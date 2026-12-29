@@ -1,0 +1,42 @@
+{
+  "name": "X Thalaivan Sargunam",
+  "overall": {
+    "runs": 10,
+    "matches": 1,
+    "fours": 0,
+    "sixes": 0,
+    "balls": 17,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "runs": 10,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 17,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 10,
+      "matches": 1,
+      "balls": 17,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "DJ Bravo"
+    }
+  ]
+}

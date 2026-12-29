@@ -1,0 +1,80 @@
+{
+  "name": "UT Khawaja",
+  "overall": {
+    "runs": 127,
+    "matches": 6,
+    "fours": 14,
+    "sixes": 3,
+    "balls": 100,
+    "dismissals": 5,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "runs": 127,
+      "matches": 6,
+      "fours": 14,
+      "sixes": 3,
+      "balls": 100,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 49,
+      "matches": 2,
+      "balls": 40,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 30,
+      "matches": 1,
+      "balls": 29,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 21,
+      "matches": 1,
+      "balls": 17,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 16,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 11,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3,
+      "bowler": "Shakib Al Hasan"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "CJ Jordan"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "A Mishra"
+    }
+  ]
+}

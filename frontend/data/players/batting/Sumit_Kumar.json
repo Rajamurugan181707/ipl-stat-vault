@@ -1,0 +1,56 @@
+{
+  "name": "Sumit Kumar",
+  "overall": {
+    "runs": 18,
+    "matches": 3,
+    "fours": 2,
+    "sixes": 1,
+    "balls": 24,
+    "dismissals": 2,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "runs": 18,
+      "matches": 3,
+      "fours": 2,
+      "sixes": 1,
+      "balls": 24,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 9,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 7,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 2,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 2,
+      "bowler": "Arshdeep Singh"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "name": "SU Parakh",
+  "overall": {
+    "runs": 46,
+    "matches": 4,
+    "fours": 5,
+    "sixes": 2,
+    "balls": 33,
+    "dismissals": 4,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "runs": 46,
+      "matches": 4,
+      "fours": 5,
+      "sixes": 2,
+      "balls": 33,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 24,
+      "matches": 1,
+      "balls": 17,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 13,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 9,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 0,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3,
+      "bowler": "Arshdeep Singh"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "B Kumar"
+    }
+  ]
+}

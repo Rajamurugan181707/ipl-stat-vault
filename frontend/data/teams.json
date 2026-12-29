@@ -1,0 +1,135 @@
+[
+  {
+    "team": "Chennai Super Kings",
+    "matches": 266,
+    "wins": 148,
+    "losses": 116,
+    "draws": 2
+  },
+  {
+    "team": "Deccan Chargers",
+    "matches": 75,
+    "wins": 29,
+    "losses": 46,
+    "draws": 0
+  },
+  {
+    "team": "Delhi Capitals",
+    "matches": 120,
+    "wins": 58,
+    "losses": 56,
+    "draws": 6
+  },
+  {
+    "team": "Delhi Daredevils",
+    "matches": 161,
+    "wins": 67,
+    "losses": 91,
+    "draws": 3
+  },
+  {
+    "team": "Gujarat Lions",
+    "matches": 30,
+    "wins": 13,
+    "losses": 16,
+    "draws": 1
+  },
+  {
+    "team": "Gujarat Titans",
+    "matches": 77,
+    "wins": 47,
+    "losses": 30,
+    "draws": 0
+  },
+  {
+    "team": "Kings XI Punjab",
+    "matches": 190,
+    "wins": 85,
+    "losses": 101,
+    "draws": 4
+  },
+  {
+    "team": "Kochi Tuskers Kerala",
+    "matches": 14,
+    "wins": 6,
+    "losses": 8,
+    "draws": 0
+  },
+  {
+    "team": "Kolkata Knight Riders",
+    "matches": 278,
+    "wins": 140,
+    "losses": 131,
+    "draws": 7
+  },
+  {
+    "team": "Lucknow Super Giants",
+    "matches": 72,
+    "wins": 34,
+    "losses": 36,
+    "draws": 2
+  },
+  {
+    "team": "Mumbai Indians",
+    "matches": 291,
+    "wins": 155,
+    "losses": 132,
+    "draws": 4
+  },
+  {
+    "team": "Pune Warriors",
+    "matches": 46,
+    "wins": 12,
+    "losses": 33,
+    "draws": 1
+  },
+  {
+    "team": "Punjab Kings",
+    "matches": 88,
+    "wins": 41,
+    "losses": 44,
+    "draws": 3
+  },
+  {
+    "team": "Rajasthan Royals",
+    "matches": 251,
+    "wins": 123,
+    "losses": 122,
+    "draws": 6
+  },
+  {
+    "team": "Rising Pune Supergiant",
+    "matches": 16,
+    "wins": 10,
+    "losses": 6,
+    "draws": 0
+  },
+  {
+    "team": "Rising Pune Supergiants",
+    "matches": 14,
+    "wins": 5,
+    "losses": 9,
+    "draws": 0
+  },
+  {
+    "team": "Royal Challengers Bangalore",
+    "matches": 240,
+    "wins": 114,
+    "losses": 120,
+    "draws": 6
+  },
+  {
+    "team": "Royal Challengers Bengaluru",
+    "matches": 46,
+    "wins": 29,
+    "losses": 17,
+    "draws": 0
+  },
+  {
+    "team": "Sunrisers Hyderabad",
+    "matches": 211,
+    "wins": 102,
+    "losses": 104,
+    "draws": 5
+  }
+]

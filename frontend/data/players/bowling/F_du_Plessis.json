@@ -1,0 +1,30 @@
+{
+  "name": "F du Plessis",
+  "overall": {
+    "wickets": 0,
+    "matches": 1,
+    "runs_conceded": 16,
+    "balls": 6,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2012",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 16,
+      "balls": 6
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 16,
+      "balls": 6
+    }
+  ],
+  "dismissals": []
+}

@@ -1,0 +1,64 @@
+{
+  "name": "PP Hinge",
+  "overall": {
+    "wickets": 14,
+    "matches": 7,
+    "runs_conceded": 305,
+    "balls": 156,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "matches": 7,
+      "wickets": 14,
+      "runs_conceded": 305,
+      "balls": 156
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 3,
+      "wickets": 8,
+      "runs_conceded": 137,
+      "balls": 72
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 54,
+      "balls": 24
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 17,
+      "balls": 18
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 97,
+      "balls": 42
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 12
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

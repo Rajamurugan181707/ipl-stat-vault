@@ -1,0 +1,114 @@
+{
+  "name": "SS Prabhudessai",
+  "overall": {
+    "runs": 126,
+    "matches": 10,
+    "fours": 11,
+    "sixes": 4,
+    "balls": 106,
+    "dismissals": 9,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "runs": 67,
+      "matches": 5,
+      "fours": 7,
+      "sixes": 2,
+      "balls": 59,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 35,
+      "matches": 4,
+      "fours": 1,
+      "sixes": 2,
+      "balls": 29,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 24,
+      "matches": 1,
+      "fours": 3,
+      "sixes": 0,
+      "balls": 18,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 53,
+      "matches": 2,
+      "balls": 29,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 34,
+      "matches": 2,
+      "balls": 27,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 16,
+      "matches": 2,
+      "balls": 16,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 15,
+      "matches": 1,
+      "balls": 20,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 6,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 2,
+      "matches": 2,
+      "balls": 9,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6,
+      "bowler": "AR Patel"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "YS Chahal"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "J Suchith"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "M Theekshana"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "name": "BCJ Cutting",
+  "overall": {
+    "wickets": 10,
+    "matches": 17,
+    "runs_conceded": 429,
+    "balls": 281,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2014",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 31,
+      "balls": 24
+    },
+    {
+      "season": "2016",
+      "matches": 4,
+      "wickets": 5,
+      "runs_conceded": 80,
+      "balls": 67
+    },
+    {
+      "season": "2017",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 123,
+      "balls": 76
+    },
+    {
+      "season": "2018",
+      "matches": 7,
+      "wickets": 2,
+      "runs_conceded": 168,
+      "balls": 102
+    },
+    {
+      "season": "2019",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 27,
+      "balls": 12
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 90,
+      "balls": 66
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 70,
+      "balls": 46
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 49,
+      "balls": 36
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 54,
+      "balls": 31
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 67,
+      "balls": 48
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 27,
+      "balls": 12
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 40,
+      "balls": 24
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 18,
+      "balls": 12
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 14,
+      "balls": 6
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 7
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3
+    }
+  ]
+}

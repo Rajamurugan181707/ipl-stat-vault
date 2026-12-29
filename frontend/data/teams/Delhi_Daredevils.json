@@ -1,0 +1,284 @@
+{
+  "team": "Delhi Daredevils",
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 14,
+      "wins": 14,
+      "losses": 14,
+      "tied_nr": 0
+    },
+    {
+      "season": "2009",
+      "matches": 15,
+      "wins": 20,
+      "losses": 10,
+      "tied_nr": 0
+    },
+    {
+      "season": "2009/10",
+      "matches": 14,
+      "wins": 14,
+      "losses": 14,
+      "tied_nr": 0
+    },
+    {
+      "season": "2011",
+      "matches": 14,
+      "wins": 8,
+      "losses": 18,
+      "tied_nr": 2
+    },
+    {
+      "season": "2012",
+      "matches": 18,
+      "wins": 22,
+      "losses": 14,
+      "tied_nr": 0
+    },
+    {
+      "season": "2013",
+      "matches": 16,
+      "wins": 6,
+      "losses": 24,
+      "tied_nr": 2
+    },
+    {
+      "season": "2014",
+      "matches": 14,
+      "wins": 4,
+      "losses": 24,
+      "tied_nr": 0
+    },
+    {
+      "season": "2015",
+      "matches": 14,
+      "wins": 10,
+      "losses": 16,
+      "tied_nr": 2
+    },
+    {
+      "season": "2016",
+      "matches": 14,
+      "wins": 14,
+      "losses": 14,
+      "tied_nr": 0
+    },
+    {
+      "season": "2017",
+      "matches": 14,
+      "wins": 12,
+      "losses": 16,
+      "tied_nr": 0
+    },
+    {
+      "season": "2018",
+      "matches": 14,
+      "wins": 10,
+      "losses": 18,
+      "tied_nr": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 18,
+      "wins": 6,
+      "losses": 12,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 11,
+      "wins": 7,
+      "losses": 4,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 4,
+      "wins": 3,
+      "losses": 1,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 22,
+      "wins": 9,
+      "losses": 13,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "matches": 2,
+      "wins": 1,
+      "losses": 1,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 21,
+      "wins": 8,
+      "losses": 13,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 22,
+      "wins": 11,
+      "losses": 11,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Pune Warriors",
+      "matches": 6,
+      "wins": 3,
+      "losses": 2,
+      "tied_nr": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 18,
+      "wins": 7,
+      "losses": 11,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "matches": 2,
+      "wins": 2,
+      "losses": 0,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "matches": 2,
+      "wins": 0,
+      "losses": 2,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 21,
+      "wins": 6,
+      "losses": 13,
+      "tied_nr": 2
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 12,
+      "wins": 4,
+      "losses": 8,
+      "tied_nr": 0
+    }
+  ],
+  "roster": [
+    "A Mishra",
+    "A Nehra",
+    "AB Agarkar",
+    "AB Dinda",
+    "AB McDonald",
+    "AB de Villiers",
+    "AD Mathews",
+    "AD Russell",
+    "AJ Finch",
+    "AM Salvi",
+    "AP Tare",
+    "AR Bawne",
+    "Abhishek Sharma",
+    "Avesh Khan",
+    "B Chipli",
+    "B Geeves",
+    "BJ Rohrer",
+    "BMAJ Mendis",
+    "C Munro",
+    "CA Ingram",
+    "CH Morris",
+    "CJ Anderson",
+    "CJ Dala",
+    "CM Gautam",
+    "CR Brathwaite",
+    "DA Warner",
+    "DAJ Bracewell",
+    "DJ Muthuswami",
+    "DL Vettori",
+    "DP Nannes",
+    "DPMD Jayawardene",
+    "DT Christian",
+    "G Gambhir",
+    "GD McGrath",
+    "GJ Maxwell",
+    "GS Sandhu",
+    "HV Patel",
+    "IK Pathan",
+    "Imran Tahir",
+    "J Botha",
+    "J Yadav",
+    "JA Morkel",
+    "JD Unadkat",
+    "JDS Neesham",
+    "JJ Roy",
+    "JP Duminy",
+    "JR Hopes",
+    "K Rabada",
+    "KD Karthik",
+    "KK Nair",
+    "KM Jadhav",
+    "KP Pietersen",
+    "LE Plunkett",
+    "LR Shukla",
+    "LRPL Taylor",
+    "M Manhas",
+    "M Morkel",
+    "M Vijay",
+    "MA Agarwal",
+    "MC Henriques",
+    "MC Juneja",
+    "MF Maharoof",
+    "MK Tiwary",
+    "MN Samuels",
+    "MS Wade",
+    "Mohammad Asif",
+    "Mohammed Shami",
+    "NM Coulter-Nile",
+    "NV Ojha",
+    "P Negi",
+    "PD Collingwood",
+    "PJ Cummins",
+    "PJ Sangwan",
+    "PP Shaw",
+    "Q de Kock",
+    "R Bhatia",
+    "R Sharma",
+    "R Shukla",
+    "R Tewatia",
+    "RE van der Merwe",
+    "RR Pant",
+    "S Dhawan",
+    "S Kaul",
+    "S Ladda",
+    "S Lamichhane",
+    "S Nadeem",
+    "S Sriram",
+    "SS Iyer",
+    "SS Tiwary",
+    "SV Samson",
+    "SW Billings",
+    "Shoaib Malik",
+    "Sunny Gupta",
+    "TA Boult",
+    "TM Dilshan",
+    "TR Birt",
+    "UBT Chand",
+    "UT Yadav",
+    "V Sehwag",
+    "V Shankar",
+    "VR Aaron",
+    "VY Mahesh",
+    "WD Parnell",
+    "Y Nagar",
+    "Y Venugopal Rao",
+    "Yuvraj Singh",
+    "Z Khan"
+  ]
+}

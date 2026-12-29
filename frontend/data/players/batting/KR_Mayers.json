@@ -1,0 +1,96 @@
+{
+  "name": "KR Mayers",
+  "overall": {
+    "runs": 379,
+    "matches": 13,
+    "fours": 38,
+    "sixes": 22,
+    "balls": 263,
+    "dismissals": 13,
+    "fifties": 4,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "runs": 379,
+      "matches": 13,
+      "fours": 38,
+      "sixes": 22,
+      "balls": 263,
+      "dismissals": 13,
+      "fifties": 4,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Punjab Kings",
+      "runs": 83,
+      "matches": 2,
+      "balls": 47,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 73,
+      "matches": 1,
+      "balls": 38,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 72,
+      "matches": 2,
+      "balls": 51,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 67,
+      "matches": 2,
+      "balls": 39,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 51,
+      "matches": 1,
+      "balls": 42,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 18,
+      "matches": 1,
+      "balls": 13,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 15,
+      "matches": 2,
+      "balls": 28,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 0,
+      "matches": 2,
+      "balls": 5,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 9,
+      "bowler": "MM Ali"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 4,
+      "bowler": "AR Patel"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "name": "Avesh Khan",
+  "overall": {
+    "wickets": 94,
+    "matches": 82,
+    "runs_conceded": 2734,
+    "balls": 1767,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2017",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 23,
+      "balls": 24
+    },
+    {
+      "season": "2018",
+      "matches": 6,
+      "wickets": 4,
+      "runs_conceded": 204,
+      "balls": 114
+    },
+    {
+      "season": "2019",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 30,
+      "balls": 18
+    },
+    {
+      "season": "2020/21",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 42,
+      "balls": 24
+    },
+    {
+      "season": "2021",
+      "matches": 16,
+      "wickets": 24,
+      "runs_conceded": 450,
+      "balls": 366
+    },
+    {
+      "season": "2022",
+      "matches": 13,
+      "wickets": 19,
+      "runs_conceded": 416,
+      "balls": 286
+    },
+    {
+      "season": "2023",
+      "matches": 9,
+      "wickets": 8,
+      "runs_conceded": 283,
+      "balls": 174
+    },
+    {
+      "season": "2024",
+      "matches": 15,
+      "wickets": 19,
+      "runs_conceded": 526,
+      "balls": 329
+    },
+    {
+      "season": "2025",
+      "matches": 13,
+      "wickets": 13,
+      "runs_conceded": 487,
+      "balls": 284
+    },
+    {
+      "season": "2026",
+      "matches": 7,
+      "wickets": 6,
+      "runs_conceded": 273,
+      "balls": 148
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 10,
+      "wickets": 16,
+      "runs_conceded": 334,
+      "balls": 216
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 9,
+      "wickets": 14,
+      "runs_conceded": 298,
+      "balls": 204
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 7,
+      "wickets": 13,
+      "runs_conceded": 210,
+      "balls": 150
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 8,
+      "wickets": 13,
+      "runs_conceded": 277,
+      "balls": 178
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 11,
+      "wickets": 9,
+      "runs_conceded": 368,
+      "balls": 231
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 8,
+      "wickets": 8,
+      "runs_conceded": 269,
+      "balls": 171
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 4,
+      "wickets": 6,
+      "runs_conceded": 145,
+      "balls": 90
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 10,
+      "wickets": 6,
+      "runs_conceded": 345,
+      "balls": 203
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 151,
+      "balls": 96
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 5,
+      "wickets": 2,
+      "runs_conceded": 185,
+      "balls": 120
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 66,
+      "balls": 42
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 63,
+      "balls": 42
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 23,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 69
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 17
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 5
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2
+    },
+    {
+      "wicket_kind": "retired out",
+      "count": 1
+    },
+    {
+      "wicket_kind": "obstructing the field",
+      "count": 1
+    }
+  ]
+}

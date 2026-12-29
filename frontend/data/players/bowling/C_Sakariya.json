@@ -1,0 +1,116 @@
+{
+  "name": "C Sakariya",
+  "overall": {
+    "wickets": 20,
+    "matches": 20,
+    "runs_conceded": 638,
+    "balls": 444,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2021",
+      "matches": 14,
+      "wickets": 14,
+      "runs_conceded": 426,
+      "balls": 312
+    },
+    {
+      "season": "2022",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 84,
+      "balls": 66
+    },
+    {
+      "season": "2023",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 89,
+      "balls": 48
+    },
+    {
+      "season": "2025",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 39,
+      "balls": 18
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 3,
+      "wickets": 5,
+      "runs_conceded": 103,
+      "balls": 72
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 101,
+      "balls": 60
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 71,
+      "balls": 66
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 23,
+      "balls": 24
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 97,
+      "balls": 48
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 66,
+      "balls": 48
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 70,
+      "balls": 48
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 54,
+      "balls": 36
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 53,
+      "balls": 42
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 18
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    }
+  ]
+}

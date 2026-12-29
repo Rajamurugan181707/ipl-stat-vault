@@ -1,0 +1,49 @@
+{
+  "name": "NL McCullum",
+  "overall": {
+    "runs": 26,
+    "matches": 2,
+    "fours": 0,
+    "sixes": 1,
+    "balls": 22,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2011",
+      "runs": 26,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 1,
+      "balls": 22,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 15,
+      "matches": 1,
+      "balls": 16,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 11,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "DE Bollinger"
+    }
+  ]
+}

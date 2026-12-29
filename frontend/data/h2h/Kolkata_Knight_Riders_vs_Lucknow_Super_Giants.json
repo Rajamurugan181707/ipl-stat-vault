@@ -1,0 +1,94 @@
+{
+  "team1": "Kolkata Knight Riders",
+  "team2": "Lucknow Super Giants",
+  "total_matches": 8,
+  "t1_wins": 2,
+  "t2_wins": 5,
+  "draws": 1,
+  "t1_avg": 181.9,
+  "t2_avg": 179.5,
+  "t1_max": 235,
+  "t2_max": 238,
+  "matches_list": [
+    {
+      "id": 1529281,
+      "season": "2026",
+      "date": "2026-04-26",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": null,
+      "outcome_result": "tie",
+      "outcome_by_runs": null,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1527688,
+      "season": "2026",
+      "date": "2026-04-09",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 1473456,
+      "season": "2025",
+      "date": "2025-04-08",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": 4,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1426292,
+      "season": "2024",
+      "date": "2024-05-05",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 98,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1426266,
+      "season": "2024",
+      "date": "2024-04-14",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1359542,
+      "season": "2023",
+      "date": "2023-05-20",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": 1,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304112,
+      "season": "2022",
+      "date": "2022-05-18",
+      "venue": "Dr DY Patil Sports Academy, Mumbai",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": 2,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304099,
+      "season": "2022",
+      "date": "2022-05-07",
+      "venue": "Maharashtra Cricket Association Stadium, Pune",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": 75,
+      "outcome_by_wickets": null
+    }
+  ]
+}

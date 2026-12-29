@@ -1,0 +1,244 @@
+{
+  "team1": "Chennai Super Kings",
+  "team2": "Kings XI Punjab",
+  "total_matches": 23,
+  "t1_wins": 14,
+  "t2_wins": 8,
+  "draws": 1,
+  "t1_avg": 169.4,
+  "t2_avg": 162.9,
+  "t1_max": 240,
+  "t2_max": 231,
+  "matches_list": [
+    {
+      "id": 1216506,
+      "season": "2020/21",
+      "date": "2020-11-01",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 1216513,
+      "season": "2020/21",
+      "date": "2020-10-04",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 10
+    },
+    {
+      "id": 1178430,
+      "season": "2019",
+      "date": "2019-05-05",
+      "venue": "Punjab Cricket Association IS Bindra Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1178393,
+      "season": "2019",
+      "date": "2019-04-06",
+      "venue": "MA Chidambaram Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 22,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136616,
+      "season": "2018",
+      "date": "2018-05-20",
+      "venue": "Maharashtra Cricket Association Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1136572,
+      "season": "2018",
+      "date": "2018-04-15",
+      "venue": "Punjab Cricket Association IS Bindra Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 4,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829809,
+      "season": "2015",
+      "date": "2015-05-16",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 829753,
+      "season": "2015",
+      "date": "2015-04-25",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 97,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 734047,
+      "season": "2014",
+      "date": "2014-05-30",
+      "venue": "Wankhede Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 24,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 733987,
+      "season": "2014",
+      "date": "2014-05-07",
+      "venue": "Barabati Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 44,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 729283,
+      "season": "2014",
+      "date": "2014-04-18",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 598041,
+      "season": "2013",
+      "date": "2013-05-02",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 15,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598007,
+      "season": "2013",
+      "date": "2013-04-10",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 10
+    },
+    {
+      "id": 548371,
+      "season": "2012",
+      "date": "2012-05-17",
+      "venue": "Himachal Pradesh Cricket Association Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 548343,
+      "season": "2012",
+      "date": "2012-04-28",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 7,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501206,
+      "season": "2011",
+      "date": "2011-04-13",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 419159,
+      "season": "2009/10",
+      "date": "2010-04-18",
+      "venue": "Himachal Pradesh Cricket Association Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 419121,
+      "season": "2009/10",
+      "date": "2010-03-21",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": null,
+      "outcome_result": "tie",
+      "outcome_by_runs": null,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392234,
+      "season": "2009",
+      "date": "2009-05-20",
+      "venue": "Kingsmead",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 24,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392214,
+      "season": "2009",
+      "date": "2009-05-07",
+      "venue": "SuperSport Park",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 12,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 336039,
+      "season": "2007/08",
+      "date": "2008-05-31",
+      "venue": "Wankhede Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 336013,
+      "season": "2007/08",
+      "date": "2008-05-10",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 18,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 335983,
+      "season": "2007/08",
+      "date": "2008-04-19",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 33,
+      "outcome_by_wickets": null
+    }
+  ]
+}

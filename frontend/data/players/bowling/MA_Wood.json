@@ -1,0 +1,74 @@
+{
+  "name": "MA Wood",
+  "overall": {
+    "wickets": 11,
+    "matches": 5,
+    "runs_conceded": 179,
+    "balls": 120,
+    "four_w": 0,
+    "five_w": 1
+  },
+  "seasons": [
+    {
+      "season": "2018",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 49,
+      "balls": 24
+    },
+    {
+      "season": "2023",
+      "matches": 4,
+      "wickets": 11,
+      "runs_conceded": 130,
+      "balls": 96
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 5,
+      "runs_conceded": 14,
+      "balls": 24
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 49,
+      "balls": 24
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 35,
+      "balls": 24
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 32,
+      "balls": 24
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 49,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 8
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3
+    }
+  ]
+}

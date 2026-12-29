@@ -1,0 +1,61 @@
+{
+  "name": "A Flintoff",
+  "overall": {
+    "runs": 62,
+    "matches": 3,
+    "fours": 5,
+    "sixes": 2,
+    "balls": 53,
+    "dismissals": 2,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "runs": 62,
+      "matches": 3,
+      "fours": 5,
+      "sixes": 2,
+      "balls": 53,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 24,
+      "matches": 1,
+      "balls": 23,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 22,
+      "matches": 1,
+      "balls": 13,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 16,
+      "matches": 1,
+      "balls": 17,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "Harbhajan Singh"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "A Nehra"
+    }
+  ]
+}

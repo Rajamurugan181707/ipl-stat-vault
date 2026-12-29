@@ -1,0 +1,172 @@
+{
+  "team": "Lucknow Super Giants",
+  "seasons": [
+    {
+      "season": "2022",
+      "matches": 15,
+      "wins": 18,
+      "losses": 12,
+      "tied_nr": 0
+    },
+    {
+      "season": "2023",
+      "matches": 15,
+      "wins": 16,
+      "losses": 12,
+      "tied_nr": 2
+    },
+    {
+      "season": "2024",
+      "matches": 14,
+      "wins": 14,
+      "losses": 14,
+      "tied_nr": 0
+    },
+    {
+      "season": "2025",
+      "matches": 14,
+      "wins": 12,
+      "losses": 16,
+      "tied_nr": 0
+    },
+    {
+      "season": "2026",
+      "matches": 14,
+      "wins": 8,
+      "losses": 18,
+      "tied_nr": 2
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 8,
+      "wins": 4,
+      "losses": 3,
+      "tied_nr": 1
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 8,
+      "wins": 3,
+      "losses": 5,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 8,
+      "wins": 3,
+      "losses": 5,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 8,
+      "wins": 5,
+      "losses": 2,
+      "tied_nr": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 9,
+      "wins": 6,
+      "losses": 3,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 8,
+      "wins": 3,
+      "losses": 5,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 8,
+      "wins": 2,
+      "losses": 6,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 4,
+      "wins": 1,
+      "losses": 3,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 4,
+      "wins": 2,
+      "losses": 2,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 7,
+      "wins": 5,
+      "losses": 2,
+      "tied_nr": 0
+    }
+  ],
+  "roster": [
+    "A Badoni",
+    "A Mishra",
+    "A Nortje",
+    "AA Kulkarni",
+    "AJ Turner",
+    "AJ Tye",
+    "AK Markram",
+    "Abdul Samad",
+    "Akash Deep",
+    "Akash Singh",
+    "Akshat Raghuwanshi",
+    "Arjun Tendulkar",
+    "Arshad Khan",
+    "Arshad Khan (2)",
+    "Avesh Khan",
+    "D Padikkal",
+    "DA Miller",
+    "DJ Hooda",
+    "DS Rathi",
+    "E Lewis",
+    "GF Linde",
+    "Himmat Singh",
+    "JD Unadkat",
+    "JO Holder",
+    "JP Inglis",
+    "K Gowtham",
+    "KH Pandya",
+    "KL Rahul",
+    "KR Mayers",
+    "KS Sharma",
+    "M Siddharth",
+    "M Vohra",
+    "MA Wood",
+    "MD Choudhary",
+    "MJ Henry",
+    "MK Pandey",
+    "MP Breetzke",
+    "MP Stoinis",
+    "MP Yadav",
+    "MR Marsh",
+    "Mohammed Shami",
+    "Mohsin Khan",
+    "N Pooran",
+    "Naveen-ul-Haq",
+    "PN Mankad",
+    "PVD Chameera",
+    "Prince Yadav",
+    "Q de Kock",
+    "R Shepherd",
+    "RR Pant",
+    "Ravi Bishnoi",
+    "S Joseph",
+    "SN Thakur",
+    "Shahbaz Ahmed",
+    "Swapnil Singh",
+    "W O'Rourke",
+    "Yash Thakur",
+    "Yudhvir Singh"
+  ]
+}

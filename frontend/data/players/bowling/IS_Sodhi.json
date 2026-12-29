@@ -1,0 +1,85 @@
+{
+  "name": "IS Sodhi",
+  "overall": {
+    "wickets": 9,
+    "matches": 8,
+    "runs_conceded": 202,
+    "balls": 181,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2018",
+      "matches": 6,
+      "wickets": 5,
+      "runs_conceded": 135,
+      "balls": 138
+    },
+    {
+      "season": "2019",
+      "matches": 2,
+      "wickets": 4,
+      "runs_conceded": 67,
+      "balls": 43
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 26,
+      "balls": 19
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 55,
+      "balls": 48
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 25,
+      "balls": 18
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 31,
+      "balls": 24
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 36,
+      "balls": 48
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 29,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 7
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

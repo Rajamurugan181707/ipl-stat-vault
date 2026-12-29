@@ -1,0 +1,198 @@
+{
+  "name": "T Natarajan",
+  "overall": {
+    "wickets": 74,
+    "matches": 73,
+    "runs_conceded": 2378,
+    "balls": 1553,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2017",
+      "matches": 6,
+      "wickets": 2,
+      "runs_conceded": 115,
+      "balls": 76
+    },
+    {
+      "season": "2020/21",
+      "matches": 16,
+      "wickets": 16,
+      "runs_conceded": 504,
+      "balls": 377
+    },
+    {
+      "season": "2021",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 69,
+      "balls": 48
+    },
+    {
+      "season": "2022",
+      "matches": 11,
+      "wickets": 18,
+      "runs_conceded": 406,
+      "balls": 258
+    },
+    {
+      "season": "2023",
+      "matches": 12,
+      "wickets": 10,
+      "runs_conceded": 410,
+      "balls": 270
+    },
+    {
+      "season": "2024",
+      "matches": 14,
+      "wickets": 19,
+      "runs_conceded": 465,
+      "balls": 308
+    },
+    {
+      "season": "2025",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 53,
+      "balls": 25
+    },
+    {
+      "season": "2026",
+      "matches": 10,
+      "wickets": 6,
+      "runs_conceded": 356,
+      "balls": 191
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 10,
+      "wickets": 15,
+      "runs_conceded": 351,
+      "balls": 216
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 8,
+      "wickets": 11,
+      "runs_conceded": 331,
+      "balls": 183
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 8,
+      "wickets": 9,
+      "runs_conceded": 182,
+      "balls": 150
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 6,
+      "wickets": 9,
+      "runs_conceded": 157,
+      "balls": 138
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 8,
+      "wickets": 8,
+      "runs_conceded": 282,
+      "balls": 180
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 6,
+      "wickets": 5,
+      "runs_conceded": 202,
+      "balls": 126
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 5,
+      "wickets": 5,
+      "runs_conceded": 159,
+      "balls": 114
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 114,
+      "balls": 63
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 194,
+      "balls": 114
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 6,
+      "wickets": 2,
+      "runs_conceded": 232,
+      "balls": 134
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 47,
+      "balls": 47
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 26,
+      "balls": 18
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 54,
+      "balls": 34
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 40,
+      "balls": 24
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 7,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 51
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 16
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 5
+    },
+    {
+      "wicket_kind": "retired out",
+      "count": 1
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

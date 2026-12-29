@@ -1,0 +1,42 @@
+{
+  "name": "GR Napier",
+  "overall": {
+    "runs": 15,
+    "matches": 1,
+    "fours": 1,
+    "sixes": 0,
+    "balls": 16,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "runs": 15,
+      "matches": 1,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 16,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 15,
+      "matches": 1,
+      "balls": 16,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "CH Gayle"
+    }
+  ]
+}

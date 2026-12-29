@@ -1,0 +1,243 @@
+{
+  "name": "MK Tiwary",
+  "overall": {
+    "runs": 1695,
+    "matches": 83,
+    "fours": 156,
+    "sixes": 40,
+    "balls": 1449,
+    "dismissals": 57,
+    "fifties": 7,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 104,
+      "matches": 7,
+      "fours": 16,
+      "sixes": 0,
+      "balls": 85,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009",
+      "runs": 9,
+      "matches": 1,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 13,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 237,
+      "matches": 11,
+      "fours": 23,
+      "sixes": 5,
+      "balls": 186,
+      "dismissals": 9,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 359,
+      "matches": 13,
+      "fours": 26,
+      "sixes": 14,
+      "balls": 325,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 260,
+      "matches": 15,
+      "fours": 21,
+      "sixes": 3,
+      "balls": 246,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 146,
+      "matches": 9,
+      "fours": 12,
+      "sixes": 1,
+      "balls": 140,
+      "dismissals": 8,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 152,
+      "matches": 8,
+      "fours": 14,
+      "sixes": 4,
+      "balls": 118,
+      "dismissals": 5,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 57,
+      "matches": 2,
+      "fours": 8,
+      "sixes": 1,
+      "balls": 56,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 324,
+      "matches": 13,
+      "fours": 31,
+      "sixes": 11,
+      "balls": 236,
+      "dismissals": 9,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 47,
+      "matches": 4,
+      "fours": 4,
+      "sixes": 1,
+      "balls": 44,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 308,
+      "matches": 11,
+      "balls": 251,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 262,
+      "matches": 9,
+      "balls": 230,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 206,
+      "matches": 8,
+      "balls": 174,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 202,
+      "matches": 11,
+      "balls": 162,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 178,
+      "matches": 7,
+      "balls": 143,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 173,
+      "matches": 12,
+      "balls": 156,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 102,
+      "matches": 6,
+      "balls": 86,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 83,
+      "matches": 6,
+      "balls": 80,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 53,
+      "matches": 5,
+      "balls": 49,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 50,
+      "matches": 4,
+      "balls": 31,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 47,
+      "matches": 2,
+      "balls": 58,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 31,
+      "matches": 2,
+      "balls": 29,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 30,
+      "bowler": "AJ Tye"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 11,
+      "bowler": "CR Woakes"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 7,
+      "bowler": "JJ Bumrah"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 6,
+      "bowler": "AF Milne"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 4,
+      "bowler": "Kuldeep Yadav"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "RE van der Merwe"
+    }
+  ]
+}

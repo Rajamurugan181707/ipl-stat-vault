@@ -1,0 +1,36 @@
+{
+  "name": "V Viyaskanth",
+  "overall": {
+    "runs": 7,
+    "matches": 1,
+    "fours": 0,
+    "sixes": 0,
+    "balls": 5,
+    "dismissals": 0,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "runs": 7,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 5,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 7,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": []
+}

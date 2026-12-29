@@ -1,0 +1,78 @@
+{
+  "name": "Mohammad Asif",
+  "overall": {
+    "wickets": 8,
+    "matches": 8,
+    "runs_conceded": 296,
+    "balls": 192,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 8,
+      "wickets": 8,
+      "runs_conceded": 296,
+      "balls": 192
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 39,
+      "balls": 24
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 70,
+      "balls": 48
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 67,
+      "balls": 48
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 32,
+      "balls": 24
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 46,
+      "balls": 24
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 42,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 5
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

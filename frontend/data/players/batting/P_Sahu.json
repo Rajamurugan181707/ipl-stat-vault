@@ -1,0 +1,49 @@
+{
+  "name": "P Sahu",
+  "overall": {
+    "runs": 19,
+    "matches": 2,
+    "fours": 1,
+    "sixes": 1,
+    "balls": 13,
+    "dismissals": 0,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "runs": 19,
+      "matches": 2,
+      "fours": 1,
+      "sixes": 1,
+      "balls": 13,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 18,
+      "matches": 1,
+      "balls": 12,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 1,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "UT Yadav"
+    }
+  ]
+}

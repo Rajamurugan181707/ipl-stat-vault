@@ -1,0 +1,160 @@
+{
+  "name": "SC Ganguly",
+  "overall": {
+    "runs": 1349,
+    "matches": 56,
+    "fours": 137,
+    "sixes": 42,
+    "balls": 1263,
+    "dismissals": 52,
+    "fifties": 7,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 349,
+      "matches": 13,
+      "fours": 33,
+      "sixes": 15,
+      "balls": 307,
+      "dismissals": 12,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2009",
+      "runs": 189,
+      "matches": 11,
+      "fours": 13,
+      "sixes": 6,
+      "balls": 207,
+      "dismissals": 11,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 493,
+      "matches": 14,
+      "fours": 58,
+      "sixes": 15,
+      "balls": 419,
+      "dismissals": 13,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 50,
+      "matches": 3,
+      "fours": 3,
+      "sixes": 2,
+      "balls": 59,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 268,
+      "matches": 15,
+      "fours": 30,
+      "sixes": 4,
+      "balls": 271,
+      "dismissals": 14,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 327,
+      "matches": 10,
+      "balls": 294,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 253,
+      "matches": 8,
+      "balls": 207,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 235,
+      "matches": 7,
+      "balls": 175,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 154,
+      "matches": 6,
+      "balls": 144,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 145,
+      "matches": 8,
+      "balls": 153,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 97,
+      "matches": 7,
+      "balls": 110,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 79,
+      "matches": 7,
+      "balls": 115,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 59,
+      "matches": 3,
+      "balls": 65,
+      "dismissals": 3
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 37,
+      "bowler": "Z Khan"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 9,
+      "bowler": "PP Ojha"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2,
+      "bowler": "Harbhajan Singh"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "R Vinay Kumar"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "DE Bollinger"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "RS Bopara"
+    }
+  ]
+}

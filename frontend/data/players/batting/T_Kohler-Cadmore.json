@@ -1,0 +1,61 @@
+{
+  "name": "T Kohler-Cadmore",
+  "overall": {
+    "runs": 48,
+    "matches": 3,
+    "fours": 7,
+    "sixes": 1,
+    "balls": 54,
+    "dismissals": 3,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "runs": 48,
+      "matches": 3,
+      "fours": 7,
+      "sixes": 1,
+      "balls": 54,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 20,
+      "matches": 1,
+      "balls": 15,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 18,
+      "matches": 1,
+      "balls": 23,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 10,
+      "matches": 1,
+      "balls": 16,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 2,
+      "bowler": "RD Chahar"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "LH Ferguson"
+    }
+  ]
+}

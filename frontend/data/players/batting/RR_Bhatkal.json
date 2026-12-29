@@ -1,0 +1,42 @@
+{
+  "name": "RR Bhatkal",
+  "overall": {
+    "runs": 0,
+    "matches": 1,
+    "fours": 0,
+    "sixes": 0,
+    "balls": 2,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2012",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 2,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 0,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "DE Bollinger"
+    }
+  ]
+}

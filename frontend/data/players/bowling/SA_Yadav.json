@@ -1,0 +1,30 @@
+{
+  "name": "SA Yadav",
+  "overall": {
+    "wickets": 0,
+    "matches": 1,
+    "runs_conceded": 8,
+    "balls": 6,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2014",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 8,
+      "balls": 6
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 8,
+      "balls": 6
+    }
+  ],
+  "dismissals": []
+}

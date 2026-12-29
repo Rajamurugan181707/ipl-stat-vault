@@ -1,0 +1,42 @@
+{
+  "name": "Krish Bhagat",
+  "overall": {
+    "runs": 10,
+    "matches": 2,
+    "fours": 0,
+    "sixes": 0,
+    "balls": 21,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "runs": 10,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 21,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 10,
+      "matches": 2,
+      "balls": 21,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "J Overton"
+    }
+  ]
+}

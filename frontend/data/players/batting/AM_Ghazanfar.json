@@ -1,0 +1,36 @@
+{
+  "name": "AM Ghazanfar",
+  "overall": {
+    "runs": 2,
+    "matches": 1,
+    "fours": 0,
+    "sixes": 0,
+    "balls": 3,
+    "dismissals": 0,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "runs": 2,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 3,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 2,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": []
+}

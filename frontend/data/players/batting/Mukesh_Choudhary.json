@@ -1,0 +1,67 @@
+{
+  "name": "Mukesh Choudhary",
+  "overall": {
+    "runs": 8,
+    "matches": 3,
+    "fours": 1,
+    "sixes": 0,
+    "balls": 8,
+    "dismissals": 0,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "runs": 6,
+      "matches": 2,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 6,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 2,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 2,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 4,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 2,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 2,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "RP Meredith"
+    }
+  ]
+}

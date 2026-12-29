@@ -1,0 +1,103 @@
+{
+  "name": "PA Reddy",
+  "overall": {
+    "runs": 164,
+    "matches": 10,
+    "fours": 15,
+    "sixes": 2,
+    "balls": 160,
+    "dismissals": 10,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2012",
+      "runs": 73,
+      "matches": 3,
+      "fours": 6,
+      "sixes": 2,
+      "balls": 59,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 91,
+      "matches": 7,
+      "fours": 9,
+      "sixes": 0,
+      "balls": 101,
+      "dismissals": 7,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 44,
+      "matches": 2,
+      "balls": 40,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 43,
+      "matches": 2,
+      "balls": 30,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 42,
+      "matches": 3,
+      "balls": 43,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 27,
+      "matches": 1,
+      "balls": 30,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 7,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 1,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6,
+      "bowler": "SK Trivedi"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2,
+      "bowler": "Yuvraj Singh"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "PP Chawla"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "S Kaul"
+    }
+  ]
+}

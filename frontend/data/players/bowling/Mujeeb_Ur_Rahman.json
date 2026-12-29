@@ -1,0 +1,131 @@
+{
+  "name": "Mujeeb Ur Rahman",
+  "overall": {
+    "wickets": 20,
+    "matches": 20,
+    "runs_conceded": 620,
+    "balls": 446,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2018",
+      "matches": 11,
+      "wickets": 14,
+      "runs_conceded": 289,
+      "balls": 248
+    },
+    {
+      "season": "2019",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 191,
+      "balls": 114
+    },
+    {
+      "season": "2020/21",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 83,
+      "balls": 48
+    },
+    {
+      "season": "2021",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 29,
+      "balls": 24
+    },
+    {
+      "season": "2025",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 28,
+      "balls": 12
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 4,
+      "wickets": 7,
+      "runs_conceded": 103,
+      "balls": 90
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 4,
+      "runs_conceded": 66,
+      "balls": 48
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 2,
+      "wickets": 4,
+      "runs_conceded": 53,
+      "balls": 48
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 5,
+      "wickets": 2,
+      "runs_conceded": 183,
+      "balls": 120
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 29,
+      "balls": 24
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 104,
+      "balls": 62
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 28,
+      "balls": 12
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 36,
+      "balls": 24
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 18,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 14
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 4
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    }
+  ]
+}

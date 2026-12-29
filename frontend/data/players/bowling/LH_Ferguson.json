@@ -1,0 +1,187 @@
+{
+  "name": "LH Ferguson",
+  "overall": {
+    "wickets": 55,
+    "matches": 52,
+    "runs_conceded": 1673,
+    "balls": 1092,
+    "four_w": 1,
+    "five_w": 1
+  },
+  "seasons": [
+    {
+      "season": "2017",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 93,
+      "balls": 78
+    },
+    {
+      "season": "2019",
+      "matches": 5,
+      "wickets": 2,
+      "runs_conceded": 183,
+      "balls": 102
+    },
+    {
+      "season": "2020/21",
+      "matches": 5,
+      "wickets": 8,
+      "runs_conceded": 150,
+      "balls": 122
+    },
+    {
+      "season": "2021",
+      "matches": 8,
+      "wickets": 13,
+      "runs_conceded": 224,
+      "balls": 180
+    },
+    {
+      "season": "2022",
+      "matches": 13,
+      "wickets": 12,
+      "runs_conceded": 427,
+      "balls": 286
+    },
+    {
+      "season": "2023",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 96,
+      "balls": 46
+    },
+    {
+      "season": "2024",
+      "matches": 7,
+      "wickets": 9,
+      "runs_conceded": 255,
+      "balls": 144
+    },
+    {
+      "season": "2025",
+      "matches": 4,
+      "wickets": 6,
+      "runs_conceded": 104,
+      "balls": 68
+    },
+    {
+      "season": "2026",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 141,
+      "balls": 66
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 7,
+      "wickets": 11,
+      "runs_conceded": 192,
+      "balls": 150
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 6,
+      "wickets": 9,
+      "runs_conceded": 194,
+      "balls": 138
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 9,
+      "wickets": 8,
+      "runs_conceded": 308,
+      "balls": 173
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 7,
+      "wickets": 8,
+      "runs_conceded": 167,
+      "balls": 142
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 5,
+      "wickets": 5,
+      "runs_conceded": 122,
+      "balls": 88
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 6,
+      "wickets": 5,
+      "runs_conceded": 268,
+      "balls": 138
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 91,
+      "balls": 60
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 80,
+      "balls": 48
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 74,
+      "balls": 47
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 50,
+      "balls": 42
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 43,
+      "balls": 18
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 40,
+      "balls": 24
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 44,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 39
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 13
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2
+    },
+    {
+      "wicket_kind": "retired out",
+      "count": 1
+    }
+  ]
+}

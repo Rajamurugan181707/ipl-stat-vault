@@ -1,0 +1,56 @@
+{
+  "name": "I Udana",
+  "overall": {
+    "runs": 15,
+    "matches": 4,
+    "fours": 1,
+    "sixes": 1,
+    "balls": 11,
+    "dismissals": 3,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2020/21",
+      "runs": 15,
+      "matches": 4,
+      "fours": 1,
+      "sixes": 1,
+      "balls": 11,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 10,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 5,
+      "matches": 2,
+      "balls": 5,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3,
+      "bowler": "JO Holder"
+    }
+  ]
+}

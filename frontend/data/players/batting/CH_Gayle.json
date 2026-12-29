@@ -1,0 +1,283 @@
+{
+  "name": "CH Gayle",
+  "overall": {
+    "runs": 4997,
+    "matches": 141,
+    "fours": 408,
+    "sixes": 359,
+    "balls": 3346,
+    "dismissals": 125,
+    "fifties": 32,
+    "hundreds": 6
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "runs": 184,
+      "matches": 7,
+      "fours": 18,
+      "sixes": 10,
+      "balls": 148,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 292,
+      "matches": 9,
+      "fours": 30,
+      "sixes": 16,
+      "balls": 184,
+      "dismissals": 9,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 608,
+      "matches": 12,
+      "fours": 57,
+      "sixes": 44,
+      "balls": 332,
+      "dismissals": 9,
+      "fifties": 3,
+      "hundreds": 2
+    },
+    {
+      "season": "2012",
+      "runs": 733,
+      "matches": 14,
+      "fours": 46,
+      "sixes": 59,
+      "balls": 456,
+      "dismissals": 12,
+      "fifties": 7,
+      "hundreds": 1
+    },
+    {
+      "season": "2013",
+      "runs": 720,
+      "matches": 16,
+      "fours": 57,
+      "sixes": 52,
+      "balls": 459,
+      "dismissals": 12,
+      "fifties": 4,
+      "hundreds": 1
+    },
+    {
+      "season": "2014",
+      "runs": 196,
+      "matches": 9,
+      "fours": 18,
+      "sixes": 12,
+      "balls": 184,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 491,
+      "matches": 14,
+      "fours": 39,
+      "sixes": 38,
+      "balls": 333,
+      "dismissals": 12,
+      "fifties": 2,
+      "hundreds": 1
+    },
+    {
+      "season": "2016",
+      "runs": 227,
+      "matches": 10,
+      "fours": 17,
+      "sixes": 21,
+      "balls": 150,
+      "dismissals": 10,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 200,
+      "matches": 9,
+      "fours": 15,
+      "sixes": 14,
+      "balls": 163,
+      "dismissals": 9,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 368,
+      "matches": 11,
+      "fours": 30,
+      "sixes": 27,
+      "balls": 252,
+      "dismissals": 9,
+      "fifties": 3,
+      "hundreds": 1
+    },
+    {
+      "season": "2019",
+      "runs": 490,
+      "matches": 13,
+      "fours": 45,
+      "sixes": 34,
+      "balls": 319,
+      "dismissals": 12,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 295,
+      "matches": 7,
+      "fours": 15,
+      "sixes": 24,
+      "balls": 212,
+      "dismissals": 6,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 193,
+      "matches": 10,
+      "fours": 21,
+      "sixes": 8,
+      "balls": 154,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 797,
+      "matches": 16,
+      "balls": 456,
+      "dismissals": 15
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 715,
+      "matches": 20,
+      "balls": 536,
+      "dismissals": 17
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 700,
+      "matches": 19,
+      "balls": 461,
+      "dismissals": 16
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 552,
+      "matches": 17,
+      "balls": 405,
+      "dismissals": 16
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 426,
+      "matches": 16,
+      "balls": 305,
+      "dismissals": 15
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 395,
+      "matches": 15,
+      "balls": 316,
+      "dismissals": 14
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 383,
+      "matches": 5,
+      "balls": 192,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 383,
+      "matches": 13,
+      "balls": 257,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 313,
+      "matches": 7,
+      "balls": 209,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 122,
+      "matches": 4,
+      "balls": 68,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 100,
+      "matches": 4,
+      "balls": 74,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 67,
+      "matches": 4,
+      "balls": 51,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 44,
+      "matches": 1,
+      "balls": 16,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 82,
+      "bowler": "DJ Hooda"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 25,
+      "bowler": "JC Archer"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 10,
+      "bowler": "Basil Thampi"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 4,
+      "bowler": "Basil Thampi"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 3,
+      "bowler": "K Gowtham"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "YS Chahal"
+    }
+  ]
+}

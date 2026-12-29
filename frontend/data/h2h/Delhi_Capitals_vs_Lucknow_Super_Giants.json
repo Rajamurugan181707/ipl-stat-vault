@@ -1,0 +1,94 @@
+{
+  "team1": "Delhi Capitals",
+  "team2": "Lucknow Super Giants",
+  "total_matches": 8,
+  "t1_wins": 5,
+  "t2_wins": 3,
+  "draws": 0,
+  "t1_avg": 172.0,
+  "t2_avg": 176.0,
+  "t1_max": 211,
+  "t2_max": 209,
+  "matches_list": [
+    {
+      "id": 1527678,
+      "season": "2026",
+      "date": "2026-04-01",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1473477,
+      "season": "2025",
+      "date": "2025-04-22",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1473441,
+      "season": "2025",
+      "date": "2025-03-24",
+      "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 1
+    },
+    {
+      "id": 1426302,
+      "season": "2024",
+      "date": "2024-05-14",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 19,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1426264,
+      "season": "2024",
+      "date": "2024-04-12",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1359477,
+      "season": "2023",
+      "date": "2023-04-01",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": 50,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304091,
+      "season": "2022",
+      "date": "2022-05-01",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": 6,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304061,
+      "season": "2022",
+      "date": "2022-04-07",
+      "venue": "Dr DY Patil Sports Academy, Mumbai",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    }
+  ]
+}

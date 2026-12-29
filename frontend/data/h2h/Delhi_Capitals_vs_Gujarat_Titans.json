@@ -1,0 +1,94 @@
+{
+  "team1": "Delhi Capitals",
+  "team2": "Gujarat Titans",
+  "total_matches": 8,
+  "t1_wins": 3,
+  "t2_wins": 5,
+  "draws": 0,
+  "t1_avg": 172.0,
+  "t2_avg": 173.4,
+  "t1_max": 224,
+  "t2_max": 220,
+  "matches_list": [
+    {
+      "id": 1527687,
+      "season": "2026",
+      "date": "2026-04-08",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": 1,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473498,
+      "season": "2025",
+      "date": "2025-05-18",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 10
+    },
+    {
+      "id": 1473472,
+      "season": "2025",
+      "date": "2025-04-19",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1426278,
+      "season": "2024",
+      "date": "2024-04-24",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 4,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1426270,
+      "season": "2024",
+      "date": "2024-04-17",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1359518,
+      "season": "2023",
+      "date": "2023-05-02",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 5,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359481,
+      "season": "2023",
+      "date": "2023-04-04",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1304056,
+      "season": "2022",
+      "date": "2022-04-02",
+      "venue": "Maharashtra Cricket Association Stadium, Pune",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": 14,
+      "outcome_by_wickets": null
+    }
+  ]
+}

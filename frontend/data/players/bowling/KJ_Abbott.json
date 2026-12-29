@@ -1,0 +1,60 @@
+{
+  "name": "KJ Abbott",
+  "overall": {
+    "wickets": 2,
+    "matches": 5,
+    "runs_conceded": 177,
+    "balls": 96,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "matches": 5,
+      "wickets": 2,
+      "runs_conceded": 177,
+      "balls": 96
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 48,
+      "balls": 18
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 63,
+      "balls": 42
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 34,
+      "balls": 18
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 32,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

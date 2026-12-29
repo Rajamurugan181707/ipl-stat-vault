@@ -1,0 +1,34 @@
+{
+  "team1": "Delhi Daredevils",
+  "team2": "Rising Pune Supergiant",
+  "total_matches": 2,
+  "t1_wins": 2,
+  "t2_wins": 0,
+  "draws": 0,
+  "t1_avg": 186.5,
+  "t2_avg": 134.5,
+  "t1_max": 205,
+  "t2_max": 161,
+  "matches_list": [
+    {
+      "id": 1082642,
+      "season": "2017",
+      "date": "2017-05-12",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": 7,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1082599,
+      "season": "2017",
+      "date": "2017-04-11",
+      "venue": "Maharashtra Cricket Association Stadium",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": 97,
+      "outcome_by_wickets": null
+    }
+  ]
+}

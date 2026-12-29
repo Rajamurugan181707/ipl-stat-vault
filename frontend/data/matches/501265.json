@@ -1,0 +1,226 @@
+{
+  "info": {
+    "id": 501265,
+    "season": "2011",
+    "date": "2011-05-21",
+    "team1": "Delhi Daredevils",
+    "team2": "Pune Warriors",
+    "venue": "Feroz Shah Kotla",
+    "city": "Delhi",
+    "toss_winner": "Delhi Daredevils",
+    "toss_decision": "bat",
+    "winner": null,
+    "outcome_by_runs": null,
+    "outcome_by_wickets": null,
+    "outcome_result": "no result",
+    "player_of_match": null
+  },
+  "squads": {
+    "Delhi Daredevils": [
+      "AB Dinda",
+      "CA Ingram",
+      "DA Warner",
+      "IK Pathan",
+      "JR Hopes",
+      "MS Wade",
+      "NV Ojha",
+      "UT Yadav",
+      "VR Aaron",
+      "Y Nagar",
+      "Y Venugopal Rao"
+    ],
+    "Pune Warriors": [
+      "AC Thomas",
+      "CJ Ferguson",
+      "JP Faulkner",
+      "MK Pandey",
+      "MR Marsh",
+      "R Sharma",
+      "RV Uthappa",
+      "S Rana",
+      "SC Ganguly",
+      "SS Mundhe",
+      "Yuvraj Singh"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "NV Ojha",
+          "runs": 8,
+          "balls": 19,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c R Sharma b SS Mundhe",
+          "strike_rate": 42.11
+        },
+        {
+          "batter": "DA Warner",
+          "runs": 19,
+          "balls": 10,
+          "fours": 1,
+          "sixes": 2,
+          "dismissal": "b JP Faulkner",
+          "strike_rate": 190.0
+        },
+        {
+          "batter": "MS Wade",
+          "runs": 11,
+          "balls": 20,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "b MR Marsh",
+          "strike_rate": 55.0
+        },
+        {
+          "batter": "CA Ingram",
+          "runs": 13,
+          "balls": 12,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 108.33
+        },
+        {
+          "batter": "Y Venugopal Rao",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 0.0
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "AC Thomas",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 15,
+          "wickets": 0,
+          "economy": 5.0
+        },
+        {
+          "bowler": "JP Faulkner",
+          "overs": "2.0",
+          "maidens": 1,
+          "runs": 9,
+          "wickets": 1,
+          "economy": 4.5
+        },
+        {
+          "bowler": "SS Mundhe",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 6,
+          "wickets": 1,
+          "economy": 6.0
+        },
+        {
+          "bowler": "MR Marsh",
+          "overs": "2.1",
+          "maidens": 0,
+          "runs": 11,
+          "wickets": 1,
+          "economy": 5.08
+        },
+        {
+          "bowler": "R Sharma",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 4,
+          "wickets": 0,
+          "economy": 4.0
+        },
+        {
+          "bowler": "Yuvraj Singh",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 8,
+          "wickets": 0,
+          "economy": 8.0
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 1,
+        "noballs": 1,
+        "byes": 0,
+        "legbyes": 3,
+        "penalty": 0,
+        "total": 5
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 56,
+        "wickets": 3,
+        "overs": "10.1"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 2,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 3,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 16,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 25,
+        "wickets": 1
+      },
+      {
+        "over": 5,
+        "runs": 27,
+        "wickets": 1
+      },
+      {
+        "over": 6,
+        "runs": 33,
+        "wickets": 2
+      },
+      {
+        "over": 7,
+        "runs": 38,
+        "wickets": 2
+      },
+      {
+        "over": 8,
+        "runs": 42,
+        "wickets": 2
+      },
+      {
+        "over": 9,
+        "runs": 47,
+        "wickets": 3
+      },
+      {
+        "over": 10,
+        "runs": 55,
+        "wickets": 3
+      },
+      {
+        "over": 11,
+        "runs": 56,
+        "wickets": 3
+      }
+    ],
+    "2": []
+  }
+}

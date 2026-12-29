@@ -1,0 +1,446 @@
+{
+  "info": {
+    "id": 1473508,
+    "season": "2025",
+    "date": "2025-05-29",
+    "team1": "Punjab Kings",
+    "team2": "Royal Challengers Bengaluru",
+    "venue": "Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",
+    "city": "New Chandigarh",
+    "toss_winner": "Royal Challengers Bengaluru",
+    "toss_decision": "field",
+    "winner": "Royal Challengers Bengaluru",
+    "outcome_by_runs": null,
+    "outcome_by_wickets": 8,
+    "outcome_result": null,
+    "player_of_match": "Suyash Sharma"
+  },
+  "squads": {
+    "Punjab Kings": [
+      "Arshdeep Singh",
+      "Azmatullah Omarzai",
+      "Harpreet Brar",
+      "JP Inglis",
+      "KA Jamieson",
+      "MP Stoinis",
+      "Musheer Khan",
+      "N Wadhera",
+      "P Simran Singh",
+      "Priyansh Arya",
+      "SS Iyer",
+      "Shashank Singh"
+    ],
+    "Royal Challengers Bengaluru": [
+      "B Kumar",
+      "JM Sharma",
+      "JR Hazlewood",
+      "KH Pandya",
+      "LS Livingstone",
+      "MA Agarwal",
+      "PD Salt",
+      "R Shepherd",
+      "RM Patidar",
+      "Suyash Sharma",
+      "V Kohli",
+      "Yash Dayal"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "Priyansh Arya",
+          "runs": 7,
+          "balls": 5,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c KH Pandya b Yash Dayal",
+          "strike_rate": 140.0
+        },
+        {
+          "batter": "P Simran Singh",
+          "runs": 18,
+          "balls": 10,
+          "fours": 2,
+          "sixes": 1,
+          "dismissal": "c JM Sharma b B Kumar",
+          "strike_rate": 180.0
+        },
+        {
+          "batter": "JP Inglis",
+          "runs": 4,
+          "balls": 7,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c B Kumar b JR Hazlewood",
+          "strike_rate": 57.14
+        },
+        {
+          "batter": "SS Iyer",
+          "runs": 2,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c JM Sharma b JR Hazlewood",
+          "strike_rate": 66.67
+        },
+        {
+          "batter": "N Wadhera",
+          "runs": 8,
+          "balls": 10,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "b Yash Dayal",
+          "strike_rate": 80.0
+        },
+        {
+          "batter": "MP Stoinis",
+          "runs": 26,
+          "balls": 17,
+          "fours": 2,
+          "sixes": 2,
+          "dismissal": "b Suyash Sharma",
+          "strike_rate": 152.94
+        },
+        {
+          "batter": "Shashank Singh",
+          "runs": 3,
+          "balls": 5,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "b Suyash Sharma",
+          "strike_rate": 60.0
+        },
+        {
+          "batter": "Musheer Khan",
+          "runs": 0,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "lbw b Suyash Sharma",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "Azmatullah Omarzai",
+          "runs": 18,
+          "balls": 12,
+          "fours": 1,
+          "sixes": 1,
+          "dismissal": "c JM Sharma b JR Hazlewood",
+          "strike_rate": 150.0
+        },
+        {
+          "batter": "Harpreet Brar",
+          "runs": 4,
+          "balls": 11,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "b R Shepherd",
+          "strike_rate": 36.36
+        },
+        {
+          "batter": "KA Jamieson",
+          "runs": 0,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 0.0
+        }
+      ],
+      "2": [
+        {
+          "batter": "PD Salt",
+          "runs": 56,
+          "balls": 27,
+          "fours": 6,
+          "sixes": 3,
+          "dismissal": "not out",
+          "strike_rate": 207.41
+        },
+        {
+          "batter": "V Kohli",
+          "runs": 12,
+          "balls": 12,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "c JP Inglis b KA Jamieson",
+          "strike_rate": 100.0
+        },
+        {
+          "batter": "MA Agarwal",
+          "runs": 19,
+          "balls": 13,
+          "fours": 2,
+          "sixes": 1,
+          "dismissal": "c SS Iyer b Musheer Khan",
+          "strike_rate": 146.15
+        },
+        {
+          "batter": "RM Patidar",
+          "runs": 15,
+          "balls": 8,
+          "fours": 1,
+          "sixes": 1,
+          "dismissal": "not out",
+          "strike_rate": 187.5
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "B Kumar",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 17,
+          "wickets": 1,
+          "economy": 8.5
+        },
+        {
+          "bowler": "Yash Dayal",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 26,
+          "wickets": 2,
+          "economy": 6.5
+        },
+        {
+          "bowler": "JR Hazlewood",
+          "overs": "3.1",
+          "maidens": 0,
+          "runs": 21,
+          "wickets": 3,
+          "economy": 6.63
+        },
+        {
+          "bowler": "Suyash Sharma",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 17,
+          "wickets": 3,
+          "economy": 5.67
+        },
+        {
+          "bowler": "KH Pandya",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 10,
+          "wickets": 0,
+          "economy": 10.0
+        },
+        {
+          "bowler": "R Shepherd",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 5,
+          "wickets": 1,
+          "economy": 5.0
+        }
+      ],
+      "2": [
+        {
+          "bowler": "Arshdeep Singh",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 20,
+          "wickets": 0,
+          "economy": 10.0
+        },
+        {
+          "bowler": "KA Jamieson",
+          "overs": "3.0",
+          "maidens": 1,
+          "runs": 27,
+          "wickets": 1,
+          "economy": 9.0
+        },
+        {
+          "bowler": "Azmatullah Omarzai",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 10,
+          "wickets": 0,
+          "economy": 10.0
+        },
+        {
+          "bowler": "Harpreet Brar",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 18,
+          "wickets": 0,
+          "economy": 9.0
+        },
+        {
+          "bowler": "Musheer Khan",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 27,
+          "wickets": 1,
+          "economy": 13.5
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 5,
+        "noballs": 1,
+        "byes": 0,
+        "legbyes": 5,
+        "penalty": 0,
+        "total": 11
+      },
+      "2": {
+        "wides": 0,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 4,
+        "penalty": 0,
+        "total": 4
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 101,
+        "wickets": 10,
+        "overs": "14.1"
+      },
+      "2": {
+        "runs": 106,
+        "wickets": 2,
+        "overs": "10.0"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 8,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 18,
+        "wickets": 1
+      },
+      {
+        "over": 3,
+        "runs": 27,
+        "wickets": 2
+      },
+      {
+        "over": 4,
+        "runs": 31,
+        "wickets": 3
+      },
+      {
+        "over": 5,
+        "runs": 38,
+        "wickets": 3
+      },
+      {
+        "over": 6,
+        "runs": 48,
+        "wickets": 4
+      },
+      {
+        "over": 7,
+        "runs": 52,
+        "wickets": 5
+      },
+      {
+        "over": 8,
+        "runs": 59,
+        "wickets": 5
+      },
+      {
+        "over": 9,
+        "runs": 61,
+        "wickets": 7
+      },
+      {
+        "over": 10,
+        "runs": 71,
+        "wickets": 7
+      },
+      {
+        "over": 11,
+        "runs": 78,
+        "wickets": 8
+      },
+      {
+        "over": 12,
+        "runs": 83,
+        "wickets": 8
+      },
+      {
+        "over": 13,
+        "runs": 92,
+        "wickets": 8
+      },
+      {
+        "over": 14,
+        "runs": 101,
+        "wickets": 9
+      },
+      {
+        "over": 15,
+        "runs": 101,
+        "wickets": 10
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 11,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 17,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 30,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 30,
+        "wickets": 1
+      },
+      {
+        "over": 5,
+        "runs": 40,
+        "wickets": 1
+      },
+      {
+        "over": 6,
+        "runs": 61,
+        "wickets": 1
+      },
+      {
+        "over": 7,
+        "runs": 72,
+        "wickets": 1
+      },
+      {
+        "over": 8,
+        "runs": 85,
+        "wickets": 2
+      },
+      {
+        "over": 9,
+        "runs": 92,
+        "wickets": 2
+      },
+      {
+        "over": 10,
+        "runs": 106,
+        "wickets": 2
+      }
+    ]
+  }
+}

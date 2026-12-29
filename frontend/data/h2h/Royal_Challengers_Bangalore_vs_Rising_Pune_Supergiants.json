@@ -1,0 +1,34 @@
+{
+  "team1": "Rising Pune Supergiants",
+  "team2": "Royal Challengers Bangalore",
+  "total_matches": 2,
+  "t1_wins": 0,
+  "t2_wins": 2,
+  "draws": 0,
+  "t1_avg": 181.5,
+  "t2_avg": 190.0,
+  "t1_max": 191,
+  "t2_max": 195,
+  "matches_list": [
+    {
+      "id": 980969,
+      "season": "2016",
+      "date": "2016-05-07",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 980931,
+      "season": "2016",
+      "date": "2016-04-22",
+      "venue": "Maharashtra Cricket Association Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 13,
+      "outcome_by_wickets": null
+    }
+  ]
+}

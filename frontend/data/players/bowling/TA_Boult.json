@@ -1,0 +1,212 @@
+{
+  "name": "TA Boult",
+  "overall": {
+    "wickets": 145,
+    "matches": 124,
+    "runs_conceded": 3950,
+    "balls": 2784,
+    "four_w": 2,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2015",
+      "matches": 7,
+      "wickets": 9,
+      "runs_conceded": 236,
+      "balls": 168
+    },
+    {
+      "season": "2016",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 39,
+      "balls": 24
+    },
+    {
+      "season": "2017",
+      "matches": 6,
+      "wickets": 5,
+      "runs_conceded": 216,
+      "balls": 143
+    },
+    {
+      "season": "2018",
+      "matches": 14,
+      "wickets": 18,
+      "runs_conceded": 466,
+      "balls": 316
+    },
+    {
+      "season": "2019",
+      "matches": 5,
+      "wickets": 5,
+      "runs_conceded": 163,
+      "balls": 114
+    },
+    {
+      "season": "2020/21",
+      "matches": 15,
+      "wickets": 25,
+      "runs_conceded": 472,
+      "balls": 348
+    },
+    {
+      "season": "2021",
+      "matches": 14,
+      "wickets": 13,
+      "runs_conceded": 406,
+      "balls": 308
+    },
+    {
+      "season": "2022",
+      "matches": 16,
+      "wickets": 16,
+      "runs_conceded": 492,
+      "balls": 372
+    },
+    {
+      "season": "2023",
+      "matches": 10,
+      "wickets": 13,
+      "runs_conceded": 312,
+      "balls": 228
+    },
+    {
+      "season": "2024",
+      "matches": 15,
+      "wickets": 16,
+      "runs_conceded": 443,
+      "balls": 320
+    },
+    {
+      "season": "2025",
+      "matches": 16,
+      "wickets": 22,
+      "runs_conceded": 517,
+      "balls": 346
+    },
+    {
+      "season": "2026",
+      "matches": 5,
+      "wickets": 2,
+      "runs_conceded": 188,
+      "balls": 97
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 15,
+      "wickets": 22,
+      "runs_conceded": 477,
+      "balls": 351
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 11,
+      "wickets": 16,
+      "runs_conceded": 359,
+      "balls": 258
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 13,
+      "wickets": 16,
+      "runs_conceded": 378,
+      "balls": 282
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 11,
+      "wickets": 14,
+      "runs_conceded": 370,
+      "balls": 257
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 12,
+      "wickets": 14,
+      "runs_conceded": 365,
+      "balls": 270
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 15,
+      "wickets": 13,
+      "runs_conceded": 496,
+      "balls": 335
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 10,
+      "wickets": 12,
+      "runs_conceded": 287,
+      "balls": 199
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 7,
+      "wickets": 12,
+      "runs_conceded": 188,
+      "balls": 162
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 7,
+      "wickets": 8,
+      "runs_conceded": 260,
+      "balls": 165
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 8,
+      "wickets": 8,
+      "runs_conceded": 246,
+      "balls": 174
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 153,
+      "balls": 90
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 9,
+      "wickets": 4,
+      "runs_conceded": 292,
+      "balls": 193
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 79,
+      "balls": 48
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 97
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 28
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 16
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 3
+    },
+    {
+      "wicket_kind": "hit wicket",
+      "count": 1
+    }
+  ]
+}

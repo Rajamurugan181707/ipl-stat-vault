@@ -1,0 +1,174 @@
+{
+  "team1": "Kings XI Punjab",
+  "team2": "Sunrisers Hyderabad",
+  "total_matches": 16,
+  "t1_wins": 5,
+  "t2_wins": 11,
+  "draws": 0,
+  "t1_avg": 156.4,
+  "t2_avg": 163.6,
+  "t1_max": 211,
+  "t2_max": 212,
+  "matches_list": [
+    {
+      "id": 1216498,
+      "season": "2020/21",
+      "date": "2020-10-24",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 12,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1216542,
+      "season": "2020/21",
+      "date": "2020-10-08",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 69,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1178423,
+      "season": "2019",
+      "date": "2019-04-29",
+      "venue": "Rajiv Gandhi International Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 45,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1178397,
+      "season": "2019",
+      "date": "2019-04-08",
+      "venue": "Punjab Cricket Association IS Bindra Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1136585,
+      "season": "2018",
+      "date": "2018-04-26",
+      "venue": "Rajiv Gandhi International Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 13,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136576,
+      "season": "2018",
+      "date": "2018-04-19",
+      "venue": "Punjab Cricket Association IS Bindra Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 15,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1082623,
+      "season": "2017",
+      "date": "2017-04-28",
+      "venue": "Punjab Cricket Association IS Bindra Stadium, Mohali",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 26,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1082609,
+      "season": "2017",
+      "date": "2017-04-17",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 5,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 980991,
+      "season": "2016",
+      "date": "2016-05-15",
+      "venue": "Punjab Cricket Association IS Bindra Stadium, Mohali",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 980935,
+      "season": "2016",
+      "date": "2016-04-23",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 829799,
+      "season": "2015",
+      "date": "2015-05-11",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 5,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829759,
+      "season": "2015",
+      "date": "2015-04-27",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 20,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 734007,
+      "season": "2014",
+      "date": "2014-05-14",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 729295,
+      "season": "2014",
+      "date": "2014-04-22",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 72,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598056,
+      "season": "2013",
+      "date": "2013-05-11",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 30,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598021,
+      "season": "2013",
+      "date": "2013-04-19",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    }
+  ]
+}

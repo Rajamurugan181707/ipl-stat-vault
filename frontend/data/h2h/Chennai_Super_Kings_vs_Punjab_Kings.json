@@ -1,0 +1,114 @@
+{
+  "team1": "Chennai Super Kings",
+  "team2": "Punjab Kings",
+  "total_matches": 10,
+  "t1_wins": 2,
+  "t2_wins": 8,
+  "draws": 0,
+  "t1_avg": 167.2,
+  "t2_avg": 173.8,
+  "t1_max": 209,
+  "t2_max": 219,
+  "matches_list": [
+    {
+      "id": 1527680,
+      "season": "2026",
+      "date": "2026-04-03",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1473486,
+      "season": "2025",
+      "date": "2025-04-30",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1473459,
+      "season": "2025",
+      "date": "2025-04-08",
+      "venue": "Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 18,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1426291,
+      "season": "2024",
+      "date": "2024-05-05",
+      "venue": "Himachal Pradesh Cricket Association Stadium, Dharamsala",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 28,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1426287,
+      "season": "2024",
+      "date": "2024-05-01",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1359515,
+      "season": "2023",
+      "date": "2023-04-30",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1304084,
+      "season": "2022",
+      "date": "2022-04-25",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 11,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304057,
+      "season": "2022",
+      "date": "2022-04-03",
+      "venue": "Brabourne Stadium, Mumbai",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 54,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1254094,
+      "season": "2021",
+      "date": "2021-10-07",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1254065,
+      "season": "2021",
+      "date": "2021-04-16",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    }
+  ]
+}

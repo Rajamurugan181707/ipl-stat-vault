@@ -1,0 +1,88 @@
+{
+  "name": "Mayank Dagar",
+  "overall": {
+    "wickets": 2,
+    "matches": 8,
+    "runs_conceded": 203,
+    "balls": 137,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 83,
+      "balls": 66
+    },
+    {
+      "season": "2024",
+      "matches": 5,
+      "wickets": 1,
+      "runs_conceded": 120,
+      "balls": 71
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 37,
+      "balls": 24
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 23,
+      "balls": 17
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 25,
+      "balls": 24
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 34,
+      "balls": 12
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 34,
+      "balls": 18
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 23,
+      "balls": 12
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 27,
+      "balls": 30
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

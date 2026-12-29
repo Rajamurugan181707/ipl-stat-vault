@@ -1,0 +1,234 @@
+{
+  "team1": "Delhi Daredevils",
+  "team2": "Mumbai Indians",
+  "total_matches": 22,
+  "t1_wins": 11,
+  "t2_wins": 11,
+  "draws": 0,
+  "t1_avg": 145.9,
+  "t2_avg": 163.8,
+  "t1_max": 207,
+  "t2_max": 218,
+  "matches_list": [
+    {
+      "id": 1136615,
+      "season": "2018",
+      "date": "2018-05-20",
+      "venue": "Arun Jaitley Stadium",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": 11,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136569,
+      "season": "2018",
+      "date": "2018-04-14",
+      "venue": "Wankhede Stadium",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1082635,
+      "season": "2017",
+      "date": "2017-05-06",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 146,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1082614,
+      "season": "2017",
+      "date": "2017-04-22",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 14,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 980993,
+      "season": "2016",
+      "date": "2016-05-15",
+      "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 80,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 980933,
+      "season": "2016",
+      "date": "2016-04-23",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": 10,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829783,
+      "season": "2015",
+      "date": "2015-05-05",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 829747,
+      "season": "2015",
+      "date": "2015-04-23",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": 37,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 734031,
+      "season": "2014",
+      "date": "2014-05-23",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 15,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 729309,
+      "season": "2014",
+      "date": "2014-04-27",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 598024,
+      "season": "2013",
+      "date": "2013-04-21",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 598006,
+      "season": "2013",
+      "date": "2013-04-09",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 44,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548342,
+      "season": "2012",
+      "date": "2012-04-27",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": 37,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548325,
+      "season": "2012",
+      "date": "2012-04-16",
+      "venue": "Wankhede Stadium",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 501246,
+      "season": "2011",
+      "date": "2011-05-07",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 32,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501201,
+      "season": "2011",
+      "date": "2011-04-10",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 419152,
+      "season": "2009/10",
+      "date": "2010-04-13",
+      "venue": "Brabourne Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 39,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419114,
+      "season": "2009/10",
+      "date": "2010-03-17",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 98,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392235,
+      "season": "2009",
+      "date": "2009-05-21",
+      "venue": "SuperSport Park",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 392215,
+      "season": "2009",
+      "date": "2009-05-08",
+      "venue": "Buffalo Park",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 336032,
+      "season": "2007/08",
+      "date": "2008-05-24",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 336004,
+      "season": "2007/08",
+      "date": "2008-05-04",
+      "venue": "Dr DY Patil Sports Academy",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 29,
+      "outcome_by_wickets": null
+    }
+  ]
+}

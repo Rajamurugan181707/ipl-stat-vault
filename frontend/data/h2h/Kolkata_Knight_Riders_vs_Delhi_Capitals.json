@@ -1,0 +1,164 @@
+{
+  "team1": "Delhi Capitals",
+  "team2": "Kolkata Knight Riders",
+  "total_matches": 15,
+  "t1_wins": 7,
+  "t2_wins": 7,
+  "draws": 1,
+  "t1_avg": 166.9,
+  "t2_avg": 172.1,
+  "t1_max": 228,
+  "t2_max": 272,
+  "matches_list": [
+    {
+      "id": 1529313,
+      "season": "2026",
+      "date": "2026-05-24",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 40,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1529294,
+      "season": "2026",
+      "date": "2026-05-08",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1473485,
+      "season": "2025",
+      "date": "2025-04-29",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 14,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1426285,
+      "season": "2024",
+      "date": "2024-04-29",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1422134,
+      "season": "2024",
+      "date": "2024-04-03",
+      "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 106,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359502,
+      "season": "2023",
+      "date": "2023-04-20",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1304087,
+      "season": "2022",
+      "date": "2022-04-28",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1304065,
+      "season": "2022",
+      "date": "2022-04-10",
+      "venue": "Brabourne Stadium, Mumbai",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 44,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1254116,
+      "season": "2021",
+      "date": "2021-10-13",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 1254092,
+      "season": "2021",
+      "date": "2021-09-28",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 1254082,
+      "season": "2021",
+      "date": "2021-04-29",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1216497,
+      "season": "2020/21",
+      "date": "2020-10-24",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 59,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1216515,
+      "season": "2020/21",
+      "date": "2020-10-03",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 18,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1178401,
+      "season": "2019",
+      "date": "2019-04-12",
+      "venue": "Eden Gardens",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1175365,
+      "season": "2019",
+      "date": "2019-03-30",
+      "venue": "Arun Jaitley Stadium",
+      "winner": null,
+      "outcome_result": "tie",
+      "outcome_by_runs": null,
+      "outcome_by_wickets": null
+    }
+  ]
+}

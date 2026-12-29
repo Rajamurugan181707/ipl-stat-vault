@@ -1,0 +1,209 @@
+{
+  "name": "N Pooran",
+  "overall": {
+    "runs": 2527,
+    "matches": 100,
+    "fours": 169,
+    "sixes": 186,
+    "balls": 1543,
+    "dismissals": 80,
+    "fifties": 15,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "runs": 168,
+      "matches": 6,
+      "fours": 10,
+      "sixes": 14,
+      "balls": 107,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 353,
+      "matches": 14,
+      "fours": 23,
+      "sixes": 25,
+      "balls": 210,
+      "dismissals": 12,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 85,
+      "matches": 10,
+      "fours": 3,
+      "sixes": 5,
+      "balls": 76,
+      "dismissals": 10,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 306,
+      "matches": 13,
+      "fours": 16,
+      "sixes": 21,
+      "balls": 212,
+      "dismissals": 8,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 358,
+      "matches": 15,
+      "fours": 26,
+      "sixes": 26,
+      "balls": 207,
+      "dismissals": 11,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 499,
+      "matches": 14,
+      "fours": 35,
+      "sixes": 36,
+      "balls": 280,
+      "dismissals": 8,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 524,
+      "matches": 14,
+      "fours": 45,
+      "sixes": 40,
+      "balls": 267,
+      "dismissals": 11,
+      "fifties": 5,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 234,
+      "matches": 14,
+      "fours": 11,
+      "sixes": 19,
+      "balls": 184,
+      "dismissals": 14,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 357,
+      "matches": 10,
+      "balls": 180,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 326,
+      "matches": 13,
+      "balls": 211,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 313,
+      "matches": 10,
+      "balls": 166,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 307,
+      "matches": 11,
+      "balls": 159,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 290,
+      "matches": 13,
+      "balls": 187,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 249,
+      "matches": 13,
+      "balls": 186,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 209,
+      "matches": 8,
+      "balls": 140,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 188,
+      "matches": 9,
+      "balls": 132,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 162,
+      "matches": 8,
+      "balls": 97,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 92,
+      "matches": 4,
+      "balls": 61,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 34,
+      "matches": 1,
+      "balls": 24,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 58,
+      "bowler": "BA Stokes"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 12,
+      "bowler": "R Ashwin"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 7,
+      "bowler": "JJ Bumrah"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 4,
+      "bowler": "V Shankar"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2,
+      "bowler": "Sandeep Sharma"
+    }
+  ]
+}

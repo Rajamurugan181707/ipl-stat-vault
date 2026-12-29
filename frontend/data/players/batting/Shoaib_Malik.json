@@ -1,0 +1,68 @@
+{
+  "name": "Shoaib Malik",
+  "overall": {
+    "runs": 52,
+    "matches": 5,
+    "fours": 5,
+    "sixes": 0,
+    "balls": 47,
+    "dismissals": 4,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 52,
+      "matches": 5,
+      "fours": 5,
+      "sixes": 0,
+      "balls": 47,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 24,
+      "matches": 1,
+      "balls": 22,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 20,
+      "matches": 2,
+      "balls": 18,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 6,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 2,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3,
+      "bowler": "VRV Singh"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "DW Steyn"
+    }
+  ]
+}

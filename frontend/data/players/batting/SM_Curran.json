@@ -1,0 +1,192 @@
+{
+  "name": "SM Curran",
+  "overall": {
+    "runs": 997,
+    "matches": 53,
+    "fours": 85,
+    "sixes": 41,
+    "balls": 731,
+    "dismissals": 40,
+    "fifties": 6,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "runs": 95,
+      "matches": 8,
+      "fours": 13,
+      "sixes": 3,
+      "balls": 55,
+      "dismissals": 4,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 186,
+      "matches": 11,
+      "fours": 12,
+      "sixes": 12,
+      "balls": 141,
+      "dismissals": 8,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 56,
+      "matches": 4,
+      "fours": 5,
+      "sixes": 3,
+      "balls": 29,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 276,
+      "matches": 13,
+      "fours": 20,
+      "sixes": 13,
+      "balls": 203,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 270,
+      "matches": 12,
+      "fours": 24,
+      "sixes": 6,
+      "balls": 219,
+      "dismissals": 10,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 114,
+      "matches": 5,
+      "fours": 11,
+      "sixes": 4,
+      "balls": 84,
+      "dismissals": 5,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 171,
+      "matches": 7,
+      "balls": 121,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 149,
+      "matches": 8,
+      "balls": 110,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 143,
+      "matches": 6,
+      "balls": 101,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 119,
+      "matches": 6,
+      "balls": 79,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 111,
+      "matches": 6,
+      "balls": 76,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 93,
+      "matches": 2,
+      "balls": 51,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 68,
+      "matches": 5,
+      "balls": 59,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 58,
+      "matches": 4,
+      "balls": 51,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 47,
+      "matches": 3,
+      "balls": 49,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 27,
+      "matches": 3,
+      "balls": 18,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 11,
+      "matches": 3,
+      "balls": 16,
+      "dismissals": 3
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 24,
+      "bowler": "JJ Bumrah"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 8,
+      "bowler": "TA Boult"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3,
+      "bowler": "S Lamichhane"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "Mustafizur Rahman"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2,
+      "bowler": "S Lamichhane"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "R Tewatia"
+    }
+  ]
+}

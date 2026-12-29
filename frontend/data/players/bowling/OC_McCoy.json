@@ -1,0 +1,88 @@
+{
+  "name": "OC McCoy",
+  "overall": {
+    "wickets": 11,
+    "matches": 8,
+    "runs_conceded": 249,
+    "balls": 162,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "matches": 7,
+      "wickets": 11,
+      "runs_conceded": 236,
+      "balls": 156
+    },
+    {
+      "season": "2023",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 13,
+      "balls": 6
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 23,
+      "balls": 24
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 35,
+      "balls": 24
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 41,
+      "balls": 22
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 20,
+      "balls": 24
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 66,
+      "balls": 43
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 51,
+      "balls": 19
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 13,
+      "balls": 6
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 8
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3
+    }
+  ]
+}

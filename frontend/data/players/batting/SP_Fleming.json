@@ -1,0 +1,99 @@
+{
+  "name": "SP Fleming",
+  "overall": {
+    "runs": 196,
+    "matches": 10,
+    "fours": 27,
+    "sixes": 3,
+    "balls": 165,
+    "dismissals": 9,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 196,
+      "matches": 10,
+      "fours": 27,
+      "sixes": 3,
+      "balls": 165,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 57,
+      "matches": 2,
+      "balls": 41,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 45,
+      "matches": 1,
+      "balls": 40,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 32,
+      "matches": 1,
+      "balls": 20,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 28,
+      "matches": 2,
+      "balls": 25,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 26,
+      "matches": 1,
+      "balls": 29,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 7,
+      "matches": 2,
+      "balls": 6,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 1,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 5,
+      "bowler": "SB Styris"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2,
+      "bowler": "VY Mahesh"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "YK Pathan"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "Sohail Tanvir"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "name": "CR Brathwaite",
+  "overall": {
+    "runs": 181,
+    "matches": 14,
+    "fours": 10,
+    "sixes": 16,
+    "balls": 111,
+    "dismissals": 13,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "runs": 83,
+      "matches": 6,
+      "fours": 6,
+      "sixes": 8,
+      "balls": 38,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 12,
+      "matches": 2,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 15,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 75,
+      "matches": 4,
+      "fours": 1,
+      "sixes": 8,
+      "balls": 48,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 11,
+      "matches": 2,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 10,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 64,
+      "matches": 2,
+      "balls": 40,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 51,
+      "matches": 4,
+      "balls": 23,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 20,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 12,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 11,
+      "matches": 1,
+      "balls": 10,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 10,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 6,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 5,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 2,
+      "matches": 2,
+      "balls": 7,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 9,
+      "bowler": "AD Russell"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "M Prasidh Krishna"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "PP Chawla"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "DS Kulkarni"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "YS Chahal"
+    }
+  ]
+}

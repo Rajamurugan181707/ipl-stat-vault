@@ -1,0 +1,49 @@
+{
+  "name": "Auqib Nabi",
+  "overall": {
+    "runs": 14,
+    "matches": 2,
+    "fours": 2,
+    "sixes": 1,
+    "balls": 4,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "runs": 14,
+      "matches": 2,
+      "fours": 2,
+      "sixes": 1,
+      "balls": 4,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Punjab Kings",
+      "runs": 10,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 4,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "J Overton"
+    }
+  ]
+}

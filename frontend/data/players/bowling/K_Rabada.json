@@ -1,0 +1,187 @@
+{
+  "name": "K Rabada",
+  "overall": {
+    "wickets": 151,
+    "matches": 101,
+    "runs_conceded": 3365,
+    "balls": 2301,
+    "four_w": 7,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2017",
+      "matches": 6,
+      "wickets": 6,
+      "runs_conceded": 188,
+      "balls": 128
+    },
+    {
+      "season": "2019",
+      "matches": 12,
+      "wickets": 26,
+      "runs_conceded": 375,
+      "balls": 288
+    },
+    {
+      "season": "2020/21",
+      "matches": 17,
+      "wickets": 32,
+      "runs_conceded": 549,
+      "balls": 398
+    },
+    {
+      "season": "2021",
+      "matches": 15,
+      "wickets": 15,
+      "runs_conceded": 456,
+      "balls": 336
+    },
+    {
+      "season": "2022",
+      "matches": 13,
+      "wickets": 23,
+      "runs_conceded": 406,
+      "balls": 288
+    },
+    {
+      "season": "2023",
+      "matches": 6,
+      "wickets": 7,
+      "runs_conceded": 231,
+      "balls": 139
+    },
+    {
+      "season": "2024",
+      "matches": 11,
+      "wickets": 11,
+      "runs_conceded": 372,
+      "balls": 252
+    },
+    {
+      "season": "2025",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 162,
+      "balls": 84
+    },
+    {
+      "season": "2026",
+      "matches": 17,
+      "wickets": 29,
+      "runs_conceded": 626,
+      "balls": 388
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 12,
+      "wickets": 20,
+      "runs_conceded": 406,
+      "balls": 278
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 11,
+      "wickets": 20,
+      "runs_conceded": 373,
+      "balls": 257
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 14,
+      "wickets": 17,
+      "runs_conceded": 457,
+      "balls": 318
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 7,
+      "wickets": 16,
+      "runs_conceded": 202,
+      "balls": 168
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 12,
+      "wickets": 16,
+      "runs_conceded": 420,
+      "balls": 272
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 12,
+      "wickets": 15,
+      "runs_conceded": 318,
+      "balls": 266
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 6,
+      "wickets": 10,
+      "runs_conceded": 260,
+      "balls": 145
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 5,
+      "wickets": 10,
+      "runs_conceded": 130,
+      "balls": 111
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 5,
+      "wickets": 9,
+      "runs_conceded": 188,
+      "balls": 120
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 5,
+      "wickets": 8,
+      "runs_conceded": 176,
+      "balls": 114
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 5,
+      "wickets": 6,
+      "runs_conceded": 210,
+      "balls": 114
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 28,
+      "balls": 24
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 6,
+      "wickets": 2,
+      "runs_conceded": 197,
+      "balls": 114
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 122
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 20
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 6
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3
+    }
+  ]
+}

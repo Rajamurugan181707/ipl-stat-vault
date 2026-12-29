@@ -1,0 +1,196 @@
+{
+  "name": "PP Shaw",
+  "overall": {
+    "runs": 1892,
+    "matches": 79,
+    "fours": 238,
+    "sixes": 61,
+    "balls": 1283,
+    "dismissals": 76,
+    "fifties": 14,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2018",
+      "runs": 245,
+      "matches": 9,
+      "fours": 27,
+      "sixes": 10,
+      "balls": 160,
+      "dismissals": 8,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 353,
+      "matches": 16,
+      "fours": 45,
+      "sixes": 9,
+      "balls": 264,
+      "dismissals": 15,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 228,
+      "matches": 13,
+      "fours": 27,
+      "sixes": 8,
+      "balls": 167,
+      "dismissals": 13,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 479,
+      "matches": 15,
+      "fours": 56,
+      "sixes": 18,
+      "balls": 301,
+      "dismissals": 14,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 283,
+      "matches": 10,
+      "fours": 37,
+      "sixes": 10,
+      "balls": 185,
+      "dismissals": 10,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 106,
+      "matches": 8,
+      "fours": 16,
+      "sixes": 1,
+      "balls": 85,
+      "dismissals": 8,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 198,
+      "matches": 8,
+      "fours": 30,
+      "sixes": 5,
+      "balls": 121,
+      "dismissals": 8,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 428,
+      "matches": 11,
+      "balls": 255,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 321,
+      "matches": 12,
+      "balls": 212,
+      "dismissals": 12
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 227,
+      "matches": 9,
+      "balls": 158,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 209,
+      "matches": 12,
+      "balls": 163,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 184,
+      "matches": 9,
+      "balls": 129,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 166,
+      "matches": 4,
+      "balls": 97,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 165,
+      "matches": 9,
+      "balls": 130,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 110,
+      "matches": 4,
+      "balls": 72,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 47,
+      "matches": 5,
+      "balls": 42,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 35,
+      "matches": 4,
+      "balls": 25,
+      "dismissals": 4
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 54,
+      "bowler": "KM Asif"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 12,
+      "bowler": "AS Rajpoot"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 5,
+      "bowler": "S Gopal"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 4,
+      "bowler": "Mustafizur Rahman"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3,
+      "bowler": "DL Chahar"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "PP Chawla"
+    }
+  ]
+}

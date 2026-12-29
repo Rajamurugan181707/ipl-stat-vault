@@ -1,0 +1,88 @@
+{
+  "name": "Kamran Khan",
+  "overall": {
+    "wickets": 10,
+    "matches": 9,
+    "runs_conceded": 239,
+    "balls": 166,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "matches": 5,
+      "wickets": 7,
+      "runs_conceded": 139,
+      "balls": 112
+    },
+    {
+      "season": "2009/10",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 53,
+      "balls": 36
+    },
+    {
+      "season": "2011",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 47,
+      "balls": 18
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 6,
+      "runs_conceded": 46,
+      "balls": 42
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 15,
+      "balls": 24
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 98,
+      "balls": 54
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 35,
+      "balls": 24
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 10,
+      "balls": 6
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 35,
+      "balls": 16
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 4
+    }
+  ]
+}

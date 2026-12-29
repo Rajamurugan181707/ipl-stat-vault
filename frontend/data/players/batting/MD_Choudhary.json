@@ -1,0 +1,101 @@
+{
+  "name": "MD Choudhary",
+  "overall": {
+    "runs": 170,
+    "matches": 10,
+    "fours": 11,
+    "sixes": 12,
+    "balls": 120,
+    "dismissals": 6,
+    "fifties": 1,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "runs": 170,
+      "matches": 10,
+      "fours": 11,
+      "sixes": 12,
+      "balls": 120,
+      "dismissals": 6,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 55,
+      "matches": 2,
+      "balls": 29,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 39,
+      "matches": 1,
+      "balls": 28,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 22,
+      "matches": 2,
+      "balls": 20,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 18,
+      "matches": 1,
+      "balls": 14,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 14,
+      "matches": 1,
+      "balls": 11,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 13,
+      "matches": 1,
+      "balls": 10,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 7,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 2,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 4,
+      "bowler": "M Prasidh Krishna"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "Kuldeep Yadav"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "Rasikh Salam"
+    }
+  ]
+}

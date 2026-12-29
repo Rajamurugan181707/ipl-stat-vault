@@ -1,0 +1,124 @@
+{
+  "team1": "Gujarat Titans",
+  "team2": "Rajasthan Royals",
+  "total_matches": 11,
+  "t1_wins": 8,
+  "t2_wins": 3,
+  "draws": 0,
+  "t1_avg": 189.9,
+  "t2_avg": 173.9,
+  "t1_max": 229,
+  "t2_max": 214,
+  "matches_list": [
+    {
+      "id": 1535464,
+      "season": "2026",
+      "date": "2026-05-29",
+      "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1529295,
+      "season": "2026",
+      "date": "2026-05-09",
+      "venue": "Sawai Mansingh Stadium, Jaipur",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": 77,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1527682,
+      "season": "2026",
+      "date": "2026-04-04",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 6,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473484,
+      "season": "2025",
+      "date": "2025-04-28",
+      "venue": "Sawai Mansingh Stadium, Jaipur",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1473460,
+      "season": "2025",
+      "date": "2025-04-09",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": 58,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1426262,
+      "season": "2024",
+      "date": "2024-04-10",
+      "venue": "Sawai Mansingh Stadium, Jaipur",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 1359522,
+      "season": "2023",
+      "date": "2023-05-05",
+      "venue": "Sawai Mansingh Stadium, Jaipur",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 1359497,
+      "season": "2023",
+      "date": "2023-04-16",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 1312200,
+      "season": "2022",
+      "date": "2022-05-29",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1312197,
+      "season": "2022",
+      "date": "2022-05-24",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1304070,
+      "season": "2022",
+      "date": "2022-04-14",
+      "venue": "Dr DY Patil Sports Academy, Mumbai",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": 37,
+      "outcome_by_wickets": null
+    }
+  ]
+}

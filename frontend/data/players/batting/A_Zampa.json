@@ -1,0 +1,102 @@
+{
+  "name": "A Zampa",
+  "overall": {
+    "runs": 15,
+    "matches": 5,
+    "fours": 1,
+    "sixes": 0,
+    "balls": 24,
+    "dismissals": 5,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 1,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 5,
+      "matches": 1,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 7,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 10,
+      "matches": 3,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 16,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 7,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 5,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 2,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 1,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "TU Deshpande"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 2,
+      "bowler": "A Mishra"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "KV Sharma"
+    }
+  ]
+}

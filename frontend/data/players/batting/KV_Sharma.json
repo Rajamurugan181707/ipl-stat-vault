@@ -1,0 +1,241 @@
+{
+  "name": "KV Sharma",
+  "overall": {
+    "runs": 352,
+    "matches": 40,
+    "fours": 20,
+    "sixes": 17,
+    "balls": 295,
+    "dismissals": 24,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "runs": 1,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 3,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 85,
+      "matches": 7,
+      "fours": 6,
+      "sixes": 2,
+      "balls": 86,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 42,
+      "matches": 8,
+      "fours": 1,
+      "sixes": 3,
+      "balls": 29,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 104,
+      "matches": 9,
+      "fours": 3,
+      "sixes": 6,
+      "balls": 85,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 36,
+      "matches": 3,
+      "fours": 3,
+      "sixes": 1,
+      "balls": 30,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 49,
+      "matches": 6,
+      "fours": 5,
+      "sixes": 2,
+      "balls": 41,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 3,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 5,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 31,
+      "matches": 3,
+      "fours": 2,
+      "sixes": 3,
+      "balls": 15,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 1,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 1,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 77,
+      "matches": 8,
+      "balls": 58,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 64,
+      "matches": 6,
+      "balls": 41,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 64,
+      "matches": 4,
+      "balls": 48,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 36,
+      "matches": 3,
+      "balls": 26,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 35,
+      "matches": 2,
+      "balls": 23,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 21,
+      "matches": 6,
+      "balls": 23,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 17,
+      "matches": 2,
+      "balls": 26,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 16,
+      "matches": 3,
+      "balls": 22,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 7,
+      "matches": 1,
+      "balls": 13,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 6,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 5,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 2,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 1,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 1,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 18,
+      "bowler": "SR Watson"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 4,
+      "bowler": "SN Thakur"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2,
+      "bowler": "BA Stokes"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "R Sharma"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "MA Starc"
+    }
+  ]
+}

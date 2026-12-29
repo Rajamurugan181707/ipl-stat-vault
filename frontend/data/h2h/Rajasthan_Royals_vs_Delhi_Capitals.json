@@ -1,0 +1,154 @@
+{
+  "team1": "Delhi Capitals",
+  "team2": "Rajasthan Royals",
+  "total_matches": 14,
+  "t1_wins": 9,
+  "t2_wins": 4,
+  "draws": 1,
+  "t1_avg": 177.7,
+  "t2_avg": 174.8,
+  "t1_max": 226,
+  "t2_max": 225,
+  "matches_list": [
+    {
+      "id": 1529305,
+      "season": "2026",
+      "date": "2026-05-17",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1529286,
+      "season": "2026",
+      "date": "2026-05-01",
+      "venue": "Sawai Mansingh Stadium, Jaipur",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1473469,
+      "season": "2025",
+      "date": "2025-04-16",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": null,
+      "outcome_result": "tie",
+      "outcome_by_runs": null,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1426294,
+      "season": "2024",
+      "date": "2024-05-07",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 20,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1422127,
+      "season": "2024",
+      "date": "2024-03-28",
+      "venue": "Sawai Mansingh Stadium, Jaipur",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 12,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359485,
+      "season": "2023",
+      "date": "2023-04-08",
+      "venue": "Barsapara Cricket Stadium, Guwahati",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 57,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304104,
+      "season": "2022",
+      "date": "2022-05-11",
+      "venue": "Dr DY Patil Sports Academy, Mumbai",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1304080,
+      "season": "2022",
+      "date": "2022-04-22",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 15,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1254097,
+      "season": "2021",
+      "date": "2021-09-25",
+      "venue": "Zayed Cricket Stadium, Abu Dhabi",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 33,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1254064,
+      "season": "2021",
+      "date": "2021-04-15",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 1216543,
+      "season": "2020/21",
+      "date": "2020-10-14",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 13,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1216500,
+      "season": "2020/21",
+      "date": "2020-10-09",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 46,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1178428,
+      "season": "2019",
+      "date": "2019-05-04",
+      "venue": "Arun Jaitley Stadium",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1178415,
+      "season": "2019",
+      "date": "2019-04-22",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    }
+  ]
+}

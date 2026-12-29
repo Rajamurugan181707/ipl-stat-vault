@@ -1,0 +1,567 @@
+{
+  "info": {
+    "id": 1304052,
+    "season": "2022",
+    "date": "2022-03-30",
+    "team1": "Kolkata Knight Riders",
+    "team2": "Royal Challengers Bangalore",
+    "venue": "Dr DY Patil Sports Academy, Mumbai",
+    "city": "Mumbai",
+    "toss_winner": "Royal Challengers Bangalore",
+    "toss_decision": "field",
+    "winner": "Royal Challengers Bangalore",
+    "outcome_by_runs": null,
+    "outcome_by_wickets": 3,
+    "outcome_result": null,
+    "player_of_match": "PWH de Silva"
+  },
+  "squads": {
+    "Kolkata Knight Riders": [
+      "AD Russell",
+      "AM Rahane",
+      "CV Varun",
+      "N Rana",
+      "SP Jackson",
+      "SP Narine",
+      "SS Iyer",
+      "SW Billings",
+      "TG Southee",
+      "UT Yadav",
+      "VR Iyer"
+    ],
+    "Royal Challengers Bangalore": [
+      "Akash Deep",
+      "Anuj Rawat",
+      "DJ Willey",
+      "F du Plessis",
+      "HV Patel",
+      "KD Karthik",
+      "Mohammed Siraj",
+      "PWH de Silva",
+      "SE Rutherford",
+      "Shahbaz Ahmed",
+      "V Kohli"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "AM Rahane",
+          "runs": 9,
+          "balls": 10,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c Shahbaz Ahmed b Mohammed Siraj",
+          "strike_rate": 90.0
+        },
+        {
+          "batter": "VR Iyer",
+          "runs": 10,
+          "balls": 14,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c & b Akash Deep",
+          "strike_rate": 71.43
+        },
+        {
+          "batter": "SS Iyer",
+          "runs": 13,
+          "balls": 10,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "c F du Plessis b PWH de Silva",
+          "strike_rate": 130.0
+        },
+        {
+          "batter": "N Rana",
+          "runs": 10,
+          "balls": 5,
+          "fours": 1,
+          "sixes": 1,
+          "dismissal": "c DJ Willey b Akash Deep",
+          "strike_rate": 200.0
+        },
+        {
+          "batter": "SP Narine",
+          "runs": 12,
+          "balls": 8,
+          "fours": 1,
+          "sixes": 1,
+          "dismissal": "c Akash Deep b PWH de Silva",
+          "strike_rate": 150.0
+        },
+        {
+          "batter": "SW Billings",
+          "runs": 14,
+          "balls": 15,
+          "fours": 0,
+          "sixes": 1,
+          "dismissal": "c V Kohli b HV Patel",
+          "strike_rate": 93.33
+        },
+        {
+          "batter": "SP Jackson",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "b PWH de Silva",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "AD Russell",
+          "runs": 25,
+          "balls": 18,
+          "fours": 1,
+          "sixes": 3,
+          "dismissal": "c KD Karthik b HV Patel",
+          "strike_rate": 138.89
+        },
+        {
+          "batter": "TG Southee",
+          "runs": 1,
+          "balls": 5,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c F du Plessis b PWH de Silva",
+          "strike_rate": 20.0
+        },
+        {
+          "batter": "UT Yadav",
+          "runs": 18,
+          "balls": 12,
+          "fours": 2,
+          "sixes": 1,
+          "dismissal": "b Akash Deep",
+          "strike_rate": 150.0
+        },
+        {
+          "batter": "CV Varun",
+          "runs": 10,
+          "balls": 16,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 62.5
+        }
+      ],
+      "2": [
+        {
+          "batter": "F du Plessis",
+          "runs": 5,
+          "balls": 4,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c AM Rahane b TG Southee",
+          "strike_rate": 125.0
+        },
+        {
+          "batter": "Anuj Rawat",
+          "runs": 0,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c SP Jackson b UT Yadav",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "V Kohli",
+          "runs": 12,
+          "balls": 7,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "c SP Jackson b UT Yadav",
+          "strike_rate": 171.43
+        },
+        {
+          "batter": "SE Rutherford",
+          "runs": 28,
+          "balls": 40,
+          "fours": 1,
+          "sixes": 1,
+          "dismissal": "c SP Jackson b TG Southee",
+          "strike_rate": 70.0
+        },
+        {
+          "batter": "DJ Willey",
+          "runs": 18,
+          "balls": 28,
+          "fours": 3,
+          "sixes": 0,
+          "dismissal": "c N Rana b SP Narine",
+          "strike_rate": 64.29
+        },
+        {
+          "batter": "Shahbaz Ahmed",
+          "runs": 27,
+          "balls": 20,
+          "fours": 0,
+          "sixes": 3,
+          "dismissal": "stumped SP Jackson b CV Varun",
+          "strike_rate": 135.0
+        },
+        {
+          "batter": "KD Karthik",
+          "runs": 14,
+          "balls": 7,
+          "fours": 1,
+          "sixes": 1,
+          "dismissal": "not out",
+          "strike_rate": 200.0
+        },
+        {
+          "batter": "PWH de Silva",
+          "runs": 4,
+          "balls": 3,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c AD Russell b TG Southee",
+          "strike_rate": 133.33
+        },
+        {
+          "batter": "HV Patel",
+          "runs": 10,
+          "balls": 6,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 166.67
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "DJ Willey",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 7,
+          "wickets": 0,
+          "economy": 3.5
+        },
+        {
+          "bowler": "Mohammed Siraj",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 25,
+          "wickets": 1,
+          "economy": 6.25
+        },
+        {
+          "bowler": "Akash Deep",
+          "overs": "3.5",
+          "maidens": 0,
+          "runs": 45,
+          "wickets": 3,
+          "economy": 11.74
+        },
+        {
+          "bowler": "PWH de Silva",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 20,
+          "wickets": 4,
+          "economy": 5.0
+        },
+        {
+          "bowler": "HV Patel",
+          "overs": "4.0",
+          "maidens": 2,
+          "runs": 11,
+          "wickets": 2,
+          "economy": 2.75
+        },
+        {
+          "bowler": "Shahbaz Ahmed",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 16,
+          "wickets": 0,
+          "economy": 16.0
+        }
+      ],
+      "2": [
+        {
+          "bowler": "UT Yadav",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 16,
+          "wickets": 2,
+          "economy": 4.0
+        },
+        {
+          "bowler": "TG Southee",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 20,
+          "wickets": 3,
+          "economy": 5.0
+        },
+        {
+          "bowler": "AD Russell",
+          "overs": "2.2",
+          "maidens": 0,
+          "runs": 36,
+          "wickets": 0,
+          "economy": 15.43
+        },
+        {
+          "bowler": "SP Narine",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 12,
+          "wickets": 1,
+          "economy": 3.0
+        },
+        {
+          "bowler": "CV Varun",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 33,
+          "wickets": 1,
+          "economy": 8.25
+        },
+        {
+          "bowler": "VR Iyer",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 10,
+          "wickets": 0,
+          "economy": 10.0
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 1,
+        "noballs": 1,
+        "byes": 2,
+        "legbyes": 2,
+        "penalty": 0,
+        "total": 6
+      },
+      "2": {
+        "wides": 8,
+        "noballs": 1,
+        "byes": 4,
+        "legbyes": 1,
+        "penalty": 0,
+        "total": 14
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 128,
+        "wickets": 10,
+        "overs": "18.5"
+      },
+      "2": {
+        "runs": 132,
+        "wickets": 7,
+        "overs": "19.2"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 4,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 10,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 14,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 25,
+        "wickets": 1
+      },
+      {
+        "over": 5,
+        "runs": 32,
+        "wickets": 2
+      },
+      {
+        "over": 6,
+        "runs": 44,
+        "wickets": 3
+      },
+      {
+        "over": 7,
+        "runs": 46,
+        "wickets": 4
+      },
+      {
+        "over": 8,
+        "runs": 58,
+        "wickets": 4
+      },
+      {
+        "over": 9,
+        "runs": 67,
+        "wickets": 6
+      },
+      {
+        "over": 10,
+        "runs": 76,
+        "wickets": 6
+      },
+      {
+        "over": 11,
+        "runs": 83,
+        "wickets": 6
+      },
+      {
+        "over": 12,
+        "runs": 83,
+        "wickets": 7
+      },
+      {
+        "over": 13,
+        "runs": 99,
+        "wickets": 7
+      },
+      {
+        "over": 14,
+        "runs": 99,
+        "wickets": 8
+      },
+      {
+        "over": 15,
+        "runs": 101,
+        "wickets": 9
+      },
+      {
+        "over": 16,
+        "runs": 104,
+        "wickets": 9
+      },
+      {
+        "over": 17,
+        "runs": 110,
+        "wickets": 9
+      },
+      {
+        "over": 18,
+        "runs": 118,
+        "wickets": 9
+      },
+      {
+        "over": 19,
+        "runs": 128,
+        "wickets": 10
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 10,
+        "wickets": 1
+      },
+      {
+        "over": 2,
+        "runs": 17,
+        "wickets": 2
+      },
+      {
+        "over": 3,
+        "runs": 22,
+        "wickets": 3
+      },
+      {
+        "over": 4,
+        "runs": 24,
+        "wickets": 3
+      },
+      {
+        "over": 5,
+        "runs": 25,
+        "wickets": 3
+      },
+      {
+        "over": 6,
+        "runs": 36,
+        "wickets": 3
+      },
+      {
+        "over": 7,
+        "runs": 40,
+        "wickets": 3
+      },
+      {
+        "over": 8,
+        "runs": 52,
+        "wickets": 3
+      },
+      {
+        "over": 9,
+        "runs": 53,
+        "wickets": 3
+      },
+      {
+        "over": 10,
+        "runs": 59,
+        "wickets": 3
+      },
+      {
+        "over": 11,
+        "runs": 62,
+        "wickets": 4
+      },
+      {
+        "over": 12,
+        "runs": 70,
+        "wickets": 4
+      },
+      {
+        "over": 13,
+        "runs": 85,
+        "wickets": 4
+      },
+      {
+        "over": 14,
+        "runs": 89,
+        "wickets": 4
+      },
+      {
+        "over": 15,
+        "runs": 93,
+        "wickets": 4
+      },
+      {
+        "over": 16,
+        "runs": 101,
+        "wickets": 5
+      },
+      {
+        "over": 17,
+        "runs": 105,
+        "wickets": 5
+      },
+      {
+        "over": 18,
+        "runs": 112,
+        "wickets": 7
+      },
+      {
+        "over": 19,
+        "runs": 122,
+        "wickets": 7
+      },
+      {
+        "over": 20,
+        "runs": 132,
+        "wickets": 7
+      }
+    ]
+  }
+}

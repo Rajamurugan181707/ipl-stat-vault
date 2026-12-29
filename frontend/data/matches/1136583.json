@@ -1,0 +1,580 @@
+{
+  "info": {
+    "id": 1136583,
+    "season": "2018",
+    "date": "2018-04-24",
+    "team1": "Sunrisers Hyderabad",
+    "team2": "Mumbai Indians",
+    "venue": "Wankhede Stadium",
+    "city": "Mumbai",
+    "toss_winner": "Mumbai Indians",
+    "toss_decision": "field",
+    "winner": "Sunrisers Hyderabad",
+    "outcome_by_runs": 31,
+    "outcome_by_wickets": null,
+    "outcome_result": null,
+    "player_of_match": "Rashid Khan"
+  },
+  "squads": {
+    "Mumbai Indians": [
+      "E Lewis",
+      "HH Pandya",
+      "Ishan Kishan",
+      "JJ Bumrah",
+      "KA Pollard",
+      "KH Pandya",
+      "M Markande",
+      "MJ McClenaghan",
+      "Mustafizur Rahman",
+      "RG Sharma",
+      "SA Yadav"
+    ],
+    "Sunrisers Hyderabad": [
+      "Basil Thampi",
+      "KS Williamson",
+      "MK Pandey",
+      "Mohammad Nabi",
+      "Rashid Khan",
+      "S Dhawan",
+      "S Kaul",
+      "Sandeep Sharma",
+      "Shakib Al Hasan",
+      "WP Saha",
+      "YK Pathan"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "S Dhawan",
+          "runs": 5,
+          "balls": 6,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "b MJ McClenaghan",
+          "strike_rate": 83.33
+        },
+        {
+          "batter": "KS Williamson",
+          "runs": 29,
+          "balls": 21,
+          "fours": 5,
+          "sixes": 0,
+          "dismissal": "c Ishan Kishan b HH Pandya",
+          "strike_rate": 138.1
+        },
+        {
+          "batter": "WP Saha",
+          "runs": 0,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c Ishan Kishan b MJ McClenaghan",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "MK Pandey",
+          "runs": 16,
+          "balls": 11,
+          "fours": 3,
+          "sixes": 0,
+          "dismissal": "c RG Sharma b HH Pandya",
+          "strike_rate": 145.45
+        },
+        {
+          "batter": "Shakib Al Hasan",
+          "runs": 2,
+          "balls": 4,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "run out (None)",
+          "strike_rate": 50.0
+        },
+        {
+          "batter": "YK Pathan",
+          "runs": 29,
+          "balls": 33,
+          "fours": 2,
+          "sixes": 1,
+          "dismissal": "c HH Pandya b Mustafizur Rahman",
+          "strike_rate": 87.88
+        },
+        {
+          "batter": "Mohammad Nabi",
+          "runs": 14,
+          "balls": 10,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "b M Markande",
+          "strike_rate": 140.0
+        },
+        {
+          "batter": "Rashid Khan",
+          "runs": 6,
+          "balls": 9,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c Ishan Kishan b JJ Bumrah",
+          "strike_rate": 66.67
+        },
+        {
+          "batter": "Basil Thampi",
+          "runs": 3,
+          "balls": 6,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "b M Markande",
+          "strike_rate": 50.0
+        },
+        {
+          "batter": "S Kaul",
+          "runs": 2,
+          "balls": 9,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "run out (None)",
+          "strike_rate": 22.22
+        },
+        {
+          "batter": "Sandeep Sharma",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 0.0
+        }
+      ],
+      "2": [
+        {
+          "batter": "SA Yadav",
+          "runs": 34,
+          "balls": 38,
+          "fours": 4,
+          "sixes": 0,
+          "dismissal": "c Rashid Khan b Basil Thampi",
+          "strike_rate": 89.47
+        },
+        {
+          "batter": "E Lewis",
+          "runs": 5,
+          "balls": 9,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c MK Pandey b Sandeep Sharma",
+          "strike_rate": 55.56
+        },
+        {
+          "batter": "Ishan Kishan",
+          "runs": 0,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c DJ Hooda b Mohammad Nabi",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "RG Sharma",
+          "runs": 2,
+          "balls": 6,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c S Dhawan b Shakib Al Hasan",
+          "strike_rate": 33.33
+        },
+        {
+          "batter": "KH Pandya",
+          "runs": 24,
+          "balls": 20,
+          "fours": 4,
+          "sixes": 0,
+          "dismissal": "lbw b Rashid Khan",
+          "strike_rate": 120.0
+        },
+        {
+          "batter": "KA Pollard",
+          "runs": 9,
+          "balls": 6,
+          "fours": 0,
+          "sixes": 1,
+          "dismissal": "c S Dhawan b Rashid Khan",
+          "strike_rate": 150.0
+        },
+        {
+          "batter": "HH Pandya",
+          "runs": 3,
+          "balls": 19,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c Basil Thampi b S Kaul",
+          "strike_rate": 15.79
+        },
+        {
+          "batter": "MJ McClenaghan",
+          "runs": 0,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "lbw b S Kaul",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "M Markande",
+          "runs": 1,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "lbw b S Kaul",
+          "strike_rate": 50.0
+        },
+        {
+          "batter": "JJ Bumrah",
+          "runs": 6,
+          "balls": 5,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 120.0
+        },
+        {
+          "batter": "Mustafizur Rahman",
+          "runs": 1,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c DJ Hooda b Basil Thampi",
+          "strike_rate": 33.33
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "JJ Bumrah",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 25,
+          "wickets": 1,
+          "economy": 6.25
+        },
+        {
+          "bowler": "MJ McClenaghan",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 22,
+          "wickets": 2,
+          "economy": 7.33
+        },
+        {
+          "bowler": "HH Pandya",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 20,
+          "wickets": 2,
+          "economy": 6.67
+        },
+        {
+          "bowler": "Mustafizur Rahman",
+          "overs": "3.4",
+          "maidens": 0,
+          "runs": 18,
+          "wickets": 1,
+          "economy": 4.91
+        },
+        {
+          "bowler": "M Markande",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 15,
+          "wickets": 2,
+          "economy": 5.0
+        },
+        {
+          "bowler": "KH Pandya",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 14,
+          "wickets": 0,
+          "economy": 7.0
+        }
+      ],
+      "2": [
+        {
+          "bowler": "Sandeep Sharma",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 9,
+          "wickets": 1,
+          "economy": 3.0
+        },
+        {
+          "bowler": "Mohammad Nabi",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 23,
+          "wickets": 1,
+          "economy": 7.67
+        },
+        {
+          "bowler": "Shakib Al Hasan",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 16,
+          "wickets": 1,
+          "economy": 5.33
+        },
+        {
+          "bowler": "S Kaul",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 23,
+          "wickets": 3,
+          "economy": 5.75
+        },
+        {
+          "bowler": "Rashid Khan",
+          "overs": "4.0",
+          "maidens": 1,
+          "runs": 11,
+          "wickets": 2,
+          "economy": 2.75
+        },
+        {
+          "bowler": "Basil Thampi",
+          "overs": "1.5",
+          "maidens": 0,
+          "runs": 4,
+          "wickets": 2,
+          "economy": 2.18
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 8,
+        "noballs": 0,
+        "byes": 4,
+        "legbyes": 0,
+        "penalty": 0,
+        "total": 12
+      },
+      "2": {
+        "wides": 1,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 1,
+        "penalty": 0,
+        "total": 2
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 118,
+        "wickets": 10,
+        "overs": "18.4"
+      },
+      "2": {
+        "runs": 87,
+        "wickets": 10,
+        "overs": "18.5"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 10,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 20,
+        "wickets": 2
+      },
+      {
+        "over": 3,
+        "runs": 28,
+        "wickets": 2
+      },
+      {
+        "over": 4,
+        "runs": 38,
+        "wickets": 2
+      },
+      {
+        "over": 5,
+        "runs": 45,
+        "wickets": 3
+      },
+      {
+        "over": 6,
+        "runs": 51,
+        "wickets": 4
+      },
+      {
+        "over": 7,
+        "runs": 56,
+        "wickets": 4
+      },
+      {
+        "over": 8,
+        "runs": 63,
+        "wickets": 4
+      },
+      {
+        "over": 9,
+        "runs": 71,
+        "wickets": 5
+      },
+      {
+        "over": 10,
+        "runs": 82,
+        "wickets": 5
+      },
+      {
+        "over": 11,
+        "runs": 85,
+        "wickets": 5
+      },
+      {
+        "over": 12,
+        "runs": 87,
+        "wickets": 6
+      },
+      {
+        "over": 13,
+        "runs": 98,
+        "wickets": 6
+      },
+      {
+        "over": 14,
+        "runs": 102,
+        "wickets": 7
+      },
+      {
+        "over": 15,
+        "runs": 106,
+        "wickets": 7
+      },
+      {
+        "over": 16,
+        "runs": 108,
+        "wickets": 8
+      },
+      {
+        "over": 17,
+        "runs": 109,
+        "wickets": 9
+      },
+      {
+        "over": 18,
+        "runs": 112,
+        "wickets": 9
+      },
+      {
+        "over": 19,
+        "runs": 118,
+        "wickets": 10
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 2,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 8,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 12,
+        "wickets": 1
+      },
+      {
+        "over": 4,
+        "runs": 17,
+        "wickets": 2
+      },
+      {
+        "over": 5,
+        "runs": 20,
+        "wickets": 2
+      },
+      {
+        "over": 6,
+        "runs": 22,
+        "wickets": 3
+      },
+      {
+        "over": 7,
+        "runs": 26,
+        "wickets": 3
+      },
+      {
+        "over": 8,
+        "runs": 38,
+        "wickets": 3
+      },
+      {
+        "over": 9,
+        "runs": 50,
+        "wickets": 3
+      },
+      {
+        "over": 10,
+        "runs": 52,
+        "wickets": 3
+      },
+      {
+        "over": 11,
+        "runs": 55,
+        "wickets": 3
+      },
+      {
+        "over": 12,
+        "runs": 62,
+        "wickets": 4
+      },
+      {
+        "over": 13,
+        "runs": 73,
+        "wickets": 4
+      },
+      {
+        "over": 14,
+        "runs": 75,
+        "wickets": 5
+      },
+      {
+        "over": 15,
+        "runs": 77,
+        "wickets": 6
+      },
+      {
+        "over": 16,
+        "runs": 80,
+        "wickets": 8
+      },
+      {
+        "over": 17,
+        "runs": 80,
+        "wickets": 8
+      },
+      {
+        "over": 18,
+        "runs": 85,
+        "wickets": 9
+      },
+      {
+        "over": 19,
+        "runs": 87,
+        "wickets": 10
+      }
+    ]
+  }
+}

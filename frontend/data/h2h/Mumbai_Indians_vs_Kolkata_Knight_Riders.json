@@ -1,0 +1,384 @@
+{
+  "team1": "Kolkata Knight Riders",
+  "team2": "Mumbai Indians",
+  "total_matches": 37,
+  "t1_wins": 12,
+  "t2_wins": 25,
+  "draws": 0,
+  "t1_avg": 151.8,
+  "t2_avg": 157.3,
+  "t1_max": 232,
+  "t2_max": 224,
+  "matches_list": [
+    {
+      "id": 1529308,
+      "season": "2026",
+      "date": "2026-05-20",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1527675,
+      "season": "2026",
+      "date": "2026-03-29",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1473449,
+      "season": "2025",
+      "date": "2025-03-31",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1426298,
+      "season": "2024",
+      "date": "2024-05-11",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 18,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1426289,
+      "season": "2024",
+      "date": "2024-05-03",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 24,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359496,
+      "season": "2023",
+      "date": "2023-04-16",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1304102,
+      "season": "2022",
+      "date": "2022-05-09",
+      "venue": "Dr DY Patil Sports Academy, Mumbai",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 52,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304060,
+      "season": "2022",
+      "date": "2022-04-06",
+      "venue": "Maharashtra Cricket Association Stadium, Pune",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1254096,
+      "season": "2021",
+      "date": "2021-09-23",
+      "venue": "Zayed Cricket Stadium, Abu Dhabi",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1254062,
+      "season": "2021",
+      "date": "2021-04-13",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 10,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1216526,
+      "season": "2020/21",
+      "date": "2020-10-16",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1216508,
+      "season": "2020/21",
+      "date": "2020-09-23",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 49,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1178431,
+      "season": "2019",
+      "date": "2019-05-05",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 1178422,
+      "season": "2019",
+      "date": "2019-04-28",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 34,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136601,
+      "season": "2018",
+      "date": "2018-05-09",
+      "venue": "Eden Gardens",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 102,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136597,
+      "season": "2018",
+      "date": "2018-05-06",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 13,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1082649,
+      "season": "2017",
+      "date": "2017-05-19",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1082644,
+      "season": "2017",
+      "date": "2017-05-13",
+      "venue": "Eden Gardens",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 9,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1082597,
+      "season": "2017",
+      "date": "2017-04-09",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 980947,
+      "season": "2016",
+      "date": "2016-04-28",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 980909,
+      "season": "2016",
+      "date": "2016-04-13",
+      "venue": "Eden Gardens",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 829805,
+      "season": "2015",
+      "date": "2015-05-14",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 5,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829705,
+      "season": "2015",
+      "date": "2015-04-08",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 734009,
+      "season": "2014",
+      "date": "2014-05-14",
+      "venue": "Barabati Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 729279,
+      "season": "2014",
+      "date": "2014-04-16",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 41,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598050,
+      "season": "2013",
+      "date": "2013-05-07",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 65,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598029,
+      "season": "2013",
+      "date": "2013-04-24",
+      "venue": "Eden Gardens",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 548370,
+      "season": "2012",
+      "date": "2012-05-16",
+      "venue": "Wankhede Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 32,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548363,
+      "season": "2012",
+      "date": "2012-05-12",
+      "venue": "Eden Gardens",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 27,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501269,
+      "season": "2011",
+      "date": "2011-05-25",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 501267,
+      "season": "2011",
+      "date": "2011-05-22",
+      "venue": "Eden Gardens",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 419161,
+      "season": "2009/10",
+      "date": "2010-04-19",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 419122,
+      "season": "2009/10",
+      "date": "2010-03-22",
+      "venue": "Brabourne Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 392203,
+      "season": "2009",
+      "date": "2009-05-01",
+      "venue": "Buffalo Park",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 9,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392197,
+      "season": "2009",
+      "date": "2009-04-27",
+      "venue": "St George's Park",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 92,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 336021,
+      "season": "2007/08",
+      "date": "2008-05-16",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 335997,
+      "season": "2007/08",
+      "date": "2008-04-29",
+      "venue": "Eden Gardens",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "team": "Gujarat Lions",
+  "seasons": [
+    {
+      "season": "2016",
+      "matches": 16,
+      "wins": 18,
+      "losses": 14,
+      "tied_nr": 0
+    },
+    {
+      "season": "2017",
+      "matches": 14,
+      "wins": 8,
+      "losses": 18,
+      "tied_nr": 2
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 4,
+      "wins": 1,
+      "losses": 3,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 4,
+      "wins": 2,
+      "losses": 2,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 4,
+      "wins": 3,
+      "losses": 1,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 4,
+      "wins": 2,
+      "losses": 1,
+      "tied_nr": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "matches": 2,
+      "wins": 1,
+      "losses": 1,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "matches": 2,
+      "wins": 2,
+      "losses": 0,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 5,
+      "wins": 2,
+      "losses": 3,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 5,
+      "wins": 0,
+      "losses": 5,
+      "tied_nr": 0
+    }
+  ],
+  "roster": [
+    "AD Nath",
+    "AJ Finch",
+    "AJ Tye",
+    "Ankit Soni",
+    "BB McCullum",
+    "Basil Thampi",
+    "DJ Bravo",
+    "DR Smith",
+    "DS Kulkarni",
+    "DW Steyn",
+    "ER Dwivedi",
+    "IK Pathan",
+    "Ishan Kishan",
+    "JJ Roy",
+    "JP Faulkner",
+    "KD Karthik",
+    "MM Patel",
+    "MS Gony",
+    "NB Singh",
+    "P Kumar",
+    "PJ Sangwan",
+    "PV Tambe",
+    "RA Jadeja",
+    "S Kaushik",
+    "S Ladda",
+    "SB Jakati",
+    "SK Raina",
+    "SS Agarwal",
+    "Tejas Baroka"
+  ]
+}

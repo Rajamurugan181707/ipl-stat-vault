@@ -1,0 +1,56 @@
+{
+  "name": "KJ Abbott",
+  "overall": {
+    "runs": 13,
+    "matches": 3,
+    "fours": 0,
+    "sixes": 1,
+    "balls": 8,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "runs": 13,
+      "matches": 3,
+      "fours": 0,
+      "sixes": 1,
+      "balls": 8,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 12,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 1,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "YS Chahal"
+    }
+  ]
+}

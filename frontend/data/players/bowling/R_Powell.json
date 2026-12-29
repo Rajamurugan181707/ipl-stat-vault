@@ -1,0 +1,49 @@
+{
+  "name": "R Powell",
+  "overall": {
+    "wickets": 1,
+    "matches": 2,
+    "runs_conceded": 35,
+    "balls": 18,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 17,
+      "balls": 6
+    },
+    {
+      "season": "2023",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 18,
+      "balls": 12
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 18,
+      "balls": 12
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 17,
+      "balls": 6
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

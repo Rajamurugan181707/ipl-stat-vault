@@ -1,0 +1,185 @@
+{
+  "name": "DPMD Jayawardene",
+  "overall": {
+    "runs": 1808,
+    "matches": 78,
+    "fours": 200,
+    "sixes": 40,
+    "balls": 1464,
+    "dismissals": 59,
+    "fifties": 10,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 179,
+      "matches": 12,
+      "fours": 15,
+      "sixes": 7,
+      "balls": 131,
+      "dismissals": 7,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009",
+      "runs": 219,
+      "matches": 10,
+      "fours": 17,
+      "sixes": 7,
+      "balls": 165,
+      "dismissals": 6,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 445,
+      "matches": 13,
+      "fours": 55,
+      "sixes": 12,
+      "balls": 300,
+      "dismissals": 11,
+      "fifties": 1,
+      "hundreds": 1
+    },
+    {
+      "season": "2011",
+      "runs": 299,
+      "matches": 13,
+      "fours": 35,
+      "sixes": 5,
+      "balls": 257,
+      "dismissals": 11,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 335,
+      "matches": 15,
+      "fours": 39,
+      "sixes": 3,
+      "balls": 298,
+      "dismissals": 10,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 331,
+      "matches": 15,
+      "fours": 39,
+      "sixes": 6,
+      "balls": 313,
+      "dismissals": 14,
+      "fifties": 2,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 451,
+      "matches": 12,
+      "balls": 338,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 261,
+      "matches": 10,
+      "balls": 201,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 219,
+      "matches": 7,
+      "balls": 145,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 195,
+      "matches": 10,
+      "balls": 147,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 183,
+      "matches": 5,
+      "balls": 157,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 163,
+      "matches": 11,
+      "balls": 151,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 140,
+      "matches": 9,
+      "balls": 134,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 120,
+      "matches": 7,
+      "balls": 111,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 53,
+      "matches": 5,
+      "balls": 54,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 23,
+      "matches": 2,
+      "balls": 26,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 39,
+      "bowler": "Harbhajan Singh"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 8,
+      "bowler": "PP Ojha"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 6,
+      "bowler": "M Muralitharan"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 6,
+      "bowler": "A Symonds"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 3,
+      "bowler": "D Salunkhe"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2,
+      "bowler": "Shoaib Malik"
+    }
+  ]
+}

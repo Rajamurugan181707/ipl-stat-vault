@@ -1,0 +1,139 @@
+{
+  "name": "S Aravind",
+  "overall": {
+    "runs": 59,
+    "matches": 10,
+    "fours": 7,
+    "sixes": 0,
+    "balls": 57,
+    "dismissals": 3,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2011",
+      "runs": 13,
+      "matches": 2,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 8,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 14,
+      "matches": 1,
+      "fours": 3,
+      "sixes": 0,
+      "balls": 8,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 1,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 32,
+      "matches": 6,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 40,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 15,
+      "matches": 2,
+      "balls": 11,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 14,
+      "matches": 2,
+      "balls": 12,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 14,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 9,
+      "matches": 1,
+      "balls": 16,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 5,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 2,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 0,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "MJ McClenaghan"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "GJ Maxwell"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "JP Faulkner"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "A Nehra"
+    }
+  ]
+}

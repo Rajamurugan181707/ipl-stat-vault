@@ -1,0 +1,110 @@
+{
+  "name": "Prince Yadav",
+  "overall": {
+    "wickets": 19,
+    "matches": 20,
+    "runs_conceded": 688,
+    "balls": 450,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2025",
+      "matches": 6,
+      "wickets": 3,
+      "runs_conceded": 225,
+      "balls": 137
+    },
+    {
+      "season": "2026",
+      "matches": 14,
+      "wickets": 16,
+      "runs_conceded": 463,
+      "balls": 313
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 2,
+      "wickets": 6,
+      "runs_conceded": 65,
+      "balls": 42
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 63,
+      "balls": 48
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 100,
+      "balls": 66
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 111,
+      "balls": 72
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 90,
+      "balls": 59
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 68,
+      "balls": 42
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 75,
+      "balls": 49
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 31,
+      "balls": 24
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 85,
+      "balls": 48
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 10
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 8
+    },
+    {
+      "wicket_kind": "obstructing the field",
+      "count": 1
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

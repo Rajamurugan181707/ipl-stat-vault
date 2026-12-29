@@ -1,0 +1,80 @@
+{
+  "name": "RJ Quiney",
+  "overall": {
+    "runs": 103,
+    "matches": 7,
+    "fours": 12,
+    "sixes": 3,
+    "balls": 102,
+    "dismissals": 7,
+    "fifties": 1,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "runs": 103,
+      "matches": 7,
+      "fours": 12,
+      "sixes": 3,
+      "balls": 102,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 51,
+      "matches": 1,
+      "balls": 40,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 28,
+      "matches": 1,
+      "balls": 31,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 10,
+      "matches": 2,
+      "balls": 19,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 7,
+      "matches": 2,
+      "balls": 4,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 7,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 4,
+      "bowler": "I Sharma"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "A Nehra"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "SL Malinga"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "name": "J Little",
+  "overall": {
+    "wickets": 11,
+    "matches": 11,
+    "runs_conceded": 339,
+    "balls": 228,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "matches": 10,
+      "wickets": 7,
+      "runs_conceded": 294,
+      "balls": 204
+    },
+    {
+      "season": "2024",
+      "matches": 1,
+      "wickets": 4,
+      "runs_conceded": 45,
+      "balls": 24
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 1,
+      "wickets": 4,
+      "runs_conceded": 45,
+      "balls": 24
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 70,
+      "balls": 48
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 24,
+      "balls": 24
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 31,
+      "balls": 24
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 44,
+      "balls": 30
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 71,
+      "balls": 36
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 54,
+      "balls": 42
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 8
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    }
+  ]
+}

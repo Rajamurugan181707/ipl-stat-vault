@@ -1,0 +1,159 @@
+{
+  "name": "PP Ojha",
+  "overall": {
+    "wickets": 89,
+    "matches": 90,
+    "runs_conceded": 2337,
+    "balls": 1899,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 12,
+      "wickets": 11,
+      "runs_conceded": 289,
+      "balls": 222
+    },
+    {
+      "season": "2009",
+      "matches": 15,
+      "wickets": 18,
+      "runs_conceded": 348,
+      "balls": 321
+    },
+    {
+      "season": "2009/10",
+      "matches": 16,
+      "wickets": 21,
+      "runs_conceded": 429,
+      "balls": 353
+    },
+    {
+      "season": "2011",
+      "matches": 10,
+      "wickets": 10,
+      "runs_conceded": 267,
+      "balls": 221
+    },
+    {
+      "season": "2012",
+      "matches": 9,
+      "wickets": 9,
+      "runs_conceded": 220,
+      "balls": 180
+    },
+    {
+      "season": "2013",
+      "matches": 15,
+      "wickets": 16,
+      "runs_conceded": 381,
+      "balls": 314
+    },
+    {
+      "season": "2014",
+      "matches": 12,
+      "wickets": 4,
+      "runs_conceded": 380,
+      "balls": 276
+    },
+    {
+      "season": "2015",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 23,
+      "balls": 12
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 15,
+      "wickets": 21,
+      "runs_conceded": 339,
+      "balls": 314
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 9,
+      "wickets": 13,
+      "runs_conceded": 245,
+      "balls": 203
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 14,
+      "wickets": 12,
+      "runs_conceded": 350,
+      "balls": 300
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 12,
+      "wickets": 12,
+      "runs_conceded": 293,
+      "balls": 246
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 7,
+      "wickets": 9,
+      "runs_conceded": 153,
+      "balls": 156
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 13,
+      "wickets": 8,
+      "runs_conceded": 426,
+      "balls": 272
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 9,
+      "wickets": 8,
+      "runs_conceded": 219,
+      "balls": 174
+    },
+    {
+      "opponent": "Pune Warriors",
+      "matches": 6,
+      "wickets": 6,
+      "runs_conceded": 143,
+      "balls": 120
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 4,
+      "wickets": 0,
+      "runs_conceded": 130,
+      "balls": 90
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 39,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 57
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 15
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 12
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 5
+    }
+  ]
+}

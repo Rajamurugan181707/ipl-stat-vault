@@ -1,0 +1,322 @@
+{
+  "name": "DA Miller",
+  "overall": {
+    "runs": 3288,
+    "matches": 143,
+    "fours": 235,
+    "sixes": 152,
+    "balls": 2358,
+    "dismissals": 90,
+    "fifties": 14,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2012",
+      "runs": 98,
+      "matches": 6,
+      "fours": 6,
+      "sixes": 4,
+      "balls": 75,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 418,
+      "matches": 12,
+      "fours": 28,
+      "sixes": 24,
+      "balls": 254,
+      "dismissals": 7,
+      "fifties": 3,
+      "hundreds": 1
+    },
+    {
+      "season": "2014",
+      "runs": 446,
+      "matches": 16,
+      "fours": 34,
+      "sixes": 21,
+      "balls": 299,
+      "dismissals": 9,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 357,
+      "matches": 13,
+      "fours": 21,
+      "sixes": 21,
+      "balls": 267,
+      "dismissals": 12,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 161,
+      "matches": 13,
+      "fours": 11,
+      "sixes": 4,
+      "balls": 131,
+      "dismissals": 10,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 83,
+      "matches": 4,
+      "fours": 4,
+      "sixes": 4,
+      "balls": 80,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 74,
+      "matches": 3,
+      "fours": 3,
+      "sixes": 2,
+      "balls": 64,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 213,
+      "matches": 10,
+      "fours": 19,
+      "sixes": 7,
+      "balls": 164,
+      "dismissals": 8,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 124,
+      "matches": 8,
+      "fours": 11,
+      "sixes": 3,
+      "balls": 113,
+      "dismissals": 5,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 481,
+      "matches": 16,
+      "fours": 32,
+      "sixes": 23,
+      "balls": 337,
+      "dismissals": 7,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 259,
+      "matches": 13,
+      "fours": 18,
+      "sixes": 13,
+      "balls": 178,
+      "dismissals": 8,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 210,
+      "matches": 9,
+      "fours": 20,
+      "sixes": 8,
+      "balls": 139,
+      "dismissals": 6,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 153,
+      "matches": 10,
+      "fours": 13,
+      "sixes": 4,
+      "balls": 120,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 211,
+      "matches": 10,
+      "fours": 15,
+      "sixes": 14,
+      "balls": 137,
+      "dismissals": 6,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 448,
+      "matches": 19,
+      "balls": 316,
+      "dismissals": 12
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 422,
+      "matches": 16,
+      "balls": 303,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 398,
+      "matches": 12,
+      "balls": 244,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 330,
+      "matches": 14,
+      "balls": 208,
+      "dismissals": 12
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 316,
+      "matches": 17,
+      "balls": 243,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 286,
+      "matches": 17,
+      "balls": 216,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 272,
+      "matches": 12,
+      "balls": 243,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 268,
+      "matches": 11,
+      "balls": 185,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 122,
+      "matches": 8,
+      "balls": 99,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 97,
+      "matches": 4,
+      "balls": 67,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 83,
+      "matches": 4,
+      "balls": 69,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 80,
+      "matches": 1,
+      "balls": 41,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 48,
+      "matches": 2,
+      "balls": 31,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 46,
+      "matches": 2,
+      "balls": 37,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 30,
+      "matches": 1,
+      "balls": 27,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 28,
+      "matches": 1,
+      "balls": 18,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 14,
+      "matches": 2,
+      "balls": 11,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 58,
+      "bowler": "UT Yadav"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 20,
+      "bowler": "Rashid Khan"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 8,
+      "bowler": "CJ Anderson"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 3,
+      "bowler": "R Ashwin"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 3,
+      "bowler": "L Ngidi"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "PWH de Silva"
+    }
+  ]
+}

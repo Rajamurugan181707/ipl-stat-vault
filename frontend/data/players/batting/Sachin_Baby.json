@@ -1,0 +1,132 @@
+{
+  "name": "Sachin Baby",
+  "overall": {
+    "runs": 144,
+    "matches": 11,
+    "fours": 11,
+    "sixes": 5,
+    "balls": 118,
+    "dismissals": 9,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "runs": 3,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 7,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 119,
+      "matches": 6,
+      "fours": 9,
+      "sixes": 5,
+      "balls": 79,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 15,
+      "matches": 3,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 15,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 7,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 17,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 49,
+      "matches": 4,
+      "balls": 36,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 33,
+      "matches": 1,
+      "balls": 29,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 25,
+      "matches": 1,
+      "balls": 13,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 23,
+      "matches": 2,
+      "balls": 25,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 12,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 2,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 0,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6,
+      "bowler": "Bipul Sharma"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "Sandeep Sharma"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "A Mishra"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "AD Russell"
+    }
+  ]
+}

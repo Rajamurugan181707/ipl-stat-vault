@@ -1,0 +1,34 @@
+{
+  "team1": "Gujarat Lions",
+  "team2": "Rising Pune Supergiants",
+  "total_matches": 2,
+  "t1_wins": 2,
+  "t2_wins": 0,
+  "draws": 0,
+  "t1_avg": 180.0,
+  "t2_avg": 179.0,
+  "t1_max": 196,
+  "t2_max": 195,
+  "matches_list": [
+    {
+      "id": 980949,
+      "season": "2016",
+      "date": "2016-04-29",
+      "venue": "Maharashtra Cricket Association Stadium",
+      "winner": "Gujarat Lions",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 980911,
+      "season": "2016",
+      "date": "2016-04-14",
+      "venue": "Saurashtra Cricket Association Stadium",
+      "winner": "Gujarat Lions",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    }
+  ]
+}

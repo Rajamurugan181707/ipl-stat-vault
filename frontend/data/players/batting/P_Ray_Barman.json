@@ -1,0 +1,42 @@
+{
+  "name": "P Ray Barman",
+  "overall": {
+    "runs": 19,
+    "matches": 1,
+    "fours": 2,
+    "sixes": 0,
+    "balls": 24,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "runs": 19,
+      "matches": 1,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 24,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 19,
+      "matches": 1,
+      "balls": 24,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "Sandeep Sharma"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Sikandar Raza",
+  "overall": {
+    "wickets": 3,
+    "matches": 7,
+    "runs_conceded": 140,
+    "balls": 85,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "matches": 6,
+      "wickets": 3,
+      "runs_conceded": 118,
+      "balls": 73
+    },
+    {
+      "season": "2024",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 22,
+      "balls": 12
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 35,
+      "balls": 19
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 25,
+      "balls": 18
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 31,
+      "balls": 18
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 24,
+      "balls": 12
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 22,
+      "balls": 12
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 3,
+      "balls": 6
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "stumped",
+      "count": 1
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "name": "Kumar Kushagra",
+  "overall": {
+    "runs": 21,
+    "matches": 4,
+    "fours": 3,
+    "sixes": 0,
+    "balls": 21,
+    "dismissals": 4,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "runs": 3,
+      "matches": 3,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 7,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 18,
+      "matches": 1,
+      "fours": 3,
+      "sixes": 0,
+      "balls": 14,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 18,
+      "matches": 1,
+      "balls": 14,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 2,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 1,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3,
+      "bowler": "G Coetzee"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "Mohammed Siraj"
+    }
+  ]
+}

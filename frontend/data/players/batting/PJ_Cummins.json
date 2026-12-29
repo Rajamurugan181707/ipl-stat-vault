@@ -1,0 +1,230 @@
+{
+  "name": "PJ Cummins",
+  "overall": {
+    "runs": 642,
+    "matches": 51,
+    "fours": 40,
+    "sixes": 44,
+    "balls": 421,
+    "dismissals": 32,
+    "fifties": 3,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2015",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 2,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 77,
+      "matches": 8,
+      "fours": 5,
+      "sixes": 4,
+      "balls": 53,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 146,
+      "matches": 10,
+      "fours": 9,
+      "sixes": 8,
+      "balls": 114,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 93,
+      "matches": 5,
+      "fours": 5,
+      "sixes": 8,
+      "balls": 56,
+      "dismissals": 3,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 63,
+      "matches": 5,
+      "fours": 5,
+      "sixes": 6,
+      "balls": 24,
+      "dismissals": 4,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 136,
+      "matches": 10,
+      "fours": 9,
+      "sixes": 8,
+      "balls": 95,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 97,
+      "matches": 9,
+      "fours": 6,
+      "sixes": 7,
+      "balls": 58,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 30,
+      "matches": 3,
+      "fours": 1,
+      "sixes": 3,
+      "balls": 19,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 200,
+      "matches": 10,
+      "balls": 104,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 88,
+      "matches": 4,
+      "balls": 52,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 81,
+      "matches": 6,
+      "balls": 71,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 62,
+      "matches": 4,
+      "balls": 30,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 44,
+      "matches": 2,
+      "balls": 21,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 43,
+      "matches": 7,
+      "balls": 36,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 24,
+      "matches": 5,
+      "balls": 31,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 24,
+      "matches": 1,
+      "balls": 13,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 23,
+      "matches": 5,
+      "balls": 28,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 18,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 18,
+      "matches": 3,
+      "balls": 18,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 11,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 3,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 3,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 24,
+      "bowler": "Harbhajan Singh"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5,
+      "bowler": "SR Watson"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "Ravi Bishnoi"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "Mukesh Kumar"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "AS Roy"
+    }
+  ]
+}

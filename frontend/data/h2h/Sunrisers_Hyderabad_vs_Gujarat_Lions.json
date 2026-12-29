@@ -1,0 +1,64 @@
+{
+  "team1": "Gujarat Lions",
+  "team2": "Sunrisers Hyderabad",
+  "total_matches": 5,
+  "t1_wins": 0,
+  "t2_wins": 5,
+  "draws": 0,
+  "t1_avg": 142.4,
+  "t2_avg": 145.4,
+  "t1_max": 162,
+  "t2_max": 163,
+  "matches_list": [
+    {
+      "id": 1082643,
+      "season": "2017",
+      "date": "2017-05-13",
+      "venue": "Green Park",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1082596,
+      "season": "2017",
+      "date": "2017-04-09",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 981017,
+      "season": "2016",
+      "date": "2016-05-27",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 980967,
+      "season": "2016",
+      "date": "2016-05-06",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 980929,
+      "season": "2016",
+      "date": "2016-04-21",
+      "venue": "Saurashtra Cricket Association Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 10
+    }
+  ]
+}

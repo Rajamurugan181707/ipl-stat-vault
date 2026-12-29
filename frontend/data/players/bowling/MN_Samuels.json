@@ -1,0 +1,102 @@
+{
+  "name": "MN Samuels",
+  "overall": {
+    "wickets": 9,
+    "matches": 11,
+    "runs_conceded": 284,
+    "balls": 214,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2012",
+      "matches": 8,
+      "wickets": 8,
+      "runs_conceded": 216,
+      "balls": 172
+    },
+    {
+      "season": "2013",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 34,
+      "balls": 24
+    },
+    {
+      "season": "2017",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 34,
+      "balls": 18
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 68,
+      "balls": 48
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 72,
+      "balls": 42
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 34,
+      "balls": 24
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 5,
+      "balls": 12
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 21,
+      "balls": 24
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 50,
+      "balls": 46
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 12,
+      "balls": 6
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 22,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 7
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    }
+  ]
+}

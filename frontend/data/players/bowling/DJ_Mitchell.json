@@ -1,0 +1,56 @@
+{
+  "name": "DJ Mitchell",
+  "overall": {
+    "wickets": 1,
+    "matches": 4,
+    "runs_conceded": 97,
+    "balls": 48,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 27,
+      "balls": 12
+    },
+    {
+      "season": "2024",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 70,
+      "balls": 36
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 70,
+      "balls": 36
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 7,
+      "balls": 6
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 20,
+      "balls": 6
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1
+    }
+  ]
+}

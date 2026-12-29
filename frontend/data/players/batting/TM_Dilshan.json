@@ -1,0 +1,187 @@
+{
+  "name": "TM Dilshan",
+  "overall": {
+    "runs": 1153,
+    "matches": 50,
+    "fours": 140,
+    "sixes": 24,
+    "balls": 1007,
+    "dismissals": 40,
+    "fifties": 9,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 104,
+      "matches": 7,
+      "fours": 14,
+      "sixes": 3,
+      "balls": 79,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009",
+      "runs": 418,
+      "matches": 13,
+      "fours": 42,
+      "sixes": 13,
+      "balls": 341,
+      "dismissals": 10,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 44,
+      "matches": 6,
+      "fours": 6,
+      "sixes": 0,
+      "balls": 53,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 226,
+      "matches": 10,
+      "fours": 33,
+      "sixes": 3,
+      "balls": 180,
+      "dismissals": 8,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 285,
+      "matches": 9,
+      "fours": 33,
+      "sixes": 5,
+      "balls": 261,
+      "dismissals": 7,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 76,
+      "matches": 5,
+      "fours": 12,
+      "sixes": 0,
+      "balls": 93,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 263,
+      "matches": 8,
+      "balls": 206,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 230,
+      "matches": 8,
+      "balls": 193,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 196,
+      "matches": 9,
+      "balls": 199,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 107,
+      "matches": 5,
+      "balls": 89,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 105,
+      "matches": 4,
+      "balls": 107,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 79,
+      "matches": 5,
+      "balls": 67,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 71,
+      "matches": 2,
+      "balls": 57,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 53,
+      "matches": 2,
+      "balls": 35,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 34,
+      "matches": 4,
+      "balls": 37,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 10,
+      "matches": 2,
+      "balls": 8,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 5,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 24,
+      "bowler": "JR Hopes"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 11,
+      "bowler": "DR Smith"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 4,
+      "bowler": "Iqbal Abdulla"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3,
+      "bowler": "Harmeet Singh"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "A Kumble"
+    }
+  ]
+}

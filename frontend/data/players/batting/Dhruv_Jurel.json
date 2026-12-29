@@ -1,0 +1,163 @@
+{
+  "name": "Dhruv Jurel",
+  "overall": {
+    "runs": 1195,
+    "matches": 51,
+    "fours": 98,
+    "sixes": 62,
+    "balls": 775,
+    "dismissals": 36,
+    "fifties": 10,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "runs": 152,
+      "matches": 11,
+      "fours": 11,
+      "sixes": 9,
+      "balls": 88,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 195,
+      "matches": 11,
+      "fours": 18,
+      "sixes": 7,
+      "balls": 141,
+      "dismissals": 7,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 333,
+      "matches": 13,
+      "fours": 22,
+      "sixes": 22,
+      "balls": 213,
+      "dismissals": 9,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 515,
+      "matches": 16,
+      "fours": 47,
+      "sixes": 24,
+      "balls": 333,
+      "dismissals": 14,
+      "fifties": 6,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 228,
+      "matches": 6,
+      "balls": 131,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 173,
+      "matches": 5,
+      "balls": 111,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 149,
+      "matches": 5,
+      "balls": 102,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 138,
+      "matches": 6,
+      "balls": 80,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 131,
+      "matches": 6,
+      "balls": 91,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 130,
+      "matches": 7,
+      "balls": 87,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 118,
+      "matches": 6,
+      "balls": 67,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 53,
+      "matches": 4,
+      "balls": 43,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 40,
+      "matches": 4,
+      "balls": 40,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 35,
+      "matches": 2,
+      "balls": 23,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 22,
+      "bowler": "Akash Singh"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 7,
+      "bowler": "A Nortje"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 4,
+      "bowler": "Noor Ahmad"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 3,
+      "bowler": "M Pathirana"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "CV Varun"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "KV Sharma"
+    }
+  ]
+}

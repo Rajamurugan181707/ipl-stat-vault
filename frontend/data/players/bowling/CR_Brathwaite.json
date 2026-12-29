@@ -1,0 +1,116 @@
+{
+  "name": "CR Brathwaite",
+  "overall": {
+    "wickets": 13,
+    "matches": 16,
+    "runs_conceded": 379,
+    "balls": 254,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "matches": 8,
+      "wickets": 7,
+      "runs_conceded": 189,
+      "balls": 139
+    },
+    {
+      "season": "2017",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 67,
+      "balls": 36
+    },
+    {
+      "season": "2018",
+      "matches": 4,
+      "wickets": 5,
+      "runs_conceded": 94,
+      "balls": 61
+    },
+    {
+      "season": "2019",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 29,
+      "balls": 18
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 4,
+      "wickets": 7,
+      "runs_conceded": 92,
+      "balls": 64
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 27,
+      "balls": 24
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 65,
+      "balls": 43
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 38,
+      "balls": 24
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 58,
+      "balls": 33
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 17,
+      "balls": 12
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 16,
+      "balls": 12
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 53,
+      "balls": 36
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 13,
+      "balls": 6
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 11
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    }
+  ]
+}

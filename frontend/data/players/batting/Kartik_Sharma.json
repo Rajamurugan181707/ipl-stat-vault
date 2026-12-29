@@ -1,0 +1,101 @@
+{
+  "name": "Kartik Sharma",
+  "overall": {
+    "runs": 295,
+    "matches": 11,
+    "fours": 24,
+    "sixes": 16,
+    "balls": 216,
+    "dismissals": 9,
+    "fifties": 2,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "runs": 295,
+      "matches": 11,
+      "fours": 24,
+      "sixes": 16,
+      "balls": 216,
+      "dismissals": 9,
+      "fifties": 2,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 91,
+      "matches": 2,
+      "balls": 62,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 72,
+      "matches": 2,
+      "balls": 59,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 41,
+      "matches": 1,
+      "balls": 31,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 34,
+      "matches": 2,
+      "balls": 24,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 32,
+      "matches": 1,
+      "balls": 19,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 18,
+      "matches": 1,
+      "balls": 15,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 6,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 1,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6,
+      "bowler": "KH Pandya"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "Brijesh Sharma"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "Arshad Khan"
+    }
+  ]
+}

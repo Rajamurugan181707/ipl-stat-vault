@@ -1,0 +1,24 @@
+{
+  "team1": "Kochi Tuskers Kerala",
+  "team2": "Mumbai Indians",
+  "total_matches": 1,
+  "t1_wins": 1,
+  "t2_wins": 0,
+  "draws": 0,
+  "t1_avg": 184.0,
+  "t2_avg": 182.0,
+  "t1_max": 184,
+  "t2_max": 182,
+  "matches_list": [
+    {
+      "id": 501210,
+      "season": "2011",
+      "date": "2011-04-15",
+      "venue": "Wankhede Stadium",
+      "winner": "Kochi Tuskers Kerala",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    }
+  ]
+}

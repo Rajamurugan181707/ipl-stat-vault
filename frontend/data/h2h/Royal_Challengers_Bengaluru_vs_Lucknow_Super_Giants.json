@@ -1,0 +1,54 @@
+{
+  "team1": "Lucknow Super Giants",
+  "team2": "Royal Challengers Bengaluru",
+  "total_matches": 4,
+  "t1_wins": 2,
+  "t2_wins": 2,
+  "draws": 0,
+  "t1_avg": 190.8,
+  "t2_avg": 183.8,
+  "t1_max": 227,
+  "t2_max": 230,
+  "matches_list": [
+    {
+      "id": 1529293,
+      "season": "2026",
+      "date": "2026-05-07",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": 9,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1529266,
+      "season": "2026",
+      "date": "2026-04-15",
+      "venue": "M Chinnaswamy Stadium, Bengaluru",
+      "winner": "Royal Challengers Bengaluru",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1473507,
+      "season": "2025",
+      "date": "2025-05-27",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Royal Challengers Bengaluru",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1422133,
+      "season": "2024",
+      "date": "2024-04-02",
+      "venue": "M Chinnaswamy Stadium, Bengaluru",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": 28,
+      "outcome_by_wickets": null
+    }
+  ]
+}

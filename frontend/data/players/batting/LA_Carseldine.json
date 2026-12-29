@@ -1,0 +1,73 @@
+{
+  "name": "LA Carseldine",
+  "overall": {
+    "runs": 81,
+    "matches": 5,
+    "fours": 11,
+    "sixes": 0,
+    "balls": 68,
+    "dismissals": 3,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "runs": 81,
+      "matches": 5,
+      "fours": 11,
+      "sixes": 0,
+      "balls": 68,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 47,
+      "matches": 2,
+      "balls": 43,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 16,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 9,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 9,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "A Kumble"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "WPUJC Vaas"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "Y Venugopal Rao"
+    }
+  ]
+}

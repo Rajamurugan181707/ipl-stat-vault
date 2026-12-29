@@ -1,0 +1,87 @@
+{
+  "name": "DJM Short",
+  "overall": {
+    "runs": 115,
+    "matches": 7,
+    "fours": 11,
+    "sixes": 5,
+    "balls": 99,
+    "dismissals": 7,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2018",
+      "runs": 115,
+      "matches": 7,
+      "fours": 11,
+      "sixes": 5,
+      "balls": 99,
+      "dismissals": 7,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 50,
+      "matches": 2,
+      "balls": 28,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 44,
+      "matches": 1,
+      "balls": 43,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 11,
+      "matches": 1,
+      "balls": 17,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 4,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 4,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 2,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 4,
+      "bowler": "YS Chahal"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "B Kumar"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "N Rana"
+    }
+  ]
+}

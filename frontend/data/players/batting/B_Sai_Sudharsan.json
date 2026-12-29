@@ -1,0 +1,179 @@
+{
+  "name": "B Sai Sudharsan",
+  "overall": {
+    "runs": 2515,
+    "matches": 57,
+    "fours": 258,
+    "sixes": 83,
+    "balls": 1686,
+    "dismissals": 51,
+    "fifties": 20,
+    "hundreds": 3
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "runs": 145,
+      "matches": 5,
+      "fours": 14,
+      "sixes": 3,
+      "balls": 114,
+      "dismissals": 4,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 362,
+      "matches": 8,
+      "fours": 33,
+      "sixes": 12,
+      "balls": 256,
+      "dismissals": 6,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 527,
+      "matches": 12,
+      "fours": 48,
+      "sixes": 17,
+      "balls": 373,
+      "dismissals": 11,
+      "fifties": 2,
+      "hundreds": 1
+    },
+    {
+      "season": "2025",
+      "runs": 759,
+      "matches": 15,
+      "fours": 88,
+      "sixes": 21,
+      "balls": 486,
+      "dismissals": 14,
+      "fifties": 6,
+      "hundreds": 1
+    },
+    {
+      "season": "2026",
+      "runs": 722,
+      "matches": 17,
+      "fours": 75,
+      "sixes": 30,
+      "balls": 457,
+      "dismissals": 16,
+      "fifties": 8,
+      "hundreds": 1
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 470,
+      "matches": 7,
+      "balls": 273,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 362,
+      "matches": 7,
+      "balls": 243,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 327,
+      "matches": 8,
+      "balls": 246,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 295,
+      "matches": 6,
+      "balls": 185,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 271,
+      "matches": 7,
+      "balls": 183,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 250,
+      "matches": 7,
+      "balls": 177,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 217,
+      "matches": 6,
+      "balls": 157,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 180,
+      "matches": 4,
+      "balls": 118,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 123,
+      "matches": 4,
+      "balls": 90,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 20,
+      "matches": 1,
+      "balls": 14,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 39,
+      "bowler": "RD Chahar"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3,
+      "bowler": "M Pathirana"
+    },
+    {
+      "wicket_kind": "hit wicket",
+      "count": 3,
+      "bowler": "KA Pollard"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3,
+      "bowler": "SM Curran"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "A Zampa"
+    },
+    {
+      "wicket_kind": "retired out",
+      "count": 1,
+      "bowler": "Akash Madhwal"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "JR Hazlewood"
+    }
+  ]
+}

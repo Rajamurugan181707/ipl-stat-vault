@@ -1,0 +1,149 @@
+{
+  "name": "AK Markram",
+  "overall": {
+    "wickets": 6,
+    "matches": 24,
+    "runs_conceded": 357,
+    "balls": 223,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2021",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 23,
+      "balls": 24
+    },
+    {
+      "season": "2022",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 64,
+      "balls": 36
+    },
+    {
+      "season": "2023",
+      "matches": 6,
+      "wickets": 1,
+      "runs_conceded": 70,
+      "balls": 49
+    },
+    {
+      "season": "2024",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 15,
+      "balls": 12
+    },
+    {
+      "season": "2025",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 102,
+      "balls": 66
+    },
+    {
+      "season": "2026",
+      "matches": 5,
+      "wickets": 0,
+      "runs_conceded": 83,
+      "balls": 36
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 61,
+      "balls": 36
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 5,
+      "wickets": 2,
+      "runs_conceded": 94,
+      "balls": 56
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 28,
+      "balls": 18
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 38,
+      "balls": 36
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 14,
+      "balls": 6
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 5,
+      "balls": 6
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 32,
+      "balls": 6
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 19,
+      "balls": 19
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 14,
+      "balls": 12
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 4,
+      "wickets": 0,
+      "runs_conceded": 52,
+      "balls": 28
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 2
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Ankit Soni",
+  "overall": {
+    "runs": 7,
+    "matches": 3,
+    "fours": 0,
+    "sixes": 1,
+    "balls": 9,
+    "dismissals": 2,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2017",
+      "runs": 7,
+      "matches": 3,
+      "fours": 0,
+      "sixes": 1,
+      "balls": 9,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 7,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 0,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "bowled",
+      "count": 2,
+      "bowler": "JD Unadkat"
+    }
+  ]
+}

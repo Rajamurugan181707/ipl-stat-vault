@@ -1,0 +1,303 @@
+{
+  "info": {
+    "id": 1178424,
+    "season": "2019",
+    "date": "2019-04-30",
+    "team1": "Royal Challengers Bangalore",
+    "team2": "Rajasthan Royals",
+    "venue": "M.Chinnaswamy Stadium",
+    "city": "Bengaluru",
+    "toss_winner": "Rajasthan Royals",
+    "toss_decision": "field",
+    "winner": null,
+    "outcome_by_runs": null,
+    "outcome_by_wickets": null,
+    "outcome_result": "no result",
+    "player_of_match": null
+  },
+  "squads": {
+    "Rajasthan Royals": [
+      "AM Rahane",
+      "JD Unadkat",
+      "LS Livingstone",
+      "MK Lomror",
+      "O Thomas",
+      "R Parag",
+      "S Gopal",
+      "SPD Smith",
+      "STR Binny",
+      "SV Samson",
+      "VR Aaron"
+    ],
+    "Royal Challengers Bangalore": [
+      "AB de Villiers",
+      "Gurkeerat Singh",
+      "H Klaasen",
+      "K Khejroliya",
+      "MP Stoinis",
+      "Navdeep Saini",
+      "P Negi",
+      "PA Patel",
+      "UT Yadav",
+      "V Kohli",
+      "YS Chahal"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "V Kohli",
+          "runs": 25,
+          "balls": 7,
+          "fours": 1,
+          "sixes": 3,
+          "dismissal": "c LS Livingstone b S Gopal",
+          "strike_rate": 357.14
+        },
+        {
+          "batter": "AB de Villiers",
+          "runs": 10,
+          "balls": 4,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "c R Parag b S Gopal",
+          "strike_rate": 250.0
+        },
+        {
+          "batter": "MP Stoinis",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c SPD Smith b S Gopal",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "H Klaasen",
+          "runs": 6,
+          "balls": 7,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c LS Livingstone b O Thomas",
+          "strike_rate": 85.71
+        },
+        {
+          "batter": "Gurkeerat Singh",
+          "runs": 6,
+          "balls": 3,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c MK Lomror b R Parag",
+          "strike_rate": 200.0
+        },
+        {
+          "batter": "PA Patel",
+          "runs": 8,
+          "balls": 5,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c O Thomas b JD Unadkat",
+          "strike_rate": 160.0
+        },
+        {
+          "batter": "P Negi",
+          "runs": 4,
+          "balls": 3,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c SV Samson b O Thomas",
+          "strike_rate": 133.33
+        },
+        {
+          "batter": "Navdeep Saini",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 0.0
+        }
+      ],
+      "2": [
+        {
+          "batter": "SV Samson",
+          "runs": 28,
+          "balls": 13,
+          "fours": 2,
+          "sixes": 3,
+          "dismissal": "c P Negi b YS Chahal",
+          "strike_rate": 215.38
+        },
+        {
+          "batter": "LS Livingstone",
+          "runs": 11,
+          "balls": 7,
+          "fours": 1,
+          "sixes": 1,
+          "dismissal": "not out",
+          "strike_rate": 157.14
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "VR Aaron",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 23,
+          "wickets": 0,
+          "economy": 23.0
+        },
+        {
+          "bowler": "S Gopal",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 12,
+          "wickets": 3,
+          "economy": 12.0
+        },
+        {
+          "bowler": "R Parag",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 10,
+          "wickets": 1,
+          "economy": 10.0
+        },
+        {
+          "bowler": "JD Unadkat",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 9,
+          "wickets": 1,
+          "economy": 9.0
+        },
+        {
+          "bowler": "O Thomas",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 6,
+          "wickets": 2,
+          "economy": 6.0
+        }
+      ],
+      "2": [
+        {
+          "bowler": "UT Yadav",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 10,
+          "wickets": 0,
+          "economy": 10.0
+        },
+        {
+          "bowler": "Navdeep Saini",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 12,
+          "wickets": 0,
+          "economy": 12.0
+        },
+        {
+          "bowler": "K Khejroliya",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 17,
+          "wickets": 0,
+          "economy": 17.0
+        },
+        {
+          "bowler": "YS Chahal",
+          "overs": "0.2",
+          "maidens": 0,
+          "runs": 0,
+          "wickets": 1,
+          "economy": 0.0
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 0,
+        "noballs": 1,
+        "byes": 2,
+        "legbyes": 0,
+        "penalty": 0,
+        "total": 3
+      },
+      "2": {
+        "wides": 0,
+        "noballs": 0,
+        "byes": 1,
+        "legbyes": 1,
+        "penalty": 0,
+        "total": 2
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 62,
+        "wickets": 7,
+        "overs": "5.0"
+      },
+      "2": {
+        "runs": 41,
+        "wickets": 1,
+        "overs": "3.2"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 23,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 35,
+        "wickets": 3
+      },
+      {
+        "over": 3,
+        "runs": 45,
+        "wickets": 4
+      },
+      {
+        "over": 4,
+        "runs": 54,
+        "wickets": 5
+      },
+      {
+        "over": 5,
+        "runs": 62,
+        "wickets": 7
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 10,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 22,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 40,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 41,
+        "wickets": 1
+      }
+    ]
+  }
+}

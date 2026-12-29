@@ -1,0 +1,221 @@
+{
+  "name": "JP Duminy",
+  "overall": {
+    "runs": 2029,
+    "matches": 75,
+    "fours": 126,
+    "sixes": 79,
+    "balls": 1636,
+    "dismissals": 48,
+    "fifties": 14,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "runs": 372,
+      "matches": 12,
+      "fours": 26,
+      "sixes": 11,
+      "balls": 325,
+      "dismissals": 8,
+      "fifties": 5,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 157,
+      "matches": 7,
+      "fours": 13,
+      "sixes": 5,
+      "balls": 131,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 205,
+      "matches": 10,
+      "fours": 9,
+      "sixes": 8,
+      "balls": 174,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 244,
+      "matches": 9,
+      "fours": 13,
+      "sixes": 11,
+      "balls": 190,
+      "dismissals": 3,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 410,
+      "matches": 14,
+      "fours": 22,
+      "sixes": 20,
+      "balls": 305,
+      "dismissals": 8,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 414,
+      "matches": 13,
+      "fours": 27,
+      "sixes": 20,
+      "balls": 315,
+      "dismissals": 9,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 191,
+      "matches": 8,
+      "fours": 13,
+      "sixes": 3,
+      "balls": 156,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 36,
+      "matches": 2,
+      "fours": 3,
+      "sixes": 1,
+      "balls": 40,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 426,
+      "matches": 12,
+      "balls": 307,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 278,
+      "matches": 9,
+      "balls": 227,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 261,
+      "matches": 8,
+      "balls": 196,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 246,
+      "matches": 10,
+      "balls": 199,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 170,
+      "matches": 7,
+      "balls": 165,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 148,
+      "matches": 8,
+      "balls": 122,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 107,
+      "matches": 5,
+      "balls": 84,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 102,
+      "matches": 6,
+      "balls": 69,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 99,
+      "matches": 2,
+      "balls": 88,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 83,
+      "matches": 4,
+      "balls": 83,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 61,
+      "matches": 2,
+      "balls": 50,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 48,
+      "matches": 2,
+      "balls": 46,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 30,
+      "bowler": "PP Ojha"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 10,
+      "bowler": "SK Trivedi"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 6,
+      "bowler": "C de Grandhomme"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 3,
+      "bowler": "MS Gony"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "Harbhajan Singh"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "DR Smith"
+    }
+  ]
+}

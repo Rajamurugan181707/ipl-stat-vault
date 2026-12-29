@@ -1,0 +1,118 @@
+{
+  "name": "MJ Guptill",
+  "overall": {
+    "runs": 271,
+    "matches": 13,
+    "fours": 24,
+    "sixes": 15,
+    "balls": 197,
+    "dismissals": 12,
+    "fifties": 1,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "runs": 57,
+      "matches": 3,
+      "fours": 3,
+      "sixes": 3,
+      "balls": 55,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 132,
+      "matches": 7,
+      "fours": 17,
+      "sixes": 5,
+      "balls": 88,
+      "dismissals": 6,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 82,
+      "matches": 3,
+      "fours": 4,
+      "sixes": 7,
+      "balls": 54,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 98,
+      "matches": 2,
+      "balls": 69,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 52,
+      "matches": 2,
+      "balls": 30,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 39,
+      "matches": 2,
+      "balls": 33,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 36,
+      "matches": 1,
+      "balls": 19,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 25,
+      "matches": 2,
+      "balls": 15,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 12,
+      "matches": 1,
+      "balls": 16,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 9,
+      "matches": 2,
+      "balls": 14,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 10,
+      "bowler": "B Kumar"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "SP Narine"
+    }
+  ]
+}

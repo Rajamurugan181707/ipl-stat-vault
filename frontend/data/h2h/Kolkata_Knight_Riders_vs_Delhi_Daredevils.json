@@ -1,0 +1,224 @@
+{
+  "team1": "Delhi Daredevils",
+  "team2": "Kolkata Knight Riders",
+  "total_matches": 21,
+  "t1_wins": 8,
+  "t2_wins": 13,
+  "draws": 0,
+  "t1_avg": 148.6,
+  "t2_avg": 150.0,
+  "t1_max": 219,
+  "t2_max": 200,
+  "matches_list": [
+    {
+      "id": 1136586,
+      "season": "2018",
+      "date": "2018-04-27",
+      "venue": "Arun Jaitley Stadium",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": 55,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136573,
+      "season": "2018",
+      "date": "2018-04-16",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 71,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1082622,
+      "season": "2017",
+      "date": "2017-04-28",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1082608,
+      "season": "2017",
+      "date": "2017-04-17",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 980951,
+      "season": "2016",
+      "date": "2016-04-30",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": 27,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 980903,
+      "season": "2016",
+      "date": "2016-04-10",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 829761,
+      "season": "2015",
+      "date": "2015-05-07",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 13,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829739,
+      "season": "2015",
+      "date": "2015-04-20",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 733985,
+      "season": "2014",
+      "date": "2014-05-07",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 729289,
+      "season": "2014",
+      "date": "2014-04-19",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 598040,
+      "season": "2013",
+      "date": "2013-05-01",
+      "venue": "Shaheed Veer Narayan Singh International Stadium",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 597998,
+      "season": "2013",
+      "date": "2013-04-03",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 548378,
+      "season": "2012",
+      "date": "2012-05-22",
+      "venue": "Subrata Roy Sahara Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 18,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548357,
+      "season": "2012",
+      "date": "2012-05-07",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 548307,
+      "season": "2012",
+      "date": "2012-04-05",
+      "venue": "Eden Gardens",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 501230,
+      "season": "2011",
+      "date": "2011-04-28",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 17,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419144,
+      "season": "2009/10",
+      "date": "2010-04-07",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 14,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419131,
+      "season": "2009/10",
+      "date": "2010-03-29",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": 40,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392219,
+      "season": "2009",
+      "date": "2009-05-10",
+      "venue": "New Wanderers Stadium",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 392211,
+      "season": "2009",
+      "date": "2009-05-05",
+      "venue": "Kingsmead",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 336017,
+      "season": "2007/08",
+      "date": "2008-05-13",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 23,
+      "outcome_by_wickets": null
+    }
+  ]
+}

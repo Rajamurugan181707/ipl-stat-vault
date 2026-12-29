@@ -1,0 +1,140 @@
+{
+  "name": "Ashutosh Sharma",
+  "overall": {
+    "runs": 564,
+    "matches": 26,
+    "fours": 39,
+    "sixes": 40,
+    "balls": 334,
+    "dismissals": 19,
+    "fifties": 2,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "runs": 189,
+      "matches": 9,
+      "fours": 10,
+      "sixes": 15,
+      "balls": 113,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 204,
+      "matches": 9,
+      "fours": 14,
+      "sixes": 13,
+      "balls": 127,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 171,
+      "matches": 8,
+      "fours": 15,
+      "sixes": 12,
+      "balls": 94,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 106,
+      "matches": 5,
+      "balls": 58,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 96,
+      "matches": 3,
+      "balls": 58,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 90,
+      "matches": 4,
+      "balls": 54,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 71,
+      "matches": 3,
+      "balls": 44,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 66,
+      "matches": 1,
+      "balls": 31,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 64,
+      "matches": 3,
+      "balls": 45,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 37,
+      "matches": 4,
+      "balls": 26,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 24,
+      "matches": 1,
+      "balls": 10,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 10,
+      "matches": 2,
+      "balls": 8,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 13,
+      "bowler": "DG Nalkande"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 3,
+      "bowler": "M Pathirana"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "MJ Santner"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "Mohammed Siraj"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "B Kumar"
+    }
+  ]
+}

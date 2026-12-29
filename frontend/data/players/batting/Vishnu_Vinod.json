@@ -1,0 +1,102 @@
+{
+  "name": "Vishnu Vinod",
+  "overall": {
+    "runs": 71,
+    "matches": 7,
+    "fours": 4,
+    "sixes": 4,
+    "balls": 65,
+    "dismissals": 6,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2017",
+      "runs": 19,
+      "matches": 3,
+      "fours": 1,
+      "sixes": 1,
+      "balls": 26,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 37,
+      "matches": 3,
+      "fours": 2,
+      "sixes": 2,
+      "balls": 31,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 15,
+      "matches": 1,
+      "fours": 1,
+      "sixes": 1,
+      "balls": 8,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 35,
+      "matches": 2,
+      "balls": 27,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 15,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 12,
+      "matches": 2,
+      "balls": 14,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 7,
+      "matches": 1,
+      "balls": 12,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 2,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 4,
+      "bowler": "Sandeep Sharma"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "Z Khan"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "PJ Cummins"
+    }
+  ]
+}

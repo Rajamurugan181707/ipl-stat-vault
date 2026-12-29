@@ -1,0 +1,173 @@
+{
+  "name": "R Tewatia",
+  "overall": {
+    "wickets": 32,
+    "matches": 52,
+    "runs_conceded": 1111,
+    "balls": 843,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2014",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 59,
+      "balls": 54
+    },
+    {
+      "season": "2015",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 31,
+      "balls": 18
+    },
+    {
+      "season": "2017",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 49,
+      "balls": 54
+    },
+    {
+      "season": "2018",
+      "matches": 8,
+      "wickets": 6,
+      "runs_conceded": 173,
+      "balls": 132
+    },
+    {
+      "season": "2019",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 42,
+      "balls": 38
+    },
+    {
+      "season": "2020/21",
+      "matches": 14,
+      "wickets": 10,
+      "runs_conceded": 326,
+      "balls": 276
+    },
+    {
+      "season": "2021",
+      "matches": 13,
+      "wickets": 8,
+      "runs_conceded": 340,
+      "balls": 222
+    },
+    {
+      "season": "2022",
+      "matches": 5,
+      "wickets": 0,
+      "runs_conceded": 76,
+      "balls": 36
+    },
+    {
+      "season": "2023",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 15,
+      "balls": 13
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 8,
+      "wickets": 10,
+      "runs_conceded": 131,
+      "balls": 114
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 6,
+      "wickets": 8,
+      "runs_conceded": 158,
+      "balls": 114
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 7,
+      "wickets": 4,
+      "runs_conceded": 144,
+      "balls": 104
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 6,
+      "wickets": 3,
+      "runs_conceded": 126,
+      "balls": 96
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 7,
+      "wickets": 2,
+      "runs_conceded": 164,
+      "balls": 121
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 6,
+      "wickets": 2,
+      "runs_conceded": 147,
+      "balls": 114
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 5,
+      "wickets": 2,
+      "runs_conceded": 109,
+      "balls": 90
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 72,
+      "balls": 36
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 14,
+      "balls": 18
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 38,
+      "balls": 30
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 8,
+      "balls": 6
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 22
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 6
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    }
+  ]
+}

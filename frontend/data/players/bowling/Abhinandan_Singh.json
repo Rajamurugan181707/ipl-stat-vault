@@ -1,0 +1,49 @@
+{
+  "name": "Abhinandan Singh",
+  "overall": {
+    "wickets": 3,
+    "matches": 3,
+    "runs_conceded": 122,
+    "balls": 58,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 122,
+      "balls": 58
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 30,
+      "balls": 22
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 38,
+      "balls": 18
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 54,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3
+    }
+  ]
+}

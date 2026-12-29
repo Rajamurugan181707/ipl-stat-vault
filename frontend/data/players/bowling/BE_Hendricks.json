@@ -1,0 +1,88 @@
+{
+  "name": "BE Hendricks",
+  "overall": {
+    "wickets": 9,
+    "matches": 7,
+    "runs_conceded": 235,
+    "balls": 150,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2014",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 126,
+      "balls": 72
+    },
+    {
+      "season": "2015",
+      "matches": 4,
+      "wickets": 5,
+      "runs_conceded": 109,
+      "balls": 78
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 36,
+      "balls": 24
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 40,
+      "balls": 24
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 9,
+      "balls": 12
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 33,
+      "balls": 24
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 35,
+      "balls": 24
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 25,
+      "balls": 18
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 57,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 8
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

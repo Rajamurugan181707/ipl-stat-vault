@@ -1,0 +1,113 @@
+{
+  "name": "K Kartikeya",
+  "overall": {
+    "wickets": 12,
+    "matches": 16,
+    "runs_conceded": 407,
+    "balls": 282,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "matches": 4,
+      "wickets": 5,
+      "runs_conceded": 102,
+      "balls": 78
+    },
+    {
+      "season": "2023",
+      "matches": 8,
+      "wickets": 5,
+      "runs_conceded": 227,
+      "balls": 156
+    },
+    {
+      "season": "2025",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 78,
+      "balls": 48
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 120,
+      "balls": 72
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 56,
+      "balls": 48
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 32,
+      "balls": 18
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 25,
+      "balls": 18
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 35,
+      "balls": 24
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 33,
+      "balls": 36
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 45,
+      "balls": 30
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 39,
+      "balls": 24
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 22,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    }
+  ]
+}

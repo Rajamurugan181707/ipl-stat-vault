@@ -1,0 +1,486 @@
+{
+  "info": {
+    "id": 1216506,
+    "season": "2020/21",
+    "date": "2020-11-01",
+    "team1": "Kings XI Punjab",
+    "team2": "Chennai Super Kings",
+    "venue": "Sheikh Zayed Stadium",
+    "city": "Abu Dhabi",
+    "toss_winner": "Chennai Super Kings",
+    "toss_decision": "field",
+    "winner": "Chennai Super Kings",
+    "outcome_by_runs": null,
+    "outcome_by_wickets": 9,
+    "outcome_result": null,
+    "player_of_match": "RD Gaikwad"
+  },
+  "squads": {
+    "Chennai Super Kings": [
+      "AT Rayudu",
+      "DL Chahar",
+      "F du Plessis",
+      "Imran Tahir",
+      "L Ngidi",
+      "MS Dhoni",
+      "N Jagadeesan",
+      "RA Jadeja",
+      "RD Gaikwad",
+      "SM Curran",
+      "SN Thakur"
+    ],
+    "Kings XI Punjab": [
+      "CH Gayle",
+      "CJ Jordan",
+      "DJ Hooda",
+      "JDS Neesham",
+      "KL Rahul",
+      "M Ashwin",
+      "MA Agarwal",
+      "Mandeep Singh",
+      "Mohammed Shami",
+      "N Pooran",
+      "Ravi Bishnoi"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "KL Rahul",
+          "runs": 29,
+          "balls": 27,
+          "fours": 3,
+          "sixes": 1,
+          "dismissal": "b L Ngidi",
+          "strike_rate": 107.41
+        },
+        {
+          "batter": "MA Agarwal",
+          "runs": 26,
+          "balls": 15,
+          "fours": 5,
+          "sixes": 0,
+          "dismissal": "b L Ngidi",
+          "strike_rate": 173.33
+        },
+        {
+          "batter": "CH Gayle",
+          "runs": 12,
+          "balls": 19,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "lbw b Imran Tahir",
+          "strike_rate": 63.16
+        },
+        {
+          "batter": "N Pooran",
+          "runs": 2,
+          "balls": 6,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c MS Dhoni b SN Thakur",
+          "strike_rate": 33.33
+        },
+        {
+          "batter": "Mandeep Singh",
+          "runs": 14,
+          "balls": 15,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "b RA Jadeja",
+          "strike_rate": 93.33
+        },
+        {
+          "batter": "DJ Hooda",
+          "runs": 62,
+          "balls": 30,
+          "fours": 3,
+          "sixes": 4,
+          "dismissal": "not out",
+          "strike_rate": 206.67
+        },
+        {
+          "batter": "JDS Neesham",
+          "runs": 2,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c RD Gaikwad b L Ngidi",
+          "strike_rate": 66.67
+        },
+        {
+          "batter": "CJ Jordan",
+          "runs": 4,
+          "balls": 5,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 80.0
+        }
+      ],
+      "2": [
+        {
+          "batter": "RD Gaikwad",
+          "runs": 62,
+          "balls": 49,
+          "fours": 6,
+          "sixes": 1,
+          "dismissal": "not out",
+          "strike_rate": 126.53
+        },
+        {
+          "batter": "F du Plessis",
+          "runs": 48,
+          "balls": 34,
+          "fours": 4,
+          "sixes": 2,
+          "dismissal": "c KL Rahul b CJ Jordan",
+          "strike_rate": 141.18
+        },
+        {
+          "batter": "AT Rayudu",
+          "runs": 30,
+          "balls": 30,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 100.0
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "DL Chahar",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 30,
+          "wickets": 0,
+          "economy": 10.0
+        },
+        {
+          "bowler": "SM Curran",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 15,
+          "wickets": 0,
+          "economy": 7.5
+        },
+        {
+          "bowler": "SN Thakur",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 27,
+          "wickets": 1,
+          "economy": 6.75
+        },
+        {
+          "bowler": "L Ngidi",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 39,
+          "wickets": 3,
+          "economy": 9.75
+        },
+        {
+          "bowler": "Imran Tahir",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 24,
+          "wickets": 1,
+          "economy": 6.0
+        },
+        {
+          "bowler": "RA Jadeja",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 17,
+          "wickets": 1,
+          "economy": 5.67
+        }
+      ],
+      "2": [
+        {
+          "bowler": "JDS Neesham",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 26,
+          "wickets": 0,
+          "economy": 8.67
+        },
+        {
+          "bowler": "Mohammed Shami",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 29,
+          "wickets": 0,
+          "economy": 7.25
+        },
+        {
+          "bowler": "CJ Jordan",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 31,
+          "wickets": 1,
+          "economy": 10.33
+        },
+        {
+          "bowler": "Ravi Bishnoi",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 39,
+          "wickets": 0,
+          "economy": 9.75
+        },
+        {
+          "bowler": "M Ashwin",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 17,
+          "wickets": 0,
+          "economy": 4.25
+        },
+        {
+          "bowler": "CH Gayle",
+          "overs": "0.5",
+          "maidens": 0,
+          "runs": 5,
+          "wickets": 0,
+          "economy": 6.0
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 1,
+        "noballs": 0,
+        "byes": 1,
+        "legbyes": 0,
+        "penalty": 0,
+        "total": 2
+      },
+      "2": {
+        "wides": 7,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 7,
+        "penalty": 0,
+        "total": 14
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 153,
+        "wickets": 6,
+        "overs": "20.0"
+      },
+      "2": {
+        "runs": 154,
+        "wickets": 1,
+        "overs": "18.5"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 10,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 14,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 23,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 34,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 44,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 53,
+        "wickets": 1
+      },
+      {
+        "over": 7,
+        "runs": 56,
+        "wickets": 1
+      },
+      {
+        "over": 8,
+        "runs": 61,
+        "wickets": 1
+      },
+      {
+        "over": 9,
+        "runs": 62,
+        "wickets": 2
+      },
+      {
+        "over": 10,
+        "runs": 65,
+        "wickets": 2
+      },
+      {
+        "over": 11,
+        "runs": 69,
+        "wickets": 3
+      },
+      {
+        "over": 12,
+        "runs": 73,
+        "wickets": 4
+      },
+      {
+        "over": 13,
+        "runs": 77,
+        "wickets": 4
+      },
+      {
+        "over": 14,
+        "runs": 88,
+        "wickets": 4
+      },
+      {
+        "over": 15,
+        "runs": 95,
+        "wickets": 4
+      },
+      {
+        "over": 16,
+        "runs": 107,
+        "wickets": 4
+      },
+      {
+        "over": 17,
+        "runs": 113,
+        "wickets": 5
+      },
+      {
+        "over": 18,
+        "runs": 129,
+        "wickets": 6
+      },
+      {
+        "over": 19,
+        "runs": 139,
+        "wickets": 6
+      },
+      {
+        "over": 20,
+        "runs": 153,
+        "wickets": 6
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 6,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 11,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 22,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 32,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 44,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 57,
+        "wickets": 0
+      },
+      {
+        "over": 7,
+        "runs": 62,
+        "wickets": 0
+      },
+      {
+        "over": 8,
+        "runs": 69,
+        "wickets": 0
+      },
+      {
+        "over": 9,
+        "runs": 72,
+        "wickets": 0
+      },
+      {
+        "over": 10,
+        "runs": 84,
+        "wickets": 1
+      },
+      {
+        "over": 11,
+        "runs": 89,
+        "wickets": 1
+      },
+      {
+        "over": 12,
+        "runs": 99,
+        "wickets": 1
+      },
+      {
+        "over": 13,
+        "runs": 103,
+        "wickets": 1
+      },
+      {
+        "over": 14,
+        "runs": 113,
+        "wickets": 1
+      },
+      {
+        "over": 15,
+        "runs": 118,
+        "wickets": 1
+      },
+      {
+        "over": 16,
+        "runs": 130,
+        "wickets": 1
+      },
+      {
+        "over": 17,
+        "runs": 138,
+        "wickets": 1
+      },
+      {
+        "over": 18,
+        "runs": 149,
+        "wickets": 1
+      },
+      {
+        "over": 19,
+        "runs": 154,
+        "wickets": 1
+      }
+    ]
+  }
+}

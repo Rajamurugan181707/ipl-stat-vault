@@ -1,0 +1,243 @@
+{
+  "name": "STR Binny",
+  "overall": {
+    "runs": 880,
+    "matches": 66,
+    "fours": 66,
+    "sixes": 35,
+    "balls": 683,
+    "dismissals": 43,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009/10",
+      "runs": 8,
+      "matches": 1,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 5,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 37,
+      "matches": 2,
+      "fours": 2,
+      "sixes": 1,
+      "balls": 31,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 90,
+      "matches": 6,
+      "fours": 9,
+      "sixes": 3,
+      "balls": 67,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 293,
+      "matches": 16,
+      "fours": 25,
+      "sixes": 12,
+      "balls": 199,
+      "dismissals": 8,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 123,
+      "matches": 11,
+      "fours": 4,
+      "sixes": 5,
+      "balls": 121,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 74,
+      "matches": 8,
+      "fours": 7,
+      "sixes": 1,
+      "balls": 66,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 63,
+      "matches": 5,
+      "fours": 5,
+      "sixes": 4,
+      "balls": 39,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 78,
+      "matches": 7,
+      "fours": 6,
+      "sixes": 3,
+      "balls": 76,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 44,
+      "matches": 5,
+      "fours": 2,
+      "sixes": 2,
+      "balls": 39,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 70,
+      "matches": 5,
+      "fours": 5,
+      "sixes": 4,
+      "balls": 40,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 173,
+      "matches": 8,
+      "balls": 123,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 136,
+      "matches": 10,
+      "balls": 105,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 123,
+      "matches": 9,
+      "balls": 93,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 118,
+      "matches": 9,
+      "balls": 109,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 80,
+      "matches": 6,
+      "balls": 64,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 73,
+      "matches": 5,
+      "balls": 53,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 72,
+      "matches": 10,
+      "balls": 62,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 39,
+      "matches": 3,
+      "balls": 22,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 21,
+      "matches": 1,
+      "balls": 15,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 19,
+      "matches": 2,
+      "balls": 15,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 19,
+      "matches": 2,
+      "balls": 14,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 7,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 27,
+      "bowler": "B Kumar"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 6,
+      "bowler": "AJ Tye"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 6,
+      "bowler": "SN Thakur"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 3,
+      "bowler": "Kuldeep Yadav"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3,
+      "bowler": "LR Shukla"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "SN Thakur"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "team1": "Chennai Super Kings",
+  "team2": "Delhi Capitals",
+  "total_matches": 15,
+  "t1_wins": 9,
+  "t2_wins": 6,
+  "draws": 0,
+  "t1_avg": 172.3,
+  "t2_avg": 158.3,
+  "t1_max": 223,
+  "t2_max": 191,
+  "matches_list": [
+    {
+      "id": 1529291,
+      "season": "2026",
+      "date": "2026-05-05",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1527691,
+      "season": "2026",
+      "date": "2026-04-11",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 23,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473454,
+      "season": "2025",
+      "date": "2025-04-05",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 25,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1422131,
+      "season": "2024",
+      "date": "2024-03-31",
+      "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 20,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359541,
+      "season": "2023",
+      "date": "2023-05-20",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 77,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359529,
+      "season": "2023",
+      "date": "2023-05-10",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 27,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304101,
+      "season": "2022",
+      "date": "2022-05-08",
+      "venue": "Dr DY Patil Sports Academy, Mumbai",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 91,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1254114,
+      "season": "2021",
+      "date": "2021-10-10",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1254110,
+      "season": "2021",
+      "date": "2021-10-04",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 1254059,
+      "season": "2021",
+      "date": "2021-04-10",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1216509,
+      "season": "2020/21",
+      "date": "2020-10-17",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1216539,
+      "season": "2020/21",
+      "date": "2020-09-25",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 44,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1181767,
+      "season": "2019",
+      "date": "2019-05-10",
+      "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1178425,
+      "season": "2019",
+      "date": "2019-05-01",
+      "venue": "MA Chidambaram Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 80,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1175360,
+      "season": "2019",
+      "date": "2019-03-26",
+      "venue": "Arun Jaitley Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    }
+  ]
+}

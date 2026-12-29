@@ -1,0 +1,322 @@
+{
+  "name": "SA Yadav",
+  "overall": {
+    "runs": 4581,
+    "matches": 164,
+    "fours": 482,
+    "sixes": 178,
+    "balls": 3084,
+    "dismissals": 133,
+    "fifties": 31,
+    "hundreds": 2
+  },
+  "seasons": [
+    {
+      "season": "2012",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 4,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 164,
+      "matches": 10,
+      "fours": 16,
+      "sixes": 5,
+      "balls": 118,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 157,
+      "matches": 13,
+      "fours": 12,
+      "sixes": 8,
+      "balls": 113,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 182,
+      "matches": 11,
+      "fours": 18,
+      "sixes": 5,
+      "balls": 143,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 105,
+      "matches": 7,
+      "fours": 8,
+      "sixes": 3,
+      "balls": 88,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 512,
+      "matches": 14,
+      "fours": 61,
+      "sixes": 16,
+      "balls": 384,
+      "dismissals": 14,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 424,
+      "matches": 15,
+      "fours": 45,
+      "sixes": 10,
+      "balls": 324,
+      "dismissals": 13,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 480,
+      "matches": 15,
+      "fours": 61,
+      "sixes": 11,
+      "balls": 331,
+      "dismissals": 9,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 317,
+      "matches": 14,
+      "fours": 40,
+      "sixes": 10,
+      "balls": 221,
+      "dismissals": 14,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 303,
+      "matches": 8,
+      "fours": 23,
+      "sixes": 16,
+      "balls": 208,
+      "dismissals": 7,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 605,
+      "matches": 16,
+      "fours": 65,
+      "sixes": 28,
+      "balls": 334,
+      "dismissals": 14,
+      "fifties": 5,
+      "hundreds": 1
+    },
+    {
+      "season": "2024",
+      "runs": 345,
+      "matches": 11,
+      "fours": 36,
+      "sixes": 18,
+      "balls": 206,
+      "dismissals": 10,
+      "fifties": 3,
+      "hundreds": 1
+    },
+    {
+      "season": "2025",
+      "runs": 717,
+      "matches": 16,
+      "fours": 69,
+      "sixes": 38,
+      "balls": 427,
+      "dismissals": 11,
+      "fifties": 5,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 270,
+      "matches": 13,
+      "fours": 28,
+      "sixes": 10,
+      "balls": 183,
+      "dismissals": 13,
+      "fifties": 2,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 578,
+      "matches": 17,
+      "balls": 394,
+      "dismissals": 15
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 505,
+      "matches": 20,
+      "balls": 327,
+      "dismissals": 14
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 505,
+      "matches": 15,
+      "balls": 329,
+      "dismissals": 12
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 494,
+      "matches": 19,
+      "balls": 390,
+      "dismissals": 17
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 425,
+      "matches": 17,
+      "balls": 280,
+      "dismissals": 12
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 410,
+      "matches": 14,
+      "balls": 298,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 378,
+      "matches": 9,
+      "balls": 234,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 331,
+      "matches": 8,
+      "balls": 192,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 228,
+      "matches": 12,
+      "balls": 154,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 227,
+      "matches": 9,
+      "balls": 150,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 143,
+      "matches": 7,
+      "balls": 88,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 132,
+      "matches": 7,
+      "balls": 84,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 113,
+      "matches": 4,
+      "balls": 68,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 60,
+      "matches": 1,
+      "balls": 49,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 30,
+      "matches": 1,
+      "balls": 16,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 22,
+      "matches": 3,
+      "balls": 27,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 0,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 104,
+      "bowler": "SL Malinga"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 13,
+      "bowler": "UT Yadav"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 8,
+      "bowler": "R Tewatia"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 6,
+      "bowler": "Basil Thampi"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 4,
+      "bowler": "V Shankar"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2,
+      "bowler": "S Nadeem"
+    }
+  ]
+}

@@ -1,0 +1,499 @@
+{
+  "info": {
+    "id": 598058,
+    "season": "2013",
+    "date": "2013-05-12",
+    "team1": "Rajasthan Royals",
+    "team2": "Chennai Super Kings",
+    "venue": "Sawai Mansingh Stadium",
+    "city": "Jaipur",
+    "toss_winner": "Rajasthan Royals",
+    "toss_decision": "field",
+    "winner": "Rajasthan Royals",
+    "outcome_by_runs": null,
+    "outcome_by_wickets": 5,
+    "outcome_result": null,
+    "player_of_match": "SR Watson"
+  },
+  "squads": {
+    "Chennai Super Kings": [
+      "CH Morris",
+      "DJ Bravo",
+      "JO Holder",
+      "M Vijay",
+      "MEK Hussey",
+      "MM Sharma",
+      "MS Dhoni",
+      "R Ashwin",
+      "RA Jadeja",
+      "S Badrinath",
+      "SK Raina"
+    ],
+    "Rajasthan Royals": [
+      "AM Rahane",
+      "BJ Hodge",
+      "DH Yagnik",
+      "JP Faulkner",
+      "KK Cooper",
+      "R Dravid",
+      "SK Trivedi",
+      "SR Watson",
+      "STR Binny",
+      "SV Samson",
+      "VS Malik"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "MEK Hussey",
+          "runs": 40,
+          "balls": 40,
+          "fours": 6,
+          "sixes": 0,
+          "dismissal": "b STR Binny",
+          "strike_rate": 100.0
+        },
+        {
+          "batter": "M Vijay",
+          "runs": 55,
+          "balls": 50,
+          "fours": 6,
+          "sixes": 0,
+          "dismissal": "run out (DH Yagnik)",
+          "strike_rate": 110.0
+        },
+        {
+          "batter": "SK Raina",
+          "runs": 1,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c SV Samson b KK Cooper",
+          "strike_rate": 50.0
+        },
+        {
+          "batter": "MS Dhoni",
+          "runs": 2,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c SR Watson b KK Cooper",
+          "strike_rate": 66.67
+        },
+        {
+          "batter": "RA Jadeja",
+          "runs": 12,
+          "balls": 14,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 85.71
+        },
+        {
+          "batter": "DJ Bravo",
+          "runs": 23,
+          "balls": 11,
+          "fours": 4,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 209.09
+        }
+      ],
+      "2": [
+        {
+          "batter": "R Dravid",
+          "runs": 22,
+          "balls": 28,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "c MS Dhoni b CH Morris",
+          "strike_rate": 78.57
+        },
+        {
+          "batter": "AM Rahane",
+          "runs": 9,
+          "balls": 10,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c M Vijay b JO Holder",
+          "strike_rate": 90.0
+        },
+        {
+          "batter": "JP Faulkner",
+          "runs": 1,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "b JO Holder",
+          "strike_rate": 50.0
+        },
+        {
+          "batter": "SV Samson",
+          "runs": 0,
+          "balls": 5,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c MS Dhoni b MM Sharma",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "SR Watson",
+          "runs": 70,
+          "balls": 34,
+          "fours": 6,
+          "sixes": 6,
+          "dismissal": "b DJ Bravo",
+          "strike_rate": 205.88
+        },
+        {
+          "batter": "STR Binny",
+          "runs": 41,
+          "balls": 23,
+          "fours": 2,
+          "sixes": 3,
+          "dismissal": "not out",
+          "strike_rate": 178.26
+        },
+        {
+          "batter": "BJ Hodge",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 0.0
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "VS Malik",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 19,
+          "wickets": 0,
+          "economy": 6.33
+        },
+        {
+          "bowler": "JP Faulkner",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 23,
+          "wickets": 0,
+          "economy": 5.75
+        },
+        {
+          "bowler": "SR Watson",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 23,
+          "wickets": 0,
+          "economy": 5.75
+        },
+        {
+          "bowler": "SK Trivedi",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 22,
+          "wickets": 0,
+          "economy": 11.0
+        },
+        {
+          "bowler": "KK Cooper",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 32,
+          "wickets": 2,
+          "economy": 8.0
+        },
+        {
+          "bowler": "STR Binny",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 17,
+          "wickets": 1,
+          "economy": 5.67
+        }
+      ],
+      "2": [
+        {
+          "bowler": "MM Sharma",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 21,
+          "wickets": 1,
+          "economy": 5.25
+        },
+        {
+          "bowler": "JO Holder",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 20,
+          "wickets": 2,
+          "economy": 5.0
+        },
+        {
+          "bowler": "CH Morris",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 36,
+          "wickets": 1,
+          "economy": 9.0
+        },
+        {
+          "bowler": "DJ Bravo",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 35,
+          "wickets": 1,
+          "economy": 11.67
+        },
+        {
+          "bowler": "R Ashwin",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 23,
+          "wickets": 0,
+          "economy": 23.0
+        },
+        {
+          "bowler": "RA Jadeja",
+          "overs": "1.1",
+          "maidens": 0,
+          "runs": 9,
+          "wickets": 0,
+          "economy": 7.71
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 3,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 5,
+        "penalty": 0,
+        "total": 8
+      },
+      "2": {
+        "wides": 1,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 0,
+        "penalty": 0,
+        "total": 1
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 141,
+        "wickets": 4,
+        "overs": "20.0"
+      },
+      "2": {
+        "runs": 144,
+        "wickets": 5,
+        "overs": "17.1"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 3,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 7,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 16,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 22,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 26,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 37,
+        "wickets": 0
+      },
+      {
+        "over": 7,
+        "runs": 44,
+        "wickets": 0
+      },
+      {
+        "over": 8,
+        "runs": 59,
+        "wickets": 0
+      },
+      {
+        "over": 9,
+        "runs": 66,
+        "wickets": 0
+      },
+      {
+        "over": 10,
+        "runs": 75,
+        "wickets": 0
+      },
+      {
+        "over": 11,
+        "runs": 82,
+        "wickets": 0
+      },
+      {
+        "over": 12,
+        "runs": 86,
+        "wickets": 1
+      },
+      {
+        "over": 13,
+        "runs": 89,
+        "wickets": 3
+      },
+      {
+        "over": 14,
+        "runs": 94,
+        "wickets": 3
+      },
+      {
+        "over": 15,
+        "runs": 100,
+        "wickets": 3
+      },
+      {
+        "over": 16,
+        "runs": 105,
+        "wickets": 3
+      },
+      {
+        "over": 17,
+        "runs": 113,
+        "wickets": 3
+      },
+      {
+        "over": 18,
+        "runs": 116,
+        "wickets": 4
+      },
+      {
+        "over": 19,
+        "runs": 130,
+        "wickets": 4
+      },
+      {
+        "over": 20,
+        "runs": 141,
+        "wickets": 4
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 2,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 3,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 14,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 18,
+        "wickets": 2
+      },
+      {
+        "over": 5,
+        "runs": 19,
+        "wickets": 3
+      },
+      {
+        "over": 6,
+        "runs": 24,
+        "wickets": 3
+      },
+      {
+        "over": 7,
+        "runs": 31,
+        "wickets": 3
+      },
+      {
+        "over": 8,
+        "runs": 35,
+        "wickets": 3
+      },
+      {
+        "over": 9,
+        "runs": 43,
+        "wickets": 3
+      },
+      {
+        "over": 10,
+        "runs": 49,
+        "wickets": 4
+      },
+      {
+        "over": 11,
+        "runs": 72,
+        "wickets": 4
+      },
+      {
+        "over": 12,
+        "runs": 82,
+        "wickets": 4
+      },
+      {
+        "over": 13,
+        "runs": 92,
+        "wickets": 4
+      },
+      {
+        "over": 14,
+        "runs": 114,
+        "wickets": 4
+      },
+      {
+        "over": 15,
+        "runs": 130,
+        "wickets": 4
+      },
+      {
+        "over": 16,
+        "runs": 133,
+        "wickets": 4
+      },
+      {
+        "over": 17,
+        "runs": 138,
+        "wickets": 5
+      },
+      {
+        "over": 18,
+        "runs": 144,
+        "wickets": 5
+      }
+    ]
+  }
+}

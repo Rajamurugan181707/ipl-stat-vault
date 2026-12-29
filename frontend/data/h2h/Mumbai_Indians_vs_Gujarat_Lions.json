@@ -1,0 +1,54 @@
+{
+  "team1": "Gujarat Lions",
+  "team2": "Mumbai Indians",
+  "total_matches": 4,
+  "t1_wins": 2,
+  "t2_wins": 1,
+  "draws": 1,
+  "t1_avg": 163.8,
+  "t2_avg": 164.0,
+  "t1_max": 176,
+  "t2_max": 177,
+  "matches_list": [
+    {
+      "id": 1082625,
+      "season": "2017",
+      "date": "2017-04-29",
+      "venue": "Saurashtra Cricket Association Stadium",
+      "winner": null,
+      "outcome_result": "tie",
+      "outcome_by_runs": null,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1082606,
+      "season": "2017",
+      "date": "2017-04-16",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 981007,
+      "season": "2016",
+      "date": "2016-05-21",
+      "venue": "Green Park",
+      "winner": "Gujarat Lions",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 980917,
+      "season": "2016",
+      "date": "2016-04-16",
+      "venue": "Wankhede Stadium",
+      "winner": "Gujarat Lions",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    }
+  ]
+}

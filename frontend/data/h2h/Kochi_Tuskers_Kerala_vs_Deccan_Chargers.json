@@ -1,0 +1,24 @@
+{
+  "team1": "Deccan Chargers",
+  "team2": "Kochi Tuskers Kerala",
+  "total_matches": 1,
+  "t1_wins": 1,
+  "t2_wins": 0,
+  "draws": 0,
+  "t1_avg": 129.0,
+  "t2_avg": 74.0,
+  "t1_max": 129,
+  "t2_max": 74,
+  "matches_list": [
+    {
+      "id": 501229,
+      "season": "2011",
+      "date": "2011-04-27",
+      "venue": "Nehru Stadium",
+      "winner": "Deccan Chargers",
+      "outcome_result": null,
+      "outcome_by_runs": 55,
+      "outcome_by_wickets": null
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "name": "PD Collingwood",
+  "overall": {
+    "runs": 203,
+    "matches": 7,
+    "fours": 9,
+    "sixes": 13,
+    "balls": 156,
+    "dismissals": 4,
+    "fifties": 3,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009/10",
+      "runs": 203,
+      "matches": 7,
+      "fours": 9,
+      "sixes": 13,
+      "balls": 156,
+      "dismissals": 4,
+      "fifties": 3,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 75,
+      "matches": 1,
+      "balls": 46,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 55,
+      "matches": 2,
+      "balls": 48,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 51,
+      "matches": 1,
+      "balls": 42,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 16,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 4,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 2,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "S Narwal"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 2,
+      "bowler": "CK Langeveldt"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "PP Chawla"
+    }
+  ]
+}

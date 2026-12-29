@@ -1,0 +1,64 @@
+{
+  "team1": "Punjab Kings",
+  "team2": "Royal Challengers Bangalore",
+  "total_matches": 5,
+  "t1_wins": 3,
+  "t2_wins": 2,
+  "draws": 0,
+  "t1_avg": 180.8,
+  "t2_avg": 168.6,
+  "t1_max": 209,
+  "t2_max": 205,
+  "matches_list": [
+    {
+      "id": 1359501,
+      "season": "2023",
+      "date": "2023-04-20",
+      "venue": "Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 24,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304106,
+      "season": "2022",
+      "date": "2022-05-13",
+      "venue": "Brabourne Stadium, Mumbai",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 54,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304049,
+      "season": "2022",
+      "date": "2022-03-27",
+      "venue": "Dr DY Patil Sports Academy, Mumbai",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1254090,
+      "season": "2021",
+      "date": "2021-10-03",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 6,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1254083,
+      "season": "2021",
+      "date": "2021-04-30",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 34,
+      "outcome_by_wickets": null
+    }
+  ]
+}

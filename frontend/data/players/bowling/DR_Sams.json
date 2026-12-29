@@ -1,0 +1,123 @@
+{
+  "name": "DR Sams",
+  "overall": {
+    "wickets": 14,
+    "matches": 16,
+    "runs_conceded": 523,
+    "balls": 360,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2020/21",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 114,
+      "balls": 72
+    },
+    {
+      "season": "2021",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 39,
+      "balls": 36
+    },
+    {
+      "season": "2022",
+      "matches": 11,
+      "wickets": 13,
+      "runs_conceded": 370,
+      "balls": 252
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 7,
+      "runs_conceded": 46,
+      "balls": 48
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 76,
+      "balls": 42
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 39,
+      "balls": 24
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 64,
+      "balls": 48
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 24,
+      "balls": 24
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 40,
+      "balls": 24
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 102,
+      "balls": 60
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 40,
+      "balls": 24
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 44,
+      "balls": 24
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 30,
+      "balls": 24
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 18,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 13
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    }
+  ]
+}

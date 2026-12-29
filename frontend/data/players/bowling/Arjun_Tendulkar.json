@@ -1,0 +1,81 @@
+{
+  "name": "Arjun Tendulkar",
+  "overall": {
+    "wickets": 4,
+    "matches": 6,
+    "runs_conceded": 150,
+    "balls": 97,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 92,
+      "balls": 59
+    },
+    {
+      "season": "2024",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 22,
+      "balls": 14
+    },
+    {
+      "season": "2026",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 36,
+      "balls": 24
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Punjab Kings",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 84,
+      "balls": 42
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 18,
+      "balls": 17
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 9,
+      "balls": 12
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 22,
+      "balls": 14
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 17,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "lbw",
+      "count": 2
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 2
+    }
+  ]
+}

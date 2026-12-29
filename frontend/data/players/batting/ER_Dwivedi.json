@@ -1,0 +1,49 @@
+{
+  "name": "ER Dwivedi",
+  "overall": {
+    "runs": 24,
+    "matches": 2,
+    "fours": 2,
+    "sixes": 2,
+    "balls": 14,
+    "dismissals": 2,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "runs": 24,
+      "matches": 2,
+      "fours": 2,
+      "sixes": 2,
+      "balls": 14,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 19,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 5,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 2,
+      "bowler": "SR Watson"
+    }
+  ]
+}

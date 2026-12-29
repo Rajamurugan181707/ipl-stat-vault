@@ -1,0 +1,85 @@
+{
+  "name": "C Bosch",
+  "overall": {
+    "wickets": 13,
+    "matches": 8,
+    "runs_conceded": 250,
+    "balls": 163,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2025",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 55,
+      "balls": 42
+    },
+    {
+      "season": "2026",
+      "matches": 6,
+      "wickets": 12,
+      "runs_conceded": 195,
+      "balls": 121
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 1,
+      "wickets": 4,
+      "runs_conceded": 26,
+      "balls": 24
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 46,
+      "balls": 36
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 30,
+      "balls": 18
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 67,
+      "balls": 42
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 42,
+      "balls": 24
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 39,
+      "balls": 19
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 10
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    }
+  ]
+}

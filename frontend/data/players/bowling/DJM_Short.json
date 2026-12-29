@@ -1,0 +1,42 @@
+{
+  "name": "DJM Short",
+  "overall": {
+    "wickets": 1,
+    "matches": 2,
+    "runs_conceded": 19,
+    "balls": 18,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2018",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 19,
+      "balls": 18
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 10,
+      "balls": 6
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 9,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "team1": "Gujarat Titans",
+  "team2": "Royal Challengers Bengaluru",
+  "total_matches": 7,
+  "t1_wins": 2,
+  "t2_wins": 5,
+  "draws": 0,
+  "t1_avg": 171.0,
+  "t2_avg": 186.1,
+  "t1_max": 205,
+  "t2_max": 254,
+  "matches_list": [
+    {
+      "id": 1535465,
+      "season": "2026",
+      "date": "2026-05-31",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Royal Challengers Bengaluru",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1535462,
+      "season": "2026",
+      "date": "2026-05-26",
+      "venue": "Himachal Pradesh Cricket Association Stadium, Dharamsala",
+      "winner": "Royal Challengers Bengaluru",
+      "outcome_result": null,
+      "outcome_by_runs": 92,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1529285,
+      "season": "2026",
+      "date": "2026-04-30",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1529277,
+      "season": "2026",
+      "date": "2026-04-24",
+      "venue": "M Chinnaswamy Stadium, Bengaluru",
+      "winner": "Royal Challengers Bengaluru",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1473451,
+      "season": "2025",
+      "date": "2025-04-02",
+      "venue": "M Chinnaswamy Stadium, Bengaluru",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1426290,
+      "season": "2024",
+      "date": "2024-05-04",
+      "venue": "M Chinnaswamy Stadium, Bengaluru",
+      "winner": "Royal Challengers Bengaluru",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1426283,
+      "season": "2024",
+      "date": "2024-04-28",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Royal Challengers Bengaluru",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    }
+  ]
+}

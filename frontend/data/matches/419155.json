@@ -1,0 +1,531 @@
+{
+  "info": {
+    "id": 419155,
+    "season": "2009/10",
+    "date": "2010-04-15",
+    "team1": "Chennai Super Kings",
+    "team2": "Delhi Daredevils",
+    "venue": "MA Chidambaram Stadium, Chepauk",
+    "city": "Chennai",
+    "toss_winner": "Chennai Super Kings",
+    "toss_decision": "bat",
+    "winner": "Delhi Daredevils",
+    "outcome_by_runs": null,
+    "outcome_by_wickets": 6,
+    "outcome_result": null,
+    "player_of_match": "G Gambhir"
+  },
+  "squads": {
+    "Chennai Super Kings": [
+      "DE Bollinger",
+      "JA Morkel",
+      "L Balaji",
+      "M Vijay",
+      "MEK Hussey",
+      "ML Hayden",
+      "MS Dhoni",
+      "R Ashwin",
+      "S Badrinath",
+      "SB Jakati",
+      "SK Raina"
+    ],
+    "Delhi Daredevils": [
+      "A Mishra",
+      "A Nehra",
+      "DA Warner",
+      "DP Nannes",
+      "G Gambhir",
+      "KD Karthik",
+      "M Manhas",
+      "PD Collingwood",
+      "TM Dilshan",
+      "UT Yadav",
+      "V Sehwag"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "M Vijay",
+          "runs": 17,
+          "balls": 11,
+          "fours": 3,
+          "sixes": 0,
+          "dismissal": "c KD Karthik b A Nehra",
+          "strike_rate": 154.55
+        },
+        {
+          "batter": "ML Hayden",
+          "runs": 1,
+          "balls": 5,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c PD Collingwood b A Nehra",
+          "strike_rate": 20.0
+        },
+        {
+          "batter": "MS Dhoni",
+          "runs": 0,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c M Manhas b DP Nannes",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "SK Raina",
+          "runs": 15,
+          "balls": 19,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "c UT Yadav b TM Dilshan",
+          "strike_rate": 78.95
+        },
+        {
+          "batter": "MEK Hussey",
+          "runs": 15,
+          "balls": 18,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "c TM Dilshan b V Sehwag",
+          "strike_rate": 83.33
+        },
+        {
+          "batter": "JA Morkel",
+          "runs": 1,
+          "balls": 4,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c PD Collingwood b V Sehwag",
+          "strike_rate": 25.0
+        },
+        {
+          "batter": "S Badrinath",
+          "runs": 30,
+          "balls": 29,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "c DA Warner b A Nehra",
+          "strike_rate": 103.45
+        },
+        {
+          "batter": "R Ashwin",
+          "runs": 6,
+          "balls": 13,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "run out (A Mishra)",
+          "strike_rate": 46.15
+        },
+        {
+          "batter": "L Balaji",
+          "runs": 3,
+          "balls": 8,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "lbw b A Mishra",
+          "strike_rate": 37.5
+        },
+        {
+          "batter": "DE Bollinger",
+          "runs": 16,
+          "balls": 14,
+          "fours": 1,
+          "sixes": 1,
+          "dismissal": "not out",
+          "strike_rate": 114.29
+        }
+      ],
+      "2": [
+        {
+          "batter": "V Sehwag",
+          "runs": 4,
+          "balls": 4,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c ML Hayden b DE Bollinger",
+          "strike_rate": 100.0
+        },
+        {
+          "batter": "DA Warner",
+          "runs": 0,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c M Vijay b R Ashwin",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "TM Dilshan",
+          "runs": 1,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "b DE Bollinger",
+          "strike_rate": 50.0
+        },
+        {
+          "batter": "G Gambhir",
+          "runs": 57,
+          "balls": 56,
+          "fours": 5,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 101.79
+        },
+        {
+          "batter": "KD Karthik",
+          "runs": 13,
+          "balls": 16,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c S Badrinath b SB Jakati",
+          "strike_rate": 81.25
+        },
+        {
+          "batter": "M Manhas",
+          "runs": 25,
+          "balls": 32,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 78.12
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "DP Nannes",
+          "overs": "3.1",
+          "maidens": 0,
+          "runs": 25,
+          "wickets": 1,
+          "economy": 7.89
+        },
+        {
+          "bowler": "A Nehra",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 26,
+          "wickets": 3,
+          "economy": 6.5
+        },
+        {
+          "bowler": "UT Yadav",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 11,
+          "wickets": 0,
+          "economy": 11.0
+        },
+        {
+          "bowler": "TM Dilshan",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 19,
+          "wickets": 1,
+          "economy": 4.75
+        },
+        {
+          "bowler": "V Sehwag",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 18,
+          "wickets": 2,
+          "economy": 4.5
+        },
+        {
+          "bowler": "A Mishra",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 13,
+          "wickets": 1,
+          "economy": 3.25
+        }
+      ],
+      "2": [
+        {
+          "bowler": "R Ashwin",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 24,
+          "wickets": 1,
+          "economy": 6.0
+        },
+        {
+          "bowler": "DE Bollinger",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 24,
+          "wickets": 2,
+          "economy": 6.0
+        },
+        {
+          "bowler": "SB Jakati",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 14,
+          "wickets": 1,
+          "economy": 4.67
+        },
+        {
+          "bowler": "JA Morkel",
+          "overs": "2.4",
+          "maidens": 0,
+          "runs": 16,
+          "wickets": 0,
+          "economy": 6.0
+        },
+        {
+          "bowler": "L Balaji",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 16,
+          "wickets": 0,
+          "economy": 8.0
+        },
+        {
+          "bowler": "SK Raina",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 15,
+          "wickets": 0,
+          "economy": 5.0
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 6,
+        "noballs": 2,
+        "byes": 0,
+        "legbyes": 0,
+        "penalty": 0,
+        "total": 8
+      },
+      "2": {
+        "wides": 9,
+        "noballs": 0,
+        "byes": 4,
+        "legbyes": 0,
+        "penalty": 0,
+        "total": 13
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 112,
+        "wickets": 9,
+        "overs": "20.1"
+      },
+      "2": {
+        "runs": 113,
+        "wickets": 4,
+        "overs": "18.4"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 9,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 13,
+        "wickets": 1
+      },
+      {
+        "over": 3,
+        "runs": 18,
+        "wickets": 2
+      },
+      {
+        "over": 4,
+        "runs": 23,
+        "wickets": 3
+      },
+      {
+        "over": 5,
+        "runs": 34,
+        "wickets": 3
+      },
+      {
+        "over": 6,
+        "runs": 39,
+        "wickets": 3
+      },
+      {
+        "over": 7,
+        "runs": 44,
+        "wickets": 3
+      },
+      {
+        "over": 8,
+        "runs": 52,
+        "wickets": 3
+      },
+      {
+        "over": 9,
+        "runs": 53,
+        "wickets": 4
+      },
+      {
+        "over": 10,
+        "runs": 55,
+        "wickets": 6
+      },
+      {
+        "over": 11,
+        "runs": 60,
+        "wickets": 6
+      },
+      {
+        "over": 12,
+        "runs": 62,
+        "wickets": 6
+      },
+      {
+        "over": 13,
+        "runs": 65,
+        "wickets": 6
+      },
+      {
+        "over": 14,
+        "runs": 71,
+        "wickets": 6
+      },
+      {
+        "over": 15,
+        "runs": 74,
+        "wickets": 7
+      },
+      {
+        "over": 16,
+        "runs": 77,
+        "wickets": 7
+      },
+      {
+        "over": 17,
+        "runs": 79,
+        "wickets": 8
+      },
+      {
+        "over": 18,
+        "runs": 89,
+        "wickets": 8
+      },
+      {
+        "over": 19,
+        "runs": 100,
+        "wickets": 8
+      },
+      {
+        "over": 20,
+        "runs": 112,
+        "wickets": 9
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 5,
+        "wickets": 1
+      },
+      {
+        "over": 2,
+        "runs": 7,
+        "wickets": 3
+      },
+      {
+        "over": 3,
+        "runs": 12,
+        "wickets": 3
+      },
+      {
+        "over": 4,
+        "runs": 18,
+        "wickets": 3
+      },
+      {
+        "over": 5,
+        "runs": 26,
+        "wickets": 3
+      },
+      {
+        "over": 6,
+        "runs": 33,
+        "wickets": 3
+      },
+      {
+        "over": 7,
+        "runs": 38,
+        "wickets": 4
+      },
+      {
+        "over": 8,
+        "runs": 44,
+        "wickets": 4
+      },
+      {
+        "over": 9,
+        "runs": 50,
+        "wickets": 4
+      },
+      {
+        "over": 10,
+        "runs": 56,
+        "wickets": 4
+      },
+      {
+        "over": 11,
+        "runs": 60,
+        "wickets": 4
+      },
+      {
+        "over": 12,
+        "runs": 61,
+        "wickets": 4
+      },
+      {
+        "over": 13,
+        "runs": 73,
+        "wickets": 4
+      },
+      {
+        "over": 14,
+        "runs": 76,
+        "wickets": 4
+      },
+      {
+        "over": 15,
+        "runs": 80,
+        "wickets": 4
+      },
+      {
+        "over": 16,
+        "runs": 90,
+        "wickets": 4
+      },
+      {
+        "over": 17,
+        "runs": 100,
+        "wickets": 4
+      },
+      {
+        "over": 18,
+        "runs": 109,
+        "wickets": 4
+      },
+      {
+        "over": 19,
+        "runs": 113,
+        "wickets": 4
+      }
+    ]
+  }
+}

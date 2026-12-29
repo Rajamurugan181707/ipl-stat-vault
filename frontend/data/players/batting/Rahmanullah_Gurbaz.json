@@ -1,0 +1,130 @@
+{
+  "name": "Rahmanullah Gurbaz",
+  "overall": {
+    "runs": 363,
+    "matches": 18,
+    "fours": 34,
+    "sixes": 22,
+    "balls": 269,
+    "dismissals": 17,
+    "fifties": 2,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "runs": 227,
+      "matches": 11,
+      "fours": 17,
+      "sixes": 15,
+      "balls": 170,
+      "dismissals": 11,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 62,
+      "matches": 2,
+      "fours": 7,
+      "sixes": 4,
+      "balls": 46,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 74,
+      "matches": 5,
+      "fours": 10,
+      "sixes": 3,
+      "balls": 53,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 97,
+      "matches": 3,
+      "balls": 55,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 62,
+      "matches": 4,
+      "balls": 50,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 57,
+      "matches": 1,
+      "balls": 44,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 53,
+      "matches": 2,
+      "balls": 37,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 38,
+      "matches": 3,
+      "balls": 31,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 26,
+      "matches": 1,
+      "balls": 12,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 12,
+      "matches": 2,
+      "balls": 13,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 10,
+      "matches": 1,
+      "balls": 15,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 8,
+      "matches": 1,
+      "balls": 12,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 13,
+      "bowler": "KV Sharma"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3,
+      "bowler": "NT Ellis"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "NT Ellis"
+    }
+  ]
+}

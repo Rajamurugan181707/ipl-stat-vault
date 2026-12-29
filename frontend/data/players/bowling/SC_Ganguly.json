@@ -1,0 +1,102 @@
+{
+  "name": "SC Ganguly",
+  "overall": {
+    "wickets": 10,
+    "matches": 20,
+    "runs_conceded": 363,
+    "balls": 276,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 7,
+      "wickets": 6,
+      "runs_conceded": 128,
+      "balls": 120
+    },
+    {
+      "season": "2009",
+      "matches": 6,
+      "wickets": 2,
+      "runs_conceded": 97,
+      "balls": 72
+    },
+    {
+      "season": "2009/10",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 43,
+      "balls": 24
+    },
+    {
+      "season": "2012",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 95,
+      "balls": 60
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 63,
+      "balls": 66
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 33,
+      "balls": 30
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 74,
+      "balls": 60
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 72,
+      "balls": 48
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 61,
+      "balls": 36
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 43,
+      "balls": 24
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 17,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 4
+    }
+  ]
+}

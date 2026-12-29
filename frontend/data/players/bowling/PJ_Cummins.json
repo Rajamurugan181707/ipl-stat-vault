@@ -1,0 +1,194 @@
+{
+  "name": "PJ Cummins",
+  "overall": {
+    "wickets": 87,
+    "matches": 80,
+    "runs_conceded": 2680,
+    "balls": 1809,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2014",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 29,
+      "balls": 24
+    },
+    {
+      "season": "2015",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 97,
+      "balls": 60
+    },
+    {
+      "season": "2017",
+      "matches": 12,
+      "wickets": 15,
+      "runs_conceded": 373,
+      "balls": 277
+    },
+    {
+      "season": "2020/21",
+      "matches": 14,
+      "wickets": 12,
+      "runs_conceded": 409,
+      "balls": 312
+    },
+    {
+      "season": "2021",
+      "matches": 7,
+      "wickets": 9,
+      "runs_conceded": 237,
+      "balls": 161
+    },
+    {
+      "season": "2022",
+      "matches": 5,
+      "wickets": 7,
+      "runs_conceded": 212,
+      "balls": 119
+    },
+    {
+      "season": "2024",
+      "matches": 16,
+      "wickets": 18,
+      "runs_conceded": 566,
+      "balls": 366
+    },
+    {
+      "season": "2025",
+      "matches": 14,
+      "wickets": 16,
+      "runs_conceded": 450,
+      "balls": 298
+    },
+    {
+      "season": "2026",
+      "matches": 8,
+      "wickets": 8,
+      "runs_conceded": 307,
+      "balls": 192
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 12,
+      "wickets": 15,
+      "runs_conceded": 417,
+      "balls": 270
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 9,
+      "wickets": 10,
+      "runs_conceded": 348,
+      "balls": 209
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 10,
+      "wickets": 10,
+      "runs_conceded": 349,
+      "balls": 240
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 7,
+      "wickets": 9,
+      "runs_conceded": 222,
+      "balls": 156
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 4,
+      "wickets": 7,
+      "runs_conceded": 174,
+      "balls": 96
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 8,
+      "wickets": 7,
+      "runs_conceded": 265,
+      "balls": 156
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 5,
+      "wickets": 6,
+      "runs_conceded": 163,
+      "balls": 114
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 154,
+      "balls": 119
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 6,
+      "wickets": 4,
+      "runs_conceded": 158,
+      "balls": 126
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 114,
+      "balls": 94
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 55,
+      "balls": 43
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 110,
+      "balls": 66
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 68,
+      "balls": 48
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 83,
+      "balls": 72
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 66
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 16
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 4
+    },
+    {
+      "wicket_kind": "hit wicket",
+      "count": 1
+    }
+  ]
+}

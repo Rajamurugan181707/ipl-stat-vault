@@ -1,0 +1,56 @@
+{
+  "name": "SA Abbott",
+  "overall": {
+    "wickets": 1,
+    "matches": 3,
+    "runs_conceded": 104,
+    "balls": 54,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2015",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 57,
+      "balls": 30
+    },
+    {
+      "season": "2022",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 47,
+      "balls": 24
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 47,
+      "balls": 24
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 21,
+      "balls": 12
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 36,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

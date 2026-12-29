@@ -1,0 +1,207 @@
+{
+  "name": "P Simran Singh",
+  "overall": {
+    "runs": 1865,
+    "matches": 65,
+    "fours": 196,
+    "sixes": 94,
+    "balls": 1189,
+    "dismissals": 62,
+    "fifties": 14,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "runs": 16,
+      "matches": 1,
+      "fours": 1,
+      "sixes": 1,
+      "balls": 17,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 15,
+      "matches": 2,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 15,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 19,
+      "matches": 2,
+      "fours": 1,
+      "sixes": 1,
+      "balls": 23,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 14,
+      "matches": 1,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 11,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 358,
+      "matches": 14,
+      "fours": 38,
+      "sixes": 19,
+      "balls": 238,
+      "dismissals": 14,
+      "fifties": 1,
+      "hundreds": 1
+    },
+    {
+      "season": "2024",
+      "runs": 334,
+      "matches": 14,
+      "fours": 34,
+      "sixes": 20,
+      "balls": 213,
+      "dismissals": 13,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 599,
+      "matches": 18,
+      "fours": 63,
+      "sixes": 30,
+      "balls": 370,
+      "dismissals": 17,
+      "fifties": 5,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 510,
+      "matches": 13,
+      "fours": 55,
+      "sixes": 23,
+      "balls": 302,
+      "dismissals": 12,
+      "fifties": 6,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 335,
+      "matches": 8,
+      "balls": 204,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 261,
+      "matches": 7,
+      "balls": 146,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 212,
+      "matches": 9,
+      "balls": 140,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 206,
+      "matches": 6,
+      "balls": 111,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 191,
+      "matches": 7,
+      "balls": 121,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 182,
+      "matches": 6,
+      "balls": 129,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 175,
+      "matches": 7,
+      "balls": 124,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 127,
+      "matches": 6,
+      "balls": 93,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 123,
+      "matches": 7,
+      "balls": 84,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 53,
+      "matches": 2,
+      "balls": 37,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 48,
+      "bowler": "M Prasidh Krishna"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 6,
+      "bowler": "Sandeep Sharma"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5,
+      "bowler": "Yudhvir Singh"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "AS Roy"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "RA Jadeja"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "TA Boult"
+    }
+  ]
+}

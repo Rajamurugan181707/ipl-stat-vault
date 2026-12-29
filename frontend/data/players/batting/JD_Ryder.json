@@ -1,0 +1,140 @@
+{
+  "name": "JD Ryder",
+  "overall": {
+    "runs": 604,
+    "matches": 29,
+    "fours": 69,
+    "sixes": 19,
+    "balls": 458,
+    "dismissals": 27,
+    "fifties": 4,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "runs": 56,
+      "matches": 5,
+      "fours": 9,
+      "sixes": 0,
+      "balls": 49,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 292,
+      "matches": 13,
+      "fours": 37,
+      "sixes": 11,
+      "balls": 197,
+      "dismissals": 13,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 256,
+      "matches": 11,
+      "fours": 23,
+      "sixes": 8,
+      "balls": 212,
+      "dismissals": 9,
+      "fifties": 2,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 146,
+      "matches": 3,
+      "balls": 87,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 116,
+      "matches": 4,
+      "balls": 89,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 95,
+      "matches": 6,
+      "balls": 80,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 85,
+      "matches": 2,
+      "balls": 56,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 60,
+      "matches": 4,
+      "balls": 41,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 45,
+      "matches": 3,
+      "balls": 50,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 21,
+      "matches": 3,
+      "balls": 29,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 19,
+      "matches": 3,
+      "balls": 16,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 17,
+      "matches": 1,
+      "balls": 10,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 17,
+      "bowler": "AD Mascarenhas"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 7,
+      "bowler": "FH Edwards"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "P Kumar"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "J Botha"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "R Vinay Kumar"
+    }
+  ]
+}

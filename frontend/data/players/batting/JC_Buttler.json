@@ -1,0 +1,282 @@
+{
+  "name": "JC Buttler",
+  "overall": {
+    "runs": 4647,
+    "matches": 136,
+    "fours": 459,
+    "sixes": 211,
+    "balls": 3105,
+    "dismissals": 115,
+    "fifties": 28,
+    "hundreds": 7
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "runs": 255,
+      "matches": 14,
+      "fours": 23,
+      "sixes": 11,
+      "balls": 184,
+      "dismissals": 11,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 273,
+      "matches": 10,
+      "fours": 27,
+      "sixes": 15,
+      "balls": 179,
+      "dismissals": 9,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 548,
+      "matches": 13,
+      "fours": 52,
+      "sixes": 21,
+      "balls": 353,
+      "dismissals": 10,
+      "fifties": 5,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 311,
+      "matches": 8,
+      "fours": 38,
+      "sixes": 14,
+      "balls": 205,
+      "dismissals": 7,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 328,
+      "matches": 12,
+      "fours": 27,
+      "sixes": 16,
+      "balls": 227,
+      "dismissals": 10,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 254,
+      "matches": 7,
+      "fours": 27,
+      "sixes": 13,
+      "balls": 166,
+      "dismissals": 7,
+      "fifties": 0,
+      "hundreds": 1
+    },
+    {
+      "season": "2022",
+      "runs": 863,
+      "matches": 17,
+      "fours": 84,
+      "sixes": 45,
+      "balls": 579,
+      "dismissals": 15,
+      "fifties": 4,
+      "hundreds": 4
+    },
+    {
+      "season": "2023",
+      "runs": 392,
+      "matches": 14,
+      "fours": 42,
+      "sixes": 14,
+      "balls": 282,
+      "dismissals": 14,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 359,
+      "matches": 11,
+      "fours": 36,
+      "sixes": 12,
+      "balls": 255,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 2
+    },
+    {
+      "season": "2025",
+      "runs": 538,
+      "matches": 13,
+      "fours": 52,
+      "sixes": 24,
+      "balls": 330,
+      "dismissals": 9,
+      "fifties": 5,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 526,
+      "matches": 17,
+      "fours": 51,
+      "sixes": 26,
+      "balls": 345,
+      "dismissals": 14,
+      "fifties": 4,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 607,
+      "matches": 13,
+      "balls": 417,
+      "dismissals": 12
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 600,
+      "matches": 16,
+      "balls": 400,
+      "dismissals": 13
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 468,
+      "matches": 13,
+      "balls": 328,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 452,
+      "matches": 16,
+      "balls": 302,
+      "dismissals": 16
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 418,
+      "matches": 10,
+      "balls": 265,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 412,
+      "matches": 14,
+      "balls": 273,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 361,
+      "matches": 9,
+      "balls": 235,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 285,
+      "matches": 6,
+      "balls": 166,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 209,
+      "matches": 8,
+      "balls": 154,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 198,
+      "matches": 6,
+      "balls": 136,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 192,
+      "matches": 7,
+      "balls": 132,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 144,
+      "matches": 5,
+      "balls": 77,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 134,
+      "matches": 5,
+      "balls": 84,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 85,
+      "matches": 4,
+      "balls": 85,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 55,
+      "matches": 2,
+      "balls": 32,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 27,
+      "matches": 2,
+      "balls": 19,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 69,
+      "bowler": "STR Binny"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 27,
+      "bowler": "A Nehra"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 9,
+      "bowler": "Imran Tahir"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 5,
+      "bowler": "A Mishra"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 5,
+      "bowler": "CH Morris"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 3,
+      "bowler": "NT Ellis"
+    }
+  ]
+}

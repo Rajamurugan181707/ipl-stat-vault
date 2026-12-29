@@ -1,0 +1,506 @@
+{
+  "info": {
+    "id": 419161,
+    "season": "2009/10",
+    "date": "2010-04-19",
+    "team1": "Kolkata Knight Riders",
+    "team2": "Mumbai Indians",
+    "venue": "Eden Gardens",
+    "city": "Kolkata",
+    "toss_winner": "Mumbai Indians",
+    "toss_decision": "bat",
+    "winner": "Kolkata Knight Riders",
+    "outcome_by_runs": null,
+    "outcome_by_wickets": 9,
+    "outcome_result": null,
+    "player_of_match": "M Kartik"
+  },
+  "squads": {
+    "Kolkata Knight Riders": [
+      "AB Dinda",
+      "AD Mathews",
+      "BB McCullum",
+      "CA Pujara",
+      "DJ Hussey",
+      "JD Unadkat",
+      "M Kartik",
+      "MK Tiwary",
+      "SC Ganguly",
+      "SE Bond",
+      "WP Saha"
+    ],
+    "Mumbai Indians": [
+      "AG Murtaza",
+      "AP Tare",
+      "AT Rayudu",
+      "CRD Fernando",
+      "DJ Bravo",
+      "JP Duminy",
+      "R McLaren",
+      "R Sathish",
+      "S Dhawan",
+      "SS Tiwary",
+      "STR Binny"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "AP Tare",
+          "runs": 1,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c M Kartik b SE Bond",
+          "strike_rate": 33.33
+        },
+        {
+          "batter": "S Dhawan",
+          "runs": 10,
+          "balls": 11,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c WP Saha b SE Bond",
+          "strike_rate": 90.91
+        },
+        {
+          "batter": "SS Tiwary",
+          "runs": 46,
+          "balls": 37,
+          "fours": 4,
+          "sixes": 1,
+          "dismissal": "c BB McCullum b M Kartik",
+          "strike_rate": 124.32
+        },
+        {
+          "batter": "JP Duminy",
+          "runs": 19,
+          "balls": 27,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "b JD Unadkat",
+          "strike_rate": 70.37
+        },
+        {
+          "batter": "R Sathish",
+          "runs": 11,
+          "balls": 11,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c M Kartik b MK Tiwary",
+          "strike_rate": 100.0
+        },
+        {
+          "batter": "DJ Bravo",
+          "runs": 5,
+          "balls": 9,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "stumped WP Saha b M Kartik",
+          "strike_rate": 55.56
+        },
+        {
+          "batter": "AT Rayudu",
+          "runs": 27,
+          "balls": 15,
+          "fours": 3,
+          "sixes": 1,
+          "dismissal": "run out (AB Dinda)",
+          "strike_rate": 180.0
+        },
+        {
+          "batter": "STR Binny",
+          "runs": 8,
+          "balls": 5,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c SC Ganguly b AB Dinda",
+          "strike_rate": 160.0
+        },
+        {
+          "batter": "R McLaren",
+          "runs": 0,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 0.0
+        }
+      ],
+      "2": [
+        {
+          "batter": "SC Ganguly",
+          "runs": 42,
+          "balls": 36,
+          "fours": 4,
+          "sixes": 2,
+          "dismissal": "c DJ Bravo b R Sathish",
+          "strike_rate": 116.67
+        },
+        {
+          "batter": "BB McCullum",
+          "runs": 57,
+          "balls": 56,
+          "fours": 8,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 101.79
+        },
+        {
+          "batter": "DJ Hussey",
+          "runs": 20,
+          "balls": 14,
+          "fours": 1,
+          "sixes": 1,
+          "dismissal": "not out",
+          "strike_rate": 142.86
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "SE Bond",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 24,
+          "wickets": 2,
+          "economy": 6.0
+        },
+        {
+          "bowler": "AB Dinda",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 20,
+          "wickets": 1,
+          "economy": 5.0
+        },
+        {
+          "bowler": "JD Unadkat",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 27,
+          "wickets": 1,
+          "economy": 6.75
+        },
+        {
+          "bowler": "SC Ganguly",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 13,
+          "wickets": 0,
+          "economy": 13.0
+        },
+        {
+          "bowler": "M Kartik",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 20,
+          "wickets": 2,
+          "economy": 5.0
+        },
+        {
+          "bowler": "DJ Hussey",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 14,
+          "wickets": 0,
+          "economy": 7.0
+        },
+        {
+          "bowler": "MK Tiwary",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 11,
+          "wickets": 1,
+          "economy": 11.0
+        }
+      ],
+      "2": [
+        {
+          "bowler": "AG Murtaza",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 27,
+          "wickets": 0,
+          "economy": 6.75
+        },
+        {
+          "bowler": "CRD Fernando",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 31,
+          "wickets": 0,
+          "economy": 10.33
+        },
+        {
+          "bowler": "R McLaren",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 26,
+          "wickets": 0,
+          "economy": 8.67
+        },
+        {
+          "bowler": "DJ Bravo",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 7,
+          "wickets": 0,
+          "economy": 3.5
+        },
+        {
+          "bowler": "STR Binny",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 9,
+          "wickets": 0,
+          "economy": 9.0
+        },
+        {
+          "bowler": "JP Duminy",
+          "overs": "2.3",
+          "maidens": 0,
+          "runs": 22,
+          "wickets": 0,
+          "economy": 8.8
+        },
+        {
+          "bowler": "R Sathish",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 11,
+          "wickets": 1,
+          "economy": 5.5
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 2,
+        "noballs": 0,
+        "byes": 2,
+        "legbyes": 2,
+        "penalty": 0,
+        "total": 6
+      },
+      "2": {
+        "wides": 9,
+        "noballs": 5,
+        "byes": 0,
+        "legbyes": 2,
+        "penalty": 0,
+        "total": 16
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 133,
+        "wickets": 8,
+        "overs": "20.0"
+      },
+      "2": {
+        "runs": 135,
+        "wickets": 1,
+        "overs": "17.3"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 3,
+        "wickets": 1
+      },
+      {
+        "over": 2,
+        "runs": 7,
+        "wickets": 1
+      },
+      {
+        "over": 3,
+        "runs": 14,
+        "wickets": 2
+      },
+      {
+        "over": 4,
+        "runs": 22,
+        "wickets": 2
+      },
+      {
+        "over": 5,
+        "runs": 29,
+        "wickets": 2
+      },
+      {
+        "over": 6,
+        "runs": 42,
+        "wickets": 2
+      },
+      {
+        "over": 7,
+        "runs": 47,
+        "wickets": 2
+      },
+      {
+        "over": 8,
+        "runs": 54,
+        "wickets": 2
+      },
+      {
+        "over": 9,
+        "runs": 66,
+        "wickets": 2
+      },
+      {
+        "over": 10,
+        "runs": 69,
+        "wickets": 2
+      },
+      {
+        "over": 11,
+        "runs": 71,
+        "wickets": 2
+      },
+      {
+        "over": 12,
+        "runs": 74,
+        "wickets": 2
+      },
+      {
+        "over": 13,
+        "runs": 77,
+        "wickets": 3
+      },
+      {
+        "over": 14,
+        "runs": 81,
+        "wickets": 4
+      },
+      {
+        "over": 15,
+        "runs": 86,
+        "wickets": 4
+      },
+      {
+        "over": 16,
+        "runs": 94,
+        "wickets": 5
+      },
+      {
+        "over": 17,
+        "runs": 106,
+        "wickets": 5
+      },
+      {
+        "over": 18,
+        "runs": 117,
+        "wickets": 6
+      },
+      {
+        "over": 19,
+        "runs": 126,
+        "wickets": 6
+      },
+      {
+        "over": 20,
+        "runs": 133,
+        "wickets": 8
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 6,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 12,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 18,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 30,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 41,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 44,
+        "wickets": 0
+      },
+      {
+        "over": 7,
+        "runs": 53,
+        "wickets": 0
+      },
+      {
+        "over": 8,
+        "runs": 60,
+        "wickets": 0
+      },
+      {
+        "over": 9,
+        "runs": 63,
+        "wickets": 0
+      },
+      {
+        "over": 10,
+        "runs": 72,
+        "wickets": 0
+      },
+      {
+        "over": 11,
+        "runs": 76,
+        "wickets": 0
+      },
+      {
+        "over": 12,
+        "runs": 79,
+        "wickets": 0
+      },
+      {
+        "over": 13,
+        "runs": 92,
+        "wickets": 0
+      },
+      {
+        "over": 14,
+        "runs": 100,
+        "wickets": 1
+      },
+      {
+        "over": 15,
+        "runs": 107,
+        "wickets": 1
+      },
+      {
+        "over": 16,
+        "runs": 118,
+        "wickets": 1
+      },
+      {
+        "over": 17,
+        "runs": 129,
+        "wickets": 1
+      },
+      {
+        "over": 18,
+        "runs": 135,
+        "wickets": 1
+      }
+    ]
+  }
+}

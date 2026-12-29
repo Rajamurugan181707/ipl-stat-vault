@@ -1,0 +1,159 @@
+{
+  "name": "Harpreet Brar",
+  "overall": {
+    "wickets": 37,
+    "matches": 48,
+    "runs_conceded": 1145,
+    "balls": 859,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 48,
+      "balls": 30
+    },
+    {
+      "season": "2020/21",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 41,
+      "balls": 24
+    },
+    {
+      "season": "2021",
+      "matches": 7,
+      "wickets": 5,
+      "runs_conceded": 139,
+      "balls": 138
+    },
+    {
+      "season": "2022",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 146,
+      "balls": 96
+    },
+    {
+      "season": "2023",
+      "matches": 11,
+      "wickets": 9,
+      "runs_conceded": 218,
+      "balls": 163
+    },
+    {
+      "season": "2024",
+      "matches": 13,
+      "wickets": 7,
+      "runs_conceded": 303,
+      "balls": 228
+    },
+    {
+      "season": "2025",
+      "matches": 7,
+      "wickets": 10,
+      "runs_conceded": 190,
+      "balls": 132
+    },
+    {
+      "season": "2026",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 60,
+      "balls": 48
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 7,
+      "wickets": 8,
+      "runs_conceded": 196,
+      "balls": 132
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 5,
+      "wickets": 7,
+      "runs_conceded": 118,
+      "balls": 96
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 5,
+      "wickets": 6,
+      "runs_conceded": 147,
+      "balls": 108
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 161,
+      "balls": 109
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 6,
+      "wickets": 4,
+      "runs_conceded": 111,
+      "balls": 102
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 6,
+      "wickets": 3,
+      "runs_conceded": 144,
+      "balls": 108
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 88,
+      "balls": 72
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 5,
+      "wickets": 1,
+      "runs_conceded": 104,
+      "balls": 72
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 24,
+      "balls": 24
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 52,
+      "balls": 36
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 22
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 11
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1
+    }
+  ]
+}

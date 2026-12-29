@@ -1,0 +1,54 @@
+{
+  "team1": "Mumbai Indians",
+  "team2": "Rising Pune Supergiant",
+  "total_matches": 4,
+  "t1_wins": 1,
+  "t2_wins": 3,
+  "draws": 0,
+  "t1_avg": 153.0,
+  "t2_avg": 159.2,
+  "t1_max": 184,
+  "t2_max": 187,
+  "matches_list": [
+    {
+      "id": 1082650,
+      "season": "2017",
+      "date": "2017-05-21",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 1,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1082647,
+      "season": "2017",
+      "date": "2017-05-16",
+      "venue": "Wankhede Stadium",
+      "winner": "Rising Pune Supergiant",
+      "outcome_result": null,
+      "outcome_by_runs": 20,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1082618,
+      "season": "2017",
+      "date": "2017-04-24",
+      "venue": "Wankhede Stadium",
+      "winner": "Rising Pune Supergiant",
+      "outcome_result": null,
+      "outcome_by_runs": 3,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1082592,
+      "season": "2017",
+      "date": "2017-04-06",
+      "venue": "Maharashtra Cricket Association Stadium",
+      "winner": "Rising Pune Supergiant",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    }
+  ]
+}

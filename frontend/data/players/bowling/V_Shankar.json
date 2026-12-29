@@ -1,0 +1,127 @@
+{
+  "name": "V Shankar",
+  "overall": {
+    "wickets": 9,
+    "matches": 22,
+    "runs_conceded": 344,
+    "balls": 238,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2014",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 19,
+      "balls": 6
+    },
+    {
+      "season": "2018",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 58,
+      "balls": 30
+    },
+    {
+      "season": "2019",
+      "matches": 5,
+      "wickets": 1,
+      "runs_conceded": 70,
+      "balls": 48
+    },
+    {
+      "season": "2020/21",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 82,
+      "balls": 79
+    },
+    {
+      "season": "2021",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 100,
+      "balls": 66
+    },
+    {
+      "season": "2022",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 15,
+      "balls": 9
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 6,
+      "wickets": 2,
+      "runs_conceded": 112,
+      "balls": 69
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 19,
+      "balls": 18
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 33,
+      "balls": 24
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 43,
+      "balls": 26
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 56,
+      "balls": 42
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 61,
+      "balls": 47
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 14,
+      "balls": 6
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 6,
+      "balls": 6
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 7
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

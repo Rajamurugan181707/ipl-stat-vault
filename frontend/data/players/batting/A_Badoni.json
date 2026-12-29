@@ -1,0 +1,174 @@
+{
+  "name": "A Badoni",
+  "overall": {
+    "runs": 1178,
+    "matches": 56,
+    "fours": 96,
+    "sixes": 47,
+    "balls": 836,
+    "dismissals": 45,
+    "fifties": 7,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "runs": 161,
+      "matches": 11,
+      "fours": 11,
+      "sixes": 7,
+      "balls": 130,
+      "dismissals": 8,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 238,
+      "matches": 12,
+      "fours": 13,
+      "sixes": 12,
+      "balls": 172,
+      "dismissals": 9,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 235,
+      "matches": 12,
+      "fours": 22,
+      "sixes": 5,
+      "balls": 171,
+      "dismissals": 8,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 329,
+      "matches": 11,
+      "fours": 27,
+      "sixes": 14,
+      "balls": 222,
+      "dismissals": 10,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 215,
+      "matches": 10,
+      "fours": 23,
+      "sixes": 9,
+      "balls": 141,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Punjab Kings",
+      "runs": 253,
+      "matches": 8,
+      "balls": 156,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 162,
+      "matches": 6,
+      "balls": 131,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 148,
+      "matches": 7,
+      "balls": 111,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 129,
+      "matches": 7,
+      "balls": 83,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 123,
+      "matches": 4,
+      "balls": 77,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 108,
+      "matches": 6,
+      "balls": 75,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 95,
+      "matches": 5,
+      "balls": 62,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 75,
+      "matches": 8,
+      "balls": 66,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 47,
+      "matches": 3,
+      "balls": 48,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 38,
+      "matches": 2,
+      "balls": 27,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 32,
+      "bowler": "VR Aaron"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 4,
+      "bowler": "R Sai Kishore"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 4,
+      "bowler": "R Shepherd"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 4,
+      "bowler": "TA Boult"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "TA Boult"
+    },
+    {
+      "wicket_kind": "hit wicket",
+      "count": 1,
+      "bowler": "WD Parnell"
+    }
+  ]
+}

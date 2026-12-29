@@ -1,0 +1,42 @@
+{
+  "name": "P Chopra",
+  "overall": {
+    "runs": 8,
+    "matches": 1,
+    "fours": 2,
+    "sixes": 0,
+    "balls": 6,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2018",
+      "runs": 8,
+      "matches": 1,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 6,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 8,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "SN Thakur"
+    }
+  ]
+}

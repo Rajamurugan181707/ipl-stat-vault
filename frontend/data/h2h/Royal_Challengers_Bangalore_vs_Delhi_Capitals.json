@@ -1,0 +1,104 @@
+{
+  "team1": "Delhi Capitals",
+  "team2": "Royal Challengers Bangalore",
+  "total_matches": 9,
+  "t1_wins": 5,
+  "t2_wins": 4,
+  "draws": 0,
+  "t1_avg": 170.4,
+  "t2_avg": 165.6,
+  "t1_max": 196,
+  "t2_max": 189,
+  "matches_list": [
+    {
+      "id": 1359524,
+      "season": "2023",
+      "date": "2023-05-06",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1359494,
+      "season": "2023",
+      "date": "2023-04-15",
+      "venue": "M Chinnaswamy Stadium, Bengaluru",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 23,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304073,
+      "season": "2022",
+      "date": "2022-04-16",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 16,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1254101,
+      "season": "2021",
+      "date": "2021-10-08",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1254079,
+      "season": "2021",
+      "date": "2021-04-27",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 1,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1216505,
+      "season": "2020/21",
+      "date": "2020-11-02",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1216519,
+      "season": "2020/21",
+      "date": "2020-10-05",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 59,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1178421,
+      "season": "2019",
+      "date": "2019-04-28",
+      "venue": "Arun Jaitley Stadium",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 16,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1178395,
+      "season": "2019",
+      "date": "2019-04-07",
+      "venue": "M.Chinnaswamy Stadium",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    }
+  ]
+}

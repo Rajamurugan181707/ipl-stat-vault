@@ -1,0 +1,30 @@
+{
+  "name": "R Sanjay Yadav",
+  "overall": {
+    "wickets": 0,
+    "matches": 1,
+    "runs_conceded": 23,
+    "balls": 12,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 23,
+      "balls": 12
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 23,
+      "balls": 12
+    }
+  ],
+  "dismissals": []
+}

@@ -1,0 +1,148 @@
+{
+  "name": "RR Rossouw",
+  "overall": {
+    "runs": 473,
+    "matches": 22,
+    "fours": 45,
+    "sixes": 25,
+    "balls": 308,
+    "dismissals": 20,
+    "fifties": 2,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2014",
+      "runs": 39,
+      "matches": 3,
+      "fours": 2,
+      "sixes": 2,
+      "balls": 41,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 14,
+      "matches": 2,
+      "fours": 1,
+      "sixes": 1,
+      "balls": 10,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 209,
+      "matches": 9,
+      "fours": 17,
+      "sixes": 11,
+      "balls": 141,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 211,
+      "matches": 8,
+      "fours": 25,
+      "sixes": 11,
+      "balls": 116,
+      "dismissals": 8,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 93,
+      "matches": 6,
+      "balls": 77,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 87,
+      "matches": 2,
+      "balls": 42,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 63,
+      "matches": 2,
+      "balls": 47,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 61,
+      "matches": 1,
+      "balls": 27,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 36,
+      "matches": 2,
+      "balls": 25,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 35,
+      "matches": 1,
+      "balls": 22,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 30,
+      "matches": 1,
+      "balls": 20,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 26,
+      "matches": 1,
+      "balls": 16,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 25,
+      "matches": 3,
+      "balls": 18,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 17,
+      "matches": 3,
+      "balls": 14,
+      "dismissals": 3
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 11,
+      "bowler": "Ravi Bishnoi"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 7,
+      "bowler": "DL Chahar"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "Noor Ahmad"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "name": "KR Sen",
+  "overall": {
+    "wickets": 14,
+    "matches": 12,
+    "runs_conceded": 387,
+    "balls": 241,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "matches": 7,
+      "wickets": 8,
+      "runs_conceded": 237,
+      "balls": 151
+    },
+    {
+      "season": "2023",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 28,
+      "balls": 18
+    },
+    {
+      "season": "2024",
+      "matches": 3,
+      "wickets": 6,
+      "runs_conceded": 122,
+      "balls": 72
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 4,
+      "runs_conceded": 20,
+      "balls": 21
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 2,
+      "wickets": 4,
+      "runs_conceded": 92,
+      "balls": 48
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 74,
+      "balls": 43
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 77,
+      "balls": 48
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 49,
+      "balls": 26
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 35,
+      "balls": 24
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 32,
+      "balls": 19
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 8,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 8
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 4
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

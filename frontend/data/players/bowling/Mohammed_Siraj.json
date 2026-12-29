@@ -1,0 +1,201 @@
+{
+  "name": "Mohammed Siraj",
+  "overall": {
+    "wickets": 128,
+    "matches": 125,
+    "runs_conceded": 3911,
+    "balls": 2672,
+    "four_w": 3,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2017",
+      "matches": 6,
+      "wickets": 10,
+      "runs_conceded": 212,
+      "balls": 138
+    },
+    {
+      "season": "2018",
+      "matches": 11,
+      "wickets": 11,
+      "runs_conceded": 367,
+      "balls": 246
+    },
+    {
+      "season": "2019",
+      "matches": 9,
+      "wickets": 7,
+      "runs_conceded": 269,
+      "balls": 169
+    },
+    {
+      "season": "2020/21",
+      "matches": 9,
+      "wickets": 11,
+      "runs_conceded": 236,
+      "balls": 163
+    },
+    {
+      "season": "2021",
+      "matches": 15,
+      "wickets": 11,
+      "runs_conceded": 353,
+      "balls": 312
+    },
+    {
+      "season": "2022",
+      "matches": 15,
+      "wickets": 9,
+      "runs_conceded": 514,
+      "balls": 306
+    },
+    {
+      "season": "2023",
+      "matches": 14,
+      "wickets": 19,
+      "runs_conceded": 375,
+      "balls": 300
+    },
+    {
+      "season": "2024",
+      "matches": 14,
+      "wickets": 15,
+      "runs_conceded": 496,
+      "balls": 324
+    },
+    {
+      "season": "2025",
+      "matches": 15,
+      "wickets": 16,
+      "runs_conceded": 527,
+      "balls": 342
+    },
+    {
+      "season": "2026",
+      "matches": 17,
+      "wickets": 19,
+      "runs_conceded": 562,
+      "balls": 372
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 17,
+      "wickets": 18,
+      "runs_conceded": 513,
+      "balls": 368
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 14,
+      "wickets": 16,
+      "runs_conceded": 328,
+      "balls": 288
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 16,
+      "wickets": 16,
+      "runs_conceded": 523,
+      "balls": 342
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 16,
+      "wickets": 14,
+      "runs_conceded": 483,
+      "balls": 337
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 12,
+      "wickets": 14,
+      "runs_conceded": 397,
+      "balls": 257
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 10,
+      "wickets": 13,
+      "runs_conceded": 339,
+      "balls": 210
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 8,
+      "wickets": 8,
+      "runs_conceded": 271,
+      "balls": 186
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 14,
+      "wickets": 7,
+      "runs_conceded": 413,
+      "balls": 276
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 5,
+      "wickets": 6,
+      "runs_conceded": 164,
+      "balls": 108
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 4,
+      "wickets": 5,
+      "runs_conceded": 130,
+      "balls": 96
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 4,
+      "wickets": 5,
+      "runs_conceded": 161,
+      "balls": 96
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 1,
+      "wickets": 4,
+      "runs_conceded": 32,
+      "balls": 24
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 115,
+      "balls": 60
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 42,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 91
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 26
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 10
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "name": "JR Hazlewood",
+  "overall": {
+    "runs": 19,
+    "matches": 8,
+    "fours": 1,
+    "sixes": 0,
+    "balls": 30,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "runs": 18,
+      "matches": 5,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 26,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 1,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 2,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 1,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 1,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Punjab Kings",
+      "runs": 7,
+      "matches": 2,
+      "balls": 5,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 7,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 3,
+      "matches": 1,
+      "balls": 11,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 1,
+      "matches": 2,
+      "balls": 4,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 1,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "Arshad Khan"
+    }
+  ]
+}

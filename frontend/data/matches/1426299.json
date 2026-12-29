@@ -1,0 +1,507 @@
+{
+  "info": {
+    "id": 1426299,
+    "season": "2024",
+    "date": "2024-05-12",
+    "team1": "Rajasthan Royals",
+    "team2": "Chennai Super Kings",
+    "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+    "city": "Chennai",
+    "toss_winner": "Rajasthan Royals",
+    "toss_decision": "bat",
+    "winner": "Chennai Super Kings",
+    "outcome_by_runs": null,
+    "outcome_by_wickets": 5,
+    "outcome_result": null,
+    "player_of_match": "Simarjeet Singh"
+  },
+  "squads": {
+    "Chennai Super Kings": [
+      "DJ Mitchell",
+      "M Theekshana",
+      "MM Ali",
+      "MS Dhoni",
+      "R Ravindra",
+      "RA Jadeja",
+      "RD Gaikwad",
+      "S Dube",
+      "SN Thakur",
+      "Sameer Rizvi",
+      "Simarjeet Singh",
+      "TU Deshpande"
+    ],
+    "Rajasthan Royals": [
+      "Avesh Khan",
+      "Dhruv Jurel",
+      "JC Buttler",
+      "N Burger",
+      "R Ashwin",
+      "R Parag",
+      "SB Dubey",
+      "SV Samson",
+      "Sandeep Sharma",
+      "TA Boult",
+      "YBK Jaiswal",
+      "YS Chahal"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "YBK Jaiswal",
+          "runs": 24,
+          "balls": 21,
+          "fours": 3,
+          "sixes": 1,
+          "dismissal": "c RD Gaikwad b Simarjeet Singh",
+          "strike_rate": 114.29
+        },
+        {
+          "batter": "JC Buttler",
+          "runs": 21,
+          "balls": 25,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "c TU Deshpande b Simarjeet Singh",
+          "strike_rate": 84.0
+        },
+        {
+          "batter": "SV Samson",
+          "runs": 15,
+          "balls": 19,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c RD Gaikwad b Simarjeet Singh",
+          "strike_rate": 78.95
+        },
+        {
+          "batter": "R Parag",
+          "runs": 47,
+          "balls": 35,
+          "fours": 1,
+          "sixes": 3,
+          "dismissal": "not out",
+          "strike_rate": 134.29
+        },
+        {
+          "batter": "Dhruv Jurel",
+          "runs": 28,
+          "balls": 18,
+          "fours": 1,
+          "sixes": 2,
+          "dismissal": "c SN Thakur b TU Deshpande",
+          "strike_rate": 155.56
+        },
+        {
+          "batter": "SB Dubey",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c S Dube b TU Deshpande",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "R Ashwin",
+          "runs": 1,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 100.0
+        }
+      ],
+      "2": [
+        {
+          "batter": "R Ravindra",
+          "runs": 27,
+          "balls": 18,
+          "fours": 1,
+          "sixes": 2,
+          "dismissal": "c & b R Ashwin",
+          "strike_rate": 150.0
+        },
+        {
+          "batter": "RD Gaikwad",
+          "runs": 42,
+          "balls": 41,
+          "fours": 1,
+          "sixes": 2,
+          "dismissal": "not out",
+          "strike_rate": 102.44
+        },
+        {
+          "batter": "DJ Mitchell",
+          "runs": 22,
+          "balls": 13,
+          "fours": 4,
+          "sixes": 0,
+          "dismissal": "lbw b YS Chahal",
+          "strike_rate": 169.23
+        },
+        {
+          "batter": "MM Ali",
+          "runs": 10,
+          "balls": 13,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c Avesh Khan b N Burger",
+          "strike_rate": 76.92
+        },
+        {
+          "batter": "S Dube",
+          "runs": 18,
+          "balls": 11,
+          "fours": 2,
+          "sixes": 1,
+          "dismissal": "c R Parag b R Ashwin",
+          "strike_rate": 163.64
+        },
+        {
+          "batter": "RA Jadeja",
+          "runs": 5,
+          "balls": 6,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "obstructing the field b Avesh Khan",
+          "strike_rate": 83.33
+        },
+        {
+          "batter": "Sameer Rizvi",
+          "runs": 15,
+          "balls": 8,
+          "fours": 3,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 187.5
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "TU Deshpande",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 30,
+          "wickets": 2,
+          "economy": 7.5
+        },
+        {
+          "bowler": "M Theekshana",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 28,
+          "wickets": 0,
+          "economy": 7.0
+        },
+        {
+          "bowler": "SN Thakur",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 32,
+          "wickets": 0,
+          "economy": 8.0
+        },
+        {
+          "bowler": "Simarjeet Singh",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 26,
+          "wickets": 3,
+          "economy": 6.5
+        },
+        {
+          "bowler": "RA Jadeja",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 24,
+          "wickets": 0,
+          "economy": 6.0
+        }
+      ],
+      "2": [
+        {
+          "bowler": "TA Boult",
+          "overs": "2.2",
+          "maidens": 0,
+          "runs": 24,
+          "wickets": 0,
+          "economy": 10.29
+        },
+        {
+          "bowler": "Sandeep Sharma",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 30,
+          "wickets": 0,
+          "economy": 10.0
+        },
+        {
+          "bowler": "R Ashwin",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 35,
+          "wickets": 2,
+          "economy": 8.75
+        },
+        {
+          "bowler": "N Burger",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 21,
+          "wickets": 1,
+          "economy": 7.0
+        },
+        {
+          "bowler": "YS Chahal",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 22,
+          "wickets": 1,
+          "economy": 5.5
+        },
+        {
+          "bowler": "Avesh Khan",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 12,
+          "wickets": 0,
+          "economy": 6.0
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 4,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 1,
+        "penalty": 0,
+        "total": 5
+      },
+      "2": {
+        "wides": 5,
+        "noballs": 0,
+        "byes": 1,
+        "legbyes": 0,
+        "penalty": 0,
+        "total": 6
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 141,
+        "wickets": 5,
+        "overs": "20.0"
+      },
+      "2": {
+        "runs": 145,
+        "wickets": 5,
+        "overs": "18.2"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 3,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 7,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 14,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 27,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 36,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 42,
+        "wickets": 0
+      },
+      {
+        "over": 7,
+        "runs": 46,
+        "wickets": 1
+      },
+      {
+        "over": 8,
+        "runs": 49,
+        "wickets": 1
+      },
+      {
+        "over": 9,
+        "runs": 56,
+        "wickets": 2
+      },
+      {
+        "over": 10,
+        "runs": 61,
+        "wickets": 2
+      },
+      {
+        "over": 11,
+        "runs": 68,
+        "wickets": 2
+      },
+      {
+        "over": 12,
+        "runs": 74,
+        "wickets": 2
+      },
+      {
+        "over": 13,
+        "runs": 79,
+        "wickets": 2
+      },
+      {
+        "over": 14,
+        "runs": 89,
+        "wickets": 2
+      },
+      {
+        "over": 15,
+        "runs": 94,
+        "wickets": 3
+      },
+      {
+        "over": 16,
+        "runs": 103,
+        "wickets": 3
+      },
+      {
+        "over": 17,
+        "runs": 113,
+        "wickets": 3
+      },
+      {
+        "over": 18,
+        "runs": 124,
+        "wickets": 3
+      },
+      {
+        "over": 19,
+        "runs": 131,
+        "wickets": 3
+      },
+      {
+        "over": 20,
+        "runs": 141,
+        "wickets": 5
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 4,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 16,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 28,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 34,
+        "wickets": 1
+      },
+      {
+        "over": 5,
+        "runs": 45,
+        "wickets": 1
+      },
+      {
+        "over": 6,
+        "runs": 56,
+        "wickets": 1
+      },
+      {
+        "over": 7,
+        "runs": 66,
+        "wickets": 1
+      },
+      {
+        "over": 8,
+        "runs": 67,
+        "wickets": 2
+      },
+      {
+        "over": 9,
+        "runs": 74,
+        "wickets": 2
+      },
+      {
+        "over": 10,
+        "runs": 77,
+        "wickets": 2
+      },
+      {
+        "over": 11,
+        "runs": 84,
+        "wickets": 2
+      },
+      {
+        "over": 12,
+        "runs": 87,
+        "wickets": 3
+      },
+      {
+        "over": 13,
+        "runs": 92,
+        "wickets": 3
+      },
+      {
+        "over": 14,
+        "runs": 107,
+        "wickets": 4
+      },
+      {
+        "over": 15,
+        "runs": 116,
+        "wickets": 4
+      },
+      {
+        "over": 16,
+        "runs": 121,
+        "wickets": 5
+      },
+      {
+        "over": 17,
+        "runs": 129,
+        "wickets": 5
+      },
+      {
+        "over": 18,
+        "runs": 137,
+        "wickets": 5
+      },
+      {
+        "over": 19,
+        "runs": 145,
+        "wickets": 5
+      }
+    ]
+  }
+}

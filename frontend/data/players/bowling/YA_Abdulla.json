@@ -1,0 +1,85 @@
+{
+  "name": "YA Abdulla",
+  "overall": {
+    "wickets": 15,
+    "matches": 11,
+    "runs_conceded": 307,
+    "balls": 209,
+    "four_w": 2,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "matches": 9,
+      "wickets": 14,
+      "runs_conceded": 241,
+      "balls": 168
+    },
+    {
+      "season": "2009/10",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 66,
+      "balls": 41
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 3,
+      "wickets": 8,
+      "runs_conceded": 103,
+      "balls": 65
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 65,
+      "balls": 42
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 19,
+      "balls": 24
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 53,
+      "balls": 36
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 49,
+      "balls": 30
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 18,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 10
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 4
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    }
+  ]
+}

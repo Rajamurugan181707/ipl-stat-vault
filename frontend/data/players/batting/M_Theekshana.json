@@ -1,0 +1,81 @@
+{
+  "name": "M Theekshana",
+  "overall": {
+    "runs": 17,
+    "matches": 6,
+    "fours": 0,
+    "sixes": 1,
+    "balls": 34,
+    "dismissals": 3,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "runs": 7,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 1,
+      "balls": 7,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 10,
+      "matches": 4,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 27,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 7,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 5,
+      "matches": 1,
+      "balls": 13,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 2,
+      "matches": 2,
+      "balls": 12,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 2,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 1,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3,
+      "bowler": "Ramandeep Singh"
+    }
+  ]
+}

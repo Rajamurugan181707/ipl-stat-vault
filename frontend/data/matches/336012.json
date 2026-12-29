@@ -1,0 +1,454 @@
+{
+  "info": {
+    "id": 336012,
+    "season": "2007/08",
+    "date": "2008-05-28",
+    "team1": "Royal Challengers Bangalore",
+    "team2": "Mumbai Indians",
+    "venue": "M Chinnaswamy Stadium",
+    "city": "Bangalore",
+    "toss_winner": "Mumbai Indians",
+    "toss_decision": "field",
+    "winner": "Mumbai Indians",
+    "outcome_by_runs": null,
+    "outcome_by_wickets": 9,
+    "outcome_result": null,
+    "player_of_match": "CRD Fernando"
+  },
+  "squads": {
+    "Mumbai Indians": [
+      "A Nehra",
+      "AM Nayar",
+      "CRD Fernando",
+      "DR Smith",
+      "DS Kulkarni",
+      "MK Pandey",
+      "RV Uthappa",
+      "SM Pollock",
+      "SR Tendulkar",
+      "ST Jayasuriya",
+      "YV Takawale"
+    ],
+    "Royal Challengers Bangalore": [
+      "A Kumble",
+      "B Akhil",
+      "CL White",
+      "DW Steyn",
+      "MV Boucher",
+      "Misbah-ul-Haq",
+      "P Kumar",
+      "R Dravid",
+      "R Vinay Kumar",
+      "SP Goswami",
+      "V Kohli"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "MV Boucher",
+          "runs": 18,
+          "balls": 15,
+          "fours": 3,
+          "sixes": 0,
+          "dismissal": "c RV Uthappa b CRD Fernando",
+          "strike_rate": 120.0
+        },
+        {
+          "batter": "SP Goswami",
+          "runs": 20,
+          "balls": 24,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c A Nehra b CRD Fernando",
+          "strike_rate": 83.33
+        },
+        {
+          "batter": "Misbah-ul-Haq",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c SR Tendulkar b CRD Fernando",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "R Dravid",
+          "runs": 11,
+          "balls": 16,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "b DR Smith",
+          "strike_rate": 68.75
+        },
+        {
+          "batter": "CL White",
+          "runs": 26,
+          "balls": 20,
+          "fours": 3,
+          "sixes": 1,
+          "dismissal": "c CRD Fernando b DR Smith",
+          "strike_rate": 130.0
+        },
+        {
+          "batter": "V Kohli",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c YV Takawale b A Nehra",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "B Akhil",
+          "runs": 5,
+          "balls": 4,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "lbw b DR Smith",
+          "strike_rate": 125.0
+        },
+        {
+          "batter": "P Kumar",
+          "runs": 8,
+          "balls": 11,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "run out (YV Takawale, CRD Fernando)",
+          "strike_rate": 72.73
+        },
+        {
+          "batter": "R Vinay Kumar",
+          "runs": 23,
+          "balls": 17,
+          "fours": 2,
+          "sixes": 1,
+          "dismissal": "c RV Uthappa b CRD Fernando",
+          "strike_rate": 135.29
+        }
+      ],
+      "2": [
+        {
+          "batter": "ST Jayasuriya",
+          "runs": 54,
+          "balls": 37,
+          "fours": 4,
+          "sixes": 4,
+          "dismissal": "c B Akhil b DW Steyn",
+          "strike_rate": 145.95
+        },
+        {
+          "batter": "SR Tendulkar",
+          "runs": 40,
+          "balls": 43,
+          "fours": 4,
+          "sixes": 1,
+          "dismissal": "not out",
+          "strike_rate": 93.02
+        },
+        {
+          "batter": "RV Uthappa",
+          "runs": 19,
+          "balls": 16,
+          "fours": 2,
+          "sixes": 1,
+          "dismissal": "not out",
+          "strike_rate": 118.75
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "SM Pollock",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 23,
+          "wickets": 0,
+          "economy": 5.75
+        },
+        {
+          "bowler": "A Nehra",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 21,
+          "wickets": 1,
+          "economy": 7.0
+        },
+        {
+          "bowler": "CRD Fernando",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 18,
+          "wickets": 4,
+          "economy": 4.5
+        },
+        {
+          "bowler": "DS Kulkarni",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 34,
+          "wickets": 0,
+          "economy": 11.33
+        },
+        {
+          "bowler": "DR Smith",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 26,
+          "wickets": 3,
+          "economy": 6.5
+        }
+      ],
+      "2": [
+        {
+          "bowler": "A Kumble",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 45,
+          "wickets": 0,
+          "economy": 11.25
+        },
+        {
+          "bowler": "DW Steyn",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 14,
+          "wickets": 1,
+          "economy": 3.5
+        },
+        {
+          "bowler": "P Kumar",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 21,
+          "wickets": 0,
+          "economy": 10.5
+        },
+        {
+          "bowler": "R Vinay Kumar",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 25,
+          "wickets": 0,
+          "economy": 8.33
+        },
+        {
+          "bowler": "B Akhil",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 19,
+          "wickets": 0,
+          "economy": 6.33
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 10,
+        "noballs": 1,
+        "byes": 0,
+        "legbyes": 0,
+        "penalty": 0,
+        "total": 11
+      },
+      "2": {
+        "wides": 11,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 2,
+        "penalty": 0,
+        "total": 13
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 122,
+        "wickets": 9,
+        "overs": "18.0"
+      },
+      "2": {
+        "runs": 126,
+        "wickets": 1,
+        "overs": "16.0"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 6,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 11,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 18,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 27,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 34,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 36,
+        "wickets": 2
+      },
+      {
+        "over": 7,
+        "runs": 39,
+        "wickets": 2
+      },
+      {
+        "over": 8,
+        "runs": 40,
+        "wickets": 3
+      },
+      {
+        "over": 9,
+        "runs": 45,
+        "wickets": 3
+      },
+      {
+        "over": 10,
+        "runs": 56,
+        "wickets": 3
+      },
+      {
+        "over": 11,
+        "runs": 74,
+        "wickets": 3
+      },
+      {
+        "over": 12,
+        "runs": 75,
+        "wickets": 4
+      },
+      {
+        "over": 13,
+        "runs": 82,
+        "wickets": 5
+      },
+      {
+        "over": 14,
+        "runs": 84,
+        "wickets": 7
+      },
+      {
+        "over": 15,
+        "runs": 92,
+        "wickets": 7
+      },
+      {
+        "over": 16,
+        "runs": 104,
+        "wickets": 7
+      },
+      {
+        "over": 17,
+        "runs": 115,
+        "wickets": 7
+      },
+      {
+        "over": 18,
+        "runs": 122,
+        "wickets": 9
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 9,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 10,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 17,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 22,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 36,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 39,
+        "wickets": 0
+      },
+      {
+        "over": 7,
+        "runs": 44,
+        "wickets": 0
+      },
+      {
+        "over": 8,
+        "runs": 60,
+        "wickets": 0
+      },
+      {
+        "over": 9,
+        "runs": 71,
+        "wickets": 0
+      },
+      {
+        "over": 10,
+        "runs": 79,
+        "wickets": 0
+      },
+      {
+        "over": 11,
+        "runs": 95,
+        "wickets": 0
+      },
+      {
+        "over": 12,
+        "runs": 96,
+        "wickets": 1
+      },
+      {
+        "over": 13,
+        "runs": 102,
+        "wickets": 1
+      },
+      {
+        "over": 14,
+        "runs": 110,
+        "wickets": 1
+      },
+      {
+        "over": 15,
+        "runs": 117,
+        "wickets": 1
+      },
+      {
+        "over": 16,
+        "runs": 126,
+        "wickets": 1
+      }
+    ]
+  }
+}

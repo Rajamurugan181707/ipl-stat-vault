@@ -1,0 +1,246 @@
+{
+  "name": "KS Williamson",
+  "overall": {
+    "runs": 2132,
+    "matches": 76,
+    "fours": 187,
+    "sixes": 64,
+    "balls": 1697,
+    "dismissals": 58,
+    "fifties": 18,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2015",
+      "runs": 31,
+      "matches": 2,
+      "fours": 1,
+      "sixes": 1,
+      "balls": 27,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 124,
+      "matches": 6,
+      "fours": 14,
+      "sixes": 0,
+      "balls": 122,
+      "dismissals": 6,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 256,
+      "matches": 7,
+      "fours": 20,
+      "sixes": 10,
+      "balls": 169,
+      "dismissals": 5,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 735,
+      "matches": 17,
+      "fours": 64,
+      "sixes": 28,
+      "balls": 516,
+      "dismissals": 14,
+      "fifties": 8,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 156,
+      "matches": 9,
+      "fours": 12,
+      "sixes": 5,
+      "balls": 130,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 317,
+      "matches": 11,
+      "fours": 26,
+      "sixes": 10,
+      "balls": 237,
+      "dismissals": 7,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 270,
+      "matches": 10,
+      "fours": 30,
+      "sixes": 2,
+      "balls": 238,
+      "dismissals": 6,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 216,
+      "matches": 12,
+      "fours": 16,
+      "sixes": 8,
+      "balls": 231,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 27,
+      "matches": 2,
+      "fours": 4,
+      "sixes": 0,
+      "balls": 27,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 417,
+      "matches": 12,
+      "balls": 314,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 367,
+      "matches": 9,
+      "balls": 275,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 255,
+      "matches": 5,
+      "balls": 182,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 249,
+      "matches": 11,
+      "balls": 206,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 242,
+      "matches": 8,
+      "balls": 207,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 221,
+      "matches": 8,
+      "balls": 183,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 142,
+      "matches": 5,
+      "balls": 88,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 62,
+      "matches": 2,
+      "balls": 54,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 51,
+      "matches": 6,
+      "balls": 49,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 46,
+      "matches": 4,
+      "balls": 56,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 32,
+      "matches": 1,
+      "balls": 37,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 25,
+      "matches": 2,
+      "balls": 16,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 17,
+      "matches": 2,
+      "balls": 21,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 6,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 40,
+      "bowler": "CH Morris"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 8,
+      "bowler": "S Gopal"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 4,
+      "bowler": "NM Coulter-Nile"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 4,
+      "bowler": "DT Christian"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2,
+      "bowler": "KV Sharma"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2,
+      "bowler": "Imran Tahir"
+    }
+  ]
+}

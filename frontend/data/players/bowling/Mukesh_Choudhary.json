@@ -1,0 +1,117 @@
+{
+  "name": "Mukesh Choudhary",
+  "overall": {
+    "wickets": 25,
+    "matches": 24,
+    "runs_conceded": 771,
+    "balls": 483,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "matches": 13,
+      "wickets": 16,
+      "runs_conceded": 424,
+      "balls": 273
+    },
+    {
+      "season": "2024",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 27,
+      "balls": 6
+    },
+    {
+      "season": "2025",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 71,
+      "balls": 36
+    },
+    {
+      "season": "2026",
+      "matches": 8,
+      "wickets": 8,
+      "runs_conceded": 249,
+      "balls": 168
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 5,
+      "wickets": 9,
+      "runs_conceded": 160,
+      "balls": 90
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 4,
+      "wickets": 7,
+      "runs_conceded": 98,
+      "balls": 84
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 103,
+      "balls": 66
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 109,
+      "balls": 60
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 82,
+      "balls": 60
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 70,
+      "balls": 36
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 108,
+      "balls": 63
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 41,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 17
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

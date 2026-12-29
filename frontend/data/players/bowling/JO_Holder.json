@@ -1,0 +1,183 @@
+{
+  "name": "JO Holder",
+  "overall": {
+    "wickets": 70,
+    "matches": 57,
+    "runs_conceded": 1751,
+    "balls": 1225,
+    "four_w": 2,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "matches": 6,
+      "wickets": 2,
+      "runs_conceded": 168,
+      "balls": 120
+    },
+    {
+      "season": "2014",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 35,
+      "balls": 18
+    },
+    {
+      "season": "2016",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 103,
+      "balls": 78
+    },
+    {
+      "season": "2020/21",
+      "matches": 7,
+      "wickets": 14,
+      "runs_conceded": 233,
+      "balls": 168
+    },
+    {
+      "season": "2021",
+      "matches": 8,
+      "wickets": 16,
+      "runs_conceded": 247,
+      "balls": 191
+    },
+    {
+      "season": "2022",
+      "matches": 12,
+      "wickets": 14,
+      "runs_conceded": 391,
+      "balls": 249
+    },
+    {
+      "season": "2023",
+      "matches": 8,
+      "wickets": 4,
+      "runs_conceded": 284,
+      "balls": 171
+    },
+    {
+      "season": "2026",
+      "matches": 11,
+      "wickets": 17,
+      "runs_conceded": 290,
+      "balls": 230
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 8,
+      "wickets": 13,
+      "runs_conceded": 211,
+      "balls": 171
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 7,
+      "wickets": 11,
+      "runs_conceded": 186,
+      "balls": 150
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 7,
+      "wickets": 9,
+      "runs_conceded": 183,
+      "balls": 150
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 4,
+      "wickets": 9,
+      "runs_conceded": 80,
+      "balls": 78
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 5,
+      "wickets": 8,
+      "runs_conceded": 202,
+      "balls": 117
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 5,
+      "wickets": 6,
+      "runs_conceded": 182,
+      "balls": 105
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 4,
+      "wickets": 5,
+      "runs_conceded": 119,
+      "balls": 83
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 162,
+      "balls": 102
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 27,
+      "balls": 24
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 6,
+      "wickets": 2,
+      "runs_conceded": 232,
+      "balls": 137
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 38,
+      "balls": 24
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 41,
+      "balls": 24
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 14,
+      "balls": 12
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 74,
+      "balls": 48
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 58
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 10
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2
+    }
+  ]
+}

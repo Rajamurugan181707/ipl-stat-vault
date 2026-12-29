@@ -1,0 +1,95 @@
+{
+  "name": "DJ Willey",
+  "overall": {
+    "wickets": 6,
+    "matches": 11,
+    "runs_conceded": 272,
+    "balls": 216,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2018",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 95,
+      "balls": 60
+    },
+    {
+      "season": "2022",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 72,
+      "balls": 66
+    },
+    {
+      "season": "2023",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 105,
+      "balls": 90
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 102,
+      "balls": 72
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 54,
+      "balls": 54
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 24,
+      "balls": 24
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 24,
+      "balls": 12
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 28,
+      "balls": 18
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 8,
+      "balls": 12
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 32,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3
+    }
+  ]
+}

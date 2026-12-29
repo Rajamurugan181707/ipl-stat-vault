@@ -1,0 +1,275 @@
+{
+  "name": "Ishan Kishan",
+  "overall": {
+    "runs": 3600,
+    "matches": 127,
+    "fours": 348,
+    "sixes": 166,
+    "balls": 2508,
+    "dismissals": 115,
+    "fifties": 23,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "runs": 42,
+      "matches": 5,
+      "fours": 5,
+      "sixes": 0,
+      "balls": 41,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 277,
+      "matches": 10,
+      "fours": 29,
+      "sixes": 13,
+      "balls": 206,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 275,
+      "matches": 12,
+      "fours": 22,
+      "sixes": 17,
+      "balls": 184,
+      "dismissals": 12,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 101,
+      "matches": 6,
+      "fours": 8,
+      "sixes": 4,
+      "balls": 100,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 516,
+      "matches": 13,
+      "fours": 36,
+      "sixes": 30,
+      "balls": 354,
+      "dismissals": 9,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 241,
+      "matches": 10,
+      "fours": 21,
+      "sixes": 10,
+      "balls": 180,
+      "dismissals": 9,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 418,
+      "matches": 14,
+      "fours": 45,
+      "sixes": 11,
+      "balls": 348,
+      "dismissals": 13,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 454,
+      "matches": 15,
+      "fours": 54,
+      "sixes": 18,
+      "balls": 318,
+      "dismissals": 15,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 320,
+      "matches": 14,
+      "fours": 35,
+      "sixes": 16,
+      "balls": 215,
+      "dismissals": 14,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 354,
+      "matches": 13,
+      "fours": 33,
+      "sixes": 15,
+      "balls": 232,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 1
+    },
+    {
+      "season": "2026",
+      "runs": 602,
+      "matches": 15,
+      "fours": 60,
+      "sixes": 32,
+      "balls": 330,
+      "dismissals": 14,
+      "fifties": 6,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 590,
+      "matches": 15,
+      "balls": 352,
+      "dismissals": 13
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 463,
+      "matches": 12,
+      "balls": 303,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 385,
+      "matches": 13,
+      "balls": 276,
+      "dismissals": 13
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 352,
+      "matches": 13,
+      "balls": 266,
+      "dismissals": 12
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 344,
+      "matches": 13,
+      "balls": 229,
+      "dismissals": 13
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 322,
+      "matches": 4,
+      "balls": 166,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 315,
+      "matches": 12,
+      "balls": 208,
+      "dismissals": 12
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 184,
+      "matches": 8,
+      "balls": 131,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 177,
+      "matches": 9,
+      "balls": 172,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 154,
+      "matches": 8,
+      "balls": 136,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 130,
+      "matches": 7,
+      "balls": 112,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 91,
+      "matches": 6,
+      "balls": 75,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 62,
+      "matches": 5,
+      "balls": 57,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 31,
+      "matches": 1,
+      "balls": 24,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 89,
+      "bowler": "MJ McClenaghan"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 15,
+      "bowler": "DT Christian"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 7,
+      "bowler": "Rashid Khan"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3,
+      "bowler": "S Badree"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2,
+      "bowler": "YS Chahal"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2,
+      "bowler": "AR Patel"
+    }
+  ]
+}

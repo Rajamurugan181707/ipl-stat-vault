@@ -1,0 +1,167 @@
+{
+  "name": "MJ Santner",
+  "overall": {
+    "wickets": 30,
+    "matches": 35,
+    "runs_conceded": 860,
+    "balls": 687,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 94,
+      "balls": 84
+    },
+    {
+      "season": "2020/21",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 53,
+      "balls": 42
+    },
+    {
+      "season": "2022",
+      "matches": 6,
+      "wickets": 4,
+      "runs_conceded": 130,
+      "balls": 114
+    },
+    {
+      "season": "2023",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 81,
+      "balls": 72
+    },
+    {
+      "season": "2024",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 64,
+      "balls": 54
+    },
+    {
+      "season": "2025",
+      "matches": 13,
+      "wickets": 10,
+      "runs_conceded": 313,
+      "balls": 237
+    },
+    {
+      "season": "2026",
+      "matches": 4,
+      "wickets": 5,
+      "runs_conceded": 125,
+      "balls": 84
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 3,
+      "wickets": 6,
+      "runs_conceded": 76,
+      "balls": 66
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 3,
+      "wickets": 5,
+      "runs_conceded": 57,
+      "balls": 66
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 108,
+      "balls": 86
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 74,
+      "balls": 66
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 6,
+      "wickets": 3,
+      "runs_conceded": 138,
+      "balls": 102
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 106,
+      "balls": 72
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 66,
+      "balls": 54
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 82,
+      "balls": 55
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 63,
+      "balls": 48
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 23,
+      "balls": 24
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 67,
+      "balls": 48
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 18
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 3
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 3
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2
+    },
+    {
+      "wicket_kind": "hit wicket",
+      "count": 1
+    }
+  ]
+}

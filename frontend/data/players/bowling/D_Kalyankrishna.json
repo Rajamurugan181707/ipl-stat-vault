@@ -1,0 +1,49 @@
+{
+  "name": "D Kalyankrishna",
+  "overall": {
+    "wickets": 2,
+    "matches": 3,
+    "runs_conceded": 87,
+    "balls": 48,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 87,
+      "balls": 48
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 30,
+      "balls": 18
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 34,
+      "balls": 18
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 23,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 2
+    }
+  ]
+}

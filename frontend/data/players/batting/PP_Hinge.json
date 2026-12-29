@@ -1,0 +1,49 @@
+{
+  "name": "PP Hinge",
+  "overall": {
+    "runs": 3,
+    "matches": 2,
+    "fours": 0,
+    "sixes": 0,
+    "balls": 9,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "runs": 3,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 9,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 3,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "Rashid Khan"
+    }
+  ]
+}

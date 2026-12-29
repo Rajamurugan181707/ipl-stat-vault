@@ -1,0 +1,144 @@
+{
+  "name": "SK Trivedi",
+  "overall": {
+    "runs": 42,
+    "matches": 14,
+    "fours": 3,
+    "sixes": 1,
+    "balls": 59,
+    "dismissals": 7,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 5,
+      "matches": 3,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 12,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009",
+      "runs": 9,
+      "matches": 3,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 18,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 20,
+      "matches": 4,
+      "fours": 3,
+      "sixes": 1,
+      "balls": 14,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 2,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 5,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 6,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 3,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 7,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 17,
+      "matches": 4,
+      "balls": 24,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 10,
+      "matches": 2,
+      "balls": 11,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 6,
+      "matches": 2,
+      "balls": 9,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 4,
+      "matches": 2,
+      "balls": 4,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 3,
+      "matches": 2,
+      "balls": 7,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 2,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "bowled",
+      "count": 4,
+      "bowler": "DJ Bravo"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 3,
+      "bowler": "L Balaji"
+    }
+  ]
+}

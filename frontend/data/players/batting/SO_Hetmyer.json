@@ -1,0 +1,221 @@
+{
+  "name": "SO Hetmyer",
+  "overall": {
+    "runs": 1566,
+    "matches": 85,
+    "fours": 99,
+    "sixes": 96,
+    "balls": 1049,
+    "dismissals": 56,
+    "fifties": 5,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "runs": 90,
+      "matches": 5,
+      "fours": 4,
+      "sixes": 7,
+      "balls": 73,
+      "dismissals": 5,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 185,
+      "matches": 11,
+      "fours": 11,
+      "sixes": 12,
+      "balls": 125,
+      "dismissals": 8,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 242,
+      "matches": 12,
+      "fours": 19,
+      "sixes": 12,
+      "balls": 144,
+      "dismissals": 6,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 314,
+      "matches": 15,
+      "fours": 21,
+      "sixes": 21,
+      "balls": 204,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 299,
+      "matches": 13,
+      "fours": 12,
+      "sixes": 23,
+      "balls": 197,
+      "dismissals": 8,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 113,
+      "matches": 9,
+      "fours": 9,
+      "sixes": 7,
+      "balls": 69,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 245,
+      "matches": 13,
+      "fours": 18,
+      "sixes": 11,
+      "balls": 168,
+      "dismissals": 11,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 78,
+      "matches": 7,
+      "fours": 5,
+      "sixes": 3,
+      "balls": 69,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 295,
+      "matches": 13,
+      "balls": 191,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 196,
+      "matches": 9,
+      "balls": 127,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 187,
+      "matches": 7,
+      "balls": 100,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 178,
+      "matches": 8,
+      "balls": 123,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 142,
+      "matches": 11,
+      "balls": 102,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 140,
+      "matches": 8,
+      "balls": 100,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 105,
+      "matches": 10,
+      "balls": 86,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 100,
+      "matches": 5,
+      "balls": 73,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 75,
+      "matches": 4,
+      "balls": 42,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 74,
+      "matches": 3,
+      "balls": 49,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 57,
+      "matches": 5,
+      "balls": 37,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 17,
+      "matches": 2,
+      "balls": 19,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 45,
+      "bowler": "JJ Bumrah"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5,
+      "bowler": "Rashid Khan"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 4,
+      "bowler": "Harbhajan Singh"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "Mohammad Nabi"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "Rashid Khan"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "HH Pandya"
+    }
+  ]
+}

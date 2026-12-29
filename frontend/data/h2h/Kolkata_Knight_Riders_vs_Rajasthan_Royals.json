@@ -1,0 +1,324 @@
+{
+  "team1": "Kolkata Knight Riders",
+  "team2": "Rajasthan Royals",
+  "total_matches": 31,
+  "t1_wins": 17,
+  "t2_wins": 12,
+  "draws": 2,
+  "t1_avg": 156.4,
+  "t2_avg": 153.6,
+  "t1_max": 223,
+  "t2_max": 224,
+  "matches_list": [
+    {
+      "id": 1529271,
+      "season": "2026",
+      "date": "2026-04-19",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1473490,
+      "season": "2025",
+      "date": "2025-05-04",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 1,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473443,
+      "season": "2025",
+      "date": "2025-03-26",
+      "venue": "Barsapara Cricket Stadium, Guwahati",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1426269,
+      "season": "2024",
+      "date": "2024-04-16",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 2
+    },
+    {
+      "id": 1359530,
+      "season": "2023",
+      "date": "2023-05-11",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 1304093,
+      "season": "2022",
+      "date": "2022-05-02",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1304076,
+      "season": "2022",
+      "date": "2022-04-18",
+      "venue": "Brabourne Stadium, Mumbai",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 7,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1254106,
+      "season": "2021",
+      "date": "2021-10-07",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 86,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1254075,
+      "season": "2021",
+      "date": "2021-04-24",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1216530,
+      "season": "2020/21",
+      "date": "2020-11-01",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 60,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1216504,
+      "season": "2020/21",
+      "date": "2020-09-30",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 37,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1178418,
+      "season": "2019",
+      "date": "2019-04-25",
+      "venue": "Eden Gardens",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 1178396,
+      "season": "2019",
+      "date": "2019-04-07",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1136618,
+      "season": "2018",
+      "date": "2018-05-23",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 25,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136609,
+      "season": "2018",
+      "date": "2018-05-15",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1136575,
+      "season": "2018",
+      "date": "2018-04-18",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 829811,
+      "season": "2015",
+      "date": "2015-05-16",
+      "venue": "Brabourne Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 9,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 733979,
+      "season": "2014",
+      "date": "2014-05-05",
+      "venue": "Sardar Patel Stadium, Motera",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 10,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 729315,
+      "season": "2014",
+      "date": "2014-04-29",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": null,
+      "outcome_result": "tie",
+      "outcome_by_runs": null,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598043,
+      "season": "2013",
+      "date": "2013-05-03",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 598005,
+      "season": "2013",
+      "date": "2013-04-08",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 19,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548320,
+      "season": "2012",
+      "date": "2012-04-13",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 548312,
+      "season": "2012",
+      "date": "2012-04-08",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 22,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501214,
+      "season": "2011",
+      "date": "2011-04-17",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 501209,
+      "season": "2011",
+      "date": "2011-04-15",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 419158,
+      "season": "2009/10",
+      "date": "2010-04-17",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 419118,
+      "season": "2009/10",
+      "date": "2010-03-20",
+      "venue": "Sardar Patel Stadium, Motera",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 34,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392233,
+      "season": "2009",
+      "date": "2009-05-20",
+      "venue": "Kingsmead",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 392190,
+      "season": "2009",
+      "date": "2009-04-23",
+      "venue": "Newlands",
+      "winner": null,
+      "outcome_result": "tie",
+      "outcome_by_runs": null,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 336027,
+      "season": "2007/08",
+      "date": "2008-05-20",
+      "venue": "Eden Gardens",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 336000,
+      "season": "2007/08",
+      "date": "2008-05-01",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 45,
+      "outcome_by_wickets": null
+    }
+  ]
+}

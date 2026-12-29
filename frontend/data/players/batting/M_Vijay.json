@@ -1,0 +1,268 @@
+{
+  "name": "M Vijay",
+  "overall": {
+    "runs": 2619,
+    "matches": 105,
+    "fours": 247,
+    "sixes": 91,
+    "balls": 2150,
+    "dismissals": 93,
+    "fifties": 13,
+    "hundreds": 2
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "runs": 60,
+      "matches": 4,
+      "fours": 4,
+      "sixes": 2,
+      "balls": 67,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 458,
+      "matches": 15,
+      "fours": 36,
+      "sixes": 26,
+      "balls": 292,
+      "dismissals": 12,
+      "fifties": 2,
+      "hundreds": 1
+    },
+    {
+      "season": "2011",
+      "runs": 434,
+      "matches": 16,
+      "fours": 34,
+      "sixes": 20,
+      "balls": 339,
+      "dismissals": 16,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 336,
+      "matches": 13,
+      "fours": 39,
+      "sixes": 10,
+      "balls": 267,
+      "dismissals": 12,
+      "fifties": 0,
+      "hundreds": 1
+    },
+    {
+      "season": "2013",
+      "runs": 312,
+      "matches": 15,
+      "fours": 27,
+      "sixes": 8,
+      "balls": 286,
+      "dismissals": 12,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 207,
+      "matches": 11,
+      "fours": 20,
+      "sixes": 5,
+      "balls": 193,
+      "dismissals": 11,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 251,
+      "matches": 11,
+      "fours": 27,
+      "sixes": 8,
+      "balls": 228,
+      "dismissals": 8,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 453,
+      "matches": 14,
+      "fours": 50,
+      "sixes": 10,
+      "balls": 364,
+      "dismissals": 12,
+      "fifties": 5,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 12,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 1,
+      "balls": 10,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 64,
+      "matches": 2,
+      "fours": 6,
+      "sixes": 1,
+      "balls": 61,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 32,
+      "matches": 3,
+      "fours": 4,
+      "sixes": 0,
+      "balls": 43,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 412,
+      "matches": 19,
+      "balls": 391,
+      "dismissals": 18
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 394,
+      "matches": 15,
+      "balls": 275,
+      "dismissals": 15
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 387,
+      "matches": 12,
+      "balls": 284,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 335,
+      "matches": 11,
+      "balls": 236,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 256,
+      "matches": 13,
+      "balls": 226,
+      "dismissals": 12
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 164,
+      "matches": 7,
+      "balls": 139,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 143,
+      "matches": 7,
+      "balls": 131,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 112,
+      "matches": 2,
+      "balls": 90,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 97,
+      "matches": 2,
+      "balls": 75,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 94,
+      "matches": 4,
+      "balls": 93,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 91,
+      "matches": 7,
+      "balls": 92,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 80,
+      "matches": 3,
+      "balls": 74,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 44,
+      "matches": 2,
+      "balls": 29,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 10,
+      "matches": 1,
+      "balls": 15,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 52,
+      "bowler": "AJ Tye"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 19,
+      "bowler": "WPUJC Vaas"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 12,
+      "bowler": "SK Trivedi"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 10,
+      "bowler": "JL Pattinson"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 5,
+      "bowler": "RD Chahar"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 3,
+      "bowler": "Iqbal Abdulla"
+    }
+  ]
+}

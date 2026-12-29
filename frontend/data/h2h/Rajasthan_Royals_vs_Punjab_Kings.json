@@ -1,0 +1,114 @@
+{
+  "team1": "Punjab Kings",
+  "team2": "Rajasthan Royals",
+  "total_matches": 10,
+  "t1_wins": 4,
+  "t2_wins": 6,
+  "draws": 0,
+  "t1_avg": 186.5,
+  "t2_avg": 191.1,
+  "t1_max": 222,
+  "t2_max": 228,
+  "matches_list": [
+    {
+      "id": 1529283,
+      "season": "2026",
+      "date": "2026-04-28",
+      "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1473497,
+      "season": "2025",
+      "date": "2025-05-18",
+      "venue": "Sawai Mansingh Stadium, Jaipur",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 10,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473455,
+      "season": "2025",
+      "date": "2025-04-05",
+      "venue": "Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 50,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1426303,
+      "season": "2024",
+      "date": "2024-05-15",
+      "venue": "Barsapara Cricket Stadium, Guwahati",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1426265,
+      "season": "2024",
+      "date": "2024-04-13",
+      "venue": "Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 1359540,
+      "season": "2023",
+      "date": "2023-05-19",
+      "venue": "Himachal Pradesh Cricket Association Stadium, Dharamsala",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1359482,
+      "season": "2023",
+      "date": "2023-04-05",
+      "venue": "Barsapara Cricket Stadium, Guwahati",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 5,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304098,
+      "season": "2022",
+      "date": "2022-05-07",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1254111,
+      "season": "2021",
+      "date": "2021-09-21",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 2,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1254061,
+      "season": "2021",
+      "date": "2021-04-12",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 4,
+      "outcome_by_wickets": null
+    }
+  ]
+}

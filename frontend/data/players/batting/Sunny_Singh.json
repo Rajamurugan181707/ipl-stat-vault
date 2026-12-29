@@ -1,0 +1,75 @@
+{
+  "name": "Sunny Singh",
+  "overall": {
+    "runs": 43,
+    "matches": 5,
+    "fours": 6,
+    "sixes": 1,
+    "balls": 31,
+    "dismissals": 4,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2011",
+      "runs": 43,
+      "matches": 5,
+      "fours": 6,
+      "sixes": 1,
+      "balls": 31,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 20,
+      "matches": 1,
+      "balls": 11,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 12,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 5,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 4,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 2,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3,
+      "bowler": "S Randiv"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "M Kartik"
+    }
+  ]
+}

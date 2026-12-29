@@ -1,0 +1,130 @@
+{
+  "name": "SB Dubey",
+  "overall": {
+    "runs": 220,
+    "matches": 17,
+    "fours": 17,
+    "sixes": 13,
+    "balls": 143,
+    "dismissals": 10,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "runs": 33,
+      "matches": 3,
+      "fours": 3,
+      "sixes": 2,
+      "balls": 19,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 106,
+      "matches": 8,
+      "fours": 6,
+      "sixes": 8,
+      "balls": 66,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 81,
+      "matches": 6,
+      "fours": 8,
+      "sixes": 3,
+      "balls": 58,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Punjab Kings",
+      "runs": 38,
+      "matches": 2,
+      "balls": 19,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 36,
+      "matches": 3,
+      "balls": 27,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 34,
+      "matches": 1,
+      "balls": 11,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 34,
+      "matches": 2,
+      "balls": 26,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 28,
+      "matches": 3,
+      "balls": 21,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 22,
+      "matches": 2,
+      "balls": 14,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 16,
+      "matches": 2,
+      "balls": 17,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 12,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 8,
+      "bowler": "KK Ahmed"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "Rashid Khan"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "Rashid Khan"
+    }
+  ]
+}

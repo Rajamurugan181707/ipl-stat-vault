@@ -1,0 +1,209 @@
+{
+  "name": "R Parag",
+  "overall": {
+    "runs": 1879,
+    "matches": 86,
+    "fours": 136,
+    "sixes": 108,
+    "balls": 1302,
+    "dismissals": 71,
+    "fifties": 9,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "runs": 160,
+      "matches": 5,
+      "fours": 17,
+      "sixes": 5,
+      "balls": 126,
+      "dismissals": 4,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 86,
+      "matches": 8,
+      "fours": 6,
+      "sixes": 3,
+      "balls": 77,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 93,
+      "matches": 10,
+      "fours": 6,
+      "sixes": 4,
+      "balls": 83,
+      "dismissals": 8,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 183,
+      "matches": 14,
+      "fours": 11,
+      "sixes": 10,
+      "balls": 132,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 78,
+      "matches": 7,
+      "fours": 4,
+      "sixes": 5,
+      "balls": 66,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 573,
+      "matches": 14,
+      "fours": 40,
+      "sixes": 33,
+      "balls": 384,
+      "dismissals": 11,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 397,
+      "matches": 14,
+      "fours": 28,
+      "sixes": 27,
+      "balls": 238,
+      "dismissals": 13,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 309,
+      "matches": 14,
+      "fours": 24,
+      "sixes": 21,
+      "balls": 196,
+      "dismissals": 13,
+      "fifties": 2,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 339,
+      "matches": 12,
+      "balls": 238,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 238,
+      "matches": 9,
+      "balls": 147,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 225,
+      "matches": 10,
+      "balls": 145,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 220,
+      "matches": 12,
+      "balls": 150,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 199,
+      "matches": 10,
+      "balls": 134,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 163,
+      "matches": 8,
+      "balls": 108,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 158,
+      "matches": 7,
+      "balls": 117,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 136,
+      "matches": 8,
+      "balls": 113,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 106,
+      "matches": 4,
+      "balls": 81,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 95,
+      "matches": 5,
+      "balls": 67,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 0,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 53,
+      "bowler": "SN Thakur"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 13,
+      "bowler": "K Rabada"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 4,
+      "bowler": "HH Pandya"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3,
+      "bowler": "Rashid Khan"
+    },
+    {
+      "wicket_kind": "hit wicket",
+      "count": 1,
+      "bowler": "AD Russell"
+    }
+  ]
+}

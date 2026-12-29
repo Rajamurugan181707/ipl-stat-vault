@@ -1,0 +1,159 @@
+{
+  "name": "A Nortje",
+  "overall": {
+    "wickets": 61,
+    "matches": 49,
+    "runs_conceded": 1696,
+    "balls": 1120,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2020/21",
+      "matches": 16,
+      "wickets": 22,
+      "runs_conceded": 512,
+      "balls": 366
+    },
+    {
+      "season": "2021",
+      "matches": 8,
+      "wickets": 12,
+      "runs_conceded": 187,
+      "balls": 182
+    },
+    {
+      "season": "2022",
+      "matches": 6,
+      "wickets": 9,
+      "runs_conceded": 217,
+      "balls": 134
+    },
+    {
+      "season": "2023",
+      "matches": 10,
+      "wickets": 10,
+      "runs_conceded": 364,
+      "balls": 240
+    },
+    {
+      "season": "2024",
+      "matches": 6,
+      "wickets": 7,
+      "runs_conceded": 294,
+      "balls": 132
+    },
+    {
+      "season": "2025",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 83,
+      "balls": 42
+    },
+    {
+      "season": "2026",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 39,
+      "balls": 24
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 6,
+      "wickets": 13,
+      "runs_conceded": 185,
+      "balls": 134
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 7,
+      "wickets": 10,
+      "runs_conceded": 261,
+      "balls": 168
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 8,
+      "wickets": 9,
+      "runs_conceded": 284,
+      "balls": 174
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 6,
+      "wickets": 8,
+      "runs_conceded": 207,
+      "balls": 144
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 4,
+      "wickets": 7,
+      "runs_conceded": 110,
+      "balls": 96
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 9,
+      "wickets": 6,
+      "runs_conceded": 328,
+      "balls": 210
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 88,
+      "balls": 66
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 126,
+      "balls": 66
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 35,
+      "balls": 14
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 33,
+      "balls": 24
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 39,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 42
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 16
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

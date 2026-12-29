@@ -1,0 +1,98 @@
+{
+  "name": "Abdul Samad",
+  "overall": {
+    "wickets": 2,
+    "matches": 7,
+    "runs_conceded": 125,
+    "balls": 57,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2020/21",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 96,
+      "balls": 42
+    },
+    {
+      "season": "2021",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 9,
+      "balls": 6
+    },
+    {
+      "season": "2022",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 8,
+      "balls": 6
+    },
+    {
+      "season": "2025",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 6,
+      "balls": 2
+    },
+    {
+      "season": "2026",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 6,
+      "balls": 1
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Punjab Kings",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 15,
+      "balls": 8
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 41,
+      "balls": 24
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 27,
+      "balls": 12
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 8,
+      "balls": 6
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 28,
+      "balls": 6
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 6,
+      "balls": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "name": "RD Gaikwad",
+  "overall": {
+    "runs": 2839,
+    "matches": 84,
+    "fours": 260,
+    "sixes": 107,
+    "balls": 2093,
+    "dismissals": 72,
+    "fifties": 22,
+    "hundreds": 2
+  },
+  "seasons": [
+    {
+      "season": "2020/21",
+      "runs": 204,
+      "matches": 6,
+      "fours": 16,
+      "sixes": 6,
+      "balls": 169,
+      "dismissals": 3,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 635,
+      "matches": 16,
+      "fours": 64,
+      "sixes": 23,
+      "balls": 466,
+      "dismissals": 14,
+      "fifties": 4,
+      "hundreds": 1
+    },
+    {
+      "season": "2022",
+      "runs": 368,
+      "matches": 14,
+      "fours": 33,
+      "sixes": 14,
+      "balls": 291,
+      "dismissals": 14,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 590,
+      "matches": 15,
+      "fours": 46,
+      "sixes": 30,
+      "balls": 400,
+      "dismissals": 13,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 583,
+      "matches": 14,
+      "fours": 58,
+      "sixes": 18,
+      "balls": 413,
+      "dismissals": 11,
+      "fifties": 4,
+      "hundreds": 1
+    },
+    {
+      "season": "2025",
+      "runs": 122,
+      "matches": 5,
+      "fours": 14,
+      "sixes": 4,
+      "balls": 81,
+      "dismissals": 5,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 337,
+      "matches": 14,
+      "fours": 29,
+      "sixes": 12,
+      "balls": 273,
+      "dismissals": 12,
+      "fifties": 2,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 440,
+      "matches": 9,
+      "balls": 313,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 428,
+      "matches": 9,
+      "balls": 291,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 380,
+      "matches": 11,
+      "balls": 254,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 334,
+      "matches": 9,
+      "balls": 251,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 279,
+      "matches": 9,
+      "balls": 215,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 264,
+      "matches": 11,
+      "balls": 219,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 238,
+      "matches": 6,
+      "balls": 145,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 208,
+      "matches": 9,
+      "balls": 186,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 184,
+      "matches": 6,
+      "balls": 147,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 62,
+      "matches": 1,
+      "balls": 49,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 22,
+      "matches": 4,
+      "balls": 23,
+      "dismissals": 4
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 59,
+      "bowler": "CR Woakes"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 8,
+      "bowler": "PJ Cummins"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 3,
+      "bowler": "AR Patel"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2,
+      "bowler": "R Tewatia"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "TA Boult"
+    }
+  ]
+}

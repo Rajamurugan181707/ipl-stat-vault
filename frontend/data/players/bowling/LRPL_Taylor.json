@@ -1,0 +1,44 @@
+{
+  "name": "LRPL Taylor",
+  "overall": {
+    "wickets": 0,
+    "matches": 2,
+    "runs_conceded": 24,
+    "balls": 12,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 13,
+      "balls": 6
+    },
+    {
+      "season": "2011",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 11,
+      "balls": 6
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 11,
+      "balls": 6
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 13,
+      "balls": 6
+    }
+  ],
+  "dismissals": []
+}

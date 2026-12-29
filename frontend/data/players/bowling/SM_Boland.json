@@ -1,0 +1,42 @@
+{
+  "name": "SM Boland",
+  "overall": {
+    "wickets": 2,
+    "matches": 2,
+    "runs_conceded": 54,
+    "balls": 42,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 54,
+      "balls": 42
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 31,
+      "balls": 24
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 23,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "team1": "Kings XI Punjab",
+  "team2": "Kolkata Knight Riders",
+  "total_matches": 27,
+  "t1_wins": 9,
+  "t2_wins": 18,
+  "draws": 0,
+  "t1_avg": 159.4,
+  "t2_avg": 162.5,
+  "t1_max": 214,
+  "t2_max": 245,
+  "matches_list": [
+    {
+      "id": 1216520,
+      "season": "2020/21",
+      "date": "2020-10-26",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1216523,
+      "season": "2020/21",
+      "date": "2020-10-10",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 2,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1178427,
+      "season": "2019",
+      "date": "2019-05-03",
+      "venue": "Punjab Cricket Association IS Bindra Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1175361,
+      "season": "2019",
+      "date": "2019-03-27",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 28,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136604,
+      "season": "2018",
+      "date": "2018-05-12",
+      "venue": "Holkar Cricket Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 31,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136578,
+      "season": "2018",
+      "date": "2018-04-21",
+      "venue": "Eden Gardens",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 1082639,
+      "season": "2017",
+      "date": "2017-05-09",
+      "venue": "Punjab Cricket Association IS Bindra Stadium, Mohali",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 14,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1082601,
+      "season": "2017",
+      "date": "2017-04-13",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 980963,
+      "season": "2016",
+      "date": "2016-05-04",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 7,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 980925,
+      "season": "2016",
+      "date": "2016-04-19",
+      "venue": "Punjab Cricket Association IS Bindra Stadium, Mohali",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 829791,
+      "season": "2015",
+      "date": "2015-05-09",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 1
+    },
+    {
+      "id": 829733,
+      "season": "2015",
+      "date": "2015-04-18",
+      "venue": "Maharashtra Cricket Association Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 734049,
+      "season": "2014",
+      "date": "2014-06-01",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 734043,
+      "season": "2014",
+      "date": "2014-05-27",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 28,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 733997,
+      "season": "2014",
+      "date": "2014-05-11",
+      "venue": "Barabati Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 729307,
+      "season": "2014",
+      "date": "2014-04-26",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 23,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598031,
+      "season": "2013",
+      "date": "2013-04-26",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 598016,
+      "season": "2013",
+      "date": "2013-04-16",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 4,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548328,
+      "season": "2012",
+      "date": "2012-04-18",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 548323,
+      "season": "2012",
+      "date": "2012-04-15",
+      "venue": "Eden Gardens",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 2,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501234,
+      "season": "2011",
+      "date": "2011-04-30",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 419139,
+      "season": "2009/10",
+      "date": "2010-04-04",
+      "venue": "Eden Gardens",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 419127,
+      "season": "2009/10",
+      "date": "2010-03-27",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 39,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392207,
+      "season": "2009",
+      "date": "2009-05-03",
+      "venue": "St George's Park",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 392186,
+      "season": "2009",
+      "date": "2009-04-21",
+      "venue": "Kingsmead",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 11,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 336035,
+      "season": "2007/08",
+      "date": "2008-05-25",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 336003,
+      "season": "2007/08",
+      "date": "2008-05-03",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 9,
+      "outcome_by_wickets": null
+    }
+  ]
+}

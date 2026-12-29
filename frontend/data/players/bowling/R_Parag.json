@@ -1,0 +1,133 @@
+{
+  "name": "R Parag",
+  "overall": {
+    "wickets": 9,
+    "matches": 34,
+    "runs_conceded": 515,
+    "balls": 319,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "matches": 7,
+      "wickets": 2,
+      "runs_conceded": 121,
+      "balls": 84
+    },
+    {
+      "season": "2020/21",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 27,
+      "balls": 12
+    },
+    {
+      "season": "2021",
+      "matches": 6,
+      "wickets": 1,
+      "runs_conceded": 73,
+      "balls": 37
+    },
+    {
+      "season": "2022",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 59,
+      "balls": 24
+    },
+    {
+      "season": "2024",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 27,
+      "balls": 18
+    },
+    {
+      "season": "2025",
+      "matches": 9,
+      "wickets": 3,
+      "runs_conceded": 170,
+      "balls": 120
+    },
+    {
+      "season": "2026",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 38,
+      "balls": 24
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Punjab Kings",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 49,
+      "balls": 30
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 37,
+      "balls": 18
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 55,
+      "balls": 36
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 41,
+      "balls": 19
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 40,
+      "balls": 30
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 5,
+      "wickets": 1,
+      "runs_conceded": 77,
+      "balls": 60
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 6,
+      "wickets": 1,
+      "runs_conceded": 100,
+      "balls": 60
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 50,
+      "balls": 30
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 66,
+      "balls": 36
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 9
+    }
+  ]
+}

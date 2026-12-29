@@ -1,0 +1,130 @@
+{
+  "name": "Nithish Kumar Reddy",
+  "overall": {
+    "runs": 787,
+    "matches": 35,
+    "fours": 50,
+    "sixes": 46,
+    "balls": 541,
+    "dismissals": 27,
+    "fifties": 3,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "runs": 303,
+      "matches": 11,
+      "fours": 15,
+      "sixes": 21,
+      "balls": 212,
+      "dismissals": 9,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 182,
+      "matches": 11,
+      "fours": 16,
+      "sixes": 4,
+      "balls": 153,
+      "dismissals": 8,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 302,
+      "matches": 13,
+      "fours": 19,
+      "sixes": 21,
+      "balls": 176,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 213,
+      "matches": 6,
+      "balls": 118,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 130,
+      "matches": 4,
+      "balls": 76,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 93,
+      "matches": 3,
+      "balls": 63,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 80,
+      "matches": 4,
+      "balls": 59,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 71,
+      "matches": 5,
+      "balls": 51,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 62,
+      "matches": 4,
+      "balls": 59,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 54,
+      "matches": 3,
+      "balls": 48,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 47,
+      "matches": 4,
+      "balls": 38,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 37,
+      "matches": 2,
+      "balls": 29,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 24,
+      "bowler": "Arshdeep Singh"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2,
+      "bowler": "KV Sharma"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "Brijesh Sharma"
+    }
+  ]
+}

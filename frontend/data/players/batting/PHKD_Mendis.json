@@ -1,0 +1,68 @@
+{
+  "name": "PHKD Mendis",
+  "overall": {
+    "runs": 92,
+    "matches": 5,
+    "fours": 7,
+    "sixes": 2,
+    "balls": 69,
+    "dismissals": 4,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2025",
+      "runs": 92,
+      "matches": 5,
+      "fours": 7,
+      "sixes": 2,
+      "balls": 69,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 32,
+      "matches": 1,
+      "balls": 21,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 32,
+      "matches": 1,
+      "balls": 22,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 27,
+      "matches": 1,
+      "balls": 20,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 1,
+      "matches": 2,
+      "balls": 6,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3,
+      "bowler": "SP Narine"
+    },
+    {
+      "wicket_kind": "retired hurt",
+      "count": 1,
+      "bowler": "SN Thakur"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "team1": "Gujarat Titans",
+  "team2": "Punjab Kings",
+  "total_matches": 8,
+  "t1_wins": 4,
+  "t2_wins": 4,
+  "draws": 0,
+  "t1_avg": 174.1,
+  "t2_avg": 175.0,
+  "t1_max": 232,
+  "t2_max": 243,
+  "matches_list": [
+    {
+      "id": 1529289,
+      "season": "2026",
+      "date": "2026-05-03",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1527677,
+      "season": "2026",
+      "date": "2026-03-31",
+      "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 1473442,
+      "season": "2025",
+      "date": "2025-03-25",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 11,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1426275,
+      "season": "2024",
+      "date": "2024-04-21",
+      "venue": "Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 1422135,
+      "season": "2024",
+      "date": "2024-04-04",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 1359492,
+      "season": "2023",
+      "date": "2023-04-13",
+      "venue": "Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1304094,
+      "season": "2022",
+      "date": "2022-05-03",
+      "venue": "Dr DY Patil Sports Academy, Mumbai",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1304062,
+      "season": "2022",
+      "date": "2022-04-08",
+      "venue": "Brabourne Stadium, Mumbai",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    }
+  ]
+}

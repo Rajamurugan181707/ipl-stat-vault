@@ -1,0 +1,194 @@
+{
+  "name": "R Vinay Kumar",
+  "overall": {
+    "wickets": 105,
+    "matches": 104,
+    "runs_conceded": 2986,
+    "balls": 2127,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 8,
+      "wickets": 5,
+      "runs_conceded": 182,
+      "balls": 138
+    },
+    {
+      "season": "2009",
+      "matches": 11,
+      "wickets": 9,
+      "runs_conceded": 271,
+      "balls": 194
+    },
+    {
+      "season": "2009/10",
+      "matches": 14,
+      "wickets": 16,
+      "runs_conceded": 396,
+      "balls": 277
+    },
+    {
+      "season": "2011",
+      "matches": 13,
+      "wickets": 12,
+      "runs_conceded": 335,
+      "balls": 268
+    },
+    {
+      "season": "2012",
+      "matches": 14,
+      "wickets": 19,
+      "runs_conceded": 480,
+      "balls": 335
+    },
+    {
+      "season": "2013",
+      "matches": 16,
+      "wickets": 23,
+      "runs_conceded": 513,
+      "balls": 367
+    },
+    {
+      "season": "2014",
+      "matches": 9,
+      "wickets": 7,
+      "runs_conceded": 281,
+      "balls": 192
+    },
+    {
+      "season": "2015",
+      "matches": 13,
+      "wickets": 7,
+      "runs_conceded": 368,
+      "balls": 261
+    },
+    {
+      "season": "2016",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 64,
+      "balls": 54
+    },
+    {
+      "season": "2017",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 31,
+      "balls": 18
+    },
+    {
+      "season": "2018",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 65,
+      "balls": 23
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 12,
+      "wickets": 19,
+      "runs_conceded": 307,
+      "balls": 263
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 17,
+      "wickets": 17,
+      "runs_conceded": 483,
+      "balls": 292
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 6,
+      "wickets": 13,
+      "runs_conceded": 162,
+      "balls": 134
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 14,
+      "wickets": 11,
+      "runs_conceded": 406,
+      "balls": 287
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 13,
+      "wickets": 11,
+      "runs_conceded": 402,
+      "balls": 276
+    },
+    {
+      "opponent": "Pune Warriors",
+      "matches": 5,
+      "wickets": 10,
+      "runs_conceded": 136,
+      "balls": 114
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 14,
+      "wickets": 9,
+      "runs_conceded": 437,
+      "balls": 308
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 5,
+      "wickets": 6,
+      "runs_conceded": 144,
+      "balls": 100
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 11,
+      "wickets": 4,
+      "runs_conceded": 304,
+      "balls": 203
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 174,
+      "balls": 120
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 17,
+      "balls": 18
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 14,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 82
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 13
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 6
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 4
+    }
+  ]
+}

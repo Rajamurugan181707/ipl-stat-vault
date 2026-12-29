@@ -1,0 +1,64 @@
+{
+  "team1": "Pune Warriors",
+  "team2": "Rajasthan Royals",
+  "total_matches": 5,
+  "t1_wins": 1,
+  "t2_wins": 4,
+  "draws": 0,
+  "t1_avg": 143.8,
+  "t2_avg": 153.4,
+  "t1_max": 178,
+  "t2_max": 182,
+  "matches_list": [
+    {
+      "id": 598047,
+      "season": "2013",
+      "date": "2013-05-05",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 598009,
+      "season": "2013",
+      "date": "2013-04-11",
+      "venue": "Subrata Roy Sahara Stadium",
+      "winner": "Pune Warriors",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 548365,
+      "season": "2012",
+      "date": "2012-05-13",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 45,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548358,
+      "season": "2012",
+      "date": "2012-05-08",
+      "venue": "Subrata Roy Sahara Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 501235,
+      "season": "2011",
+      "date": "2011-05-01",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    }
+  ]
+}

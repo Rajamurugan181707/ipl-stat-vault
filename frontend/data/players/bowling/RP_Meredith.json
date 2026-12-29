@@ -1,0 +1,102 @@
+{
+  "name": "RP Meredith",
+  "overall": {
+    "wickets": 19,
+    "matches": 18,
+    "runs_conceded": 612,
+    "balls": 388,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2021",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 169,
+      "balls": 102
+    },
+    {
+      "season": "2022",
+      "matches": 8,
+      "wickets": 8,
+      "runs_conceded": 236,
+      "balls": 168
+    },
+    {
+      "season": "2023",
+      "matches": 5,
+      "wickets": 7,
+      "runs_conceded": 207,
+      "balls": 118
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 124,
+      "balls": 72
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 113,
+      "balls": 70
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 77,
+      "balls": 48
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 73,
+      "balls": 64
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 40,
+      "balls": 24
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 29,
+      "balls": 20
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 75,
+      "balls": 42
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 81,
+      "balls": 48
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 17
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    }
+  ]
+}

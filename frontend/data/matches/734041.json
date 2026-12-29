@@ -1,0 +1,467 @@
+{
+  "info": {
+    "id": 734041,
+    "season": "2014",
+    "date": "2014-05-25",
+    "team1": "Mumbai Indians",
+    "team2": "Rajasthan Royals",
+    "venue": "Wankhede Stadium",
+    "city": "Mumbai",
+    "toss_winner": "Mumbai Indians",
+    "toss_decision": "field",
+    "winner": "Mumbai Indians",
+    "outcome_by_runs": null,
+    "outcome_by_wickets": 5,
+    "outcome_result": null,
+    "player_of_match": "CJ Anderson"
+  },
+  "squads": {
+    "Mumbai Indians": [
+      "AP Tare",
+      "AT Rayudu",
+      "CJ Anderson",
+      "Harbhajan Singh",
+      "JJ Bumrah",
+      "KA Pollard",
+      "LMP Simmons",
+      "MEK Hussey",
+      "PP Ojha",
+      "RG Sharma",
+      "S Gopal"
+    ],
+    "Rajasthan Royals": [
+      "AM Nayar",
+      "AM Rahane",
+      "Ankit Sharma",
+      "BJ Hodge",
+      "DS Kulkarni",
+      "JP Faulkner",
+      "KK Cooper",
+      "KK Nair",
+      "PV Tambe",
+      "SR Watson",
+      "SV Samson"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "SR Watson",
+          "runs": 8,
+          "balls": 18,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c KA Pollard b Harbhajan Singh",
+          "strike_rate": 44.44
+        },
+        {
+          "batter": "SV Samson",
+          "runs": 74,
+          "balls": 47,
+          "fours": 7,
+          "sixes": 3,
+          "dismissal": "c Harbhajan Singh b S Gopal",
+          "strike_rate": 157.45
+        },
+        {
+          "batter": "KK Nair",
+          "runs": 50,
+          "balls": 27,
+          "fours": 7,
+          "sixes": 2,
+          "dismissal": "c LMP Simmons b JJ Bumrah",
+          "strike_rate": 185.19
+        },
+        {
+          "batter": "BJ Hodge",
+          "runs": 29,
+          "balls": 16,
+          "fours": 2,
+          "sixes": 1,
+          "dismissal": "not out",
+          "strike_rate": 181.25
+        },
+        {
+          "batter": "JP Faulkner",
+          "runs": 23,
+          "balls": 12,
+          "fours": 0,
+          "sixes": 3,
+          "dismissal": "c CJ Anderson b KA Pollard",
+          "strike_rate": 191.67
+        }
+      ],
+      "2": [
+        {
+          "batter": "LMP Simmons",
+          "runs": 12,
+          "balls": 8,
+          "fours": 3,
+          "sixes": 0,
+          "dismissal": "c JP Faulkner b DS Kulkarni",
+          "strike_rate": 150.0
+        },
+        {
+          "batter": "MEK Hussey",
+          "runs": 22,
+          "balls": 11,
+          "fours": 1,
+          "sixes": 2,
+          "dismissal": "b KK Cooper",
+          "strike_rate": 200.0
+        },
+        {
+          "batter": "CJ Anderson",
+          "runs": 95,
+          "balls": 44,
+          "fours": 9,
+          "sixes": 6,
+          "dismissal": "not out",
+          "strike_rate": 215.91
+        },
+        {
+          "batter": "KA Pollard",
+          "runs": 7,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 1,
+          "dismissal": "c BJ Hodge b KK Cooper",
+          "strike_rate": 233.33
+        },
+        {
+          "batter": "RG Sharma",
+          "runs": 16,
+          "balls": 11,
+          "fours": 1,
+          "sixes": 1,
+          "dismissal": "c KK Nair b DS Kulkarni",
+          "strike_rate": 145.45
+        },
+        {
+          "batter": "AT Rayudu",
+          "runs": 30,
+          "balls": 10,
+          "fours": 5,
+          "sixes": 1,
+          "dismissal": "run out (KK Nair, SV Samson)",
+          "strike_rate": 300.0
+        },
+        {
+          "batter": "AP Tare",
+          "runs": 6,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 1,
+          "dismissal": "not out",
+          "strike_rate": 600.0
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "CJ Anderson",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 14,
+          "wickets": 0,
+          "economy": 7.0
+        },
+        {
+          "bowler": "JJ Bumrah",
+          "overs": "4.0",
+          "maidens": 1,
+          "runs": 30,
+          "wickets": 1,
+          "economy": 7.5
+        },
+        {
+          "bowler": "PP Ojha",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 31,
+          "wickets": 0,
+          "economy": 7.75
+        },
+        {
+          "bowler": "Harbhajan Singh",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 43,
+          "wickets": 1,
+          "economy": 10.75
+        },
+        {
+          "bowler": "S Gopal",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 36,
+          "wickets": 1,
+          "economy": 12.0
+        },
+        {
+          "bowler": "KA Pollard",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 33,
+          "wickets": 1,
+          "economy": 11.0
+        }
+      ],
+      "2": [
+        {
+          "bowler": "JP Faulkner",
+          "overs": "3.4",
+          "maidens": 0,
+          "runs": 54,
+          "wickets": 0,
+          "economy": 14.73
+        },
+        {
+          "bowler": "DS Kulkarni",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 42,
+          "wickets": 2,
+          "economy": 14.0
+        },
+        {
+          "bowler": "SR Watson",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 33,
+          "wickets": 0,
+          "economy": 16.5
+        },
+        {
+          "bowler": "KK Cooper",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 38,
+          "wickets": 2,
+          "economy": 9.5
+        },
+        {
+          "bowler": "PV Tambe",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 25,
+          "wickets": 0,
+          "economy": 12.5
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 3,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 2,
+        "penalty": 0,
+        "total": 5
+      },
+      "2": {
+        "wides": 4,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 3,
+        "penalty": 0,
+        "total": 7
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 189,
+        "wickets": 4,
+        "overs": "20.0"
+      },
+      "2": {
+        "runs": 195,
+        "wickets": 5,
+        "overs": "14.4"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 5,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 5,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 15,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 20,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 30,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 35,
+        "wickets": 1
+      },
+      {
+        "over": 7,
+        "runs": 38,
+        "wickets": 1
+      },
+      {
+        "over": 8,
+        "runs": 43,
+        "wickets": 1
+      },
+      {
+        "over": 9,
+        "runs": 53,
+        "wickets": 1
+      },
+      {
+        "over": 10,
+        "runs": 59,
+        "wickets": 1
+      },
+      {
+        "over": 11,
+        "runs": 78,
+        "wickets": 1
+      },
+      {
+        "over": 12,
+        "runs": 90,
+        "wickets": 1
+      },
+      {
+        "over": 13,
+        "runs": 106,
+        "wickets": 1
+      },
+      {
+        "over": 14,
+        "runs": 121,
+        "wickets": 1
+      },
+      {
+        "over": 15,
+        "runs": 134,
+        "wickets": 2
+      },
+      {
+        "over": 16,
+        "runs": 141,
+        "wickets": 3
+      },
+      {
+        "over": 17,
+        "runs": 143,
+        "wickets": 3
+      },
+      {
+        "over": 18,
+        "runs": 161,
+        "wickets": 3
+      },
+      {
+        "over": 19,
+        "runs": 173,
+        "wickets": 3
+      },
+      {
+        "over": 20,
+        "runs": 189,
+        "wickets": 4
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 12,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 19,
+        "wickets": 1
+      },
+      {
+        "over": 3,
+        "runs": 34,
+        "wickets": 1
+      },
+      {
+        "over": 4,
+        "runs": 53,
+        "wickets": 1
+      },
+      {
+        "over": 5,
+        "runs": 61,
+        "wickets": 3
+      },
+      {
+        "over": 6,
+        "runs": 71,
+        "wickets": 3
+      },
+      {
+        "over": 7,
+        "runs": 75,
+        "wickets": 3
+      },
+      {
+        "over": 8,
+        "runs": 89,
+        "wickets": 3
+      },
+      {
+        "over": 9,
+        "runs": 104,
+        "wickets": 3
+      },
+      {
+        "over": 10,
+        "runs": 120,
+        "wickets": 4
+      },
+      {
+        "over": 11,
+        "runs": 139,
+        "wickets": 4
+      },
+      {
+        "over": 12,
+        "runs": 157,
+        "wickets": 4
+      },
+      {
+        "over": 13,
+        "runs": 170,
+        "wickets": 4
+      },
+      {
+        "over": 14,
+        "runs": 181,
+        "wickets": 4
+      },
+      {
+        "over": 15,
+        "runs": 195,
+        "wickets": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "C Nanda",
+  "overall": {
+    "runs": 0,
+    "matches": 1,
+    "fours": 0,
+    "sixes": 0,
+    "balls": 1,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 1,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "MM Patel"
+    }
+  ]
+}

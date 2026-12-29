@@ -1,0 +1,34 @@
+{
+  "team1": "Kolkata Knight Riders",
+  "team2": "Rising Pune Supergiant",
+  "total_matches": 2,
+  "t1_wins": 1,
+  "t2_wins": 1,
+  "draws": 0,
+  "t1_avg": 169.5,
+  "t2_avg": 170.0,
+  "t1_max": 184,
+  "t2_max": 182,
+  "matches_list": [
+    {
+      "id": 1082631,
+      "season": "2017",
+      "date": "2017-05-03",
+      "venue": "Eden Gardens",
+      "winner": "Rising Pune Supergiant",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1082620,
+      "season": "2017",
+      "date": "2017-04-26",
+      "venue": "Maharashtra Cricket Association Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "name": "JP Inglis",
+  "overall": {
+    "runs": 544,
+    "matches": 16,
+    "fours": 58,
+    "sixes": 28,
+    "balls": 314,
+    "dismissals": 14,
+    "fifties": 4,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2025",
+      "runs": 278,
+      "matches": 11,
+      "fours": 26,
+      "sixes": 16,
+      "balls": 171,
+      "dismissals": 9,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 266,
+      "matches": 5,
+      "fours": 32,
+      "sixes": 12,
+      "balls": 143,
+      "dismissals": 5,
+      "fifties": 3,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 127,
+      "matches": 3,
+      "balls": 71,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 124,
+      "matches": 3,
+      "balls": 68,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 86,
+      "matches": 4,
+      "balls": 64,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 72,
+      "matches": 1,
+      "balls": 44,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 60,
+      "matches": 1,
+      "balls": 29,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 32,
+      "matches": 1,
+      "balls": 12,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 30,
+      "matches": 1,
+      "balls": 14,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 13,
+      "matches": 2,
+      "balls": 12,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 9,
+      "bowler": "JR Hazlewood"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3,
+      "bowler": "CV Varun"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "V Nigam"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "MJ Santner"
+    }
+  ]
+}

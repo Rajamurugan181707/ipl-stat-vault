@@ -1,0 +1,181 @@
+{
+  "name": "KP Pietersen",
+  "overall": {
+    "runs": 1001,
+    "matches": 36,
+    "fours": 91,
+    "sixes": 40,
+    "balls": 743,
+    "dismissals": 27,
+    "fifties": 4,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "runs": 93,
+      "matches": 6,
+      "fours": 8,
+      "sixes": 2,
+      "balls": 85,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 236,
+      "matches": 7,
+      "fours": 23,
+      "sixes": 8,
+      "balls": 157,
+      "dismissals": 3,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 305,
+      "matches": 8,
+      "fours": 22,
+      "sixes": 20,
+      "balls": 207,
+      "dismissals": 5,
+      "fifties": 1,
+      "hundreds": 1
+    },
+    {
+      "season": "2014",
+      "runs": 294,
+      "matches": 11,
+      "fours": 34,
+      "sixes": 7,
+      "balls": 233,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 73,
+      "matches": 4,
+      "fours": 4,
+      "sixes": 3,
+      "balls": 61,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 190,
+      "matches": 7,
+      "balls": 127,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 188,
+      "matches": 5,
+      "balls": 134,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 162,
+      "matches": 6,
+      "balls": 131,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 143,
+      "matches": 3,
+      "balls": 100,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 66,
+      "matches": 4,
+      "balls": 42,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 59,
+      "matches": 2,
+      "balls": 44,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 53,
+      "matches": 2,
+      "balls": 44,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 51,
+      "matches": 2,
+      "balls": 36,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 37,
+      "matches": 1,
+      "balls": 31,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 33,
+      "matches": 2,
+      "balls": 30,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 19,
+      "matches": 2,
+      "balls": 24,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 12,
+      "bowler": "T Henderson"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 8,
+      "bowler": "DL Vettori"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 3,
+      "bowler": "PP Ojha"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "Kamran Khan"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "M Muralitharan"
+    },
+    {
+      "wicket_kind": "retired hurt",
+      "count": 1,
+      "bowler": "KW Richardson"
+    }
+  ]
+}

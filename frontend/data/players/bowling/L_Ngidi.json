@@ -1,0 +1,152 @@
+{
+  "name": "L Ngidi",
+  "overall": {
+    "wickets": 42,
+    "matches": 27,
+    "runs_conceded": 869,
+    "balls": 620,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2018",
+      "matches": 7,
+      "wickets": 11,
+      "runs_conceded": 156,
+      "balls": 156
+    },
+    {
+      "season": "2020/21",
+      "matches": 4,
+      "wickets": 9,
+      "runs_conceded": 167,
+      "balls": 96
+    },
+    {
+      "season": "2021",
+      "matches": 3,
+      "wickets": 5,
+      "runs_conceded": 125,
+      "balls": 72
+    },
+    {
+      "season": "2025",
+      "matches": 2,
+      "wickets": 4,
+      "runs_conceded": 81,
+      "balls": 48
+    },
+    {
+      "season": "2026",
+      "matches": 11,
+      "wickets": 13,
+      "runs_conceded": 340,
+      "balls": 248
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 5,
+      "wickets": 9,
+      "runs_conceded": 132,
+      "balls": 100
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 2,
+      "wickets": 7,
+      "runs_conceded": 49,
+      "balls": 48
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 5,
+      "wickets": 5,
+      "runs_conceded": 173,
+      "balls": 120
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 134,
+      "balls": 72
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 101,
+      "balls": 72
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 80,
+      "balls": 48
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 27,
+      "balls": 22
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 40,
+      "balls": 42
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 39,
+      "balls": 24
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 24,
+      "balls": 24
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 24,
+      "balls": 24
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 46,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 31
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 6
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 4
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

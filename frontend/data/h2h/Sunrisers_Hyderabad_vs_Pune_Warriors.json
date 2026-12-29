@@ -1,0 +1,34 @@
+{
+  "team1": "Pune Warriors",
+  "team2": "Sunrisers Hyderabad",
+  "total_matches": 2,
+  "t1_wins": 0,
+  "t2_wins": 2,
+  "draws": 0,
+  "t1_avg": 106.0,
+  "t2_avg": 122.5,
+  "t1_max": 108,
+  "t2_max": 126,
+  "matches_list": [
+    {
+      "id": 598018,
+      "season": "2013",
+      "date": "2013-04-17",
+      "venue": "Maharashtra Cricket Association Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 11,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598000,
+      "season": "2013",
+      "date": "2013-04-05",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 22,
+      "outcome_by_wickets": null
+    }
+  ]
+}

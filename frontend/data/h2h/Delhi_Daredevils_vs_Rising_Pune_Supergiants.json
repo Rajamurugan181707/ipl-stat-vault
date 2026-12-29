@@ -1,0 +1,34 @@
+{
+  "team1": "Delhi Daredevils",
+  "team2": "Rising Pune Supergiants",
+  "total_matches": 2,
+  "t1_wins": 0,
+  "t2_wins": 2,
+  "draws": 0,
+  "t1_avg": 141.5,
+  "t2_avg": 121.0,
+  "t1_max": 162,
+  "t2_max": 166,
+  "matches_list": [
+    {
+      "id": 980997,
+      "season": "2016",
+      "date": "2016-05-17",
+      "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium",
+      "winner": "Rising Pune Supergiants",
+      "outcome_result": null,
+      "outcome_by_runs": 19,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 980965,
+      "season": "2016",
+      "date": "2016-05-05",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Rising Pune Supergiants",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    }
+  ]
+}

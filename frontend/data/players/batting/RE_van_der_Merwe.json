@@ -1,0 +1,132 @@
+{
+  "name": "RE van der Merwe",
+  "overall": {
+    "runs": 159,
+    "matches": 15,
+    "fours": 11,
+    "sixes": 8,
+    "balls": 141,
+    "dismissals": 11,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "runs": 122,
+      "matches": 8,
+      "fours": 8,
+      "sixes": 8,
+      "balls": 98,
+      "dismissals": 8,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 1,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 2,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 14,
+      "matches": 4,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 16,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 22,
+      "matches": 2,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 25,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 55,
+      "matches": 2,
+      "balls": 39,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 43,
+      "matches": 2,
+      "balls": 28,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 19,
+      "matches": 3,
+      "balls": 27,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 17,
+      "matches": 2,
+      "balls": 19,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 11,
+      "matches": 2,
+      "balls": 10,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 10,
+      "matches": 2,
+      "balls": 11,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 4,
+      "matches": 2,
+      "balls": 7,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 5,
+      "bowler": "I Sharma"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 3,
+      "bowler": "Harbhajan Singh"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2,
+      "bowler": "A Singh"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "L Balaji"
+    }
+  ]
+}

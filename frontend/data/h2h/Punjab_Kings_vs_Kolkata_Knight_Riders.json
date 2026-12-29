@@ -1,0 +1,104 @@
+{
+  "team1": "Kolkata Knight Riders",
+  "team2": "Punjab Kings",
+  "total_matches": 9,
+  "t1_wins": 3,
+  "t2_wins": 4,
+  "draws": 2,
+  "t1_avg": 127.6,
+  "t2_avg": 171.5,
+  "t1_max": 261,
+  "t2_max": 262,
+  "matches_list": [
+    {
+      "id": 1527685,
+      "season": "2026",
+      "date": "2026-04-06",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": null,
+      "outcome_result": "no result",
+      "outcome_by_runs": null,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473481,
+      "season": "2025",
+      "date": "2025-04-26",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": null,
+      "outcome_result": "no result",
+      "outcome_by_runs": null,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473468,
+      "season": "2025",
+      "date": "2025-04-15",
+      "venue": "Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 16,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1426280,
+      "season": "2024",
+      "date": "2024-04-26",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1359527,
+      "season": "2023",
+      "date": "2023-05-08",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1359476,
+      "season": "2023",
+      "date": "2023-04-01",
+      "venue": "Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 7,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304054,
+      "season": "2022",
+      "date": "2022-04-01",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1254102,
+      "season": "2021",
+      "date": "2021-10-01",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1254078,
+      "season": "2021",
+      "date": "2021-04-26",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    }
+  ]
+}

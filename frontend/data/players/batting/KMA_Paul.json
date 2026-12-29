@@ -1,0 +1,71 @@
+{
+  "name": "KMA Paul",
+  "overall": {
+    "runs": 18,
+    "matches": 5,
+    "fours": 1,
+    "sixes": 1,
+    "balls": 24,
+    "dismissals": 4,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "runs": 18,
+      "matches": 5,
+      "fours": 1,
+      "sixes": 1,
+      "balls": 24,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 12,
+      "matches": 2,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 3,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 3,
+      "matches": 2,
+      "balls": 11,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "bowled",
+      "count": 2,
+      "bowler": "RA Jadeja"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "JJ Bumrah"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "B Kumar"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "MJ McClenaghan"
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "name": "Mohammed Shami",
+  "overall": {
+    "wickets": 145,
+    "matches": 132,
+    "runs_conceded": 4215,
+    "balls": 2921,
+    "four_w": 2,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 78,
+      "balls": 54
+    },
+    {
+      "season": "2014",
+      "matches": 12,
+      "wickets": 7,
+      "runs_conceded": 369,
+      "balls": 264
+    },
+    {
+      "season": "2016",
+      "matches": 8,
+      "wickets": 5,
+      "runs_conceded": 244,
+      "balls": 151
+    },
+    {
+      "season": "2017",
+      "matches": 8,
+      "wickets": 5,
+      "runs_conceded": 243,
+      "balls": 156
+    },
+    {
+      "season": "2018",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 144,
+      "balls": 83
+    },
+    {
+      "season": "2019",
+      "matches": 14,
+      "wickets": 19,
+      "runs_conceded": 469,
+      "balls": 324
+    },
+    {
+      "season": "2020/21",
+      "matches": 14,
+      "wickets": 20,
+      "runs_conceded": 468,
+      "balls": 330
+    },
+    {
+      "season": "2021",
+      "matches": 14,
+      "wickets": 19,
+      "runs_conceded": 395,
+      "balls": 316
+    },
+    {
+      "season": "2022",
+      "matches": 16,
+      "wickets": 20,
+      "runs_conceded": 488,
+      "balls": 366
+    },
+    {
+      "season": "2023",
+      "matches": 17,
+      "wickets": 28,
+      "runs_conceded": 521,
+      "balls": 391
+    },
+    {
+      "season": "2025",
+      "matches": 9,
+      "wickets": 6,
+      "runs_conceded": 337,
+      "balls": 180
+    },
+    {
+      "season": "2026",
+      "matches": 13,
+      "wickets": 12,
+      "runs_conceded": 459,
+      "balls": 306
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 16,
+      "wickets": 22,
+      "runs_conceded": 529,
+      "balls": 365
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 15,
+      "wickets": 20,
+      "runs_conceded": 407,
+      "balls": 324
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 11,
+      "wickets": 18,
+      "runs_conceded": 325,
+      "balls": 254
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 17,
+      "wickets": 17,
+      "runs_conceded": 513,
+      "balls": 396
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 13,
+      "wickets": 15,
+      "runs_conceded": 449,
+      "balls": 292
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 16,
+      "wickets": 15,
+      "runs_conceded": 544,
+      "balls": 360
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 17,
+      "wickets": 15,
+      "runs_conceded": 502,
+      "balls": 377
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 6,
+      "wickets": 6,
+      "runs_conceded": 299,
+      "balls": 144
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 5,
+      "wickets": 6,
+      "runs_conceded": 122,
+      "balls": 102
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 144,
+      "balls": 84
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 112,
+      "balls": 66
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 37,
+      "balls": 24
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 107,
+      "balls": 66
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 63,
+      "balls": 42
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 62,
+      "balls": 25
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 102
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 31
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 10
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2
+    }
+  ]
+}

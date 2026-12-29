@@ -1,0 +1,65 @@
+{
+  "name": "DJ Willey",
+  "overall": {
+    "runs": 53,
+    "matches": 5,
+    "fours": 7,
+    "sixes": 0,
+    "balls": 62,
+    "dismissals": 2,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "runs": 18,
+      "matches": 2,
+      "fours": 3,
+      "sixes": 0,
+      "balls": 30,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 35,
+      "matches": 3,
+      "fours": 4,
+      "sixes": 0,
+      "balls": 32,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 49,
+      "matches": 3,
+      "balls": 58,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 4,
+      "matches": 2,
+      "balls": 4,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "SP Narine"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "YS Chahal"
+    }
+  ]
+}

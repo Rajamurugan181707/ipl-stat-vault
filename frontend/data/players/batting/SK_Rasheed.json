@@ -1,0 +1,75 @@
+{
+  "name": "SK Rasheed",
+  "overall": {
+    "runs": 71,
+    "matches": 5,
+    "fours": 9,
+    "sixes": 2,
+    "balls": 63,
+    "dismissals": 5,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2025",
+      "runs": 71,
+      "matches": 5,
+      "fours": 9,
+      "sixes": 2,
+      "balls": 63,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 27,
+      "matches": 1,
+      "balls": 19,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 19,
+      "matches": 1,
+      "balls": 20,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 14,
+      "matches": 1,
+      "balls": 11,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 11,
+      "matches": 1,
+      "balls": 12,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 4,
+      "bowler": "Avesh Khan"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "MJ Santner"
+    }
+  ]
+}

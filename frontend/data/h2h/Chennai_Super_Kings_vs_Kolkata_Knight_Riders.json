@@ -1,0 +1,334 @@
+{
+  "team1": "Chennai Super Kings",
+  "team2": "Kolkata Knight Riders",
+  "total_matches": 32,
+  "t1_wins": 21,
+  "t2_wins": 11,
+  "draws": 0,
+  "t1_avg": 158.9,
+  "t2_avg": 152.8,
+  "t1_max": 235,
+  "t2_max": 202,
+  "matches_list": [
+    {
+      "id": 1529265,
+      "season": "2026",
+      "date": "2026-04-14",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 32,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473494,
+      "season": "2025",
+      "date": "2025-05-07",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 2
+    },
+    {
+      "id": 1473462,
+      "season": "2025",
+      "date": "2025-04-11",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1426260,
+      "season": "2024",
+      "date": "2024-04-08",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1359535,
+      "season": "2023",
+      "date": "2023-05-14",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1359507,
+      "season": "2023",
+      "date": "2023-04-23",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 49,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304047,
+      "season": "2022",
+      "date": "2022-03-26",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1254117,
+      "season": "2021",
+      "date": "2021-10-15",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 27,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1254098,
+      "season": "2021",
+      "date": "2021-09-26",
+      "venue": "Zayed Cricket Stadium, Abu Dhabi",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 2
+    },
+    {
+      "id": 1254072,
+      "season": "2021",
+      "date": "2021-04-21",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 18,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1216536,
+      "season": "2020/21",
+      "date": "2020-10-29",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1216501,
+      "season": "2020/21",
+      "date": "2020-10-07",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 10,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1178404,
+      "season": "2019",
+      "date": "2019-04-14",
+      "venue": "Eden Gardens",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1178398,
+      "season": "2019",
+      "date": "2019-04-09",
+      "venue": "MA Chidambaram Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1136593,
+      "season": "2018",
+      "date": "2018-05-03",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1136565,
+      "season": "2018",
+      "date": "2018-04-10",
+      "venue": "MA Chidambaram Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 829723,
+      "season": "2015",
+      "date": "2015-04-30",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 829765,
+      "season": "2015",
+      "date": "2015-04-28",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 2,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 734023,
+      "season": "2014",
+      "date": "2014-05-20",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 733971,
+      "season": "2014",
+      "date": "2014-05-02",
+      "venue": "JSCA International Stadium Complex",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 34,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598034,
+      "season": "2013",
+      "date": "2013-04-28",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 14,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598022,
+      "season": "2013",
+      "date": "2013-04-20",
+      "venue": "Eden Gardens",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 548381,
+      "season": "2012",
+      "date": "2012-05-27",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 548368,
+      "season": "2012",
+      "date": "2012-05-14",
+      "venue": "Eden Gardens",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 548347,
+      "season": "2012",
+      "date": "2012-04-30",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 501245,
+      "season": "2011",
+      "date": "2011-05-07",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 10,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501198,
+      "season": "2011",
+      "date": "2011-04-08",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 2,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419153,
+      "season": "2009/10",
+      "date": "2010-04-13",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 419113,
+      "season": "2009/10",
+      "date": "2010-03-16",
+      "venue": "Eden Gardens",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 55,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392231,
+      "season": "2009",
+      "date": "2009-05-18",
+      "venue": "SuperSport Park",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 336025,
+      "season": "2007/08",
+      "date": "2008-05-18",
+      "venue": "Eden Gardens",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 3,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 335993,
+      "season": "2007/08",
+      "date": "2008-04-26",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    }
+  ]
+}

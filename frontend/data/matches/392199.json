@@ -1,0 +1,527 @@
+{
+  "info": {
+    "id": 392199,
+    "season": "2009",
+    "date": "2009-04-29",
+    "team1": "Royal Challengers Bangalore",
+    "team2": "Kolkata Knight Riders",
+    "venue": "Kingsmead",
+    "city": "Durban",
+    "toss_winner": "Kolkata Knight Riders",
+    "toss_decision": "bat",
+    "winner": "Royal Challengers Bangalore",
+    "outcome_by_runs": null,
+    "outcome_by_wickets": 5,
+    "outcome_result": null,
+    "player_of_match": "MV Boucher"
+  },
+  "squads": {
+    "Kolkata Knight Riders": [
+      "AB Agarkar",
+      "AB Dinda",
+      "BB McCullum",
+      "BJ Hodge",
+      "CH Gayle",
+      "I Sharma",
+      "LR Shukla",
+      "M Kartik",
+      "MN van Wyk",
+      "SC Ganguly",
+      "WP Saha"
+    ],
+    "Royal Challengers Bangalore": [
+      "A Kumble",
+      "JH Kallis",
+      "KP Appanna",
+      "KP Pietersen",
+      "MK Pandey",
+      "MV Boucher",
+      "P Kumar",
+      "Pankaj Singh",
+      "RE van der Merwe",
+      "SP Goswami",
+      "V Kohli"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "BB McCullum",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c V Kohli b KP Pietersen",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "BJ Hodge",
+          "runs": 17,
+          "balls": 15,
+          "fours": 2,
+          "sixes": 1,
+          "dismissal": "lbw b A Kumble",
+          "strike_rate": 113.33
+        },
+        {
+          "batter": "CH Gayle",
+          "runs": 40,
+          "balls": 37,
+          "fours": 6,
+          "sixes": 0,
+          "dismissal": "c SP Goswami b KP Appanna",
+          "strike_rate": 108.11
+        },
+        {
+          "batter": "SC Ganguly",
+          "runs": 1,
+          "balls": 8,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c JH Kallis b P Kumar",
+          "strike_rate": 12.5
+        },
+        {
+          "batter": "MN van Wyk",
+          "runs": 43,
+          "balls": 35,
+          "fours": 4,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 122.86
+        },
+        {
+          "batter": "WP Saha",
+          "runs": 21,
+          "balls": 14,
+          "fours": 0,
+          "sixes": 1,
+          "dismissal": "c KP Pietersen b A Kumble",
+          "strike_rate": 150.0
+        },
+        {
+          "batter": "LR Shukla",
+          "runs": 2,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "lbw b RE van der Merwe",
+          "strike_rate": 66.67
+        },
+        {
+          "batter": "AB Agarkar",
+          "runs": 6,
+          "balls": 7,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 85.71
+        }
+      ],
+      "2": [
+        {
+          "batter": "JH Kallis",
+          "runs": 23,
+          "balls": 25,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "c MN van Wyk b I Sharma",
+          "strike_rate": 92.0
+        },
+        {
+          "batter": "SP Goswami",
+          "runs": 43,
+          "balls": 46,
+          "fours": 6,
+          "sixes": 0,
+          "dismissal": "c MN van Wyk b BJ Hodge",
+          "strike_rate": 93.48
+        },
+        {
+          "batter": "KP Pietersen",
+          "runs": 13,
+          "balls": 12,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c WP Saha b BJ Hodge",
+          "strike_rate": 108.33
+        },
+        {
+          "batter": "V Kohli",
+          "runs": 19,
+          "balls": 12,
+          "fours": 1,
+          "sixes": 1,
+          "dismissal": "c MN van Wyk b BJ Hodge",
+          "strike_rate": 158.33
+        },
+        {
+          "batter": "MV Boucher",
+          "runs": 25,
+          "balls": 13,
+          "fours": 2,
+          "sixes": 1,
+          "dismissal": "not out",
+          "strike_rate": 192.31
+        },
+        {
+          "batter": "RE van der Merwe",
+          "runs": 9,
+          "balls": 9,
+          "fours": 0,
+          "sixes": 1,
+          "dismissal": "c MN van Wyk b I Sharma",
+          "strike_rate": 100.0
+        },
+        {
+          "batter": "MK Pandey",
+          "runs": 2,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 100.0
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "KP Pietersen",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 24,
+          "wickets": 1,
+          "economy": 6.0
+        },
+        {
+          "bowler": "RE van der Merwe",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 28,
+          "wickets": 1,
+          "economy": 7.0
+        },
+        {
+          "bowler": "Pankaj Singh",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 14,
+          "wickets": 0,
+          "economy": 14.0
+        },
+        {
+          "bowler": "P Kumar",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 25,
+          "wickets": 1,
+          "economy": 6.25
+        },
+        {
+          "bowler": "A Kumble",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 16,
+          "wickets": 2,
+          "economy": 4.0
+        },
+        {
+          "bowler": "KP Appanna",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 30,
+          "wickets": 1,
+          "economy": 10.0
+        }
+      ],
+      "2": [
+        {
+          "bowler": "I Sharma",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 15,
+          "wickets": 2,
+          "economy": 3.75
+        },
+        {
+          "bowler": "AB Agarkar",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 23,
+          "wickets": 0,
+          "economy": 11.5
+        },
+        {
+          "bowler": "M Kartik",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 26,
+          "wickets": 0,
+          "economy": 6.5
+        },
+        {
+          "bowler": "CH Gayle",
+          "overs": "3.5",
+          "maidens": 0,
+          "runs": 31,
+          "wickets": 0,
+          "economy": 8.09
+        },
+        {
+          "bowler": "BJ Hodge",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 29,
+          "wickets": 3,
+          "economy": 7.25
+        },
+        {
+          "bowler": "SC Ganguly",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 17,
+          "wickets": 0,
+          "economy": 8.5
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 7,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 2,
+        "penalty": 0,
+        "total": 9
+      },
+      "2": {
+        "wides": 7,
+        "noballs": 0,
+        "byes": 1,
+        "legbyes": 1,
+        "penalty": 0,
+        "total": 9
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 139,
+        "wickets": 6,
+        "overs": "20.0"
+      },
+      "2": {
+        "runs": 143,
+        "wickets": 5,
+        "overs": "19.5"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 3,
+        "wickets": 1
+      },
+      {
+        "over": 2,
+        "runs": 13,
+        "wickets": 1
+      },
+      {
+        "over": 3,
+        "runs": 23,
+        "wickets": 1
+      },
+      {
+        "over": 4,
+        "runs": 37,
+        "wickets": 1
+      },
+      {
+        "over": 5,
+        "runs": 44,
+        "wickets": 1
+      },
+      {
+        "over": 6,
+        "runs": 45,
+        "wickets": 2
+      },
+      {
+        "over": 7,
+        "runs": 48,
+        "wickets": 2
+      },
+      {
+        "over": 8,
+        "runs": 53,
+        "wickets": 2
+      },
+      {
+        "over": 9,
+        "runs": 56,
+        "wickets": 3
+      },
+      {
+        "over": 10,
+        "runs": 61,
+        "wickets": 3
+      },
+      {
+        "over": 11,
+        "runs": 66,
+        "wickets": 3
+      },
+      {
+        "over": 12,
+        "runs": 74,
+        "wickets": 4
+      },
+      {
+        "over": 13,
+        "runs": 80,
+        "wickets": 4
+      },
+      {
+        "over": 14,
+        "runs": 89,
+        "wickets": 4
+      },
+      {
+        "over": 15,
+        "runs": 94,
+        "wickets": 4
+      },
+      {
+        "over": 16,
+        "runs": 107,
+        "wickets": 4
+      },
+      {
+        "over": 17,
+        "runs": 113,
+        "wickets": 5
+      },
+      {
+        "over": 18,
+        "runs": 121,
+        "wickets": 6
+      },
+      {
+        "over": 19,
+        "runs": 133,
+        "wickets": 6
+      },
+      {
+        "over": 20,
+        "runs": 139,
+        "wickets": 6
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 2,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 10,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 17,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 32,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 40,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 46,
+        "wickets": 0
+      },
+      {
+        "over": 7,
+        "runs": 49,
+        "wickets": 0
+      },
+      {
+        "over": 8,
+        "runs": 53,
+        "wickets": 0
+      },
+      {
+        "over": 9,
+        "runs": 57,
+        "wickets": 0
+      },
+      {
+        "over": 10,
+        "runs": 65,
+        "wickets": 0
+      },
+      {
+        "over": 11,
+        "runs": 69,
+        "wickets": 0
+      },
+      {
+        "over": 12,
+        "runs": 75,
+        "wickets": 1
+      },
+      {
+        "over": 13,
+        "runs": 78,
+        "wickets": 2
+      },
+      {
+        "over": 14,
+        "runs": 89,
+        "wickets": 2
+      },
+      {
+        "over": 15,
+        "runs": 98,
+        "wickets": 2
+      },
+      {
+        "over": 16,
+        "runs": 107,
+        "wickets": 4
+      },
+      {
+        "over": 17,
+        "runs": 115,
+        "wickets": 4
+      },
+      {
+        "over": 18,
+        "runs": 126,
+        "wickets": 4
+      },
+      {
+        "over": 19,
+        "runs": 130,
+        "wickets": 5
+      },
+      {
+        "over": 20,
+        "runs": 143,
+        "wickets": 5
+      }
+    ]
+  }
+}

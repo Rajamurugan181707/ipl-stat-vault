@@ -1,0 +1,24 @@
+{
+  "team1": "Kochi Tuskers Kerala",
+  "team2": "Pune Warriors",
+  "total_matches": 1,
+  "t1_wins": 0,
+  "t2_wins": 1,
+  "draws": 0,
+  "t1_avg": 148.0,
+  "t2_avg": 151.0,
+  "t1_max": 148,
+  "t2_max": 151,
+  "matches_list": [
+    {
+      "id": 501207,
+      "season": "2011",
+      "date": "2011-04-13",
+      "venue": "Dr DY Patil Sports Academy",
+      "winner": "Pune Warriors",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    }
+  ]
+}

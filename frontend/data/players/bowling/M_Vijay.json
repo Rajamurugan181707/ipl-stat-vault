@@ -1,0 +1,58 @@
+{
+  "name": "M Vijay",
+  "overall": {
+    "wickets": 0,
+    "matches": 4,
+    "runs_conceded": 49,
+    "balls": 36,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2014",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 13,
+      "balls": 6
+    },
+    {
+      "season": "2015",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 28,
+      "balls": 24
+    },
+    {
+      "season": "2016",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 8,
+      "balls": 6
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 24,
+      "balls": 24
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 12,
+      "balls": 6
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 13,
+      "balls": 6
+    }
+  ],
+  "dismissals": []
+}

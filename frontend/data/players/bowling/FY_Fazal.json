@@ -1,0 +1,37 @@
+{
+  "name": "FY Fazal",
+  "overall": {
+    "wickets": 0,
+    "matches": 2,
+    "runs_conceded": 20,
+    "balls": 12,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2009/10",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 20,
+      "balls": 12
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 14,
+      "balls": 6
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 6,
+      "balls": 6
+    }
+  ],
+  "dismissals": []
+}

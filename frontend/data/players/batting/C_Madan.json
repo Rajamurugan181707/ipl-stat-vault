@@ -1,0 +1,42 @@
+{
+  "name": "C Madan",
+  "overall": {
+    "runs": 15,
+    "matches": 1,
+    "fours": 3,
+    "sixes": 0,
+    "balls": 19,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009/10",
+      "runs": 15,
+      "matches": 1,
+      "fours": 3,
+      "sixes": 0,
+      "balls": 19,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 15,
+      "matches": 1,
+      "balls": 19,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "AB McDonald"
+    }
+  ]
+}

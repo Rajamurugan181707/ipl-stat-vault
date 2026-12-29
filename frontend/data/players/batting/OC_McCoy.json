@@ -1,0 +1,42 @@
+{
+  "name": "OC McCoy",
+  "overall": {
+    "runs": 8,
+    "matches": 1,
+    "fours": 0,
+    "sixes": 1,
+    "balls": 5,
+    "dismissals": 0,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "runs": 8,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 1,
+      "balls": 5,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 8,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "Mohammed Shami"
+    }
+  ]
+}

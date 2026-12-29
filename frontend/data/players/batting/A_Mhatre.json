@@ -1,0 +1,107 @@
+{
+  "name": "A Mhatre",
+  "overall": {
+    "runs": 441,
+    "matches": 13,
+    "fours": 51,
+    "sixes": 23,
+    "balls": 240,
+    "dismissals": 12,
+    "fifties": 3,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2025",
+      "runs": 240,
+      "matches": 7,
+      "fours": 31,
+      "sixes": 11,
+      "balls": 127,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 201,
+      "matches": 6,
+      "fours": 20,
+      "sixes": 12,
+      "balls": 113,
+      "dismissals": 5,
+      "fifties": 2,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 95,
+      "matches": 2,
+      "balls": 51,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 80,
+      "matches": 2,
+      "balls": 49,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 60,
+      "matches": 2,
+      "balls": 32,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 59,
+      "matches": 1,
+      "balls": 36,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 43,
+      "matches": 2,
+      "balls": 21,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 38,
+      "matches": 2,
+      "balls": 19,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 34,
+      "matches": 1,
+      "balls": 17,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 32,
+      "matches": 1,
+      "balls": 15,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 12,
+      "bowler": "DL Chahar"
+    },
+    {
+      "wicket_kind": "retired out",
+      "count": 1,
+      "bowler": "T Natarajan"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "name": "CJ Jordan",
+  "overall": {
+    "wickets": 30,
+    "matches": 34,
+    "runs_conceded": 1081,
+    "balls": 674,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "matches": 9,
+      "wickets": 11,
+      "runs_conceded": 258,
+      "balls": 168
+    },
+    {
+      "season": "2017",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 9,
+      "balls": 6
+    },
+    {
+      "season": "2018",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 31,
+      "balls": 24
+    },
+    {
+      "season": "2020/21",
+      "matches": 9,
+      "wickets": 9,
+      "runs_conceded": 315,
+      "balls": 195
+    },
+    {
+      "season": "2021",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 96,
+      "balls": 72
+    },
+    {
+      "season": "2022",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 135,
+      "balls": 77
+    },
+    {
+      "season": "2023",
+      "matches": 6,
+      "wickets": 3,
+      "runs_conceded": 237,
+      "balls": 132
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 4,
+      "wickets": 7,
+      "runs_conceded": 138,
+      "balls": 90
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 2,
+      "wickets": 6,
+      "runs_conceded": 37,
+      "balls": 42
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 119,
+      "balls": 78
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 117,
+      "balls": 90
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 93,
+      "balls": 54
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 23,
+      "balls": 24
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 43,
+      "balls": 24
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 44,
+      "balls": 21
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 80,
+      "balls": 42
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 57,
+      "balls": 36
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 10,
+      "balls": 12
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 77,
+      "balls": 36
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 95,
+      "balls": 54
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 148,
+      "balls": 71
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 23
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 6
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

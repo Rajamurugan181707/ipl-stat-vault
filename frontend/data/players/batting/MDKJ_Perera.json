@@ -1,0 +1,54 @@
+{
+  "name": "MDKJ Perera",
+  "overall": {
+    "runs": 14,
+    "matches": 2,
+    "fours": 3,
+    "sixes": 0,
+    "balls": 13,
+    "dismissals": 2,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "runs": 14,
+      "matches": 2,
+      "fours": 3,
+      "sixes": 0,
+      "balls": 13,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 14,
+      "matches": 1,
+      "balls": 12,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "B Kumar"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "UT Yadav"
+    }
+  ]
+}

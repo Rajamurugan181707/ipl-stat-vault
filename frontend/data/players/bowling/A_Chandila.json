@@ -1,0 +1,92 @@
+{
+  "name": "A Chandila",
+  "overall": {
+    "wickets": 11,
+    "matches": 12,
+    "runs_conceded": 242,
+    "balls": 234,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2012",
+      "matches": 4,
+      "wickets": 5,
+      "runs_conceded": 86,
+      "balls": 84
+    },
+    {
+      "season": "2013",
+      "matches": 8,
+      "wickets": 6,
+      "runs_conceded": 156,
+      "balls": 150
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Pune Warriors",
+      "matches": 2,
+      "wickets": 4,
+      "runs_conceded": 36,
+      "balls": 36
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 13,
+      "balls": 18
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 30,
+      "balls": 24
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 38,
+      "balls": 42
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 20,
+      "balls": 24
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 16,
+      "balls": 18
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 89,
+      "balls": 72
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 5
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 4
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2
+    }
+  ]
+}

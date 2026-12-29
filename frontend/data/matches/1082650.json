@@ -1,0 +1,528 @@
+{
+  "info": {
+    "id": 1082650,
+    "season": "2017",
+    "date": "2017-05-21",
+    "team1": "Mumbai Indians",
+    "team2": "Rising Pune Supergiant",
+    "venue": "Rajiv Gandhi International Stadium, Uppal",
+    "city": "Hyderabad",
+    "toss_winner": "Mumbai Indians",
+    "toss_decision": "bat",
+    "winner": "Mumbai Indians",
+    "outcome_by_runs": 1,
+    "outcome_by_wickets": null,
+    "outcome_result": null,
+    "player_of_match": "KH Pandya"
+  },
+  "squads": {
+    "Mumbai Indians": [
+      "AT Rayudu",
+      "HH Pandya",
+      "JJ Bumrah",
+      "KA Pollard",
+      "KH Pandya",
+      "KV Sharma",
+      "LMP Simmons",
+      "MG Johnson",
+      "PA Patel",
+      "RG Sharma",
+      "SL Malinga"
+    ],
+    "Rising Pune Supergiant": [
+      "A Zampa",
+      "AM Rahane",
+      "DT Christian",
+      "JD Unadkat",
+      "LH Ferguson",
+      "MK Tiwary",
+      "MS Dhoni",
+      "RA Tripathi",
+      "SN Thakur",
+      "SPD Smith",
+      "Washington Sundar"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "LMP Simmons",
+          "runs": 3,
+          "balls": 8,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c & b JD Unadkat",
+          "strike_rate": 37.5
+        },
+        {
+          "batter": "PA Patel",
+          "runs": 4,
+          "balls": 6,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c SN Thakur b JD Unadkat",
+          "strike_rate": 66.67
+        },
+        {
+          "batter": "AT Rayudu",
+          "runs": 12,
+          "balls": 15,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "run out (SPD Smith)",
+          "strike_rate": 80.0
+        },
+        {
+          "batter": "RG Sharma",
+          "runs": 24,
+          "balls": 22,
+          "fours": 4,
+          "sixes": 0,
+          "dismissal": "c SN Thakur b A Zampa",
+          "strike_rate": 109.09
+        },
+        {
+          "batter": "KH Pandya",
+          "runs": 47,
+          "balls": 38,
+          "fours": 3,
+          "sixes": 2,
+          "dismissal": "c AM Rahane b DT Christian",
+          "strike_rate": 123.68
+        },
+        {
+          "batter": "KA Pollard",
+          "runs": 7,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 1,
+          "dismissal": "c MK Tiwary b A Zampa",
+          "strike_rate": 233.33
+        },
+        {
+          "batter": "HH Pandya",
+          "runs": 10,
+          "balls": 9,
+          "fours": 0,
+          "sixes": 1,
+          "dismissal": "lbw b DT Christian",
+          "strike_rate": 111.11
+        },
+        {
+          "batter": "KV Sharma",
+          "runs": 1,
+          "balls": 5,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "run out (DT Christian, SN Thakur)",
+          "strike_rate": 20.0
+        },
+        {
+          "batter": "MG Johnson",
+          "runs": 13,
+          "balls": 14,
+          "fours": 0,
+          "sixes": 1,
+          "dismissal": "not out",
+          "strike_rate": 92.86
+        }
+      ],
+      "2": [
+        {
+          "batter": "AM Rahane",
+          "runs": 44,
+          "balls": 38,
+          "fours": 5,
+          "sixes": 0,
+          "dismissal": "c KA Pollard b MG Johnson",
+          "strike_rate": 115.79
+        },
+        {
+          "batter": "RA Tripathi",
+          "runs": 3,
+          "balls": 8,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "lbw b JJ Bumrah",
+          "strike_rate": 37.5
+        },
+        {
+          "batter": "SPD Smith",
+          "runs": 51,
+          "balls": 50,
+          "fours": 2,
+          "sixes": 2,
+          "dismissal": "c AT Rayudu b MG Johnson",
+          "strike_rate": 102.0
+        },
+        {
+          "batter": "MS Dhoni",
+          "runs": 10,
+          "balls": 13,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c PA Patel b JJ Bumrah",
+          "strike_rate": 76.92
+        },
+        {
+          "batter": "MK Tiwary",
+          "runs": 7,
+          "balls": 8,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c KA Pollard b MG Johnson",
+          "strike_rate": 87.5
+        },
+        {
+          "batter": "Washington Sundar",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "run out (J Suchith, PA Patel)",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "DT Christian",
+          "runs": 4,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 200.0
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "JD Unadkat",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 19,
+          "wickets": 2,
+          "economy": 4.75
+        },
+        {
+          "bowler": "Washington Sundar",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 13,
+          "wickets": 0,
+          "economy": 3.25
+        },
+        {
+          "bowler": "SN Thakur",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 7,
+          "wickets": 0,
+          "economy": 3.5
+        },
+        {
+          "bowler": "LH Ferguson",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 21,
+          "wickets": 0,
+          "economy": 10.5
+        },
+        {
+          "bowler": "A Zampa",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 32,
+          "wickets": 2,
+          "economy": 8.0
+        },
+        {
+          "bowler": "DT Christian",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 34,
+          "wickets": 2,
+          "economy": 8.5
+        }
+      ],
+      "2": [
+        {
+          "bowler": "KH Pandya",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 31,
+          "wickets": 0,
+          "economy": 7.75
+        },
+        {
+          "bowler": "MG Johnson",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 26,
+          "wickets": 3,
+          "economy": 6.5
+        },
+        {
+          "bowler": "JJ Bumrah",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 26,
+          "wickets": 2,
+          "economy": 6.5
+        },
+        {
+          "bowler": "SL Malinga",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 21,
+          "wickets": 0,
+          "economy": 5.25
+        },
+        {
+          "bowler": "KV Sharma",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 18,
+          "wickets": 0,
+          "economy": 4.5
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 5,
+        "noballs": 0,
+        "byes": 1,
+        "legbyes": 2,
+        "penalty": 0,
+        "total": 8
+      },
+      "2": {
+        "wides": 3,
+        "noballs": 0,
+        "byes": 1,
+        "legbyes": 5,
+        "penalty": 0,
+        "total": 9
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 129,
+        "wickets": 8,
+        "overs": "20.0"
+      },
+      "2": {
+        "runs": 128,
+        "wickets": 6,
+        "overs": "20.0"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 3,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 7,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 9,
+        "wickets": 2
+      },
+      {
+        "over": 4,
+        "runs": 11,
+        "wickets": 2
+      },
+      {
+        "over": 5,
+        "runs": 16,
+        "wickets": 2
+      },
+      {
+        "over": 6,
+        "runs": 32,
+        "wickets": 2
+      },
+      {
+        "over": 7,
+        "runs": 41,
+        "wickets": 2
+      },
+      {
+        "over": 8,
+        "runs": 46,
+        "wickets": 3
+      },
+      {
+        "over": 9,
+        "runs": 50,
+        "wickets": 3
+      },
+      {
+        "over": 10,
+        "runs": 56,
+        "wickets": 3
+      },
+      {
+        "over": 11,
+        "runs": 65,
+        "wickets": 5
+      },
+      {
+        "over": 12,
+        "runs": 66,
+        "wickets": 5
+      },
+      {
+        "over": 13,
+        "runs": 76,
+        "wickets": 5
+      },
+      {
+        "over": 14,
+        "runs": 79,
+        "wickets": 6
+      },
+      {
+        "over": 15,
+        "runs": 81,
+        "wickets": 7
+      },
+      {
+        "over": 16,
+        "runs": 86,
+        "wickets": 7
+      },
+      {
+        "over": 17,
+        "runs": 92,
+        "wickets": 7
+      },
+      {
+        "over": 18,
+        "runs": 105,
+        "wickets": 7
+      },
+      {
+        "over": 19,
+        "runs": 115,
+        "wickets": 7
+      },
+      {
+        "over": 20,
+        "runs": 129,
+        "wickets": 8
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 6,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 14,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 21,
+        "wickets": 1
+      },
+      {
+        "over": 4,
+        "runs": 23,
+        "wickets": 1
+      },
+      {
+        "over": 5,
+        "runs": 32,
+        "wickets": 1
+      },
+      {
+        "over": 6,
+        "runs": 38,
+        "wickets": 1
+      },
+      {
+        "over": 7,
+        "runs": 43,
+        "wickets": 1
+      },
+      {
+        "over": 8,
+        "runs": 48,
+        "wickets": 1
+      },
+      {
+        "over": 9,
+        "runs": 50,
+        "wickets": 1
+      },
+      {
+        "over": 10,
+        "runs": 58,
+        "wickets": 1
+      },
+      {
+        "over": 11,
+        "runs": 65,
+        "wickets": 1
+      },
+      {
+        "over": 12,
+        "runs": 71,
+        "wickets": 2
+      },
+      {
+        "over": 13,
+        "runs": 73,
+        "wickets": 2
+      },
+      {
+        "over": 14,
+        "runs": 77,
+        "wickets": 2
+      },
+      {
+        "over": 15,
+        "runs": 83,
+        "wickets": 2
+      },
+      {
+        "over": 16,
+        "runs": 97,
+        "wickets": 2
+      },
+      {
+        "over": 17,
+        "runs": 100,
+        "wickets": 3
+      },
+      {
+        "over": 18,
+        "runs": 107,
+        "wickets": 3
+      },
+      {
+        "over": 19,
+        "runs": 119,
+        "wickets": 3
+      },
+      {
+        "over": 20,
+        "runs": 128,
+        "wickets": 6
+      }
+    ]
+  }
+}

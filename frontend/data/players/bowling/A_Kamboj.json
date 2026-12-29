@@ -1,0 +1,113 @@
+{
+  "name": "A Kamboj",
+  "overall": {
+    "wickets": 31,
+    "matches": 25,
+    "runs_conceded": 816,
+    "balls": 491,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 114,
+      "balls": 60
+    },
+    {
+      "season": "2025",
+      "matches": 8,
+      "wickets": 8,
+      "runs_conceded": 172,
+      "balls": 129
+    },
+    {
+      "season": "2026",
+      "matches": 14,
+      "wickets": 21,
+      "runs_conceded": 530,
+      "balls": 302
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 4,
+      "wickets": 6,
+      "runs_conceded": 126,
+      "balls": 84
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 4,
+      "wickets": 5,
+      "runs_conceded": 113,
+      "balls": 72
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 4,
+      "runs_conceded": 42,
+      "balls": 42
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 85,
+      "balls": 57
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 48,
+      "balls": 36
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 178,
+      "balls": 76
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 84,
+      "balls": 48
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 63,
+      "balls": 34
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 77,
+      "balls": 42
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 21
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 9
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    }
+  ]
+}

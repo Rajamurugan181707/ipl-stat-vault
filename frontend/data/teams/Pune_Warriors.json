@@ -1,0 +1,146 @@
+{
+  "team": "Pune Warriors",
+  "seasons": [
+    {
+      "season": "2011",
+      "matches": 14,
+      "wins": 8,
+      "losses": 18,
+      "tied_nr": 2
+    },
+    {
+      "season": "2012",
+      "matches": 16,
+      "wins": 8,
+      "losses": 24,
+      "tied_nr": 0
+    },
+    {
+      "season": "2013",
+      "matches": 16,
+      "wins": 8,
+      "losses": 24,
+      "tied_nr": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 6,
+      "wins": 2,
+      "losses": 4,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 4,
+      "wins": 1,
+      "losses": 3,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 6,
+      "wins": 2,
+      "losses": 3,
+      "tied_nr": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 6,
+      "wins": 3,
+      "losses": 3,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "matches": 1,
+      "wins": 1,
+      "losses": 0,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 5,
+      "wins": 1,
+      "losses": 4,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 6,
+      "wins": 1,
+      "losses": 5,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 5,
+      "wins": 1,
+      "losses": 4,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 5,
+      "wins": 0,
+      "losses": 5,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 2,
+      "wins": 0,
+      "losses": 2,
+      "tied_nr": 0
+    }
+  ],
+  "roster": [
+    "A Nehra",
+    "AA Jhunjhunwala",
+    "AB Dinda",
+    "AC Thomas",
+    "AD Mathews",
+    "AG Murtaza",
+    "AJ Finch",
+    "AM Nayar",
+    "AP Majumdar",
+    "B Kumar",
+    "BAW Mendis",
+    "CJ Ferguson",
+    "GC Smith",
+    "Harpreet Singh",
+    "IC Pandey",
+    "JD Ryder",
+    "JE Taylor",
+    "JP Faulkner",
+    "K Upadhyay",
+    "KW Richardson",
+    "Kamran Khan",
+    "LJ Wright",
+    "LRPL Taylor",
+    "M Kartik",
+    "M Manhas",
+    "M Rawat",
+    "MD Mishra",
+    "MJ Clarke",
+    "MK Pandey",
+    "MN Samuels",
+    "MR Marsh",
+    "NL McCullum",
+    "Parvez Rasool",
+    "R Sharma",
+    "RV Gomez",
+    "RV Uthappa",
+    "S Rana",
+    "SB Wagh",
+    "SC Ganguly",
+    "SPD Smith",
+    "SS Mundhe",
+    "TD Paine",
+    "TL Suman",
+    "UA Birla",
+    "WD Parnell",
+    "Yuvraj Singh"
+  ]
+}

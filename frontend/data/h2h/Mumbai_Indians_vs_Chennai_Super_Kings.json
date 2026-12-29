@@ -1,0 +1,424 @@
+{
+  "team1": "Chennai Super Kings",
+  "team2": "Mumbai Indians",
+  "total_matches": 41,
+  "t1_wins": 20,
+  "t2_wins": 21,
+  "draws": 0,
+  "t1_avg": 157.5,
+  "t2_avg": 156.9,
+  "t1_max": 218,
+  "t2_max": 219,
+  "matches_list": [
+    {
+      "id": 1529287,
+      "season": "2026",
+      "date": "2026-05-02",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1529276,
+      "season": "2026",
+      "date": "2026-04-23",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 103,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473475,
+      "season": "2025",
+      "date": "2025-04-20",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 1473440,
+      "season": "2025",
+      "date": "2025-03-23",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1426267,
+      "season": "2024",
+      "date": "2024-04-14",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 20,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359523,
+      "season": "2023",
+      "date": "2023-05-06",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1359486,
+      "season": "2023",
+      "date": "2023-04-08",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1304105,
+      "season": "2022",
+      "date": "2022-05-12",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1304079,
+      "season": "2022",
+      "date": "2022-04-21",
+      "venue": "Dr DY Patil Sports Academy, Mumbai",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 1254104,
+      "season": "2021",
+      "date": "2021-09-19",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 20,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1254084,
+      "season": "2021",
+      "date": "2021-05-01",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1216521,
+      "season": "2020/21",
+      "date": "2020-10-23",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 10
+    },
+    {
+      "id": 1216492,
+      "season": "2020/21",
+      "date": "2020-09-19",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1181768,
+      "season": "2019",
+      "date": "2019-05-12",
+      "venue": "Rajiv Gandhi International Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 1,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1181764,
+      "season": "2019",
+      "date": "2019-05-07",
+      "venue": "MA Chidambaram Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1178419,
+      "season": "2019",
+      "date": "2019-04-26",
+      "venue": "MA Chidambaram Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 46,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1175370,
+      "season": "2019",
+      "date": "2019-04-03",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 37,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136587,
+      "season": "2018",
+      "date": "2018-04-28",
+      "venue": "Maharashtra Cricket Association Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1136561,
+      "season": "2018",
+      "date": "2018-04-07",
+      "venue": "Wankhede Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 1
+    },
+    {
+      "id": 829823,
+      "season": "2015",
+      "date": "2015-05-24",
+      "venue": "Eden Gardens",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 41,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829817,
+      "season": "2015",
+      "date": "2015-05-19",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 25,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829789,
+      "season": "2015",
+      "date": "2015-05-08",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 829729,
+      "season": "2015",
+      "date": "2015-04-17",
+      "venue": "Wankhede Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 734045,
+      "season": "2014",
+      "date": "2014-05-28",
+      "venue": "Brabourne Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 733995,
+      "season": "2014",
+      "date": "2014-05-10",
+      "venue": "Wankhede Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 729303,
+      "season": "2014",
+      "date": "2014-04-25",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 598073,
+      "season": "2013",
+      "date": "2013-05-26",
+      "venue": "Eden Gardens",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 23,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598070,
+      "season": "2013",
+      "date": "2013-05-21",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 48,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598046,
+      "season": "2013",
+      "date": "2013-05-05",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 60,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598002,
+      "season": "2013",
+      "date": "2013-04-06",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 9,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548379,
+      "season": "2012",
+      "date": "2012-05-23",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 38,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548355,
+      "season": "2012",
+      "date": "2012-05-06",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 2
+    },
+    {
+      "id": 548306,
+      "season": "2012",
+      "date": "2012-04-04",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 501221,
+      "season": "2011",
+      "date": "2011-04-22",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 8,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419165,
+      "season": "2009/10",
+      "date": "2010-04-25",
+      "venue": "Dr DY Patil Sports Academy",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 22,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419142,
+      "season": "2009/10",
+      "date": "2010-04-06",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 24,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419125,
+      "season": "2009/10",
+      "date": "2010-03-25",
+      "venue": "Brabourne Stadium, Mumbai",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 392227,
+      "season": "2009",
+      "date": "2009-05-16",
+      "venue": "St George's Park",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 392181,
+      "season": "2009",
+      "date": "2009-04-18",
+      "venue": "Newlands",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 19,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 336018,
+      "season": "2007/08",
+      "date": "2008-05-14",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 335989,
+      "season": "2007/08",
+      "date": "2008-04-23",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 6,
+      "outcome_by_wickets": null
+    }
+  ]
+}

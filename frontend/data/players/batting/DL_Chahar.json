@@ -1,0 +1,206 @@
+{
+  "name": "DL Chahar",
+  "overall": {
+    "runs": 142,
+    "matches": 20,
+    "fours": 8,
+    "sixes": 9,
+    "balls": 103,
+    "dismissals": 10,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2017",
+      "runs": 14,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 2,
+      "balls": 6,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 50,
+      "matches": 4,
+      "fours": 1,
+      "sixes": 4,
+      "balls": 29,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 7,
+      "matches": 2,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 9,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 7,
+      "matches": 3,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 12,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 1,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 1,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 1,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 2,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 37,
+      "matches": 4,
+      "fours": 3,
+      "sixes": 2,
+      "balls": 25,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 25,
+      "matches": 4,
+      "fours": 3,
+      "sixes": 1,
+      "balls": 19,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 39,
+      "matches": 1,
+      "balls": 20,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 28,
+      "matches": 1,
+      "balls": 15,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 15,
+      "matches": 2,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 14,
+      "matches": 2,
+      "balls": 10,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 12,
+      "matches": 2,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 11,
+      "matches": 2,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 8,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 7,
+      "matches": 4,
+      "balls": 15,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 5,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 1,
+      "matches": 2,
+      "balls": 3,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 1,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 1,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 7,
+      "bowler": "Z Khan"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2,
+      "bowler": "M Markande"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "Brijesh Sharma"
+    }
+  ]
+}

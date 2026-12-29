@@ -1,0 +1,183 @@
+{
+  "name": "VR Aaron",
+  "overall": {
+    "wickets": 44,
+    "matches": 50,
+    "runs_conceded": 1481,
+    "balls": 994,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2011",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 82,
+      "balls": 72
+    },
+    {
+      "season": "2012",
+      "matches": 8,
+      "wickets": 8,
+      "runs_conceded": 271,
+      "balls": 186
+    },
+    {
+      "season": "2014",
+      "matches": 10,
+      "wickets": 16,
+      "runs_conceded": 299,
+      "balls": 220
+    },
+    {
+      "season": "2015",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 177,
+      "balls": 104
+    },
+    {
+      "season": "2016",
+      "matches": 8,
+      "wickets": 2,
+      "runs_conceded": 227,
+      "balls": 142
+    },
+    {
+      "season": "2017",
+      "matches": 6,
+      "wickets": 7,
+      "runs_conceded": 163,
+      "balls": 120
+    },
+    {
+      "season": "2019",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 116,
+      "balls": 72
+    },
+    {
+      "season": "2020/21",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 94,
+      "balls": 48
+    },
+    {
+      "season": "2022",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 52,
+      "balls": 30
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 9,
+      "wickets": 8,
+      "runs_conceded": 250,
+      "balls": 178
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 4,
+      "wickets": 7,
+      "runs_conceded": 81,
+      "balls": 78
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 5,
+      "wickets": 6,
+      "runs_conceded": 168,
+      "balls": 110
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 9,
+      "wickets": 6,
+      "runs_conceded": 259,
+      "balls": 191
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 5,
+      "wickets": 5,
+      "runs_conceded": 195,
+      "balls": 118
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 4,
+      "wickets": 5,
+      "runs_conceded": 140,
+      "balls": 86
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 126,
+      "balls": 84
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 45,
+      "balls": 24
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 30,
+      "balls": 24
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 31,
+      "balls": 18
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 41,
+      "balls": 17
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 62,
+      "balls": 36
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 53,
+      "balls": 30
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 37
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 6
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    }
+  ]
+}

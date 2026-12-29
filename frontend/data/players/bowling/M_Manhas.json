@@ -1,0 +1,44 @@
+{
+  "name": "M Manhas",
+  "overall": {
+    "wickets": 0,
+    "matches": 3,
+    "runs_conceded": 42,
+    "balls": 42,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2011",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 42,
+      "balls": 42
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 9,
+      "balls": 6
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 14,
+      "balls": 18
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 19,
+      "balls": 18
+    }
+  ],
+  "dismissals": []
+}

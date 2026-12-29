@@ -1,0 +1,95 @@
+{
+  "name": "M Siddharth",
+  "overall": {
+    "wickets": 9,
+    "matches": 9,
+    "runs_conceded": 282,
+    "balls": 187,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 70,
+      "balls": 55
+    },
+    {
+      "season": "2025",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 67,
+      "balls": 42
+    },
+    {
+      "season": "2026",
+      "matches": 4,
+      "wickets": 6,
+      "runs_conceded": 145,
+      "balls": 90
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Punjab Kings",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 84,
+      "balls": 48
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 47,
+      "balls": 24
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 39,
+      "balls": 24
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 29,
+      "balls": 24
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 21,
+      "balls": 18
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 34,
+      "balls": 24
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 28,
+      "balls": 25
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 8
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

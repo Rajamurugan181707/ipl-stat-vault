@@ -1,0 +1,146 @@
+{
+  "name": "A Symonds",
+  "overall": {
+    "runs": 974,
+    "matches": 36,
+    "fours": 74,
+    "sixes": 41,
+    "balls": 750,
+    "dismissals": 24,
+    "fifties": 5,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 161,
+      "matches": 3,
+      "fours": 15,
+      "sixes": 9,
+      "balls": 105,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 1
+    },
+    {
+      "season": "2009",
+      "runs": 249,
+      "matches": 8,
+      "fours": 15,
+      "sixes": 11,
+      "balls": 166,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 429,
+      "matches": 16,
+      "fours": 35,
+      "sixes": 18,
+      "balls": 341,
+      "dismissals": 12,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 135,
+      "matches": 9,
+      "fours": 9,
+      "sixes": 3,
+      "balls": 138,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 201,
+      "matches": 5,
+      "balls": 132,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 170,
+      "matches": 6,
+      "balls": 108,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 154,
+      "matches": 6,
+      "balls": 117,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 131,
+      "matches": 4,
+      "balls": 113,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 125,
+      "matches": 5,
+      "balls": 88,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 100,
+      "matches": 4,
+      "balls": 98,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 52,
+      "matches": 2,
+      "balls": 52,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 22,
+      "matches": 2,
+      "balls": 24,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 19,
+      "matches": 2,
+      "balls": 18,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 14,
+      "bowler": "AB Agarkar"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 7,
+      "bowler": "RA Jadeja"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 4,
+      "bowler": "Mashrafe Mortaza"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2,
+      "bowler": "Yuvraj Singh"
+    }
+  ]
+}

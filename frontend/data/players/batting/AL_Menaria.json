@@ -1,0 +1,135 @@
+{
+  "name": "AL Menaria",
+  "overall": {
+    "runs": 401,
+    "matches": 23,
+    "fours": 24,
+    "sixes": 18,
+    "balls": 356,
+    "dismissals": 21,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2011",
+      "runs": 180,
+      "matches": 10,
+      "fours": 10,
+      "sixes": 10,
+      "balls": 152,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 220,
+      "matches": 12,
+      "fours": 14,
+      "sixes": 8,
+      "balls": 202,
+      "dismissals": 11,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 1,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 2,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 89,
+      "matches": 4,
+      "balls": 74,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 68,
+      "matches": 3,
+      "balls": 56,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 47,
+      "matches": 2,
+      "balls": 43,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 46,
+      "matches": 4,
+      "balls": 52,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 45,
+      "matches": 3,
+      "balls": 39,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 42,
+      "matches": 2,
+      "balls": 37,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 31,
+      "matches": 1,
+      "balls": 28,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 25,
+      "matches": 3,
+      "balls": 21,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 8,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 15,
+      "bowler": "IK Pathan"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3,
+      "bowler": "PP Chawla"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2,
+      "bowler": "YK Pathan"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "YK Pathan"
+    }
+  ]
+}

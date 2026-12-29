@@ -1,0 +1,44 @@
+{
+  "team1": "Gujarat Titans",
+  "team2": "Royal Challengers Bangalore",
+  "total_matches": 3,
+  "t1_wins": 2,
+  "t2_wins": 1,
+  "draws": 0,
+  "t1_avg": 180.0,
+  "t2_avg": 179.0,
+  "t1_max": 198,
+  "t2_max": 197,
+  "matches_list": [
+    {
+      "id": 1359544,
+      "season": "2023",
+      "date": "2023-05-21",
+      "venue": "M Chinnaswamy Stadium, Bengaluru",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1304113,
+      "season": "2022",
+      "date": "2022-05-19",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1304089,
+      "season": "2022",
+      "date": "2022-04-30",
+      "venue": "Brabourne Stadium, Mumbai",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    }
+  ]
+}

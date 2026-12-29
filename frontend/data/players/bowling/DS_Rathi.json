@@ -1,0 +1,102 @@
+{
+  "name": "DS Rathi",
+  "overall": {
+    "wickets": 19,
+    "matches": 23,
+    "runs_conceded": 826,
+    "balls": 546,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2025",
+      "matches": 13,
+      "wickets": 14,
+      "runs_conceded": 429,
+      "balls": 312
+    },
+    {
+      "season": "2026",
+      "matches": 10,
+      "wickets": 5,
+      "runs_conceded": 397,
+      "balls": 234
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 123,
+      "balls": 72
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 115,
+      "balls": 66
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 68,
+      "balls": 48
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 69,
+      "balls": 48
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 104,
+      "balls": 72
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 61,
+      "balls": 48
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 55,
+      "balls": 48
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 137,
+      "balls": 72
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 94,
+      "balls": 72
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 15
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 4
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "name": "AA Jhunjhunwala",
+  "overall": {
+    "runs": 217,
+    "matches": 15,
+    "fours": 19,
+    "sixes": 5,
+    "balls": 210,
+    "dismissals": 12,
+    "fifties": 1,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009/10",
+      "runs": 183,
+      "matches": 10,
+      "fours": 16,
+      "sixes": 4,
+      "balls": 166,
+      "dismissals": 8,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 10,
+      "matches": 2,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 18,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 24,
+      "matches": 3,
+      "fours": 1,
+      "sixes": 1,
+      "balls": 26,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 59,
+      "matches": 3,
+      "balls": 55,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 46,
+      "matches": 3,
+      "balls": 48,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 45,
+      "matches": 1,
+      "balls": 36,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 19,
+      "matches": 2,
+      "balls": 23,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 19,
+      "matches": 3,
+      "balls": 11,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 18,
+      "matches": 2,
+      "balls": 29,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 11,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 8,
+      "bowler": "I Sharma"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 3,
+      "bowler": "MF Maharoof"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2,
+      "bowler": "SL Malinga"
+    }
+  ]
+}

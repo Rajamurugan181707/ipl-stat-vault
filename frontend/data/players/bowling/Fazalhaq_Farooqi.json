@@ -1,0 +1,102 @@
+{
+  "name": "Fazalhaq Farooqi",
+  "overall": {
+    "wickets": 6,
+    "matches": 12,
+    "runs_conceded": 437,
+    "balls": 254,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 110,
+      "balls": 72
+    },
+    {
+      "season": "2023",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 117,
+      "balls": 80
+    },
+    {
+      "season": "2025",
+      "matches": 5,
+      "wickets": 0,
+      "runs_conceded": 210,
+      "balls": 102
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 41,
+      "balls": 24
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 71,
+      "balls": 42
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 45,
+      "balls": 38
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 69,
+      "balls": 42
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 49,
+      "balls": 18
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 30,
+      "balls": 18
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 47,
+      "balls": 24
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 85,
+      "balls": 48
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3
+    }
+  ]
+}

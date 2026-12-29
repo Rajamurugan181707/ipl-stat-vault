@@ -1,0 +1,173 @@
+{
+  "name": "MM Ali",
+  "overall": {
+    "wickets": 41,
+    "matches": 57,
+    "runs_conceded": 1029,
+    "balls": 854,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2018",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 97,
+      "balls": 79
+    },
+    {
+      "season": "2019",
+      "matches": 9,
+      "wickets": 6,
+      "runs_conceded": 169,
+      "balls": 150
+    },
+    {
+      "season": "2020/21",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 42,
+      "balls": 30
+    },
+    {
+      "season": "2021",
+      "matches": 10,
+      "wickets": 6,
+      "runs_conceded": 161,
+      "balls": 152
+    },
+    {
+      "season": "2022",
+      "matches": 10,
+      "wickets": 8,
+      "runs_conceded": 158,
+      "balls": 143
+    },
+    {
+      "season": "2023",
+      "matches": 11,
+      "wickets": 9,
+      "runs_conceded": 195,
+      "balls": 156
+    },
+    {
+      "season": "2024",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 71,
+      "balls": 48
+    },
+    {
+      "season": "2025",
+      "matches": 5,
+      "wickets": 6,
+      "runs_conceded": 136,
+      "balls": 96
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 9,
+      "wickets": 9,
+      "runs_conceded": 188,
+      "balls": 140
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 5,
+      "wickets": 6,
+      "runs_conceded": 79,
+      "balls": 72
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 7,
+      "wickets": 6,
+      "runs_conceded": 148,
+      "balls": 144
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 6,
+      "wickets": 4,
+      "runs_conceded": 75,
+      "balls": 71
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 9,
+      "wickets": 3,
+      "runs_conceded": 145,
+      "balls": 108
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 60,
+      "balls": 48
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 54,
+      "balls": 55
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 79,
+      "balls": 72
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 57,
+      "balls": 42
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 64,
+      "balls": 36
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 55,
+      "balls": 42
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 25,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 21
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 10
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 8
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Musheer Khan",
+  "overall": {
+    "wickets": 1,
+    "matches": 1,
+    "runs_conceded": 27,
+    "balls": 12,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2025",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 27,
+      "balls": 12
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 27,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1
+    }
+  ]
+}

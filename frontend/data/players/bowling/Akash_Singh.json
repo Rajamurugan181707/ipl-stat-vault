@@ -1,0 +1,109 @@
+{
+  "name": "Akash Singh",
+  "overall": {
+    "wickets": 13,
+    "matches": 12,
+    "runs_conceded": 406,
+    "balls": 247,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2021",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 39,
+      "balls": 24
+    },
+    {
+      "season": "2023",
+      "matches": 6,
+      "wickets": 5,
+      "runs_conceded": 188,
+      "balls": 114
+    },
+    {
+      "season": "2025",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 99,
+      "balls": 67
+    },
+    {
+      "season": "2026",
+      "matches": 2,
+      "wickets": 4,
+      "runs_conceded": 80,
+      "balls": 42
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 126,
+      "balls": 54
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 65,
+      "balls": 48
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 65,
+      "balls": 42
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 17,
+      "balls": 18
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 40,
+      "balls": 24
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 35,
+      "balls": 18
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 29,
+      "balls": 24
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 29,
+      "balls": 19
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 10
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3
+    }
+  ]
+}

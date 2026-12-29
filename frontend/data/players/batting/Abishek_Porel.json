@@ -1,0 +1,148 @@
+{
+  "name": "Abishek Porel",
+  "overall": {
+    "runs": 769,
+    "matches": 33,
+    "fours": 80,
+    "sixes": 28,
+    "balls": 529,
+    "dismissals": 30,
+    "fifties": 4,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "runs": 33,
+      "matches": 4,
+      "fours": 1,
+      "sixes": 2,
+      "balls": 31,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 327,
+      "matches": 12,
+      "fours": 36,
+      "sixes": 13,
+      "balls": 205,
+      "dismissals": 10,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 301,
+      "matches": 13,
+      "fours": 28,
+      "sixes": 12,
+      "balls": 205,
+      "dismissals": 12,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 108,
+      "matches": 4,
+      "fours": 15,
+      "sixes": 1,
+      "balls": 88,
+      "dismissals": 4,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 181,
+      "matches": 5,
+      "balls": 123,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 117,
+      "matches": 5,
+      "balls": 95,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 109,
+      "matches": 3,
+      "balls": 71,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 84,
+      "matches": 3,
+      "balls": 50,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 83,
+      "matches": 4,
+      "balls": 46,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 67,
+      "matches": 4,
+      "balls": 54,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 44,
+      "matches": 4,
+      "balls": 40,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 42,
+      "matches": 2,
+      "balls": 26,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 37,
+      "matches": 2,
+      "balls": 16,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 5,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 23,
+      "bowler": "YS Chahal"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5,
+      "bowler": "Rashid Khan"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2,
+      "bowler": "M Markande"
+    }
+  ]
+}

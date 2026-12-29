@@ -1,0 +1,49 @@
+{
+  "name": "N Burger",
+  "overall": {
+    "runs": 14,
+    "matches": 3,
+    "fours": 0,
+    "sixes": 1,
+    "balls": 9,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "runs": 14,
+      "matches": 3,
+      "fours": 0,
+      "sixes": 1,
+      "balls": 9,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 10,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 4,
+      "matches": 2,
+      "balls": 6,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "Sakib Hussain"
+    }
+  ]
+}

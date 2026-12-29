@@ -1,0 +1,274 @@
+{
+  "team1": "Kings XI Punjab",
+  "team2": "Royal Challengers Bangalore",
+  "total_matches": 26,
+  "t1_wins": 14,
+  "t2_wins": 12,
+  "draws": 0,
+  "t1_avg": 157.6,
+  "t2_avg": 159.4,
+  "t1_max": 232,
+  "t2_max": 226,
+  "matches_list": [
+    {
+      "id": 1216531,
+      "season": "2020/21",
+      "date": "2020-10-15",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1216510,
+      "season": "2020/21",
+      "date": "2020-09-24",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 97,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1178417,
+      "season": "2019",
+      "date": "2019-04-24",
+      "venue": "M.Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 17,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1178403,
+      "season": "2019",
+      "date": "2019-04-13",
+      "venue": "Punjab Cricket Association IS Bindra Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1136608,
+      "season": "2018",
+      "date": "2018-05-14",
+      "venue": "Holkar Cricket Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 10
+    },
+    {
+      "id": 1136568,
+      "season": "2018",
+      "date": "2018-04-13",
+      "venue": "M.Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1082633,
+      "season": "2017",
+      "date": "2017-05-05",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 19,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1082598,
+      "season": "2017",
+      "date": "2017-04-10",
+      "venue": "Holkar Cricket Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 980999,
+      "season": "2016",
+      "date": "2016-05-18",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 82,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 980977,
+      "season": "2016",
+      "date": "2016-05-09",
+      "venue": "Punjab Cricket Association IS Bindra Stadium, Mohali",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 1,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829803,
+      "season": "2015",
+      "date": "2015-05-13",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 22,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829785,
+      "season": "2015",
+      "date": "2015-05-06",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 138,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 733991,
+      "season": "2014",
+      "date": "2014-05-09",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 32,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 729313,
+      "season": "2014",
+      "date": "2014-04-28",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 598045,
+      "season": "2013",
+      "date": "2013-05-14",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 598064,
+      "season": "2013",
+      "date": "2013-05-06",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 548350,
+      "season": "2012",
+      "date": "2012-05-02",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 548331,
+      "season": "2012",
+      "date": "2012-04-20",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 501260,
+      "season": "2011",
+      "date": "2011-05-17",
+      "venue": "Himachal Pradesh Cricket Association Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 111,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501244,
+      "season": "2011",
+      "date": "2011-05-06",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 85,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419136,
+      "season": "2009/10",
+      "date": "2010-04-02",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 419112,
+      "season": "2009/10",
+      "date": "2010-03-16",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 392204,
+      "season": "2009",
+      "date": "2009-05-01",
+      "venue": "Kingsmead",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 8,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392191,
+      "season": "2009",
+      "date": "2009-04-24",
+      "venue": "Kingsmead",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 336016,
+      "season": "2007/08",
+      "date": "2008-05-12",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 336006,
+      "season": "2007/08",
+      "date": "2008-05-05",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    }
+  ]
+}

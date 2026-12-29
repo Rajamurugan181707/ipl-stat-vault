@@ -1,0 +1,18 @@
+# Ignore raw Cricsheet data & large rebuilt SQLite DB (rebuilt automatically in CI)
+backend/db/temp_json/
+backend/db/ipl_json.zip
+backend/db/database.sqlite
+
+# Dependencies & archives
+backend/node_modules/
+frontend.zip
+
+# Python cache
+__pycache__/
+*.pyc
+.DS_Store
+
+# Environment secrets & legacy deploy script
+.env
+backend/.env
+backend/deploy_surge.js

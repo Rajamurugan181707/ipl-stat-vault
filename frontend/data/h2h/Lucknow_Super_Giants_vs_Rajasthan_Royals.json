@@ -1,0 +1,94 @@
+{
+  "team1": "Lucknow Super Giants",
+  "team2": "Rajasthan Royals",
+  "total_matches": 8,
+  "t1_wins": 2,
+  "t2_wins": 6,
+  "draws": 0,
+  "t1_avg": 169.8,
+  "t2_avg": 180.1,
+  "t1_max": 220,
+  "t2_max": 225,
+  "matches_list": [
+    {
+      "id": 1529307,
+      "season": "2026",
+      "date": "2026-05-19",
+      "venue": "Sawai Mansingh Stadium, Jaipur",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1529275,
+      "season": "2026",
+      "date": "2026-04-22",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 40,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473473,
+      "season": "2025",
+      "date": "2025-04-19",
+      "venue": "Sawai Mansingh Stadium, Jaipur",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": 2,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1426282,
+      "season": "2024",
+      "date": "2024-04-27",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1422122,
+      "season": "2024",
+      "date": "2024-03-24",
+      "venue": "Sawai Mansingh Stadium, Jaipur",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 20,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359500,
+      "season": "2023",
+      "date": "2023-04-19",
+      "venue": "Sawai Mansingh Stadium, Jaipur",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": 10,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304109,
+      "season": "2022",
+      "date": "2022-05-15",
+      "venue": "Brabourne Stadium, Mumbai",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 24,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304066,
+      "season": "2022",
+      "date": "2022-04-10",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 3,
+      "outcome_by_wickets": null
+    }
+  ]
+}

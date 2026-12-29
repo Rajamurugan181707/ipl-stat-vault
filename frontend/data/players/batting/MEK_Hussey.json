@@ -1,0 +1,198 @@
+{
+  "name": "MEK Hussey",
+  "overall": {
+    "runs": 1977,
+    "matches": 58,
+    "fours": 198,
+    "sixes": 52,
+    "balls": 1612,
+    "dismissals": 49,
+    "fifties": 15,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 168,
+      "matches": 3,
+      "fours": 12,
+      "sixes": 11,
+      "balls": 100,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 1
+    },
+    {
+      "season": "2009/10",
+      "runs": 37,
+      "matches": 3,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 44,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 492,
+      "matches": 14,
+      "fours": 53,
+      "sixes": 6,
+      "balls": 414,
+      "dismissals": 12,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 261,
+      "matches": 8,
+      "fours": 28,
+      "sixes": 8,
+      "balls": 236,
+      "dismissals": 8,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 733,
+      "matches": 17,
+      "fours": 81,
+      "sixes": 17,
+      "balls": 566,
+      "dismissals": 13,
+      "fifties": 6,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 209,
+      "matches": 9,
+      "fours": 17,
+      "sixes": 7,
+      "balls": 182,
+      "dismissals": 8,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 77,
+      "matches": 4,
+      "fours": 5,
+      "sixes": 3,
+      "balls": 70,
+      "dismissals": 4,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 350,
+      "matches": 7,
+      "balls": 258,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 281,
+      "matches": 9,
+      "balls": 231,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 281,
+      "matches": 7,
+      "balls": 250,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 258,
+      "matches": 10,
+      "balls": 225,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 251,
+      "matches": 6,
+      "balls": 164,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 235,
+      "matches": 8,
+      "balls": 203,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 112,
+      "matches": 2,
+      "balls": 68,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 75,
+      "matches": 3,
+      "balls": 74,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 54,
+      "matches": 2,
+      "balls": 52,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 40,
+      "matches": 2,
+      "balls": 47,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 40,
+      "matches": 2,
+      "balls": 40,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 29,
+      "bowler": "Z Khan"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 15,
+      "bowler": "DS Kulkarni"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 4,
+      "bowler": "SP Narine"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "IK Pathan"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "PP Chawla"
+    }
+  ]
+}

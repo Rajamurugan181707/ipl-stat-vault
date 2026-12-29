@@ -1,0 +1,36 @@
+{
+  "name": "AR Bawne",
+  "overall": {
+    "runs": 12,
+    "matches": 1,
+    "fours": 1,
+    "sixes": 0,
+    "balls": 12,
+    "dismissals": 0,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2017",
+      "runs": 12,
+      "matches": 1,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 12,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 12,
+      "matches": 1,
+      "balls": 12,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": []
+}

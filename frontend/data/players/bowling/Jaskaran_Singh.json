@@ -1,0 +1,74 @@
+{
+  "name": "Jaskaran Singh",
+  "overall": {
+    "wickets": 6,
+    "matches": 7,
+    "runs_conceded": 171,
+    "balls": 102,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 32,
+      "balls": 18
+    },
+    {
+      "season": "2009/10",
+      "matches": 6,
+      "wickets": 6,
+      "runs_conceded": 139,
+      "balls": 84
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 53,
+      "balls": 42
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 58,
+      "balls": 30
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 12,
+      "balls": 6
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 32,
+      "balls": 18
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 16,
+      "balls": 6
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 5
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    }
+  ]
+}

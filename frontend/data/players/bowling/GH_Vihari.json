@@ -1,0 +1,56 @@
+{
+  "name": "GH Vihari",
+  "overall": {
+    "wickets": 1,
+    "matches": 6,
+    "runs_conceded": 47,
+    "balls": 42,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "matches": 5,
+      "wickets": 1,
+      "runs_conceded": 38,
+      "balls": 36
+    },
+    {
+      "season": "2019",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 9,
+      "balls": 6
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 17,
+      "balls": 12
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 14,
+      "balls": 6
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 16,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "name": "RS Bopara",
+  "overall": {
+    "wickets": 11,
+    "matches": 14,
+    "runs_conceded": 292,
+    "balls": 206,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 5,
+      "balls": 8
+    },
+    {
+      "season": "2009/10",
+      "matches": 5,
+      "wickets": 5,
+      "runs_conceded": 127,
+      "balls": 78
+    },
+    {
+      "season": "2015",
+      "matches": 7,
+      "wickets": 6,
+      "runs_conceded": 160,
+      "balls": 120
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 58,
+      "balls": 54
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 31,
+      "balls": 24
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 52,
+      "balls": 36
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 69,
+      "balls": 38
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 53,
+      "balls": 30
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 29,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 3
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    }
+  ]
+}

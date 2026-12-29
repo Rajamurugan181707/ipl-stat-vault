@@ -1,0 +1,175 @@
+{
+  "name": "M Manhas",
+  "overall": {
+    "runs": 514,
+    "matches": 38,
+    "fours": 43,
+    "sixes": 10,
+    "balls": 470,
+    "dismissals": 23,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "runs": 75,
+      "matches": 6,
+      "fours": 7,
+      "sixes": 1,
+      "balls": 62,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 157,
+      "matches": 8,
+      "fours": 14,
+      "sixes": 0,
+      "balls": 149,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 114,
+      "matches": 10,
+      "fours": 8,
+      "sixes": 4,
+      "balls": 123,
+      "dismissals": 10,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 120,
+      "matches": 7,
+      "fours": 10,
+      "sixes": 4,
+      "balls": 96,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 13,
+      "matches": 2,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 17,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 35,
+      "matches": 5,
+      "fours": 3,
+      "sixes": 1,
+      "balls": 23,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 157,
+      "matches": 6,
+      "balls": 140,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 79,
+      "matches": 5,
+      "balls": 64,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 77,
+      "matches": 5,
+      "balls": 85,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 63,
+      "matches": 6,
+      "balls": 51,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 44,
+      "matches": 5,
+      "balls": 40,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 43,
+      "matches": 5,
+      "balls": 37,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 35,
+      "matches": 3,
+      "balls": 27,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 12,
+      "matches": 1,
+      "balls": 19,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 3,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 1,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 14,
+      "bowler": "WA Mota"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 6,
+      "bowler": "M Muralitharan"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "R Sharma"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "SL Malinga"
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "name": "Shubman Gill",
+  "overall": {
+    "runs": 4598,
+    "matches": 130,
+    "fours": 446,
+    "sixes": 152,
+    "balls": 3236,
+    "dismissals": 111,
+    "fifties": 32,
+    "hundreds": 5
+  },
+  "seasons": [
+    {
+      "season": "2018",
+      "runs": 203,
+      "matches": 10,
+      "fours": 22,
+      "sixes": 5,
+      "balls": 139,
+      "dismissals": 5,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 296,
+      "matches": 13,
+      "fours": 21,
+      "sixes": 10,
+      "balls": 238,
+      "dismissals": 9,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 440,
+      "matches": 14,
+      "fours": 44,
+      "sixes": 9,
+      "balls": 373,
+      "dismissals": 12,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 478,
+      "matches": 17,
+      "fours": 50,
+      "sixes": 12,
+      "balls": 402,
+      "dismissals": 17,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 483,
+      "matches": 16,
+      "fours": 51,
+      "sixes": 11,
+      "balls": 365,
+      "dismissals": 14,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 890,
+      "matches": 17,
+      "fours": 85,
+      "sixes": 33,
+      "balls": 564,
+      "dismissals": 15,
+      "fifties": 4,
+      "hundreds": 3
+    },
+    {
+      "season": "2024",
+      "runs": 426,
+      "matches": 12,
+      "fours": 37,
+      "sixes": 15,
+      "balls": 289,
+      "dismissals": 11,
+      "fifties": 2,
+      "hundreds": 1
+    },
+    {
+      "season": "2025",
+      "runs": 650,
+      "matches": 15,
+      "fours": 62,
+      "sixes": 24,
+      "balls": 417,
+      "dismissals": 12,
+      "fifties": 6,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 732,
+      "matches": 16,
+      "fours": 74,
+      "sixes": 33,
+      "balls": 449,
+      "dismissals": 16,
+      "fifties": 6,
+      "hundreds": 1
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 718,
+      "matches": 17,
+      "balls": 503,
+      "dismissals": 15
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 562,
+      "matches": 18,
+      "balls": 387,
+      "dismissals": 17
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 540,
+      "matches": 15,
+      "balls": 413,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 536,
+      "matches": 16,
+      "balls": 382,
+      "dismissals": 16
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 513,
+      "matches": 15,
+      "balls": 371,
+      "dismissals": 14
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 389,
+      "matches": 10,
+      "balls": 251,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 356,
+      "matches": 6,
+      "balls": 225,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 327,
+      "matches": 8,
+      "balls": 224,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 286,
+      "matches": 11,
+      "balls": 192,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 209,
+      "matches": 5,
+      "balls": 157,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 119,
+      "matches": 7,
+      "balls": 97,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 43,
+      "matches": 2,
+      "balls": 34,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 76,
+      "bowler": "B Kumar"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 13,
+      "bowler": "VR Aaron"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 10,
+      "bowler": "A Mishra"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 8,
+      "bowler": "HH Pandya"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 5,
+      "bowler": "Imran Tahir"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2,
+      "bowler": "HH Pandya"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "name": "AB Barath",
+  "overall": {
+    "runs": 42,
+    "matches": 3,
+    "fours": 5,
+    "sixes": 1,
+    "balls": 42,
+    "dismissals": 2,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009/10",
+      "runs": 42,
+      "matches": 3,
+      "fours": 5,
+      "sixes": 1,
+      "balls": 42,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 33,
+      "matches": 1,
+      "balls": 27,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 7,
+      "matches": 1,
+      "balls": 10,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 2,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "JP Duminy"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "PP Ojha"
+    }
+  ]
+}

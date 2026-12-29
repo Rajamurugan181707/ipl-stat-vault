@@ -1,0 +1,174 @@
+{
+  "name": "Avesh Khan",
+  "overall": {
+    "runs": 68,
+    "matches": 16,
+    "fours": 7,
+    "sixes": 4,
+    "balls": 43,
+    "dismissals": 3,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "runs": 4,
+      "matches": 1,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 3,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 5,
+      "matches": 1,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 3,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 22,
+      "matches": 4,
+      "fours": 0,
+      "sixes": 3,
+      "balls": 13,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 1,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 10,
+      "matches": 2,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 5,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 21,
+      "matches": 4,
+      "fours": 3,
+      "sixes": 1,
+      "balls": 12,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 6,
+      "matches": 3,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 6,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Punjab Kings",
+      "runs": 24,
+      "matches": 4,
+      "balls": 17,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 16,
+      "matches": 2,
+      "balls": 5,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 8,
+      "matches": 2,
+      "balls": 4,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 7,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 6,
+      "matches": 2,
+      "balls": 6,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 4,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 2,
+      "matches": 2,
+      "balls": 2,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 1,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "bowled",
+      "count": 2,
+      "bowler": "JJ Bumrah"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "TG Southee"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "Rashid Khan"
+    }
+  ]
+}

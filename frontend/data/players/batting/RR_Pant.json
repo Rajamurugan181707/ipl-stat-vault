@@ -1,0 +1,264 @@
+{
+  "name": "RR Pant",
+  "overall": {
+    "runs": 3879,
+    "matches": 136,
+    "fours": 351,
+    "sixes": 181,
+    "balls": 2644,
+    "dismissals": 111,
+    "fifties": 20,
+    "hundreds": 2
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "runs": 198,
+      "matches": 10,
+      "fours": 19,
+      "sixes": 6,
+      "balls": 152,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 366,
+      "matches": 14,
+      "fours": 28,
+      "sixes": 24,
+      "balls": 221,
+      "dismissals": 14,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 684,
+      "matches": 14,
+      "fours": 68,
+      "sixes": 37,
+      "balls": 394,
+      "dismissals": 13,
+      "fifties": 5,
+      "hundreds": 1
+    },
+    {
+      "season": "2019",
+      "runs": 494,
+      "matches": 16,
+      "fours": 37,
+      "sixes": 27,
+      "balls": 304,
+      "dismissals": 13,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 345,
+      "matches": 14,
+      "fours": 32,
+      "sixes": 9,
+      "balls": 303,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 424,
+      "matches": 16,
+      "fours": 43,
+      "sixes": 10,
+      "balls": 330,
+      "dismissals": 12,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 340,
+      "matches": 13,
+      "fours": 35,
+      "sixes": 16,
+      "balls": 224,
+      "dismissals": 11,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 446,
+      "matches": 13,
+      "fours": 36,
+      "sixes": 25,
+      "balls": 287,
+      "dismissals": 11,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 269,
+      "matches": 13,
+      "fours": 23,
+      "sixes": 16,
+      "balls": 202,
+      "dismissals": 11,
+      "fifties": 1,
+      "hundreds": 1
+    },
+    {
+      "season": "2026",
+      "runs": 313,
+      "matches": 13,
+      "fours": 30,
+      "sixes": 11,
+      "balls": 227,
+      "dismissals": 9,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 631,
+      "matches": 19,
+      "balls": 441,
+      "dismissals": 13
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 453,
+      "matches": 13,
+      "balls": 300,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 444,
+      "matches": 18,
+      "balls": 313,
+      "dismissals": 18
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 438,
+      "matches": 14,
+      "balls": 284,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 423,
+      "matches": 19,
+      "balls": 306,
+      "dismissals": 18
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 421,
+      "matches": 12,
+      "balls": 280,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 202,
+      "matches": 6,
+      "balls": 118,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 190,
+      "matches": 4,
+      "balls": 102,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 157,
+      "matches": 4,
+      "balls": 113,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 151,
+      "matches": 3,
+      "balls": 77,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 146,
+      "matches": 9,
+      "balls": 122,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 143,
+      "matches": 8,
+      "balls": 110,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 67,
+      "matches": 2,
+      "balls": 44,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 7,
+      "matches": 3,
+      "balls": 17,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 6,
+      "matches": 2,
+      "balls": 17,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 82,
+      "bowler": "VR Aaron"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 16,
+      "bowler": "P Negi"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 9,
+      "bowler": "BA Stokes"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 5,
+      "bowler": "NM Coulter-Nile"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2,
+      "bowler": "LS Livingstone"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "E Malinga"
+    }
+  ]
+}

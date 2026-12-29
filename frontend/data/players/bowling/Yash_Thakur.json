@@ -1,0 +1,123 @@
+{
+  "name": "Yash Thakur",
+  "overall": {
+    "wickets": 27,
+    "matches": 22,
+    "runs_conceded": 825,
+    "balls": 467,
+    "four_w": 1,
+    "five_w": 1
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "matches": 9,
+      "wickets": 13,
+      "runs_conceded": 289,
+      "balls": 191
+    },
+    {
+      "season": "2024",
+      "matches": 10,
+      "wickets": 11,
+      "runs_conceded": 402,
+      "balls": 213
+    },
+    {
+      "season": "2025",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 79,
+      "balls": 39
+    },
+    {
+      "season": "2026",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 55,
+      "balls": 24
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 5,
+      "runs_conceded": 74,
+      "balls": 48
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 2,
+      "wickets": 5,
+      "runs_conceded": 78,
+      "balls": 47
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 4,
+      "runs_conceded": 37,
+      "balls": 23
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 102,
+      "balls": 54
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 86,
+      "balls": 48
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 167,
+      "balls": 96
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 138,
+      "balls": 73
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 38,
+      "balls": 24
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 93,
+      "balls": 42
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 12,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 22
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5
+    }
+  ]
+}

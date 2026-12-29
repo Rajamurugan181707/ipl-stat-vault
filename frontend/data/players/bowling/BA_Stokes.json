@@ -1,0 +1,144 @@
+{
+  "name": "BA Stokes",
+  "overall": {
+    "wickets": 28,
+    "matches": 38,
+    "runs_conceded": 992,
+    "balls": 689,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2017",
+      "matches": 12,
+      "wickets": 12,
+      "runs_conceded": 316,
+      "balls": 264
+    },
+    {
+      "season": "2018",
+      "matches": 12,
+      "wickets": 8,
+      "runs_conceded": 303,
+      "balls": 222
+    },
+    {
+      "season": "2019",
+      "matches": 6,
+      "wickets": 6,
+      "runs_conceded": 189,
+      "balls": 101
+    },
+    {
+      "season": "2020/21",
+      "matches": 6,
+      "wickets": 2,
+      "runs_conceded": 154,
+      "balls": 90
+    },
+    {
+      "season": "2021",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 12,
+      "balls": 6
+    },
+    {
+      "season": "2023",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 18,
+      "balls": 6
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 6,
+      "wickets": 6,
+      "runs_conceded": 157,
+      "balls": 120
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 4,
+      "wickets": 5,
+      "runs_conceded": 114,
+      "balls": 90
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 7,
+      "wickets": 4,
+      "runs_conceded": 161,
+      "balls": 102
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 79,
+      "balls": 60
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 107,
+      "balls": 89
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 166,
+      "balls": 96
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 100,
+      "balls": 66
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 12,
+      "balls": 6
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 18,
+      "balls": 6
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 54,
+      "balls": 42
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 24,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 21
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 7
+    }
+  ]
+}

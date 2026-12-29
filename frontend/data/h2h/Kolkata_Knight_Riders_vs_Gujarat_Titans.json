@@ -1,0 +1,74 @@
+{
+  "team1": "Gujarat Titans",
+  "team2": "Kolkata Knight Riders",
+  "total_matches": 6,
+  "t1_wins": 4,
+  "t2_wins": 2,
+  "draws": 0,
+  "t1_avg": 189.5,
+  "t2_avg": 186.7,
+  "t1_max": 218,
+  "t2_max": 247,
+  "matches_list": [
+    {
+      "id": 1529303,
+      "season": "2026",
+      "date": "2026-05-16",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 29,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1529268,
+      "season": "2026",
+      "date": "2026-04-17",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1473476,
+      "season": "2025",
+      "date": "2025-04-21",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": 39,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359513,
+      "season": "2023",
+      "date": "2023-04-29",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1359487,
+      "season": "2023",
+      "date": "2023-04-09",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 1304081,
+      "season": "2022",
+      "date": "2022-04-23",
+      "venue": "Dr DY Patil Sports Academy, Mumbai",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": 8,
+      "outcome_by_wickets": null
+    }
+  ]
+}

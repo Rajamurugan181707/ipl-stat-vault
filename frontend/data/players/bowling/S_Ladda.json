@@ -1,0 +1,99 @@
+{
+  "name": "S Ladda",
+  "overall": {
+    "wickets": 5,
+    "matches": 9,
+    "runs_conceded": 224,
+    "balls": 138,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2009/10",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 143,
+      "balls": 90
+    },
+    {
+      "season": "2011",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 42,
+      "balls": 24
+    },
+    {
+      "season": "2013",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 18,
+      "balls": 12
+    },
+    {
+      "season": "2016",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 21,
+      "balls": 12
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 58,
+      "balls": 30
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 65,
+      "balls": 48
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 39,
+      "balls": 24
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 20,
+      "balls": 12
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 13,
+      "balls": 6
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 29,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "stumped",
+      "count": 2
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 2
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

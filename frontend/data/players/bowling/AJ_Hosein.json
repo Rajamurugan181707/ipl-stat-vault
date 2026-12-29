@@ -1,0 +1,81 @@
+{
+  "name": "AJ Hosein",
+  "overall": {
+    "wickets": 9,
+    "matches": 8,
+    "runs_conceded": 238,
+    "balls": 172,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 40,
+      "balls": 24
+    },
+    {
+      "season": "2026",
+      "matches": 7,
+      "wickets": 8,
+      "runs_conceded": 198,
+      "balls": 148
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 4,
+      "runs_conceded": 17,
+      "balls": 24
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 79,
+      "balls": 60
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 21,
+      "balls": 18
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 26,
+      "balls": 24
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 46,
+      "balls": 22
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 49,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 7
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    }
+  ]
+}

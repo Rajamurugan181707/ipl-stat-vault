@@ -1,0 +1,74 @@
+{
+  "team1": "Delhi Daredevils",
+  "team2": "Pune Warriors",
+  "total_matches": 6,
+  "t1_wins": 3,
+  "t2_wins": 2,
+  "draws": 1,
+  "t1_avg": 144.0,
+  "t2_avg": 169.2,
+  "t1_max": 190,
+  "t2_max": 192,
+  "matches_list": [
+    {
+      "id": 598067,
+      "season": "2013",
+      "date": "2013-05-19",
+      "venue": "Subrata Roy Sahara Stadium",
+      "winner": "Pune Warriors",
+      "outcome_result": null,
+      "outcome_by_runs": 38,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598035,
+      "season": "2013",
+      "date": "2013-04-28",
+      "venue": "Shaheed Veer Narayan Singh International Stadium",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": 15,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548337,
+      "season": "2012",
+      "date": "2012-04-24",
+      "venue": "Subrata Roy Sahara Stadium",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 548333,
+      "season": "2012",
+      "date": "2012-04-21",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Pune Warriors",
+      "outcome_result": null,
+      "outcome_by_runs": 20,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501265,
+      "season": "2011",
+      "date": "2011-05-21",
+      "venue": "Feroz Shah Kotla",
+      "winner": null,
+      "outcome_result": "no result",
+      "outcome_by_runs": null,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501213,
+      "season": "2011",
+      "date": "2011-04-17",
+      "venue": "Dr DY Patil Sports Academy",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    }
+  ]
+}

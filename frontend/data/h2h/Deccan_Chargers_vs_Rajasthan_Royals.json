@@ -1,0 +1,104 @@
+{
+  "team1": "Deccan Chargers",
+  "team2": "Rajasthan Royals",
+  "total_matches": 9,
+  "t1_wins": 2,
+  "t2_wins": 7,
+  "draws": 0,
+  "t1_avg": 158.6,
+  "t2_avg": 154.1,
+  "t1_max": 214,
+  "t2_max": 217,
+  "matches_list": [
+    {
+      "id": 548373,
+      "season": "2012",
+      "date": "2012-05-18",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Deccan Chargers",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 548326,
+      "season": "2012",
+      "date": "2012-04-17",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 501199,
+      "season": "2011",
+      "date": "2011-04-09",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 419141,
+      "season": "2009/10",
+      "date": "2010-04-05",
+      "venue": "Vidarbha Cricket Association Stadium, Jamtha",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 2,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419126,
+      "season": "2009/10",
+      "date": "2010-03-26",
+      "venue": "Sardar Patel Stadium, Motera",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 392220,
+      "season": "2009",
+      "date": "2009-05-11",
+      "venue": "De Beers Diamond Oval",
+      "winner": "Deccan Chargers",
+      "outcome_result": null,
+      "outcome_by_runs": 53,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392205,
+      "season": "2009",
+      "date": "2009-05-02",
+      "venue": "St George's Park",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 336011,
+      "season": "2007/08",
+      "date": "2008-05-09",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 335990,
+      "season": "2007/08",
+      "date": "2008-04-24",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    }
+  ]
+}

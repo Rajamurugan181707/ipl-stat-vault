@@ -1,0 +1,34 @@
+{
+  "team1": "Chennai Super Kings",
+  "team2": "Kochi Tuskers Kerala",
+  "total_matches": 2,
+  "t1_wins": 1,
+  "t2_wins": 1,
+  "draws": 0,
+  "t1_avg": 141.5,
+  "t2_avg": 138.0,
+  "t1_max": 152,
+  "t2_max": 141,
+  "matches_list": [
+    {
+      "id": 501261,
+      "season": "2011",
+      "date": "2011-05-18",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 11,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501215,
+      "season": "2011",
+      "date": "2011-04-18",
+      "venue": "Nehru Stadium",
+      "winner": "Kochi Tuskers Kerala",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "name": "MR Marsh",
+  "overall": {
+    "runs": 1855,
+    "matches": 62,
+    "fours": 155,
+    "sixes": 111,
+    "balls": 1249,
+    "dismissals": 56,
+    "fifties": 12,
+    "hundreds": 2
+  },
+  "seasons": [
+    {
+      "season": "2009/10",
+      "runs": 28,
+      "matches": 2,
+      "fours": 1,
+      "sixes": 1,
+      "balls": 30,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 50,
+      "matches": 3,
+      "fours": 2,
+      "sixes": 3,
+      "balls": 49,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 140,
+      "matches": 8,
+      "fours": 6,
+      "sixes": 10,
+      "balls": 106,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 7,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 11,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 1,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 251,
+      "matches": 8,
+      "fours": 19,
+      "sixes": 14,
+      "balls": 189,
+      "dismissals": 7,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 128,
+      "matches": 9,
+      "fours": 11,
+      "sixes": 7,
+      "balls": 97,
+      "dismissals": 8,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 61,
+      "matches": 4,
+      "fours": 9,
+      "sixes": 3,
+      "balls": 38,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 627,
+      "matches": 13,
+      "fours": 56,
+      "sixes": 37,
+      "balls": 383,
+      "dismissals": 13,
+      "fifties": 6,
+      "hundreds": 1
+    },
+    {
+      "season": "2026",
+      "runs": 563,
+      "matches": 13,
+      "fours": 51,
+      "sixes": 36,
+      "balls": 345,
+      "dismissals": 12,
+      "fifties": 3,
+      "hundreds": 1
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 302,
+      "matches": 6,
+      "balls": 199,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 250,
+      "matches": 8,
+      "balls": 159,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 218,
+      "matches": 3,
+      "balls": 125,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 191,
+      "matches": 8,
+      "balls": 128,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 176,
+      "matches": 5,
+      "balls": 107,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 152,
+      "matches": 3,
+      "balls": 100,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 132,
+      "matches": 3,
+      "balls": 72,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 126,
+      "matches": 6,
+      "balls": 98,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 118,
+      "matches": 7,
+      "balls": 88,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 64,
+      "matches": 5,
+      "balls": 69,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 37,
+      "matches": 2,
+      "balls": 21,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 37,
+      "matches": 1,
+      "balls": 28,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 32,
+      "matches": 3,
+      "balls": 25,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 13,
+      "matches": 1,
+      "balls": 19,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 7,
+      "matches": 1,
+      "balls": 11,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 40,
+      "bowler": "S Dube"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 11,
+      "bowler": "MA Wood"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 5,
+      "bowler": "PWH de Silva"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "T Natarajan"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2,
+      "bowler": "SA Abbott"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "name": "S Dube",
+  "overall": {
+    "wickets": 6,
+    "matches": 19,
+    "runs_conceded": 277,
+    "balls": 154,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 8,
+      "balls": 10
+    },
+    {
+      "season": "2020/21",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 73,
+      "balls": 54
+    },
+    {
+      "season": "2021",
+      "matches": 4,
+      "wickets": 0,
+      "runs_conceded": 49,
+      "balls": 30
+    },
+    {
+      "season": "2022",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 36,
+      "balls": 12
+    },
+    {
+      "season": "2024",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 14,
+      "balls": 6
+    },
+    {
+      "season": "2025",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 33,
+      "balls": 12
+    },
+    {
+      "season": "2026",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 64,
+      "balls": 30
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 34,
+      "balls": 30
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 33,
+      "balls": 18
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 30,
+      "balls": 12
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 34,
+      "balls": 12
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 4,
+      "balls": 6
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 6,
+      "balls": 6
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 25,
+      "balls": 6
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 34,
+      "balls": 24
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 55,
+      "balls": 24
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 5,
+      "balls": 6
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 17,
+      "balls": 10
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 5
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "name": "MC Juneja",
+  "overall": {
+    "runs": 125,
+    "matches": 7,
+    "fours": 11,
+    "sixes": 1,
+    "balls": 128,
+    "dismissals": 7,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "runs": 125,
+      "matches": 7,
+      "fours": 11,
+      "sixes": 1,
+      "balls": 128,
+      "dismissals": 7,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 49,
+      "matches": 1,
+      "balls": 40,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 20,
+      "matches": 1,
+      "balls": 18,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 17,
+      "matches": 1,
+      "balls": 16,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 15,
+      "matches": 1,
+      "balls": 22,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 14,
+      "matches": 1,
+      "balls": 20,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 8,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 2,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 5,
+      "bowler": "L Balaji"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "SL Malinga"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "MM Sharma"
+    }
+  ]
+}

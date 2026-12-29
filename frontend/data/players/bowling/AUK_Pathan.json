@@ -1,0 +1,51 @@
+{
+  "name": "AUK Pathan",
+  "overall": {
+    "wickets": 0,
+    "matches": 3,
+    "runs_conceded": 63,
+    "balls": 39,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2011",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 49,
+      "balls": 33
+    },
+    {
+      "season": "2012",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 14,
+      "balls": 6
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 30,
+      "balls": 21
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 19,
+      "balls": 12
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 14,
+      "balls": 6
+    }
+  ],
+  "dismissals": []
+}

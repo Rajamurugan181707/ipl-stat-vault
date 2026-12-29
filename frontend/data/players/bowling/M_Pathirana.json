@@ -1,0 +1,134 @@
+{
+  "name": "M Pathirana",
+  "overall": {
+    "wickets": 47,
+    "matches": 33,
+    "runs_conceded": 1025,
+    "balls": 710,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 52,
+      "balls": 41
+    },
+    {
+      "season": "2023",
+      "matches": 12,
+      "wickets": 19,
+      "runs_conceded": 371,
+      "balls": 278
+    },
+    {
+      "season": "2024",
+      "matches": 6,
+      "wickets": 13,
+      "runs_conceded": 169,
+      "balls": 132
+    },
+    {
+      "season": "2025",
+      "matches": 12,
+      "wickets": 13,
+      "runs_conceded": 424,
+      "balls": 251
+    },
+    {
+      "season": "2026",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 9,
+      "balls": 8
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 4,
+      "wickets": 9,
+      "runs_conceded": 121,
+      "balls": 96
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 6,
+      "wickets": 8,
+      "runs_conceded": 172,
+      "balls": 117
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 3,
+      "wickets": 7,
+      "runs_conceded": 77,
+      "balls": 58
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 4,
+      "wickets": 7,
+      "runs_conceded": 131,
+      "balls": 92
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 2,
+      "wickets": 5,
+      "runs_conceded": 72,
+      "balls": 48
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 66,
+      "balls": 54
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 129,
+      "balls": 72
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 42,
+      "balls": 24
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 126,
+      "balls": 83
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 89,
+      "balls": 66
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 33
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 11
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3
+    }
+  ]
+}

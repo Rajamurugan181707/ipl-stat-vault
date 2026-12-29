@@ -1,0 +1,98 @@
+{
+  "name": "XC Bartlett",
+  "overall": {
+    "wickets": 7,
+    "matches": 13,
+    "runs_conceded": 484,
+    "balls": 261,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2025",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 96,
+      "balls": 60
+    },
+    {
+      "season": "2026",
+      "matches": 9,
+      "wickets": 5,
+      "runs_conceded": 388,
+      "balls": 201
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 39,
+      "balls": 28
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 42,
+      "balls": 24
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 54,
+      "balls": 36
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 69,
+      "balls": 24
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 48,
+      "balls": 24
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 12,
+      "balls": 6
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 92,
+      "balls": 47
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 54,
+      "balls": 24
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 74,
+      "balls": 48
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 7
+    }
+  ]
+}

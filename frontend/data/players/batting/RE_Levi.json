@@ -1,0 +1,80 @@
+{
+  "name": "RE Levi",
+  "overall": {
+    "runs": 83,
+    "matches": 6,
+    "fours": 10,
+    "sixes": 4,
+    "balls": 73,
+    "dismissals": 6,
+    "fifties": 1,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2012",
+      "runs": 83,
+      "matches": 6,
+      "fours": 10,
+      "sixes": 4,
+      "balls": 73,
+      "dismissals": 6,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 50,
+      "matches": 1,
+      "balls": 35,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 29,
+      "matches": 1,
+      "balls": 22,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 3,
+      "matches": 2,
+      "balls": 10,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 1,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 0,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "bowled",
+      "count": 4,
+      "bowler": "DW Steyn"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "M Kartik"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "DJ Bravo"
+    }
+  ]
+}

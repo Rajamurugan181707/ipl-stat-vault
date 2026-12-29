@@ -1,0 +1,334 @@
+{
+  "team1": "Mumbai Indians",
+  "team2": "Royal Challengers Bangalore",
+  "total_matches": 32,
+  "t1_wins": 18,
+  "t2_wins": 13,
+  "draws": 1,
+  "t1_avg": 165.7,
+  "t2_avg": 162.2,
+  "t1_max": 213,
+  "t2_max": 235,
+  "matches_list": [
+    {
+      "id": 1359528,
+      "season": "2023",
+      "date": "2023-05-09",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1359479,
+      "season": "2023",
+      "date": "2023-04-02",
+      "venue": "M Chinnaswamy Stadium, Bengaluru",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1304064,
+      "season": "2022",
+      "date": "2022-04-09",
+      "venue": "Maharashtra Cricket Association Stadium, Pune",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1254108,
+      "season": "2021",
+      "date": "2021-09-26",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 54,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1254058,
+      "season": "2021",
+      "date": "2021-04-09",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 2
+    },
+    {
+      "id": 1216499,
+      "season": "2020/21",
+      "date": "2020-10-28",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1216547,
+      "season": "2020/21",
+      "date": "2020-09-28",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": null,
+      "outcome_result": "tie",
+      "outcome_by_runs": null,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1178406,
+      "season": "2019",
+      "date": "2019-04-15",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1175362,
+      "season": "2019",
+      "date": "2019-03-28",
+      "venue": "M.Chinnaswamy Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 6,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136591,
+      "season": "2018",
+      "date": "2018-05-01",
+      "venue": "M.Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 14,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136574,
+      "season": "2018",
+      "date": "2018-04-17",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 46,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1082628,
+      "season": "2017",
+      "date": "2017-05-01",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1082602,
+      "season": "2017",
+      "date": "2017-04-14",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 980981,
+      "season": "2016",
+      "date": "2016-05-11",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 980927,
+      "season": "2016",
+      "date": "2016-04-20",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 829795,
+      "season": "2015",
+      "date": "2015-05-10",
+      "venue": "Wankhede Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 39,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829737,
+      "season": "2015",
+      "date": "2015-04-19",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 18,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 733983,
+      "season": "2014",
+      "date": "2014-05-06",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 19,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 729287,
+      "season": "2014",
+      "date": "2014-04-19",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 598033,
+      "season": "2013",
+      "date": "2013-04-27",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 58,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 597999,
+      "season": "2013",
+      "date": "2013-04-04",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 2,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548367,
+      "season": "2012",
+      "date": "2012-05-14",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 548360,
+      "season": "2012",
+      "date": "2012-05-09",
+      "venue": "Wankhede Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 501270,
+      "season": "2011",
+      "date": "2011-05-27",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 43,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501205,
+      "season": "2011",
+      "date": "2011-04-12",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 419162,
+      "season": "2009/10",
+      "date": "2010-04-21",
+      "venue": "Dr DY Patil Sports Academy",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 35,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419157,
+      "season": "2009/10",
+      "date": "2010-04-17",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 57,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419119,
+      "season": "2009/10",
+      "date": "2010-03-20",
+      "venue": "Brabourne Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 392218,
+      "season": "2009",
+      "date": "2009-05-10",
+      "venue": "St George's Park",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 16,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392208,
+      "season": "2009",
+      "date": "2009-05-03",
+      "venue": "New Wanderers Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 336012,
+      "season": "2007/08",
+      "date": "2008-05-28",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 335985,
+      "season": "2007/08",
+      "date": "2008-04-20",
+      "venue": "Wankhede Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    }
+  ]
+}

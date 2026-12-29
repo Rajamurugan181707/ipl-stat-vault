@@ -1,0 +1,36 @@
+{
+  "name": "JP Behrendorff",
+  "overall": {
+    "runs": 6,
+    "matches": 2,
+    "fours": 0,
+    "sixes": 0,
+    "balls": 9,
+    "dismissals": 0,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "runs": 6,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 9,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 6,
+      "matches": 2,
+      "balls": 9,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": []
+}

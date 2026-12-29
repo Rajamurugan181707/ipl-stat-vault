@@ -1,0 +1,107 @@
+{
+  "name": "A Kumble",
+  "overall": {
+    "wickets": 45,
+    "matches": 42,
+    "runs_conceded": 1058,
+    "balls": 965,
+    "four_w": 2,
+    "five_w": 1
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 10,
+      "wickets": 7,
+      "runs_conceded": 304,
+      "balls": 230
+    },
+    {
+      "season": "2009",
+      "matches": 16,
+      "wickets": 21,
+      "runs_conceded": 347,
+      "balls": 355
+    },
+    {
+      "season": "2009/10",
+      "matches": 16,
+      "wickets": 17,
+      "runs_conceded": 407,
+      "balls": 380
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 8,
+      "wickets": 13,
+      "runs_conceded": 239,
+      "balls": 189
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 6,
+      "wickets": 9,
+      "runs_conceded": 108,
+      "balls": 126
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 6,
+      "wickets": 7,
+      "runs_conceded": 113,
+      "balls": 144
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 5,
+      "wickets": 5,
+      "runs_conceded": 127,
+      "balls": 120
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 101,
+      "balls": 114
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 6,
+      "wickets": 4,
+      "runs_conceded": 189,
+      "balls": 140
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 6,
+      "wickets": 3,
+      "runs_conceded": 181,
+      "balls": 132
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 24
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 8
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 8
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 4
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

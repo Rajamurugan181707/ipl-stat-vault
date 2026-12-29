@@ -1,0 +1,95 @@
+{
+  "name": "IC Pandey",
+  "overall": {
+    "wickets": 18,
+    "matches": 24,
+    "runs_conceded": 591,
+    "balls": 462,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 50,
+      "balls": 24
+    },
+    {
+      "season": "2014",
+      "matches": 12,
+      "wickets": 6,
+      "runs_conceded": 318,
+      "balls": 252
+    },
+    {
+      "season": "2015",
+      "matches": 10,
+      "wickets": 11,
+      "runs_conceded": 223,
+      "balls": 186
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 4,
+      "wickets": 5,
+      "runs_conceded": 106,
+      "balls": 90
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 82,
+      "balls": 60
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 86,
+      "balls": 60
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 115,
+      "balls": 78
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 102,
+      "balls": 84
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 48,
+      "balls": 36
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 52,
+      "balls": 54
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 14
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 4
+    }
+  ]
+}

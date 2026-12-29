@@ -1,0 +1,91 @@
+{
+  "name": "HR Shokeen",
+  "overall": {
+    "wickets": 5,
+    "matches": 13,
+    "runs_conceded": 314,
+    "balls": 204,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "matches": 5,
+      "wickets": 2,
+      "runs_conceded": 127,
+      "balls": 90
+    },
+    {
+      "season": "2023",
+      "matches": 8,
+      "wickets": 3,
+      "runs_conceded": 187,
+      "balls": 114
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 47,
+      "balls": 18
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 34,
+      "balls": 24
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 77,
+      "balls": 48
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 12,
+      "balls": 6
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 17,
+      "balls": 6
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 24,
+      "balls": 18
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 49,
+      "balls": 36
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 54,
+      "balls": 48
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 5
+    }
+  ]
+}

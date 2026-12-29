@@ -1,0 +1,591 @@
+{
+  "info": {
+    "id": 1359521,
+    "season": "2023",
+    "date": "2023-05-04",
+    "team1": "Kolkata Knight Riders",
+    "team2": "Sunrisers Hyderabad",
+    "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+    "city": "Hyderabad",
+    "toss_winner": "Kolkata Knight Riders",
+    "toss_decision": "bat",
+    "winner": "Kolkata Knight Riders",
+    "outcome_by_runs": 5,
+    "outcome_by_wickets": null,
+    "outcome_result": null,
+    "player_of_match": "CV Varun"
+  },
+  "squads": {
+    "Kolkata Knight Riders": [
+      "AD Russell",
+      "AS Roy",
+      "CV Varun",
+      "Harshit Rana",
+      "JJ Roy",
+      "N Rana",
+      "RK Singh",
+      "Rahmanullah Gurbaz",
+      "SN Thakur",
+      "SP Narine",
+      "VG Arora",
+      "VR Iyer"
+    ],
+    "Sunrisers Hyderabad": [
+      "AK Markram",
+      "Abdul Samad",
+      "Abhishek Sharma",
+      "B Kumar",
+      "H Klaasen",
+      "HC Brook",
+      "Kartik Tyagi",
+      "M Jansen",
+      "M Markande",
+      "MA Agarwal",
+      "RA Tripathi",
+      "T Natarajan"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "JJ Roy",
+          "runs": 20,
+          "balls": 19,
+          "fours": 4,
+          "sixes": 0,
+          "dismissal": "c MA Agarwal b Kartik Tyagi",
+          "strike_rate": 105.26
+        },
+        {
+          "batter": "Rahmanullah Gurbaz",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c HC Brook b M Jansen",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "VR Iyer",
+          "runs": 7,
+          "balls": 4,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c H Klaasen b M Jansen",
+          "strike_rate": 175.0
+        },
+        {
+          "batter": "N Rana",
+          "runs": 42,
+          "balls": 31,
+          "fours": 3,
+          "sixes": 3,
+          "dismissal": "c & b AK Markram",
+          "strike_rate": 135.48
+        },
+        {
+          "batter": "RK Singh",
+          "runs": 46,
+          "balls": 35,
+          "fours": 4,
+          "sixes": 1,
+          "dismissal": "c Abdul Samad b T Natarajan",
+          "strike_rate": 131.43
+        },
+        {
+          "batter": "AD Russell",
+          "runs": 24,
+          "balls": 15,
+          "fours": 1,
+          "sixes": 2,
+          "dismissal": "c T Natarajan b M Markande",
+          "strike_rate": 160.0
+        },
+        {
+          "batter": "SP Narine",
+          "runs": 1,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c MA Agarwal b B Kumar",
+          "strike_rate": 50.0
+        },
+        {
+          "batter": "SN Thakur",
+          "runs": 8,
+          "balls": 6,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c Abdul Samad b T Natarajan",
+          "strike_rate": 133.33
+        },
+        {
+          "batter": "AS Roy",
+          "runs": 13,
+          "balls": 7,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 185.71
+        },
+        {
+          "batter": "Harshit Rana",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "run out (T Natarajan, H Klaasen)",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "VG Arora",
+          "runs": 2,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 200.0
+        }
+      ],
+      "2": [
+        {
+          "batter": "Abhishek Sharma",
+          "runs": 9,
+          "balls": 10,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c AD Russell b SN Thakur",
+          "strike_rate": 90.0
+        },
+        {
+          "batter": "MA Agarwal",
+          "runs": 18,
+          "balls": 11,
+          "fours": 2,
+          "sixes": 1,
+          "dismissal": "c Rahmanullah Gurbaz b Harshit Rana",
+          "strike_rate": 163.64
+        },
+        {
+          "batter": "RA Tripathi",
+          "runs": 20,
+          "balls": 9,
+          "fours": 3,
+          "sixes": 1,
+          "dismissal": "c VG Arora b AD Russell",
+          "strike_rate": 222.22
+        },
+        {
+          "batter": "AK Markram",
+          "runs": 41,
+          "balls": 40,
+          "fours": 4,
+          "sixes": 0,
+          "dismissal": "c RK Singh b VG Arora",
+          "strike_rate": 102.5
+        },
+        {
+          "batter": "HC Brook",
+          "runs": 0,
+          "balls": 4,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "lbw b AS Roy",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "H Klaasen",
+          "runs": 36,
+          "balls": 20,
+          "fours": 1,
+          "sixes": 3,
+          "dismissal": "c AD Russell b SN Thakur",
+          "strike_rate": 180.0
+        },
+        {
+          "batter": "Abdul Samad",
+          "runs": 21,
+          "balls": 18,
+          "fours": 3,
+          "sixes": 0,
+          "dismissal": "c AS Roy b CV Varun",
+          "strike_rate": 116.67
+        },
+        {
+          "batter": "M Jansen",
+          "runs": 1,
+          "balls": 4,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c Rahmanullah Gurbaz b VG Arora",
+          "strike_rate": 25.0
+        },
+        {
+          "batter": "B Kumar",
+          "runs": 5,
+          "balls": 5,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 100.0
+        },
+        {
+          "batter": "M Markande",
+          "runs": 1,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 50.0
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "B Kumar",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 33,
+          "wickets": 1,
+          "economy": 8.25
+        },
+        {
+          "bowler": "M Jansen",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 24,
+          "wickets": 2,
+          "economy": 8.0
+        },
+        {
+          "bowler": "Kartik Tyagi",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 30,
+          "wickets": 1,
+          "economy": 15.0
+        },
+        {
+          "bowler": "AK Markram",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 24,
+          "wickets": 1,
+          "economy": 8.0
+        },
+        {
+          "bowler": "T Natarajan",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 30,
+          "wickets": 2,
+          "economy": 7.5
+        },
+        {
+          "bowler": "M Markande",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 29,
+          "wickets": 1,
+          "economy": 7.25
+        }
+      ],
+      "2": [
+        {
+          "bowler": "Harshit Rana",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 27,
+          "wickets": 1,
+          "economy": 6.75
+        },
+        {
+          "bowler": "VG Arora",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 32,
+          "wickets": 2,
+          "economy": 10.67
+        },
+        {
+          "bowler": "SN Thakur",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 23,
+          "wickets": 2,
+          "economy": 7.67
+        },
+        {
+          "bowler": "AD Russell",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 15,
+          "wickets": 1,
+          "economy": 15.0
+        },
+        {
+          "bowler": "AS Roy",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 26,
+          "wickets": 1,
+          "economy": 8.67
+        },
+        {
+          "bowler": "SP Narine",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 16,
+          "wickets": 0,
+          "economy": 8.0
+        },
+        {
+          "bowler": "CV Varun",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 20,
+          "wickets": 1,
+          "economy": 5.0
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 5,
+        "noballs": 2,
+        "byes": 0,
+        "legbyes": 1,
+        "penalty": 0,
+        "total": 8
+      },
+      "2": {
+        "wides": 4,
+        "noballs": 3,
+        "byes": 1,
+        "legbyes": 6,
+        "penalty": 0,
+        "total": 14
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 171,
+        "wickets": 9,
+        "overs": "20.0"
+      },
+      "2": {
+        "runs": 166,
+        "wickets": 8,
+        "overs": "20.0"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 8,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 16,
+        "wickets": 2
+      },
+      {
+        "over": 3,
+        "runs": 20,
+        "wickets": 2
+      },
+      {
+        "over": 4,
+        "runs": 27,
+        "wickets": 2
+      },
+      {
+        "over": 5,
+        "runs": 40,
+        "wickets": 3
+      },
+      {
+        "over": 6,
+        "runs": 49,
+        "wickets": 3
+      },
+      {
+        "over": 7,
+        "runs": 54,
+        "wickets": 3
+      },
+      {
+        "over": 8,
+        "runs": 61,
+        "wickets": 3
+      },
+      {
+        "over": 9,
+        "runs": 73,
+        "wickets": 3
+      },
+      {
+        "over": 10,
+        "runs": 90,
+        "wickets": 3
+      },
+      {
+        "over": 11,
+        "runs": 95,
+        "wickets": 3
+      },
+      {
+        "over": 12,
+        "runs": 103,
+        "wickets": 4
+      },
+      {
+        "over": 13,
+        "runs": 114,
+        "wickets": 4
+      },
+      {
+        "over": 14,
+        "runs": 127,
+        "wickets": 4
+      },
+      {
+        "over": 15,
+        "runs": 129,
+        "wickets": 5
+      },
+      {
+        "over": 16,
+        "runs": 137,
+        "wickets": 6
+      },
+      {
+        "over": 17,
+        "runs": 148,
+        "wickets": 6
+      },
+      {
+        "over": 18,
+        "runs": 155,
+        "wickets": 7
+      },
+      {
+        "over": 19,
+        "runs": 168,
+        "wickets": 7
+      },
+      {
+        "over": 20,
+        "runs": 171,
+        "wickets": 9
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 9,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 22,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 29,
+        "wickets": 1
+      },
+      {
+        "over": 4,
+        "runs": 37,
+        "wickets": 2
+      },
+      {
+        "over": 5,
+        "runs": 38,
+        "wickets": 2
+      },
+      {
+        "over": 6,
+        "runs": 53,
+        "wickets": 3
+      },
+      {
+        "over": 7,
+        "runs": 61,
+        "wickets": 4
+      },
+      {
+        "over": 8,
+        "runs": 66,
+        "wickets": 4
+      },
+      {
+        "over": 9,
+        "runs": 69,
+        "wickets": 4
+      },
+      {
+        "over": 10,
+        "runs": 75,
+        "wickets": 4
+      },
+      {
+        "over": 11,
+        "runs": 90,
+        "wickets": 4
+      },
+      {
+        "over": 12,
+        "runs": 102,
+        "wickets": 4
+      },
+      {
+        "over": 13,
+        "runs": 114,
+        "wickets": 4
+      },
+      {
+        "over": 14,
+        "runs": 124,
+        "wickets": 4
+      },
+      {
+        "over": 15,
+        "runs": 134,
+        "wickets": 5
+      },
+      {
+        "over": 16,
+        "runs": 138,
+        "wickets": 5
+      },
+      {
+        "over": 17,
+        "runs": 146,
+        "wickets": 6
+      },
+      {
+        "over": 18,
+        "runs": 151,
+        "wickets": 6
+      },
+      {
+        "over": 19,
+        "runs": 163,
+        "wickets": 7
+      },
+      {
+        "over": 20,
+        "runs": 166,
+        "wickets": 8
+      }
+    ]
+  }
+}

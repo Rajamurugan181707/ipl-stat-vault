@@ -1,0 +1,102 @@
+{
+  "name": "PR Shah",
+  "overall": {
+    "runs": 92,
+    "matches": 9,
+    "fours": 9,
+    "sixes": 2,
+    "balls": 91,
+    "dismissals": 8,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 34,
+      "matches": 4,
+      "fours": 4,
+      "sixes": 0,
+      "balls": 35,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009",
+      "runs": 53,
+      "matches": 4,
+      "fours": 4,
+      "sixes": 2,
+      "balls": 51,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 5,
+      "matches": 1,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 5,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 40,
+      "matches": 3,
+      "balls": 26,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 23,
+      "matches": 3,
+      "balls": 32,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 19,
+      "matches": 1,
+      "balls": 23,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 5,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 5,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6,
+      "bowler": "B Akhil"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "DP Nannes"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "RP Singh"
+    }
+  ]
+}

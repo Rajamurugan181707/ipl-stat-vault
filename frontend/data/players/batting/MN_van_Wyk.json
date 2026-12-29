@@ -1,0 +1,68 @@
+{
+  "name": "MN van Wyk",
+  "overall": {
+    "runs": 167,
+    "matches": 5,
+    "fours": 19,
+    "sixes": 1,
+    "balls": 132,
+    "dismissals": 3,
+    "fifties": 1,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "runs": 167,
+      "matches": 5,
+      "fours": 19,
+      "sixes": 1,
+      "balls": 132,
+      "dismissals": 3,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 74,
+      "matches": 2,
+      "balls": 50,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 43,
+      "matches": 1,
+      "balls": 35,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 32,
+      "matches": 1,
+      "balls": 35,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 18,
+      "matches": 1,
+      "balls": 12,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 2,
+      "bowler": "GR Napier"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "A Nehra"
+    }
+  ]
+}

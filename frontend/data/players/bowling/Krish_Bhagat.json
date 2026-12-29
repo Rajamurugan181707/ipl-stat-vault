@@ -1,0 +1,37 @@
+{
+  "name": "Krish Bhagat",
+  "overall": {
+    "wickets": 0,
+    "matches": 3,
+    "runs_conceded": 63,
+    "balls": 36,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 63,
+      "balls": 36
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 10,
+      "balls": 12
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 53,
+      "balls": 24
+    }
+  ],
+  "dismissals": []
+}

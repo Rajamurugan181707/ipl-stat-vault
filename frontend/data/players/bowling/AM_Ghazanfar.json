@@ -1,0 +1,96 @@
+{
+  "name": "AM Ghazanfar",
+  "overall": {
+    "wickets": 15,
+    "matches": 11,
+    "runs_conceded": 389,
+    "balls": 233,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "matches": 11,
+      "wickets": 15,
+      "runs_conceded": 389,
+      "balls": 233
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 66,
+      "balls": 30
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 65,
+      "balls": 48
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 51,
+      "balls": 24
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 31,
+      "balls": 24
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 17,
+      "balls": 17
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 33,
+      "balls": 18
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 50,
+      "balls": 24
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 76,
+      "balls": 48
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 9
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1
+    }
+  ]
+}

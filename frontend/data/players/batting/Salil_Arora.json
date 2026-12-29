@@ -1,0 +1,42 @@
+{
+  "name": "Salil Arora",
+  "overall": {
+    "runs": 35,
+    "matches": 1,
+    "fours": 2,
+    "sixes": 2,
+    "balls": 21,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "runs": 35,
+      "matches": 1,
+      "fours": 2,
+      "sixes": 2,
+      "balls": 21,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 35,
+      "matches": 1,
+      "balls": 21,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "RA Jadeja"
+    }
+  ]
+}

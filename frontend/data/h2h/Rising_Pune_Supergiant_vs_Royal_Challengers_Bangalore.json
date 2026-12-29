@@ -1,0 +1,34 @@
+{
+  "team1": "Rising Pune Supergiant",
+  "team2": "Royal Challengers Bangalore",
+  "total_matches": 2,
+  "t1_wins": 2,
+  "t2_wins": 0,
+  "draws": 0,
+  "t1_avg": 159.0,
+  "t2_avg": 115.0,
+  "t1_max": 161,
+  "t2_max": 134,
+  "matches_list": [
+    {
+      "id": 1082624,
+      "season": "2017",
+      "date": "2017-04-29",
+      "venue": "Maharashtra Cricket Association Stadium",
+      "winner": "Rising Pune Supergiant",
+      "outcome_result": null,
+      "outcome_by_runs": 61,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1082607,
+      "season": "2017",
+      "date": "2017-04-16",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Rising Pune Supergiant",
+      "outcome_result": null,
+      "outcome_by_runs": 27,
+      "outcome_by_wickets": null
+    }
+  ]
+}

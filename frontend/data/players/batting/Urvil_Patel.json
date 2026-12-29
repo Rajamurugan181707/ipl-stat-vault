@@ -1,0 +1,105 @@
+{
+  "name": "Urvil Patel",
+  "overall": {
+    "runs": 197,
+    "matches": 10,
+    "fours": 11,
+    "sixes": 20,
+    "balls": 96,
+    "dismissals": 10,
+    "fifties": 1,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2025",
+      "runs": 68,
+      "matches": 3,
+      "fours": 5,
+      "sixes": 6,
+      "balls": 32,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 129,
+      "matches": 7,
+      "fours": 6,
+      "sixes": 14,
+      "balls": 64,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 71,
+      "matches": 2,
+      "balls": 30,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 41,
+      "matches": 3,
+      "balls": 24,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 31,
+      "matches": 1,
+      "balls": 11,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 24,
+      "matches": 1,
+      "balls": 12,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 17,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 13,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 0,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 7,
+      "bowler": "Harshit Rana"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2,
+      "bowler": "AM Ghazanfar"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "AR Patel"
+    }
+  ]
+}

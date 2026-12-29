@@ -1,0 +1,127 @@
+{
+  "name": "AS Joseph",
+  "overall": {
+    "wickets": 21,
+    "matches": 22,
+    "runs_conceded": 691,
+    "balls": 434,
+    "four_w": 0,
+    "five_w": 1
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "matches": 3,
+      "wickets": 6,
+      "runs_conceded": 87,
+      "balls": 52
+    },
+    {
+      "season": "2022",
+      "matches": 9,
+      "wickets": 7,
+      "runs_conceded": 264,
+      "balls": 180
+    },
+    {
+      "season": "2023",
+      "matches": 7,
+      "wickets": 7,
+      "runs_conceded": 225,
+      "balls": 144
+    },
+    {
+      "season": "2024",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 115,
+      "balls": 58
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 2,
+      "wickets": 7,
+      "runs_conceded": 47,
+      "balls": 46
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 4,
+      "wickets": 5,
+      "runs_conceded": 120,
+      "balls": 88
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 92,
+      "balls": 60
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 100,
+      "balls": 66
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 29,
+      "balls": 24
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 42,
+      "balls": 24
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 93,
+      "balls": 48
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 127,
+      "balls": 48
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 19,
+      "balls": 18
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 22,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 14
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 6
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

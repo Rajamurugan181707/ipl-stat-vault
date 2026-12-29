@@ -1,0 +1,314 @@
+{
+  "team1": "Chennai Super Kings",
+  "team2": "Royal Challengers Bangalore",
+  "total_matches": 30,
+  "t1_wins": 20,
+  "t2_wins": 10,
+  "draws": 0,
+  "t1_avg": 158.5,
+  "t2_avg": 151.1,
+  "t1_max": 226,
+  "t2_max": 218,
+  "matches_list": [
+    {
+      "id": 1359498,
+      "season": "2023",
+      "date": "2023-04-17",
+      "venue": "M Chinnaswamy Stadium, Bengaluru",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 8,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304095,
+      "season": "2022",
+      "date": "2022-05-04",
+      "venue": "Maharashtra Cricket Association Stadium, Pune",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 13,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304068,
+      "season": "2022",
+      "date": "2022-04-12",
+      "venue": "Dr DY Patil Sports Academy, Mumbai",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 23,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1254113,
+      "season": "2021",
+      "date": "2021-09-24",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1254076,
+      "season": "2021",
+      "date": "2021-04-25",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 69,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1216544,
+      "season": "2020/21",
+      "date": "2020-10-25",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1216525,
+      "season": "2020/21",
+      "date": "2020-10-10",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 37,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1178414,
+      "season": "2019",
+      "date": "2019-04-21",
+      "venue": "M.Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 1,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1175356,
+      "season": "2019",
+      "date": "2019-03-23",
+      "venue": "MA Chidambaram Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1136595,
+      "season": "2018",
+      "date": "2018-05-05",
+      "venue": "Maharashtra Cricket Association Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1136584,
+      "season": "2018",
+      "date": "2018-04-25",
+      "venue": "M.Chinnaswamy Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 829821,
+      "season": "2015",
+      "date": "2015-05-22",
+      "venue": "JSCA International Stadium Complex",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 829779,
+      "season": "2015",
+      "date": "2015-05-04",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 24,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829745,
+      "season": "2015",
+      "date": "2015-04-22",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 27,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 734035,
+      "season": "2014",
+      "date": "2014-05-24",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 734013,
+      "season": "2014",
+      "date": "2014-05-18",
+      "venue": "JSCA International Stadium Complex",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 598068,
+      "season": "2013",
+      "date": "2013-05-18",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 24,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598012,
+      "season": "2013",
+      "date": "2013-04-13",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 548318,
+      "season": "2012",
+      "date": "2012-04-12",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 501271,
+      "season": "2011",
+      "date": "2011-05-28",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 58,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501268,
+      "season": "2011",
+      "date": "2011-05-24",
+      "venue": "Wankhede Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 501266,
+      "season": "2011",
+      "date": "2011-05-22",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 501211,
+      "season": "2011",
+      "date": "2011-04-16",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 21,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419133,
+      "season": "2009/10",
+      "date": "2010-03-31",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 419123,
+      "season": "2009/10",
+      "date": "2010-03-23",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 36,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392238,
+      "season": "2009",
+      "date": "2009-05-23",
+      "venue": "New Wanderers Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 392224,
+      "season": "2009",
+      "date": "2009-05-14",
+      "venue": "Kingsmead",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 2
+    },
+    {
+      "id": 392185,
+      "season": "2009",
+      "date": "2009-04-20",
+      "venue": "St George's Park",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 92,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 336029,
+      "season": "2007/08",
+      "date": "2008-05-21",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 14,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 335996,
+      "season": "2007/08",
+      "date": "2008-04-28",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 13,
+      "outcome_by_wickets": null
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "name": "SPD Smith",
+  "overall": {
+    "runs": 2495,
+    "matches": 93,
+    "fours": 226,
+    "sixes": 60,
+    "balls": 1945,
+    "dismissals": 70,
+    "fifties": 11,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2012",
+      "runs": 362,
+      "matches": 14,
+      "fours": 24,
+      "sixes": 14,
+      "balls": 267,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 159,
+      "matches": 7,
+      "fours": 15,
+      "sixes": 4,
+      "balls": 132,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 152,
+      "matches": 7,
+      "fours": 13,
+      "sixes": 4,
+      "balls": 113,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 298,
+      "matches": 12,
+      "fours": 34,
+      "sixes": 3,
+      "balls": 223,
+      "dismissals": 11,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 270,
+      "matches": 7,
+      "fours": 27,
+      "sixes": 8,
+      "balls": 176,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 1
+    },
+    {
+      "season": "2017",
+      "runs": 472,
+      "matches": 15,
+      "fours": 38,
+      "sixes": 12,
+      "balls": 387,
+      "dismissals": 12,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 319,
+      "matches": 10,
+      "fours": 30,
+      "sixes": 4,
+      "balls": 275,
+      "dismissals": 8,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 311,
+      "matches": 14,
+      "fours": 32,
+      "sixes": 9,
+      "balls": 237,
+      "dismissals": 11,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 152,
+      "matches": 7,
+      "fours": 13,
+      "sixes": 2,
+      "balls": 135,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 471,
+      "matches": 15,
+      "balls": 367,
+      "dismissals": 12
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 356,
+      "matches": 14,
+      "balls": 272,
+      "dismissals": 12
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 317,
+      "matches": 12,
+      "balls": 272,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 307,
+      "matches": 11,
+      "balls": 266,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 289,
+      "matches": 12,
+      "balls": 209,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 267,
+      "matches": 12,
+      "balls": 227,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 153,
+      "matches": 4,
+      "balls": 90,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 99,
+      "matches": 4,
+      "balls": 62,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 75,
+      "matches": 3,
+      "balls": 53,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 73,
+      "matches": 2,
+      "balls": 40,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 55,
+      "matches": 2,
+      "balls": 53,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 33,
+      "matches": 2,
+      "balls": 34,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 45,
+      "bowler": "MP Stoinis"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 17,
+      "bowler": "S Aravind"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 4,
+      "bowler": "T Natarajan"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3,
+      "bowler": "S Nadeem"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 3,
+      "bowler": "R Ashwin"
+    }
+  ]
+}

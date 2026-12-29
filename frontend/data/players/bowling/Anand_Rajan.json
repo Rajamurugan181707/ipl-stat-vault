@@ -1,0 +1,92 @@
+{
+  "name": "Anand Rajan",
+  "overall": {
+    "wickets": 8,
+    "matches": 8,
+    "runs_conceded": 201,
+    "balls": 149,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2011",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 50,
+      "balls": 30
+    },
+    {
+      "season": "2012",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 109,
+      "balls": 71
+    },
+    {
+      "season": "2013",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 42,
+      "balls": 48
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 36,
+      "balls": 30
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 33,
+      "balls": 36
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 44,
+      "balls": 23
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 45,
+      "balls": 24
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 20,
+      "balls": 24
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 23,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "name": "E Malinga",
+  "overall": {
+    "wickets": 33,
+    "matches": 22,
+    "runs_conceded": 745,
+    "balls": 486,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2025",
+      "matches": 7,
+      "wickets": 13,
+      "runs_conceded": 238,
+      "balls": 160
+    },
+    {
+      "season": "2026",
+      "matches": 15,
+      "wickets": 20,
+      "runs_conceded": 507,
+      "balls": 326
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 3,
+      "wickets": 5,
+      "runs_conceded": 109,
+      "balls": 72
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 3,
+      "wickets": 5,
+      "runs_conceded": 87,
+      "balls": 54
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 2,
+      "wickets": 5,
+      "runs_conceded": 60,
+      "balls": 48
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 105,
+      "balls": 60
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 98,
+      "balls": 66
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 4,
+      "runs_conceded": 55,
+      "balls": 48
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 127,
+      "balls": 66
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 58,
+      "balls": 48
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 46,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 26
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 3
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    }
+  ]
+}

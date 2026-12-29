@@ -1,0 +1,13 @@
+{
+  "team1": "Delhi Capitals",
+  "team2": "Pune Warriors",
+  "total_matches": 0,
+  "t1_wins": 0,
+  "t2_wins": 0,
+  "draws": 0,
+  "t1_avg": 0,
+  "t2_avg": 0,
+  "t1_max": 0,
+  "t2_max": 0,
+  "matches_list": []
+}

@@ -1,0 +1,131 @@
+{
+  "name": "CR Woakes",
+  "overall": {
+    "wickets": 30,
+    "matches": 21,
+    "runs_conceded": 658,
+    "balls": 440,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2017",
+      "matches": 13,
+      "wickets": 17,
+      "runs_conceded": 386,
+      "balls": 264
+    },
+    {
+      "season": "2018",
+      "matches": 5,
+      "wickets": 8,
+      "runs_conceded": 190,
+      "balls": 110
+    },
+    {
+      "season": "2021",
+      "matches": 3,
+      "wickets": 5,
+      "runs_conceded": 82,
+      "balls": 66
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 3,
+      "wickets": 6,
+      "runs_conceded": 86,
+      "balls": 62
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 2,
+      "wickets": 4,
+      "runs_conceded": 45,
+      "balls": 36
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 4,
+      "runs_conceded": 69,
+      "balls": 48
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 95,
+      "balls": 48
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 56,
+      "balls": 42
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 36,
+      "balls": 24
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 65,
+      "balls": 42
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 18,
+      "balls": 18
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 42,
+      "balls": 24
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 55,
+      "balls": 30
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 91,
+      "balls": 66
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 23
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

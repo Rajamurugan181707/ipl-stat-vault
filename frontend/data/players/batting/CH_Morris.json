@@ -1,0 +1,235 @@
+{
+  "name": "CH Morris",
+  "overall": {
+    "runs": 618,
+    "matches": 49,
+    "fours": 41,
+    "sixes": 35,
+    "balls": 398,
+    "dismissals": 28,
+    "fifties": 2,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "runs": 14,
+      "matches": 6,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 16,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 76,
+      "matches": 7,
+      "fours": 3,
+      "sixes": 5,
+      "balls": 46,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 195,
+      "matches": 7,
+      "fours": 15,
+      "sixes": 12,
+      "balls": 109,
+      "dismissals": 3,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 154,
+      "matches": 8,
+      "fours": 15,
+      "sixes": 6,
+      "balls": 94,
+      "dismissals": 5,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 46,
+      "matches": 3,
+      "fours": 3,
+      "sixes": 2,
+      "balls": 26,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 32,
+      "matches": 6,
+      "fours": 1,
+      "sixes": 2,
+      "balls": 37,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 34,
+      "matches": 5,
+      "fours": 2,
+      "sixes": 3,
+      "balls": 21,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 67,
+      "matches": 7,
+      "fours": 2,
+      "sixes": 5,
+      "balls": 49,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 93,
+      "matches": 7,
+      "balls": 58,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 88,
+      "matches": 6,
+      "balls": 73,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 82,
+      "matches": 1,
+      "balls": 32,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 73,
+      "matches": 6,
+      "balls": 46,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 65,
+      "matches": 8,
+      "balls": 54,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 44,
+      "matches": 7,
+      "balls": 40,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 38,
+      "matches": 1,
+      "balls": 20,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 38,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 36,
+      "matches": 2,
+      "balls": 20,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 18,
+      "matches": 2,
+      "balls": 8,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 18,
+      "matches": 4,
+      "balls": 18,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 13,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 7,
+      "matches": 2,
+      "balls": 9,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 5,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 15,
+      "bowler": "Sandeep Sharma"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 6,
+      "bowler": "SP Narine"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 3,
+      "bowler": "Mohammed Shami"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "Iqbal Abdulla"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "RA Jadeja"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "AR Patel"
+    }
+  ]
+}

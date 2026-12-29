@@ -1,0 +1,134 @@
+{
+  "name": "AB Agarkar",
+  "overall": {
+    "wickets": 29,
+    "matches": 42,
+    "runs_conceded": 1151,
+    "balls": 782,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 9,
+      "wickets": 8,
+      "runs_conceded": 207,
+      "balls": 156
+    },
+    {
+      "season": "2009",
+      "matches": 11,
+      "wickets": 6,
+      "runs_conceded": 284,
+      "balls": 186
+    },
+    {
+      "season": "2009/10",
+      "matches": 7,
+      "wickets": 4,
+      "runs_conceded": 203,
+      "balls": 132
+    },
+    {
+      "season": "2011",
+      "matches": 7,
+      "wickets": 8,
+      "runs_conceded": 231,
+      "balls": 162
+    },
+    {
+      "season": "2012",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 134,
+      "balls": 86
+    },
+    {
+      "season": "2013",
+      "matches": 4,
+      "wickets": 0,
+      "runs_conceded": 92,
+      "balls": 60
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 7,
+      "wickets": 5,
+      "runs_conceded": 167,
+      "balls": 122
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 6,
+      "wickets": 5,
+      "runs_conceded": 173,
+      "balls": 114
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 6,
+      "wickets": 5,
+      "runs_conceded": 179,
+      "balls": 108
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 122,
+      "balls": 78
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 6,
+      "wickets": 3,
+      "runs_conceded": 160,
+      "balls": 108
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 41,
+      "balls": 42
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 105,
+      "balls": 72
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 6,
+      "wickets": 2,
+      "runs_conceded": 170,
+      "balls": 114
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 34,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 23
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

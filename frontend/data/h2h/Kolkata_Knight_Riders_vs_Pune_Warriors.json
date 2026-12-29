@@ -1,0 +1,64 @@
+{
+  "team1": "Kolkata Knight Riders",
+  "team2": "Pune Warriors",
+  "total_matches": 5,
+  "t1_wins": 4,
+  "t2_wins": 1,
+  "draws": 0,
+  "t1_avg": 144.0,
+  "t2_avg": 127.8,
+  "t1_max": 163,
+  "t2_max": 170,
+  "matches_list": [
+    {
+      "id": 598061,
+      "season": "2013",
+      "date": "2013-05-15",
+      "venue": "JSCA International Stadium Complex",
+      "winner": "Pune Warriors",
+      "outcome_result": null,
+      "outcome_by_runs": 7,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598053,
+      "season": "2013",
+      "date": "2013-05-09",
+      "venue": "Subrata Roy Sahara Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 46,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548375,
+      "season": "2012",
+      "date": "2012-05-19",
+      "venue": "Subrata Roy Sahara Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 34,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548353,
+      "season": "2012",
+      "date": "2012-05-05",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 7,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501262,
+      "season": "2011",
+      "date": "2011-05-19",
+      "venue": "Dr DY Patil Sports Academy",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "name": "JH Kallis",
+  "overall": {
+    "wickets": 65,
+    "matches": 89,
+    "runs_conceded": 2293,
+    "balls": 1742,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 11,
+      "wickets": 4,
+      "runs_conceded": 311,
+      "balls": 206
+    },
+    {
+      "season": "2009",
+      "matches": 14,
+      "wickets": 6,
+      "runs_conceded": 353,
+      "balls": 276
+    },
+    {
+      "season": "2009/10",
+      "matches": 16,
+      "wickets": 13,
+      "runs_conceded": 476,
+      "balls": 342
+    },
+    {
+      "season": "2011",
+      "matches": 9,
+      "wickets": 7,
+      "runs_conceded": 170,
+      "balls": 144
+    },
+    {
+      "season": "2012",
+      "matches": 16,
+      "wickets": 15,
+      "runs_conceded": 403,
+      "balls": 324
+    },
+    {
+      "season": "2013",
+      "matches": 15,
+      "wickets": 16,
+      "runs_conceded": 394,
+      "balls": 318
+    },
+    {
+      "season": "2014",
+      "matches": 8,
+      "wickets": 4,
+      "runs_conceded": 186,
+      "balls": 132
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 14,
+      "wickets": 11,
+      "runs_conceded": 354,
+      "balls": 270
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 15,
+      "wickets": 10,
+      "runs_conceded": 388,
+      "balls": 294
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 6,
+      "wickets": 9,
+      "runs_conceded": 127,
+      "balls": 126
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 11,
+      "wickets": 9,
+      "runs_conceded": 329,
+      "balls": 240
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 11,
+      "wickets": 7,
+      "runs_conceded": 324,
+      "balls": 228
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 11,
+      "wickets": 5,
+      "runs_conceded": 254,
+      "balls": 216
+    },
+    {
+      "opponent": "Pune Warriors",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 109,
+      "balls": 72
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 10,
+      "wickets": 4,
+      "runs_conceded": 208,
+      "balls": 158
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 26,
+      "balls": 30
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 153,
+      "balls": 90
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 21,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 40
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 18
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 6
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

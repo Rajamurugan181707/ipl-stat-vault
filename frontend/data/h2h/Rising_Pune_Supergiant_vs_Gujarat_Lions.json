@@ -1,0 +1,34 @@
+{
+  "team1": "Gujarat Lions",
+  "team2": "Rising Pune Supergiant",
+  "total_matches": 2,
+  "t1_wins": 1,
+  "t2_wins": 1,
+  "draws": 0,
+  "t1_avg": 166.5,
+  "t2_avg": 169.0,
+  "t1_max": 172,
+  "t2_max": 171,
+  "matches_list": [
+    {
+      "id": 1082629,
+      "season": "2017",
+      "date": "2017-05-01",
+      "venue": "Maharashtra Cricket Association Stadium",
+      "winner": "Rising Pune Supergiant",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1082603,
+      "season": "2017",
+      "date": "2017-04-14",
+      "venue": "Saurashtra Cricket Association Stadium",
+      "winner": "Gujarat Lions",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    }
+  ]
+}

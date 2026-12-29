@@ -1,0 +1,145 @@
+{
+  "name": "AS Rajpoot",
+  "overall": {
+    "wickets": 24,
+    "matches": 29,
+    "runs_conceded": 813,
+    "balls": 530,
+    "four_w": 0,
+    "five_w": 1
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 35,
+      "balls": 24
+    },
+    {
+      "season": "2016",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 98,
+      "balls": 66
+    },
+    {
+      "season": "2017",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 107,
+      "balls": 84
+    },
+    {
+      "season": "2018",
+      "matches": 8,
+      "wickets": 11,
+      "runs_conceded": 223,
+      "balls": 157
+    },
+    {
+      "season": "2019",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 152,
+      "balls": 96
+    },
+    {
+      "season": "2020/21",
+      "matches": 6,
+      "wickets": 2,
+      "runs_conceded": 198,
+      "balls": 103
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 9,
+      "wickets": 7,
+      "runs_conceded": 321,
+      "balls": 174
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 4,
+      "wickets": 6,
+      "runs_conceded": 67,
+      "balls": 72
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 70,
+      "balls": 42
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 23,
+      "balls": 24
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 27,
+      "balls": 30
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 14,
+      "balls": 12
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 71,
+      "balls": 42
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 65,
+      "balls": 43
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 35,
+      "balls": 18
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 4,
+      "wickets": 0,
+      "runs_conceded": 120,
+      "balls": 73
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 18
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

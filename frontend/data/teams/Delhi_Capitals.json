@@ -1,0 +1,229 @@
+{
+  "team": "Delhi Capitals",
+  "seasons": [
+    {
+      "season": "2019",
+      "matches": 16,
+      "wins": 18,
+      "losses": 12,
+      "tied_nr": 2
+    },
+    {
+      "season": "2020/21",
+      "matches": 17,
+      "wins": 16,
+      "losses": 16,
+      "tied_nr": 2
+    },
+    {
+      "season": "2021",
+      "matches": 16,
+      "wins": 18,
+      "losses": 12,
+      "tied_nr": 2
+    },
+    {
+      "season": "2022",
+      "matches": 14,
+      "wins": 14,
+      "losses": 14,
+      "tied_nr": 0
+    },
+    {
+      "season": "2023",
+      "matches": 14,
+      "wins": 10,
+      "losses": 18,
+      "tied_nr": 0
+    },
+    {
+      "season": "2024",
+      "matches": 14,
+      "wins": 14,
+      "losses": 14,
+      "tied_nr": 0
+    },
+    {
+      "season": "2025",
+      "matches": 15,
+      "wins": 12,
+      "losses": 12,
+      "tied_nr": 6
+    },
+    {
+      "season": "2026",
+      "matches": 14,
+      "wins": 14,
+      "losses": 14,
+      "tied_nr": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 15,
+      "wins": 6,
+      "losses": 9,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 8,
+      "wins": 3,
+      "losses": 5,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 4,
+      "wins": 1,
+      "losses": 2,
+      "tied_nr": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 15,
+      "wins": 7,
+      "losses": 7,
+      "tied_nr": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 8,
+      "wins": 5,
+      "losses": 3,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 16,
+      "wins": 6,
+      "losses": 10,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 11,
+      "wins": 7,
+      "losses": 3,
+      "tied_nr": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 14,
+      "wins": 9,
+      "losses": 4,
+      "tied_nr": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 9,
+      "wins": 5,
+      "losses": 4,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 5,
+      "wins": 2,
+      "losses": 3,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 15,
+      "wins": 7,
+      "losses": 6,
+      "tied_nr": 2
+    }
+  ],
+  "roster": [
+    "A Mishra",
+    "A Nortje",
+    "AM Rahane",
+    "AR Patel",
+    "AT Carey",
+    "Abishek Porel",
+    "Aman Hakim Khan",
+    "Ashutosh Sharma",
+    "Auqib Nabi",
+    "Avesh Khan",
+    "C Munro",
+    "C Sakariya",
+    "CA Ingram",
+    "CH Morris",
+    "CR Woakes",
+    "D Ferreira",
+    "DA Miller",
+    "DA Warner",
+    "DR Sams",
+    "F du Plessis",
+    "GH Vihari",
+    "Gulbadin Naib",
+    "HV Patel",
+    "I Sharma",
+    "J Fraser-McGurk",
+    "J Suchith",
+    "JA Richardson",
+    "K Rabada",
+    "KA Jamieson",
+    "KK Ahmed",
+    "KK Nair",
+    "KL Nagarkoti",
+    "KL Rahul",
+    "KMA Paul",
+    "KS Bharat",
+    "Kuldeep Yadav",
+    "Kumar Kushagra",
+    "L Ngidi",
+    "LB Williams",
+    "LI Meriwala",
+    "Lalit Yadav",
+    "M Tiwari",
+    "MA Starc",
+    "MK Pandey",
+    "MM Sharma",
+    "MP Stoinis",
+    "MR Marsh",
+    "Mandeep Singh",
+    "Mukesh Kumar",
+    "Mustafizur Rahman",
+    "N Rana",
+    "P Dubey",
+    "P Nissanka",
+    "PD Salt",
+    "PK Garg",
+    "PP Shaw",
+    "PVD Chameera",
+    "R Ashwin",
+    "R Powell",
+    "R Tewatia",
+    "RK Bhui",
+    "RR Pant",
+    "RR Rossouw",
+    "RV Patel",
+    "Rasikh Salam",
+    "S Dhawan",
+    "S Lamichhane",
+    "SD Hope",
+    "SE Rutherford",
+    "SN Khan",
+    "SN Thakur",
+    "SO Hetmyer",
+    "SPD Smith",
+    "SS Iyer",
+    "SU Parakh",
+    "Sameer Rizvi",
+    "Sediqullah Atal",
+    "Sumit Kumar",
+    "T Natarajan",
+    "T Stubbs",
+    "T Vijay",
+    "TA Boult",
+    "TK Curran",
+    "TL Seifert",
+    "TU Deshpande",
+    "V Nigam",
+    "YV Dhull"
+  ]
+}

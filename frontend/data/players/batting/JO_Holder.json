@@ -1,0 +1,202 @@
+{
+  "name": "JO Holder",
+  "overall": {
+    "runs": 324,
+    "matches": 34,
+    "fours": 16,
+    "sixes": 21,
+    "balls": 263,
+    "dismissals": 26,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2014",
+      "runs": 16,
+      "matches": 1,
+      "fours": 2,
+      "sixes": 1,
+      "balls": 12,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 22,
+      "matches": 4,
+      "fours": 2,
+      "sixes": 1,
+      "balls": 19,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 66,
+      "matches": 4,
+      "fours": 5,
+      "sixes": 3,
+      "balls": 53,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 85,
+      "matches": 7,
+      "fours": 2,
+      "sixes": 6,
+      "balls": 72,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 58,
+      "matches": 8,
+      "fours": 2,
+      "sixes": 6,
+      "balls": 44,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 12,
+      "matches": 3,
+      "fours": 0,
+      "sixes": 1,
+      "balls": 11,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 65,
+      "matches": 7,
+      "fours": 3,
+      "sixes": 3,
+      "balls": 52,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 86,
+      "matches": 5,
+      "balls": 57,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 64,
+      "matches": 4,
+      "balls": 45,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 42,
+      "matches": 4,
+      "balls": 28,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 31,
+      "matches": 3,
+      "balls": 25,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 28,
+      "matches": 4,
+      "balls": 23,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 21,
+      "matches": 2,
+      "balls": 24,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 16,
+      "matches": 3,
+      "balls": 23,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 13,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 12,
+      "matches": 3,
+      "balls": 13,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 5,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 5,
+      "matches": 2,
+      "balls": 6,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 1,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 23,
+      "bowler": "CJ Jordan"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "R Vinay Kumar"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "Rashid Khan"
+    }
+  ]
+}

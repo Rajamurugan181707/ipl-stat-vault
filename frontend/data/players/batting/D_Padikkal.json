@@ -1,0 +1,205 @@
+{
+  "name": "D Padikkal",
+  "overall": {
+    "runs": 2270,
+    "matches": 89,
+    "fours": 241,
+    "sixes": 80,
+    "balls": 1705,
+    "dismissals": 84,
+    "fifties": 14,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2020/21",
+      "runs": 473,
+      "matches": 15,
+      "fours": 51,
+      "sixes": 8,
+      "balls": 379,
+      "dismissals": 14,
+      "fifties": 5,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 411,
+      "matches": 14,
+      "fours": 44,
+      "sixes": 14,
+      "balls": 328,
+      "dismissals": 13,
+      "fifties": 1,
+      "hundreds": 1
+    },
+    {
+      "season": "2022",
+      "runs": 376,
+      "matches": 17,
+      "fours": 41,
+      "sixes": 14,
+      "balls": 306,
+      "dismissals": 17,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 261,
+      "matches": 11,
+      "fours": 31,
+      "sixes": 6,
+      "balls": 200,
+      "dismissals": 10,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 38,
+      "matches": 7,
+      "fours": 3,
+      "sixes": 0,
+      "balls": 53,
+      "dismissals": 7,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 247,
+      "matches": 10,
+      "fours": 22,
+      "sixes": 14,
+      "balls": 164,
+      "dismissals": 9,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 464,
+      "matches": 15,
+      "fours": 49,
+      "sixes": 24,
+      "balls": 275,
+      "dismissals": 14,
+      "fifties": 3,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 334,
+      "matches": 11,
+      "balls": 245,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 325,
+      "matches": 8,
+      "balls": 216,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 265,
+      "matches": 8,
+      "balls": 198,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 239,
+      "matches": 9,
+      "balls": 195,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 229,
+      "matches": 11,
+      "balls": 169,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 205,
+      "matches": 11,
+      "balls": 152,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 201,
+      "matches": 9,
+      "balls": 149,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 200,
+      "matches": 9,
+      "balls": 166,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 138,
+      "matches": 5,
+      "balls": 104,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 109,
+      "matches": 5,
+      "balls": 86,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 19,
+      "matches": 2,
+      "balls": 14,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 6,
+      "matches": 1,
+      "balls": 11,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 54,
+      "bowler": "JJ Bumrah"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 24,
+      "bowler": "Sandeep Sharma"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 4,
+      "bowler": "KK Ahmed"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2,
+      "bowler": "UT Yadav"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "LH Ferguson"
+    }
+  ]
+}

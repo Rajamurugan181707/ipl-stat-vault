@@ -1,0 +1,186 @@
+{
+  "name": "RD Chahar",
+  "overall": {
+    "runs": 129,
+    "matches": 22,
+    "fours": 13,
+    "sixes": 5,
+    "balls": 124,
+    "dismissals": 15,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2017",
+      "runs": 3,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 2,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 12,
+      "matches": 4,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 11,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 2,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 4,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 14,
+      "matches": 4,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 15,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 77,
+      "matches": 8,
+      "fours": 7,
+      "sixes": 4,
+      "balls": 68,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 0,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 9,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 21,
+      "matches": 2,
+      "fours": 3,
+      "sixes": 1,
+      "balls": 15,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 43,
+      "matches": 3,
+      "balls": 42,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 30,
+      "matches": 5,
+      "balls": 25,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 22,
+      "matches": 1,
+      "balls": 14,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 10,
+      "matches": 3,
+      "balls": 17,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 9,
+      "matches": 3,
+      "balls": 10,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 5,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 4,
+      "matches": 2,
+      "balls": 5,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 3,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 2,
+      "matches": 2,
+      "balls": 3,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 1,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 10,
+      "bowler": "B Kumar"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "HV Patel"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "HV Patel"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2,
+      "bowler": "Umran Malik"
+    }
+  ]
+}

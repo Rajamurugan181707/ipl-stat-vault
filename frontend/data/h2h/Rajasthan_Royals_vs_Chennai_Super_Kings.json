@@ -1,0 +1,334 @@
+{
+  "team1": "Chennai Super Kings",
+  "team2": "Rajasthan Royals",
+  "total_matches": 32,
+  "t1_wins": 16,
+  "t2_wins": 16,
+  "draws": 0,
+  "t1_avg": 164.7,
+  "t2_avg": 159.1,
+  "t1_max": 246,
+  "t2_max": 223,
+  "matches_list": [
+    {
+      "id": 1527676,
+      "season": "2026",
+      "date": "2026-03-30",
+      "venue": "Barsapara Cricket Stadium, Guwahati",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1473500,
+      "season": "2025",
+      "date": "2025-05-20",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1473448,
+      "season": "2025",
+      "date": "2025-03-30",
+      "venue": "Barsapara Cricket Stadium, Guwahati",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 6,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1426299,
+      "season": "2024",
+      "date": "2024-05-12",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1359511,
+      "season": "2023",
+      "date": "2023-04-27",
+      "venue": "Sawai Mansingh Stadium, Jaipur",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 32,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359491,
+      "season": "2023",
+      "date": "2023-04-12",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 3,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304114,
+      "season": "2022",
+      "date": "2022-05-20",
+      "venue": "Brabourne Stadium, Mumbai",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1254089,
+      "season": "2021",
+      "date": "2021-10-02",
+      "venue": "Zayed Cricket Stadium, Abu Dhabi",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1254069,
+      "season": "2021",
+      "date": "2021-04-19",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 45,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1216533,
+      "season": "2020/21",
+      "date": "2020-10-19",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1216496,
+      "season": "2020/21",
+      "date": "2020-09-22",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 16,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1178400,
+      "season": "2019",
+      "date": "2019-04-11",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1175367,
+      "season": "2019",
+      "date": "2019-03-31",
+      "venue": "MA Chidambaram Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 8,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136603,
+      "season": "2018",
+      "date": "2018-05-11",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1136577,
+      "season": "2018",
+      "date": "2018-04-20",
+      "venue": "Maharashtra Cricket Association Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 64,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829797,
+      "season": "2015",
+      "date": "2015-05-10",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 12,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829735,
+      "season": "2015",
+      "date": "2015-04-19",
+      "venue": "Sardar Patel Stadium, Motera",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 734003,
+      "season": "2014",
+      "date": "2014-05-13",
+      "venue": "JSCA International Stadium Complex",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 729297,
+      "season": "2014",
+      "date": "2014-04-23",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 7,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598058,
+      "season": "2013",
+      "date": "2013-05-12",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 598026,
+      "season": "2013",
+      "date": "2013-04-22",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 548361,
+      "season": "2012",
+      "date": "2012-05-10",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 548332,
+      "season": "2012",
+      "date": "2012-04-21",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 501249,
+      "season": "2011",
+      "date": "2011-05-09",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 63,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501240,
+      "season": "2011",
+      "date": "2011-05-04",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 419137,
+      "season": "2009/10",
+      "date": "2010-04-03",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 23,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419129,
+      "season": "2009/10",
+      "date": "2010-03-28",
+      "venue": "Sardar Patel Stadium, Motera",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 17,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392217,
+      "season": "2009",
+      "date": "2009-05-09",
+      "venue": "De Beers Diamond Oval",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 392202,
+      "season": "2009",
+      "date": "2009-04-30",
+      "venue": "SuperSport Park",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 38,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 336040,
+      "season": "2007/08",
+      "date": "2008-06-01",
+      "venue": "Dr DY Patil Sports Academy",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 336033,
+      "season": "2007/08",
+      "date": "2008-05-24",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 10,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 336005,
+      "season": "2007/08",
+      "date": "2008-05-04",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    }
+  ]
+}

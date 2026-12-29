@@ -1,0 +1,130 @@
+{
+  "name": "DR Sams",
+  "overall": {
+    "runs": 44,
+    "matches": 13,
+    "fours": 1,
+    "sixes": 3,
+    "balls": 44,
+    "dismissals": 9,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2020/21",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 2,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 6,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 6,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 38,
+      "matches": 10,
+      "fours": 1,
+      "sixes": 3,
+      "balls": 36,
+      "dismissals": 7,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 15,
+      "matches": 1,
+      "balls": 11,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 10,
+      "matches": 3,
+      "balls": 5,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 6,
+      "matches": 2,
+      "balls": 2,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 6,
+      "matches": 2,
+      "balls": 9,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 3,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 3,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 1,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 0,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 0,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6,
+      "bowler": "JJ Bumrah"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "DJ Bravo"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "Ravi Bishnoi"
+    }
+  ]
+}

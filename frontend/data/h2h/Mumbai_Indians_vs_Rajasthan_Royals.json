@@ -1,0 +1,334 @@
+{
+  "team1": "Mumbai Indians",
+  "team2": "Rajasthan Royals",
+  "total_matches": 32,
+  "t1_wins": 16,
+  "t2_wins": 16,
+  "draws": 0,
+  "t1_avg": 163.0,
+  "t2_avg": 159.7,
+  "t1_max": 217,
+  "t2_max": 212,
+  "matches_list": [
+    {
+      "id": 1529312,
+      "season": "2026",
+      "date": "2026-05-24",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 30,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1527686,
+      "season": "2026",
+      "date": "2026-04-07",
+      "venue": "Barsapara Cricket Stadium, Guwahati",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 27,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473487,
+      "season": "2025",
+      "date": "2025-05-01",
+      "venue": "Sawai Mansingh Stadium, Jaipur",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 100,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1426276,
+      "season": "2024",
+      "date": "2024-04-22",
+      "venue": "Sawai Mansingh Stadium, Jaipur",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 1422132,
+      "season": "2024",
+      "date": "2024-04-01",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1359516,
+      "season": "2023",
+      "date": "2023-04-30",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1304090,
+      "season": "2022",
+      "date": "2022-04-30",
+      "venue": "Dr DY Patil Sports Academy, Mumbai",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1304055,
+      "season": "2022",
+      "date": "2022-04-02",
+      "venue": "Dr DY Patil Sports Academy, Mumbai",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 23,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1254093,
+      "season": "2021",
+      "date": "2021-10-05",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1254081,
+      "season": "2021",
+      "date": "2021-04-29",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1216541,
+      "season": "2020/21",
+      "date": "2020-10-25",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1216511,
+      "season": "2020/21",
+      "date": "2020-10-06",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 57,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1178411,
+      "season": "2019",
+      "date": "2019-04-20",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1178402,
+      "season": "2019",
+      "date": "2019-04-13",
+      "venue": "Wankhede Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1136607,
+      "season": "2018",
+      "date": "2018-05-13",
+      "venue": "Wankhede Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1136581,
+      "season": "2018",
+      "date": "2018-04-22",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 829769,
+      "season": "2015",
+      "date": "2015-05-01",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 8,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829721,
+      "season": "2015",
+      "date": "2015-04-14",
+      "venue": "Sardar Patel Stadium, Motera",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 734041,
+      "season": "2014",
+      "date": "2014-05-25",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 734017,
+      "season": "2014",
+      "date": "2014-05-19",
+      "venue": "Sardar Patel Stadium, Motera",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 25,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598072,
+      "season": "2013",
+      "date": "2013-05-24",
+      "venue": "Eden Gardens",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 598063,
+      "season": "2013",
+      "date": "2013-05-15",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 14,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598019,
+      "season": "2013",
+      "date": "2013-04-17",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 87,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548377,
+      "season": "2012",
+      "date": "2012-05-20",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 10
+    },
+    {
+      "id": 548317,
+      "season": "2012",
+      "date": "2012-04-11",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 27,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501263,
+      "season": "2011",
+      "date": "2011-05-20",
+      "venue": "Wankhede Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 10
+    },
+    {
+      "id": 501231,
+      "season": "2011",
+      "date": "2011-04-29",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 419150,
+      "season": "2009/10",
+      "date": "2010-04-11",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 37,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419107,
+      "season": "2009/10",
+      "date": "2010-03-13",
+      "venue": "Brabourne Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 4,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392225,
+      "season": "2009",
+      "date": "2009-05-14",
+      "venue": "Kingsmead",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 2,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 336036,
+      "season": "2007/08",
+      "date": "2008-05-26",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 336008,
+      "season": "2007/08",
+      "date": "2008-05-07",
+      "venue": "Dr DY Patil Sports Academy",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    }
+  ]
+}

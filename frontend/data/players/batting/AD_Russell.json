@@ -1,0 +1,290 @@
+{
+  "name": "AD Russell",
+  "overall": {
+    "runs": 2655,
+    "matches": 114,
+    "fours": 187,
+    "sixes": 223,
+    "balls": 1525,
+    "dismissals": 90,
+    "fifties": 12,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2012",
+      "runs": 47,
+      "matches": 2,
+      "fours": 3,
+      "sixes": 3,
+      "balls": 26,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 11,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 14,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 2,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 8,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 326,
+      "matches": 11,
+      "fours": 35,
+      "sixes": 19,
+      "balls": 169,
+      "dismissals": 7,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 188,
+      "matches": 8,
+      "fours": 10,
+      "sixes": 15,
+      "balls": 114,
+      "dismissals": 7,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 316,
+      "matches": 14,
+      "fours": 17,
+      "sixes": 31,
+      "balls": 171,
+      "dismissals": 11,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 514,
+      "matches": 13,
+      "fours": 32,
+      "sixes": 52,
+      "balls": 252,
+      "dismissals": 10,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 117,
+      "matches": 9,
+      "fours": 9,
+      "sixes": 9,
+      "balls": 81,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 183,
+      "matches": 8,
+      "fours": 14,
+      "sixes": 14,
+      "balls": 120,
+      "dismissals": 6,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 335,
+      "matches": 12,
+      "fours": 18,
+      "sixes": 32,
+      "balls": 192,
+      "dismissals": 9,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 227,
+      "matches": 14,
+      "fours": 13,
+      "sixes": 18,
+      "balls": 156,
+      "dismissals": 11,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 222,
+      "matches": 9,
+      "fours": 20,
+      "sixes": 16,
+      "balls": 120,
+      "dismissals": 6,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 167,
+      "matches": 10,
+      "fours": 16,
+      "sixes": 14,
+      "balls": 102,
+      "dismissals": 8,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 396,
+      "matches": 14,
+      "balls": 193,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 359,
+      "matches": 14,
+      "balls": 216,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 306,
+      "matches": 17,
+      "balls": 180,
+      "dismissals": 13
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 289,
+      "matches": 9,
+      "balls": 170,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 260,
+      "matches": 16,
+      "balls": 175,
+      "dismissals": 13
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 257,
+      "matches": 13,
+      "balls": 151,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 251,
+      "matches": 8,
+      "balls": 122,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 198,
+      "matches": 6,
+      "balls": 105,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 107,
+      "matches": 4,
+      "balls": 59,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 104,
+      "matches": 4,
+      "balls": 61,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 76,
+      "matches": 5,
+      "balls": 51,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 31,
+      "matches": 2,
+      "balls": 23,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 17,
+      "matches": 1,
+      "balls": 11,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 4,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 59,
+      "bowler": "CR Woakes"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 21,
+      "bowler": "TA Boult"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 9,
+      "bowler": "MM Ali"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 3,
+      "bowler": "TA Boult"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2,
+      "bowler": "Kuldeep Yadav"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "Harsh Dubey"
+    }
+  ]
+}

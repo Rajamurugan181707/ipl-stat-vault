@@ -1,0 +1,510 @@
+{
+  "info": {
+    "id": 729311,
+    "season": "2014",
+    "date": "2014-04-27",
+    "team1": "Sunrisers Hyderabad",
+    "team2": "Chennai Super Kings",
+    "venue": "Sharjah Cricket Stadium",
+    "city": null,
+    "toss_winner": "Sunrisers Hyderabad",
+    "toss_decision": "bat",
+    "winner": "Chennai Super Kings",
+    "outcome_by_runs": null,
+    "outcome_by_wickets": 5,
+    "outcome_result": null,
+    "player_of_match": "DR Smith"
+  },
+  "squads": {
+    "Chennai Super Kings": [
+      "BB McCullum",
+      "BW Hilfenhaus",
+      "DR Smith",
+      "F du Plessis",
+      "IC Pandey",
+      "M Manhas",
+      "MM Sharma",
+      "MS Dhoni",
+      "R Ashwin",
+      "RA Jadeja",
+      "SK Raina"
+    ],
+    "Sunrisers Hyderabad": [
+      "A Mishra",
+      "AJ Finch",
+      "B Kumar",
+      "DA Warner",
+      "DJG Sammy",
+      "DW Steyn",
+      "I Sharma",
+      "KL Rahul",
+      "KV Sharma",
+      "S Dhawan",
+      "Y Venugopal Rao"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "AJ Finch",
+          "runs": 44,
+          "balls": 45,
+          "fours": 5,
+          "sixes": 0,
+          "dismissal": "b MM Sharma",
+          "strike_rate": 97.78
+        },
+        {
+          "batter": "S Dhawan",
+          "runs": 7,
+          "balls": 9,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c M Manhas b BW Hilfenhaus",
+          "strike_rate": 77.78
+        },
+        {
+          "batter": "DA Warner",
+          "runs": 0,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "lbw b BW Hilfenhaus",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "KL Rahul",
+          "runs": 25,
+          "balls": 27,
+          "fours": 1,
+          "sixes": 1,
+          "dismissal": "c IC Pandey b DR Smith",
+          "strike_rate": 92.59
+        },
+        {
+          "batter": "Y Venugopal Rao",
+          "runs": 13,
+          "balls": 15,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c DR Smith b MM Sharma",
+          "strike_rate": 86.67
+        },
+        {
+          "batter": "DJG Sammy",
+          "runs": 23,
+          "balls": 15,
+          "fours": 2,
+          "sixes": 1,
+          "dismissal": "not out",
+          "strike_rate": 153.33
+        },
+        {
+          "batter": "KV Sharma",
+          "runs": 17,
+          "balls": 7,
+          "fours": 0,
+          "sixes": 2,
+          "dismissal": "not out",
+          "strike_rate": 242.86
+        }
+      ],
+      "2": [
+        {
+          "batter": "DR Smith",
+          "runs": 66,
+          "balls": 46,
+          "fours": 4,
+          "sixes": 5,
+          "dismissal": "c DA Warner b B Kumar",
+          "strike_rate": 143.48
+        },
+        {
+          "batter": "BB McCullum",
+          "runs": 40,
+          "balls": 33,
+          "fours": 3,
+          "sixes": 2,
+          "dismissal": "b KV Sharma",
+          "strike_rate": 121.21
+        },
+        {
+          "batter": "SK Raina",
+          "runs": 14,
+          "balls": 10,
+          "fours": 1,
+          "sixes": 1,
+          "dismissal": "c Y Venugopal Rao b I Sharma",
+          "strike_rate": 140.0
+        },
+        {
+          "batter": "MS Dhoni",
+          "runs": 13,
+          "balls": 14,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 92.86
+        },
+        {
+          "batter": "F du Plessis",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c KL Rahul b B Kumar",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "RA Jadeja",
+          "runs": 6,
+          "balls": 9,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "b I Sharma",
+          "strike_rate": 66.67
+        },
+        {
+          "batter": "M Manhas",
+          "runs": 3,
+          "balls": 4,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 75.0
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "BW Hilfenhaus",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 32,
+          "wickets": 2,
+          "economy": 8.0
+        },
+        {
+          "bowler": "IC Pandey",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 22,
+          "wickets": 0,
+          "economy": 7.33
+        },
+        {
+          "bowler": "MM Sharma",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 27,
+          "wickets": 2,
+          "economy": 6.75
+        },
+        {
+          "bowler": "R Ashwin",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 17,
+          "wickets": 0,
+          "economy": 4.25
+        },
+        {
+          "bowler": "RA Jadeja",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 23,
+          "wickets": 0,
+          "economy": 7.67
+        },
+        {
+          "bowler": "DR Smith",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 11,
+          "wickets": 1,
+          "economy": 5.5
+        }
+      ],
+      "2": [
+        {
+          "bowler": "DW Steyn",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 20,
+          "wickets": 0,
+          "economy": 5.0
+        },
+        {
+          "bowler": "B Kumar",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 23,
+          "wickets": 2,
+          "economy": 5.75
+        },
+        {
+          "bowler": "KV Sharma",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 35,
+          "wickets": 1,
+          "economy": 8.75
+        },
+        {
+          "bowler": "A Mishra",
+          "overs": "3.3",
+          "maidens": 0,
+          "runs": 27,
+          "wickets": 0,
+          "economy": 7.71
+        },
+        {
+          "bowler": "I Sharma",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 37,
+          "wickets": 2,
+          "economy": 9.25
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 3,
+        "noballs": 0,
+        "byes": 5,
+        "legbyes": 8,
+        "penalty": 0,
+        "total": 16
+      },
+      "2": {
+        "wides": 0,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 4,
+        "penalty": 0,
+        "total": 4
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 145,
+        "wickets": 5,
+        "overs": "20.0"
+      },
+      "2": {
+        "runs": 146,
+        "wickets": 5,
+        "overs": "19.3"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 8,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 15,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 16,
+        "wickets": 2
+      },
+      {
+        "over": 4,
+        "runs": 27,
+        "wickets": 2
+      },
+      {
+        "over": 5,
+        "runs": 32,
+        "wickets": 2
+      },
+      {
+        "over": 6,
+        "runs": 37,
+        "wickets": 2
+      },
+      {
+        "over": 7,
+        "runs": 47,
+        "wickets": 2
+      },
+      {
+        "over": 8,
+        "runs": 55,
+        "wickets": 2
+      },
+      {
+        "over": 9,
+        "runs": 62,
+        "wickets": 2
+      },
+      {
+        "over": 10,
+        "runs": 65,
+        "wickets": 2
+      },
+      {
+        "over": 11,
+        "runs": 72,
+        "wickets": 3
+      },
+      {
+        "over": 12,
+        "runs": 78,
+        "wickets": 3
+      },
+      {
+        "over": 13,
+        "runs": 86,
+        "wickets": 3
+      },
+      {
+        "over": 14,
+        "runs": 92,
+        "wickets": 3
+      },
+      {
+        "over": 15,
+        "runs": 98,
+        "wickets": 4
+      },
+      {
+        "over": 16,
+        "runs": 102,
+        "wickets": 4
+      },
+      {
+        "over": 17,
+        "runs": 108,
+        "wickets": 4
+      },
+      {
+        "over": 18,
+        "runs": 113,
+        "wickets": 5
+      },
+      {
+        "over": 19,
+        "runs": 133,
+        "wickets": 5
+      },
+      {
+        "over": 20,
+        "runs": 145,
+        "wickets": 5
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 6,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 12,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 20,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 25,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 36,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 47,
+        "wickets": 0
+      },
+      {
+        "over": 7,
+        "runs": 53,
+        "wickets": 0
+      },
+      {
+        "over": 8,
+        "runs": 65,
+        "wickets": 0
+      },
+      {
+        "over": 9,
+        "runs": 72,
+        "wickets": 0
+      },
+      {
+        "over": 10,
+        "runs": 75,
+        "wickets": 0
+      },
+      {
+        "over": 11,
+        "runs": 85,
+        "wickets": 1
+      },
+      {
+        "over": 12,
+        "runs": 94,
+        "wickets": 1
+      },
+      {
+        "over": 13,
+        "runs": 102,
+        "wickets": 1
+      },
+      {
+        "over": 14,
+        "runs": 114,
+        "wickets": 2
+      },
+      {
+        "over": 15,
+        "runs": 124,
+        "wickets": 2
+      },
+      {
+        "over": 16,
+        "runs": 127,
+        "wickets": 4
+      },
+      {
+        "over": 17,
+        "runs": 131,
+        "wickets": 4
+      },
+      {
+        "over": 18,
+        "runs": 136,
+        "wickets": 4
+      },
+      {
+        "over": 19,
+        "runs": 140,
+        "wickets": 5
+      },
+      {
+        "over": 20,
+        "runs": 146,
+        "wickets": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "team": "Royal Challengers Bengaluru",
+  "seasons": [
+    {
+      "season": "2024",
+      "matches": 15,
+      "wins": 14,
+      "losses": 16,
+      "tied_nr": 0
+    },
+    {
+      "season": "2025",
+      "matches": 15,
+      "wins": 22,
+      "losses": 8,
+      "tied_nr": 0
+    },
+    {
+      "season": "2026",
+      "matches": 16,
+      "wins": 22,
+      "losses": 10,
+      "tied_nr": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 5,
+      "wins": 4,
+      "losses": 1,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 5,
+      "wins": 3,
+      "losses": 2,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 7,
+      "wins": 5,
+      "losses": 2,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 4,
+      "wins": 2,
+      "losses": 2,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 4,
+      "wins": 2,
+      "losses": 2,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 4,
+      "wins": 3,
+      "losses": 1,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 7,
+      "wins": 6,
+      "losses": 1,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 5,
+      "wins": 2,
+      "losses": 3,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 5,
+      "wins": 2,
+      "losses": 3,
+      "tied_nr": 0
+    }
+  ],
+  "roster": [
+    "AS Joseph",
+    "Abhinandan Singh",
+    "Akash Deep",
+    "Anuj Rawat",
+    "B Kumar",
+    "C Green",
+    "D Padikkal",
+    "F du Plessis",
+    "GJ Maxwell",
+    "H Sharma",
+    "JA Duffy",
+    "JG Bethell",
+    "JM Sharma",
+    "JR Hazlewood",
+    "KD Karthik",
+    "KH Pandya",
+    "KV Sharma",
+    "L Ngidi",
+    "LH Ferguson",
+    "LS Livingstone",
+    "MA Agarwal",
+    "MK Lomror",
+    "MS Bhandage",
+    "Mayank Dagar",
+    "Mohammed Siraj",
+    "N Thushara",
+    "PD Salt",
+    "R Shepherd",
+    "RJW Topley",
+    "RM Patidar",
+    "Rasikh Salam",
+    "SS Prabhudessai",
+    "Saurav Chauhan",
+    "Suyash Sharma",
+    "Swapnil Singh",
+    "TH David",
+    "V Kohli",
+    "VR Iyer",
+    "Vijaykumar Vyshak",
+    "WG Jacks",
+    "Yash Dayal"
+  ]
+}

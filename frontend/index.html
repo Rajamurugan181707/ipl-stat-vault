@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IPL Stat Vault | All-Time Analytics (2008 - Present)</title>
+  <!-- Google Fonts (Outfit + Plus Jakarta Sans + JetBrains Mono for tabular metrics) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="/style.css">
+  
+  <!-- ApexCharts CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Three.js + Vanta.js (3D Interactive WebGL Background) -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.134.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.net.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.fog.min.js"></script>
+
+  <!-- Lenis Smooth Scroll CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+</head>
+<body>
+  <!-- Vanta.js 3D WebGL Interactive Background Layer -->
+  <div id="vanta-bg" aria-hidden="true"></div>
+  <!-- Top Scroll Progress Indicator (driven by Lenis) -->
+  <div id="scroll-progress-bar" aria-hidden="true"></div>
+  <!-- Background glowing orbs for Aurora UI mesh gradient -->
+  <div class="aurora-blue-orb" aria-hidden="true"></div>
+
+  <div class="app-container">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-logo">
+          <i data-lucide="trophy"></i>
+        </div>
+        <div class="brand-text">
+          <h1>IPL STAT</h1>
+          <span>VAULT</span>
+        </div>
+      </div>
+      
+      <nav class="sidebar-menu">
+        <a href="#dashboard" class="menu-item active" data-view="dashboard">
+          <i data-lucide="layout-dashboard"></i>
+          <span>Dashboard</span>
+        </a>
+        <a href="#seasons" class="menu-item" data-view="seasons">
+          <i data-lucide="calendar"></i>
+          <span>Seasons</span>
+        </a>
+        <a href="#teams" class="menu-item" data-view="teams">
+          <i data-lucide="shield"></i>
+          <span>Franchises</span>
+        </a>
+        <a href="#players" class="menu-item" data-view="players">
+          <i data-lucide="users"></i>
+          <span>Player Stats</span>
+        </a>
+        <a href="#headtohead" class="menu-item" data-view="headtohead">
+          <i data-lucide="swords"></i>
+          <span>Head to Head</span>
+        </a>
+        <a href="#insights" class="menu-item" data-view="insights">
+          <i data-lucide="radar"></i>
+          <span>Analytics Lab</span>
+        </a>
+        <a href="#predictions" class="menu-item" data-view="predictions">
+          <i data-lucide="message-square"></i>
+          <span>Predictions</span>
+        </a>
+      </nav>
+      
+      <div class="sidebar-footer">
+        <div class="data-badge">
+          <span class="pulse-dot"></span>
+          <span>Data Live: 2008 - 2026</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main View Area -->
+    <main class="main-content">
+      <!-- Top Header -->
+      <header class="top-header">
+        <div class="header-left">
+          <h2 id="view-title">Dashboard Overview</h2>
+          <p id="view-subtitle">High-level statistics and chronological trends of the Indian Premier League.</p>
+        </div>
+        <div class="header-right">
+          <button id="fx-toggle-btn" class="fx-toggle-pill" type="button" title="Switch 3D Vanta Background">
+            <i data-lucide="sparkles" style="width: 14px; height: 14px;"></i>
+            <span id="fx-toggle-label">3D Net</span>
+          </button>
+          <div class="profile-badge">
+            <span class="user-avatar">IPL</span>
+            <span class="user-status">Analytics Hub</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- View Container -->
+      <div id="view-viewport" class="view-viewport">
+        <!-- Views will be dynamically injected here by app.js -->
+      </div>
+    </main>
+  </div>
+
+  <!-- Global Loading Indicator -->
+  <div id="global-loader" class="global-loader">
+    <div class="loader-content">
+      <div class="cricket-ball-spinner">
+        <div class="seam"></div>
+      </div>
+      <p>Retrieving statistics from the database...</p>
+    </div>
+  </div>
+
+  <!-- Player Profile Modal (Shared globally) -->
+  <div id="player-modal" class="modal-overlay" style="display: none;">
+    <div class="modal-card glassmorphic">
+      <button class="modal-close-btn" id="player-modal-close">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-body" id="player-modal-content">
+        <!-- Injected player content -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Application Script -->
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

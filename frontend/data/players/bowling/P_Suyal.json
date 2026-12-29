@@ -1,0 +1,70 @@
+{
+  "name": "P Suyal",
+  "overall": {
+    "wickets": 2,
+    "matches": 5,
+    "runs_conceded": 151,
+    "balls": 96,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 21,
+      "balls": 18
+    },
+    {
+      "season": "2014",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 35,
+      "balls": 18
+    },
+    {
+      "season": "2015",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 95,
+      "balls": 60
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 35,
+      "balls": 18
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 49,
+      "balls": 36
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 45,
+      "balls": 24
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 22,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 2
+    }
+  ]
+}

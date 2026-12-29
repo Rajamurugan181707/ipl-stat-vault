@@ -1,0 +1,241 @@
+{
+  "name": "SN Khan",
+  "overall": {
+    "runs": 746,
+    "matches": 43,
+    "fours": 86,
+    "sixes": 20,
+    "balls": 543,
+    "dismissals": 33,
+    "fifties": 2,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2015",
+      "runs": 111,
+      "matches": 7,
+      "fours": 12,
+      "sixes": 2,
+      "balls": 71,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 66,
+      "matches": 4,
+      "fours": 7,
+      "sixes": 4,
+      "balls": 31,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 51,
+      "matches": 6,
+      "fours": 7,
+      "sixes": 1,
+      "balls": 41,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 180,
+      "matches": 5,
+      "fours": 19,
+      "sixes": 4,
+      "balls": 143,
+      "dismissals": 4,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 33,
+      "matches": 3,
+      "fours": 5,
+      "sixes": 0,
+      "balls": 29,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 0,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 4,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 91,
+      "matches": 5,
+      "fours": 9,
+      "sixes": 2,
+      "balls": 67,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 53,
+      "matches": 4,
+      "fours": 4,
+      "sixes": 1,
+      "balls": 62,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 161,
+      "matches": 7,
+      "fours": 23,
+      "sixes": 6,
+      "balls": 95,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 131,
+      "matches": 6,
+      "balls": 107,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 117,
+      "matches": 6,
+      "balls": 74,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 101,
+      "matches": 5,
+      "balls": 56,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 76,
+      "matches": 3,
+      "balls": 41,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 64,
+      "matches": 5,
+      "balls": 47,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 51,
+      "matches": 2,
+      "balls": 41,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 50,
+      "matches": 1,
+      "balls": 25,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 42,
+      "matches": 3,
+      "balls": 41,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 40,
+      "matches": 2,
+      "balls": 37,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 30,
+      "matches": 2,
+      "balls": 35,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 15,
+      "matches": 2,
+      "balls": 14,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 15,
+      "matches": 3,
+      "balls": 14,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 12,
+      "matches": 2,
+      "balls": 10,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 2,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 24,
+      "bowler": "MG Johnson"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 4,
+      "bowler": "YS Chahal"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2,
+      "bowler": "M Markande"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "JL Pattinson"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "Mohammed Shami"
+    }
+  ]
+}

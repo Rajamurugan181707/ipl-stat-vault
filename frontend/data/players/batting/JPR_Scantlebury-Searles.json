@@ -1,0 +1,49 @@
+{
+  "name": "JPR Scantlebury-Searles",
+  "overall": {
+    "runs": 8,
+    "matches": 2,
+    "fours": 0,
+    "sixes": 1,
+    "balls": 6,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2018",
+      "runs": 8,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 1,
+      "balls": 6,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 6,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 2,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "B Laughlin"
+    }
+  ]
+}

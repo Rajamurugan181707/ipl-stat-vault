@@ -1,0 +1,120 @@
+{
+  "name": "R Shepherd",
+  "overall": {
+    "wickets": 17,
+    "matches": 28,
+    "runs_conceded": 706,
+    "balls": 360,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 98,
+      "balls": 54
+    },
+    {
+      "season": "2024",
+      "matches": 5,
+      "wickets": 1,
+      "runs_conceded": 159,
+      "balls": 72
+    },
+    {
+      "season": "2025",
+      "matches": 7,
+      "wickets": 6,
+      "runs_conceded": 151,
+      "balls": 84
+    },
+    {
+      "season": "2026",
+      "matches": 13,
+      "wickets": 7,
+      "runs_conceded": 298,
+      "balls": 150
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 3,
+      "wickets": 5,
+      "runs_conceded": 105,
+      "balls": 54
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 6,
+      "wickets": 4,
+      "runs_conceded": 104,
+      "balls": 60
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 139,
+      "balls": 66
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 62,
+      "balls": 36
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 66,
+      "balls": 42
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 46,
+      "balls": 25
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 92,
+      "balls": 41
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 22,
+      "balls": 12
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 70,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 15
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

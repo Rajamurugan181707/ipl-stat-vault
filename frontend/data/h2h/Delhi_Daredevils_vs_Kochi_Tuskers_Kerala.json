@@ -1,0 +1,34 @@
+{
+  "team1": "Delhi Daredevils",
+  "team2": "Kochi Tuskers Kerala",
+  "total_matches": 2,
+  "t1_wins": 1,
+  "t2_wins": 1,
+  "draws": 0,
+  "t1_avg": 148.5,
+  "t2_avg": 130.0,
+  "t1_max": 157,
+  "t2_max": 141,
+  "matches_list": [
+    {
+      "id": 501238,
+      "season": "2011",
+      "date": "2011-05-02",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Kochi Tuskers Kerala",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 501233,
+      "season": "2011",
+      "date": "2011-04-30",
+      "venue": "Nehru Stadium",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": 38,
+      "outcome_by_wickets": null
+    }
+  ]
+}

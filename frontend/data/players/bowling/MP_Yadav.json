@@ -1,0 +1,88 @@
+{
+  "name": "MP Yadav",
+  "overall": {
+    "wickets": 9,
+    "matches": 10,
+    "runs_conceded": 367,
+    "balls": 217,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "matches": 4,
+      "wickets": 7,
+      "runs_conceded": 85,
+      "balls": 73
+    },
+    {
+      "season": "2025",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 100,
+      "balls": 48
+    },
+    {
+      "season": "2026",
+      "matches": 4,
+      "wickets": 0,
+      "runs_conceded": 182,
+      "balls": 96
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 64,
+      "balls": 48
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 87,
+      "balls": 48
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 71,
+      "balls": 43
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 106,
+      "balls": 48
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 13,
+      "balls": 6
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 26,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3
+    }
+  ]
+}

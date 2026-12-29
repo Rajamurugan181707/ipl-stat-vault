@@ -1,0 +1,246 @@
+{
+  "name": "RA Tripathi",
+  "overall": {
+    "runs": 2291,
+    "matches": 98,
+    "fours": 229,
+    "sixes": 85,
+    "balls": 1662,
+    "dismissals": 85,
+    "fifties": 12,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2017",
+      "runs": 391,
+      "matches": 14,
+      "fours": 43,
+      "sixes": 17,
+      "balls": 267,
+      "dismissals": 12,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 226,
+      "matches": 12,
+      "fours": 18,
+      "sixes": 8,
+      "balls": 167,
+      "dismissals": 9,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 141,
+      "matches": 7,
+      "fours": 13,
+      "sixes": 2,
+      "balls": 118,
+      "dismissals": 6,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 230,
+      "matches": 11,
+      "fours": 21,
+      "sixes": 10,
+      "balls": 181,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 397,
+      "matches": 16,
+      "fours": 41,
+      "sixes": 11,
+      "balls": 283,
+      "dismissals": 14,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 413,
+      "matches": 14,
+      "fours": 40,
+      "sixes": 20,
+      "balls": 261,
+      "dismissals": 12,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 273,
+      "matches": 13,
+      "fours": 29,
+      "sixes": 10,
+      "balls": 213,
+      "dismissals": 12,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 165,
+      "matches": 6,
+      "fours": 18,
+      "sixes": 6,
+      "balls": 115,
+      "dismissals": 5,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 55,
+      "matches": 5,
+      "fours": 6,
+      "sixes": 1,
+      "balls": 57,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 408,
+      "matches": 14,
+      "balls": 274,
+      "dismissals": 13
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 324,
+      "matches": 12,
+      "balls": 241,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 253,
+      "matches": 11,
+      "balls": 176,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 247,
+      "matches": 7,
+      "balls": 178,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 229,
+      "matches": 11,
+      "balls": 159,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 203,
+      "matches": 8,
+      "balls": 142,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 164,
+      "matches": 7,
+      "balls": 116,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 136,
+      "matches": 8,
+      "balls": 106,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 107,
+      "matches": 4,
+      "balls": 94,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 101,
+      "matches": 6,
+      "balls": 96,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 41,
+      "matches": 4,
+      "balls": 30,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 39,
+      "matches": 2,
+      "balls": 24,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 34,
+      "matches": 3,
+      "balls": 23,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 5,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 63,
+      "bowler": "CH Morris"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 11,
+      "bowler": "PP Chawla"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 5,
+      "bowler": "Rashid Khan"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 5,
+      "bowler": "PP Chawla"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3,
+      "bowler": "JJ Bumrah"
+    },
+    {
+      "wicket_kind": "retired hurt",
+      "count": 1,
+      "bowler": "R Tewatia"
+    }
+  ]
+}

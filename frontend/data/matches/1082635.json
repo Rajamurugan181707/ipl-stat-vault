@@ -1,0 +1,506 @@
+{
+  "info": {
+    "id": 1082635,
+    "season": "2017",
+    "date": "2017-05-06",
+    "team1": "Delhi Daredevils",
+    "team2": "Mumbai Indians",
+    "venue": "Feroz Shah Kotla",
+    "city": "Delhi",
+    "toss_winner": "Delhi Daredevils",
+    "toss_decision": "field",
+    "winner": "Mumbai Indians",
+    "outcome_by_runs": 146,
+    "outcome_by_wickets": null,
+    "outcome_result": null,
+    "player_of_match": "LMP Simmons"
+  },
+  "squads": {
+    "Delhi Daredevils": [
+      "A Mishra",
+      "CJ Anderson",
+      "K Rabada",
+      "KK Nair",
+      "MN Samuels",
+      "Mohammed Shami",
+      "PJ Cummins",
+      "RR Pant",
+      "SS Iyer",
+      "SV Samson",
+      "Z Khan"
+    ],
+    "Mumbai Indians": [
+      "HH Pandya",
+      "Harbhajan Singh",
+      "JJ Bumrah",
+      "KA Pollard",
+      "KV Sharma",
+      "LMP Simmons",
+      "MJ McClenaghan",
+      "N Rana",
+      "PA Patel",
+      "RG Sharma",
+      "SL Malinga"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "LMP Simmons",
+          "runs": 66,
+          "balls": 43,
+          "fours": 5,
+          "sixes": 4,
+          "dismissal": "c MN Samuels b CJ Anderson",
+          "strike_rate": 153.49
+        },
+        {
+          "batter": "PA Patel",
+          "runs": 25,
+          "balls": 22,
+          "fours": 3,
+          "sixes": 0,
+          "dismissal": "stumped RR Pant b A Mishra",
+          "strike_rate": 113.64
+        },
+        {
+          "batter": "KA Pollard",
+          "runs": 63,
+          "balls": 35,
+          "fours": 5,
+          "sixes": 4,
+          "dismissal": "not out",
+          "strike_rate": 180.0
+        },
+        {
+          "batter": "RG Sharma",
+          "runs": 10,
+          "balls": 6,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c A Mishra b K Rabada",
+          "strike_rate": 166.67
+        },
+        {
+          "batter": "HH Pandya",
+          "runs": 29,
+          "balls": 14,
+          "fours": 1,
+          "sixes": 3,
+          "dismissal": "not out",
+          "strike_rate": 207.14
+        }
+      ],
+      "2": [
+        {
+          "batter": "SV Samson",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c LMP Simmons b MJ McClenaghan",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "KK Nair",
+          "runs": 21,
+          "balls": 15,
+          "fours": 3,
+          "sixes": 1,
+          "dismissal": "c RG Sharma b Harbhajan Singh",
+          "strike_rate": 140.0
+        },
+        {
+          "batter": "SS Iyer",
+          "runs": 3,
+          "balls": 6,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c Harbhajan Singh b SL Malinga",
+          "strike_rate": 50.0
+        },
+        {
+          "batter": "RR Pant",
+          "runs": 0,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c LMP Simmons b JJ Bumrah",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "CJ Anderson",
+          "runs": 10,
+          "balls": 8,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "c KV Sharma b SL Malinga",
+          "strike_rate": 125.0
+        },
+        {
+          "batter": "MN Samuels",
+          "runs": 1,
+          "balls": 5,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c RG Sharma b KV Sharma",
+          "strike_rate": 20.0
+        },
+        {
+          "batter": "PJ Cummins",
+          "runs": 10,
+          "balls": 10,
+          "fours": 0,
+          "sixes": 1,
+          "dismissal": "c PA Patel b Harbhajan Singh",
+          "strike_rate": 100.0
+        },
+        {
+          "batter": "K Rabada",
+          "runs": 0,
+          "balls": 5,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c RG Sharma b KV Sharma",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "A Mishra",
+          "runs": 9,
+          "balls": 14,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 64.29
+        },
+        {
+          "batter": "Mohammed Shami",
+          "runs": 7,
+          "balls": 4,
+          "fours": 0,
+          "sixes": 1,
+          "dismissal": "c KA Pollard b Harbhajan Singh",
+          "strike_rate": 175.0
+        },
+        {
+          "batter": "Z Khan",
+          "runs": 2,
+          "balls": 11,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c N Rana b KV Sharma",
+          "strike_rate": 18.18
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "Z Khan",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 29,
+          "wickets": 0,
+          "economy": 7.25
+        },
+        {
+          "bowler": "K Rabada",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 33,
+          "wickets": 1,
+          "economy": 8.25
+        },
+        {
+          "bowler": "PJ Cummins",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 59,
+          "wickets": 0,
+          "economy": 14.75
+        },
+        {
+          "bowler": "A Mishra",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 37,
+          "wickets": 1,
+          "economy": 9.25
+        },
+        {
+          "bowler": "Mohammed Shami",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 16,
+          "wickets": 0,
+          "economy": 8.0
+        },
+        {
+          "bowler": "CJ Anderson",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 29,
+          "wickets": 1,
+          "economy": 14.5
+        }
+      ],
+      "2": [
+        {
+          "bowler": "MJ McClenaghan",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 18,
+          "wickets": 1,
+          "economy": 9.0
+        },
+        {
+          "bowler": "SL Malinga",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 5,
+          "wickets": 2,
+          "economy": 2.5
+        },
+        {
+          "bowler": "JJ Bumrah",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 6,
+          "wickets": 1,
+          "economy": 6.0
+        },
+        {
+          "bowler": "Harbhajan Singh",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 22,
+          "wickets": 3,
+          "economy": 5.5
+        },
+        {
+          "bowler": "KV Sharma",
+          "overs": "3.4",
+          "maidens": 0,
+          "runs": 11,
+          "wickets": 3,
+          "economy": 3.0
+        },
+        {
+          "bowler": "HH Pandya",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 2,
+          "wickets": 0,
+          "economy": 2.0
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 10,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 9,
+        "penalty": 0,
+        "total": 19
+      },
+      "2": {
+        "wides": 1,
+        "noballs": 0,
+        "byes": 1,
+        "legbyes": 1,
+        "penalty": 0,
+        "total": 3
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 212,
+        "wickets": 3,
+        "overs": "20.0"
+      },
+      "2": {
+        "runs": 66,
+        "wickets": 10,
+        "overs": "13.4"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 3,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 10,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 18,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 31,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 41,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 60,
+        "wickets": 0
+      },
+      {
+        "over": 7,
+        "runs": 65,
+        "wickets": 0
+      },
+      {
+        "over": 8,
+        "runs": 76,
+        "wickets": 0
+      },
+      {
+        "over": 9,
+        "runs": 79,
+        "wickets": 1
+      },
+      {
+        "over": 10,
+        "runs": 84,
+        "wickets": 1
+      },
+      {
+        "over": 11,
+        "runs": 97,
+        "wickets": 1
+      },
+      {
+        "over": 12,
+        "runs": 109,
+        "wickets": 1
+      },
+      {
+        "over": 13,
+        "runs": 122,
+        "wickets": 2
+      },
+      {
+        "over": 14,
+        "runs": 139,
+        "wickets": 2
+      },
+      {
+        "over": 15,
+        "runs": 148,
+        "wickets": 2
+      },
+      {
+        "over": 16,
+        "runs": 155,
+        "wickets": 3
+      },
+      {
+        "over": 17,
+        "runs": 166,
+        "wickets": 3
+      },
+      {
+        "over": 18,
+        "runs": 182,
+        "wickets": 3
+      },
+      {
+        "over": 19,
+        "runs": 189,
+        "wickets": 3
+      },
+      {
+        "over": 20,
+        "runs": 212,
+        "wickets": 3
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 4,
+        "wickets": 1
+      },
+      {
+        "over": 2,
+        "runs": 6,
+        "wickets": 2
+      },
+      {
+        "over": 3,
+        "runs": 20,
+        "wickets": 2
+      },
+      {
+        "over": 4,
+        "runs": 26,
+        "wickets": 3
+      },
+      {
+        "over": 5,
+        "runs": 31,
+        "wickets": 4
+      },
+      {
+        "over": 6,
+        "runs": 35,
+        "wickets": 5
+      },
+      {
+        "over": 7,
+        "runs": 37,
+        "wickets": 5
+      },
+      {
+        "over": 8,
+        "runs": 40,
+        "wickets": 6
+      },
+      {
+        "over": 9,
+        "runs": 47,
+        "wickets": 7
+      },
+      {
+        "over": 10,
+        "runs": 50,
+        "wickets": 8
+      },
+      {
+        "over": 11,
+        "runs": 58,
+        "wickets": 9
+      },
+      {
+        "over": 12,
+        "runs": 64,
+        "wickets": 9
+      },
+      {
+        "over": 13,
+        "runs": 66,
+        "wickets": 9
+      },
+      {
+        "over": 14,
+        "runs": 66,
+        "wickets": 10
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "name": "C de Grandhomme",
+  "overall": {
+    "wickets": 6,
+    "matches": 19,
+    "runs_conceded": 319,
+    "balls": 216,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2017",
+      "matches": 9,
+      "wickets": 4,
+      "runs_conceded": 135,
+      "balls": 96
+    },
+    {
+      "season": "2018",
+      "matches": 7,
+      "wickets": 2,
+      "runs_conceded": 129,
+      "balls": 90
+    },
+    {
+      "season": "2019",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 55,
+      "balls": 30
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 19,
+      "balls": 22
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 60,
+      "balls": 48
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 16,
+      "balls": 24
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 4,
+      "wickets": 0,
+      "runs_conceded": 70,
+      "balls": 30
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 21,
+      "balls": 14
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 23,
+      "balls": 12
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 71,
+      "balls": 48
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 39,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 5
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    }
+  ]
+}

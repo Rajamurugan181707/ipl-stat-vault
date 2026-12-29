@@ -1,0 +1,81 @@
+{
+  "name": "AM Salvi",
+  "overall": {
+    "wickets": 7,
+    "matches": 7,
+    "runs_conceded": 200,
+    "balls": 150,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 134,
+      "balls": 102
+    },
+    {
+      "season": "2011",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 66,
+      "balls": 48
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 57,
+      "balls": 36
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 19,
+      "balls": 24
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 27,
+      "balls": 24
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 26,
+      "balls": 24
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 30,
+      "balls": 24
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 41,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    }
+  ]
+}

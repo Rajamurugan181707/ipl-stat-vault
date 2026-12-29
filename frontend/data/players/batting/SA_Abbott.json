@@ -1,0 +1,72 @@
+{
+  "name": "SA Abbott",
+  "overall": {
+    "runs": 22,
+    "matches": 3,
+    "fours": 1,
+    "sixes": 2,
+    "balls": 18,
+    "dismissals": 2,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2015",
+      "runs": 15,
+      "matches": 2,
+      "fours": 1,
+      "sixes": 1,
+      "balls": 13,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 7,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 1,
+      "balls": 5,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 14,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 7,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 1,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 2,
+      "bowler": "KK Ahmed"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "Shakib Al Hasan"
+    }
+  ]
+}

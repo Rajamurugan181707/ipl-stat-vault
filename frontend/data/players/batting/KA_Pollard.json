@@ -1,0 +1,299 @@
+{
+  "name": "KA Pollard",
+  "overall": {
+    "runs": 3437,
+    "matches": 168,
+    "fours": 221,
+    "sixes": 224,
+    "balls": 2329,
+    "dismissals": 120,
+    "fifties": 16,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009/10",
+      "runs": 273,
+      "matches": 14,
+      "fours": 23,
+      "sixes": 17,
+      "balls": 147,
+      "dismissals": 12,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 146,
+      "matches": 12,
+      "fours": 12,
+      "sixes": 6,
+      "balls": 133,
+      "dismissals": 10,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 220,
+      "matches": 11,
+      "fours": 15,
+      "sixes": 14,
+      "balls": 159,
+      "dismissals": 9,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 420,
+      "matches": 18,
+      "fours": 27,
+      "sixes": 29,
+      "balls": 281,
+      "dismissals": 10,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 273,
+      "matches": 15,
+      "fours": 15,
+      "sixes": 15,
+      "balls": 203,
+      "dismissals": 8,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 419,
+      "matches": 14,
+      "fours": 28,
+      "sixes": 28,
+      "balls": 256,
+      "dismissals": 10,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 207,
+      "matches": 12,
+      "fours": 11,
+      "sixes": 16,
+      "balls": 144,
+      "dismissals": 8,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 395,
+      "matches": 16,
+      "fours": 27,
+      "sixes": 23,
+      "balls": 279,
+      "dismissals": 14,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 133,
+      "matches": 8,
+      "fours": 10,
+      "sixes": 7,
+      "balls": 100,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 281,
+      "matches": 12,
+      "fours": 14,
+      "sixes": 22,
+      "balls": 179,
+      "dismissals": 8,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 281,
+      "matches": 12,
+      "fours": 17,
+      "sixes": 22,
+      "balls": 149,
+      "dismissals": 6,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 245,
+      "matches": 13,
+      "fours": 16,
+      "sixes": 16,
+      "balls": 165,
+      "dismissals": 8,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 144,
+      "matches": 11,
+      "fours": 6,
+      "sixes": 9,
+      "balls": 134,
+      "dismissals": 10,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 583,
+      "matches": 23,
+      "balls": 339,
+      "dismissals": 15
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 556,
+      "matches": 24,
+      "balls": 345,
+      "dismissals": 17
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 506,
+      "matches": 20,
+      "balls": 307,
+      "dismissals": 13
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 433,
+      "matches": 16,
+      "balls": 295,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 348,
+      "matches": 18,
+      "balls": 258,
+      "dismissals": 15
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 311,
+      "matches": 17,
+      "balls": 214,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 309,
+      "matches": 20,
+      "balls": 249,
+      "dismissals": 12
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 74,
+      "matches": 4,
+      "balls": 51,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 70,
+      "matches": 5,
+      "balls": 47,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 55,
+      "matches": 3,
+      "balls": 46,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 52,
+      "matches": 7,
+      "balls": 53,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 50,
+      "matches": 4,
+      "balls": 39,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 44,
+      "matches": 2,
+      "balls": 34,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 41,
+      "matches": 3,
+      "balls": 30,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 4,
+      "matches": 1,
+      "balls": 14,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 1,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 86,
+      "bowler": "BA Stokes"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 20,
+      "bowler": "DT Christian"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 8,
+      "bowler": "A Mishra"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 6,
+      "bowler": "LH Ferguson"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "S Ladda"
+    }
+  ]
+}

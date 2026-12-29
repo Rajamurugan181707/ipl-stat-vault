@@ -1,0 +1,64 @@
+{
+  "team1": "Rajasthan Royals",
+  "team2": "Royal Challengers Bengaluru",
+  "total_matches": 5,
+  "t1_wins": 3,
+  "t2_wins": 2,
+  "draws": 0,
+  "t1_avg": 186.4,
+  "t2_avg": 187.2,
+  "t1_max": 202,
+  "t2_max": 205,
+  "matches_list": [
+    {
+      "id": 1527689,
+      "season": "2026",
+      "date": "2026-04-10",
+      "venue": "Barsapara Cricket Stadium, Guwahati",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1473479,
+      "season": "2025",
+      "date": "2025-04-24",
+      "venue": "M Chinnaswamy Stadium, Bengaluru",
+      "winner": "Royal Challengers Bengaluru",
+      "outcome_result": null,
+      "outcome_by_runs": 11,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473465,
+      "season": "2025",
+      "date": "2025-04-13",
+      "venue": "Sawai Mansingh Stadium, Jaipur",
+      "winner": "Royal Challengers Bengaluru",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 1426310,
+      "season": "2024",
+      "date": "2024-05-22",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1422137,
+      "season": "2024",
+      "date": "2024-04-06",
+      "venue": "Sawai Mansingh Stadium, Jaipur",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    }
+  ]
+}

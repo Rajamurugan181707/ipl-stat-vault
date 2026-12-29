@@ -1,0 +1,327 @@
+{
+  "name": "SV Samson",
+  "overall": {
+    "runs": 5181,
+    "matches": 185,
+    "fours": 432,
+    "sixes": 243,
+    "balls": 3671,
+    "dismissals": 159,
+    "fifties": 27,
+    "hundreds": 5
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "runs": 206,
+      "matches": 10,
+      "fours": 19,
+      "sixes": 5,
+      "balls": 178,
+      "dismissals": 8,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 339,
+      "matches": 13,
+      "fours": 25,
+      "sixes": 17,
+      "balls": 273,
+      "dismissals": 13,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 204,
+      "matches": 11,
+      "fours": 16,
+      "sixes": 8,
+      "balls": 163,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 291,
+      "matches": 14,
+      "fours": 20,
+      "sixes": 8,
+      "balls": 259,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 386,
+      "matches": 14,
+      "fours": 32,
+      "sixes": 19,
+      "balls": 273,
+      "dismissals": 13,
+      "fifties": 2,
+      "hundreds": 1
+    },
+    {
+      "season": "2018",
+      "runs": 441,
+      "matches": 15,
+      "fours": 30,
+      "sixes": 19,
+      "balls": 320,
+      "dismissals": 14,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 342,
+      "matches": 11,
+      "fours": 28,
+      "sixes": 13,
+      "balls": 230,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 1
+    },
+    {
+      "season": "2020/21",
+      "runs": 375,
+      "matches": 14,
+      "fours": 21,
+      "sixes": 26,
+      "balls": 236,
+      "dismissals": 12,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 484,
+      "matches": 14,
+      "fours": 45,
+      "sixes": 17,
+      "balls": 354,
+      "dismissals": 12,
+      "fifties": 2,
+      "hundreds": 1
+    },
+    {
+      "season": "2022",
+      "runs": 458,
+      "matches": 17,
+      "fours": 43,
+      "sixes": 26,
+      "balls": 312,
+      "dismissals": 16,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 362,
+      "matches": 14,
+      "fours": 25,
+      "sixes": 24,
+      "balls": 236,
+      "dismissals": 11,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 531,
+      "matches": 15,
+      "fours": 48,
+      "sixes": 24,
+      "balls": 346,
+      "dismissals": 11,
+      "fifties": 5,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 285,
+      "matches": 9,
+      "fours": 27,
+      "sixes": 13,
+      "balls": 203,
+      "dismissals": 9,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 477,
+      "matches": 14,
+      "fours": 53,
+      "sixes": 24,
+      "balls": 288,
+      "dismissals": 11,
+      "fifties": 1,
+      "hundreds": 2
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 901,
+      "matches": 26,
+      "balls": 639,
+      "dismissals": 21
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 713,
+      "matches": 25,
+      "balls": 490,
+      "dismissals": 21
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 590,
+      "matches": 22,
+      "balls": 463,
+      "dismissals": 20
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 512,
+      "matches": 16,
+      "balls": 380,
+      "dismissals": 12
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 495,
+      "matches": 13,
+      "balls": 305,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 383,
+      "matches": 21,
+      "balls": 281,
+      "dismissals": 20
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 291,
+      "matches": 10,
+      "balls": 186,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 290,
+      "matches": 17,
+      "balls": 248,
+      "dismissals": 17
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 282,
+      "matches": 9,
+      "balls": 182,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 248,
+      "matches": 7,
+      "balls": 159,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 125,
+      "matches": 5,
+      "balls": 92,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 110,
+      "matches": 4,
+      "balls": 79,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 104,
+      "matches": 2,
+      "balls": 67,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 91,
+      "matches": 4,
+      "balls": 57,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 30,
+      "matches": 2,
+      "balls": 30,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 10,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 6,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 113,
+      "bowler": "B Stanlake"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 22,
+      "bowler": "A Zampa"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 9,
+      "bowler": "JD Unadkat"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 8,
+      "bowler": "UT Yadav"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 6,
+      "bowler": "PWH de Silva"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 5,
+      "bowler": "YS Chahal"
+    },
+    {
+      "wicket_kind": "retired hurt",
+      "count": 1,
+      "bowler": "V Nigam"
+    }
+  ]
+}

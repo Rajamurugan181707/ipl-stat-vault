@@ -1,0 +1,85 @@
+{
+  "name": "P Parameswaran",
+  "overall": {
+    "wickets": 9,
+    "matches": 8,
+    "runs_conceded": 224,
+    "balls": 154,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2011",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 137,
+      "balls": 94
+    },
+    {
+      "season": "2012",
+      "matches": 3,
+      "wickets": 5,
+      "runs_conceded": 87,
+      "balls": 60
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 2,
+      "wickets": 5,
+      "runs_conceded": 59,
+      "balls": 42
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 20,
+      "balls": 21
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 57,
+      "balls": 42
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 44,
+      "balls": 13
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 21,
+      "balls": 24
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 23,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 7
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

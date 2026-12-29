@@ -1,0 +1,191 @@
+{
+  "name": "SK Raina",
+  "overall": {
+    "wickets": 25,
+    "matches": 69,
+    "runs_conceded": 1118,
+    "balls": 908,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 30,
+      "balls": 20
+    },
+    {
+      "season": "2009",
+      "matches": 10,
+      "wickets": 7,
+      "runs_conceded": 164,
+      "balls": 166
+    },
+    {
+      "season": "2009/10",
+      "matches": 12,
+      "wickets": 6,
+      "runs_conceded": 178,
+      "balls": 143
+    },
+    {
+      "season": "2011",
+      "matches": 12,
+      "wickets": 4,
+      "runs_conceded": 201,
+      "balls": 165
+    },
+    {
+      "season": "2012",
+      "matches": 7,
+      "wickets": 2,
+      "runs_conceded": 105,
+      "balls": 84
+    },
+    {
+      "season": "2013",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 23,
+      "balls": 12
+    },
+    {
+      "season": "2014",
+      "matches": 8,
+      "wickets": 1,
+      "runs_conceded": 134,
+      "balls": 108
+    },
+    {
+      "season": "2015",
+      "matches": 5,
+      "wickets": 2,
+      "runs_conceded": 93,
+      "balls": 72
+    },
+    {
+      "season": "2016",
+      "matches": 4,
+      "wickets": 0,
+      "runs_conceded": 82,
+      "balls": 60
+    },
+    {
+      "season": "2017",
+      "matches": 6,
+      "wickets": 1,
+      "runs_conceded": 102,
+      "balls": 72
+    },
+    {
+      "season": "2019",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 6,
+      "balls": 6
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 6,
+      "wickets": 7,
+      "runs_conceded": 70,
+      "balls": 73
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 8,
+      "wickets": 4,
+      "runs_conceded": 91,
+      "balls": 83
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 6,
+      "wickets": 3,
+      "runs_conceded": 105,
+      "balls": 78
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 7,
+      "wickets": 3,
+      "runs_conceded": 150,
+      "balls": 111
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 10,
+      "wickets": 3,
+      "runs_conceded": 133,
+      "balls": 114
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 9,
+      "wickets": 3,
+      "runs_conceded": 124,
+      "balls": 101
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 10,
+      "wickets": 2,
+      "runs_conceded": 228,
+      "balls": 156
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 9,
+      "balls": 6
+    },
+    {
+      "opponent": "Pune Warriors",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 49,
+      "balls": 54
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 26,
+      "balls": 24
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 8,
+      "wickets": 0,
+      "runs_conceded": 133,
+      "balls": 108
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 15
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 4
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 3
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

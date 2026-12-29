@@ -1,0 +1,96 @@
+{
+  "name": "C Connolly",
+  "overall": {
+    "runs": 491,
+    "matches": 13,
+    "fours": 43,
+    "sixes": 32,
+    "balls": 301,
+    "dismissals": 11,
+    "fifties": 2,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "runs": 491,
+      "matches": 13,
+      "fours": 43,
+      "sixes": 32,
+      "balls": 301,
+      "dismissals": 11,
+      "fifties": 2,
+      "hundreds": 1
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 118,
+      "matches": 2,
+      "balls": 71,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 105,
+      "matches": 2,
+      "balls": 56,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 72,
+      "matches": 2,
+      "balls": 45,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 55,
+      "matches": 2,
+      "balls": 37,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 38,
+      "matches": 2,
+      "balls": 34,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 37,
+      "matches": 1,
+      "balls": 22,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 36,
+      "matches": 1,
+      "balls": 22,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 30,
+      "matches": 1,
+      "balls": 14,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 8,
+      "bowler": "A Kamboj"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3,
+      "bowler": "Kuldeep Yadav"
+    }
+  ]
+}

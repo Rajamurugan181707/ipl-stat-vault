@@ -1,0 +1,96 @@
+{
+  "name": "BB Samantray",
+  "overall": {
+    "runs": 125,
+    "matches": 8,
+    "fours": 13,
+    "sixes": 2,
+    "balls": 113,
+    "dismissals": 5,
+    "fifties": 1,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2012",
+      "runs": 2,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 2,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 123,
+      "matches": 7,
+      "fours": 13,
+      "sixes": 2,
+      "balls": 111,
+      "dismissals": 5,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 69,
+      "matches": 2,
+      "balls": 57,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 39,
+      "matches": 2,
+      "balls": 39,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 10,
+      "matches": 2,
+      "balls": 13,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 5,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 2,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 2,
+      "bowler": "R Sharma"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "JP Faulkner"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "Azhar Mahmood"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "Sandeep Sharma"
+    }
+  ]
+}

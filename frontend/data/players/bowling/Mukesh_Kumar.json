@@ -1,0 +1,135 @@
+{
+  "name": "Mukesh Kumar",
+  "overall": {
+    "wickets": 43,
+    "matches": 42,
+    "runs_conceded": 1455,
+    "balls": 824,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "matches": 10,
+      "wickets": 8,
+      "runs_conceded": 326,
+      "balls": 186
+    },
+    {
+      "season": "2024",
+      "matches": 10,
+      "wickets": 17,
+      "runs_conceded": 368,
+      "balls": 213
+    },
+    {
+      "season": "2025",
+      "matches": 12,
+      "wickets": 12,
+      "runs_conceded": 408,
+      "balls": 237
+    },
+    {
+      "season": "2026",
+      "matches": 10,
+      "wickets": 6,
+      "runs_conceded": 353,
+      "balls": 188
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 5,
+      "wickets": 10,
+      "runs_conceded": 201,
+      "balls": 102
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 6,
+      "wickets": 7,
+      "runs_conceded": 180,
+      "balls": 126
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 5,
+      "wickets": 7,
+      "runs_conceded": 192,
+      "balls": 111
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 5,
+      "wickets": 5,
+      "runs_conceded": 186,
+      "balls": 96
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 190,
+      "balls": 96
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 94,
+      "balls": 66
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 132,
+      "balls": 81
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 5,
+      "wickets": 1,
+      "runs_conceded": 192,
+      "balls": 90
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 30,
+      "balls": 18
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 58,
+      "balls": 38
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 27
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 9
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 5
+    },
+    {
+      "wicket_kind": "retired out",
+      "count": 1
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    }
+  ]
+}

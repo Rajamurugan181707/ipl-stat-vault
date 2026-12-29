@@ -1,0 +1,106 @@
+{
+  "name": "HC Brook",
+  "overall": {
+    "runs": 190,
+    "matches": 11,
+    "fours": 23,
+    "sixes": 4,
+    "balls": 154,
+    "dismissals": 9,
+    "fifties": 0,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "runs": 190,
+      "matches": 11,
+      "fours": 23,
+      "sixes": 4,
+      "balls": 154,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 1
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 100,
+      "matches": 2,
+      "balls": 59,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 27,
+      "matches": 1,
+      "balls": 19,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 18,
+      "matches": 1,
+      "balls": 13,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 13,
+      "matches": 1,
+      "balls": 21,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 13,
+      "matches": 1,
+      "balls": 14,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 9,
+      "matches": 2,
+      "balls": 8,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 7,
+      "matches": 2,
+      "balls": 16,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 3,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "bowled",
+      "count": 4,
+      "bowler": "YS Chahal"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 3,
+      "bowler": "JP Behrendorff"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "Ravi Bishnoi"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "AS Roy"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "name": "D Pretorius",
+  "overall": {
+    "runs": 44,
+    "matches": 5,
+    "fours": 3,
+    "sixes": 3,
+    "balls": 28,
+    "dismissals": 4,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "runs": 44,
+      "matches": 5,
+      "fours": 3,
+      "sixes": 3,
+      "balls": 28,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 22,
+      "matches": 1,
+      "balls": 14,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 13,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 9,
+      "matches": 2,
+      "balls": 5,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "AJ Tye"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 2,
+      "bowler": "RD Chahar"
+    }
+  ]
+}

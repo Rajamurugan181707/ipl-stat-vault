@@ -1,0 +1,134 @@
+{
+  "name": "Rasikh Salam",
+  "overall": {
+    "wickets": 29,
+    "matches": 25,
+    "runs_conceded": 814,
+    "balls": 488,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 42,
+      "balls": 24
+    },
+    {
+      "season": "2022",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 28,
+      "balls": 24
+    },
+    {
+      "season": "2024",
+      "matches": 8,
+      "wickets": 9,
+      "runs_conceded": 269,
+      "balls": 147
+    },
+    {
+      "season": "2025",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 70,
+      "balls": 36
+    },
+    {
+      "season": "2026",
+      "matches": 12,
+      "wickets": 19,
+      "runs_conceded": 405,
+      "balls": 257
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 5,
+      "wickets": 8,
+      "runs_conceded": 158,
+      "balls": 102
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 4,
+      "wickets": 5,
+      "runs_conceded": 117,
+      "balls": 83
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 3,
+      "wickets": 5,
+      "runs_conceded": 107,
+      "balls": 66
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 36,
+      "balls": 24
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 52,
+      "balls": 24
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 23,
+      "balls": 18
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 147,
+      "balls": 75
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 36,
+      "balls": 18
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 113,
+      "balls": 66
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 25,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 21
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 7
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

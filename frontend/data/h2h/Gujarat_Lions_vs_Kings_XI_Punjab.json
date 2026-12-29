@@ -1,0 +1,54 @@
+{
+  "team1": "Gujarat Lions",
+  "team2": "Kings XI Punjab",
+  "total_matches": 4,
+  "t1_wins": 2,
+  "t2_wins": 2,
+  "draws": 0,
+  "t1_avg": 161.8,
+  "t2_avg": 173.0,
+  "t1_max": 192,
+  "t2_max": 189,
+  "matches_list": [
+    {
+      "id": 1082637,
+      "season": "2017",
+      "date": "2017-05-07",
+      "venue": "Punjab Cricket Association IS Bindra Stadium, Mohali",
+      "winner": "Gujarat Lions",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1082616,
+      "season": "2017",
+      "date": "2017-04-23",
+      "venue": "Saurashtra Cricket Association Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 26,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 980955,
+      "season": "2016",
+      "date": "2016-05-01",
+      "venue": "Saurashtra Cricket Association Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 23,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 980905,
+      "season": "2016",
+      "date": "2016-04-11",
+      "venue": "Punjab Cricket Association IS Bindra Stadium, Mohali",
+      "winner": "Gujarat Lions",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    }
+  ]
+}

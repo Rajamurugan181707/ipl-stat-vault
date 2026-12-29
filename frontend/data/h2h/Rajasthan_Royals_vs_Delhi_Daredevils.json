@@ -1,0 +1,194 @@
+{
+  "team1": "Delhi Daredevils",
+  "team2": "Rajasthan Royals",
+  "total_matches": 18,
+  "t1_wins": 7,
+  "t2_wins": 11,
+  "draws": 0,
+  "t1_avg": 148.1,
+  "t2_avg": 156.7,
+  "t1_max": 196,
+  "t2_max": 201,
+  "matches_list": [
+    {
+      "id": 1136592,
+      "season": "2018",
+      "date": "2018-05-02",
+      "venue": "Arun Jaitley Stadium",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": 4,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136566,
+      "season": "2018",
+      "date": "2018-04-11",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 10,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829777,
+      "season": "2015",
+      "date": "2015-05-03",
+      "venue": "Brabourne Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 14,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829715,
+      "season": "2015",
+      "date": "2015-04-12",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 734011,
+      "season": "2014",
+      "date": "2014-05-15",
+      "venue": "Sardar Patel Stadium, Motera",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 62,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 733975,
+      "season": "2014",
+      "date": "2014-05-03",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 598049,
+      "season": "2013",
+      "date": "2013-05-07",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 598001,
+      "season": "2013",
+      "date": "2013-04-06",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 5,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548349,
+      "season": "2012",
+      "date": "2012-05-01",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 548345,
+      "season": "2012",
+      "date": "2012-04-29",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": 1,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501204,
+      "season": "2011",
+      "date": "2011-04-12",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 419134,
+      "season": "2009/10",
+      "date": "2010-03-31",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": 67,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419111,
+      "season": "2009/10",
+      "date": "2010-03-15",
+      "venue": "Sardar Patel Stadium, Motera",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 392230,
+      "season": "2009",
+      "date": "2009-05-17",
+      "venue": "OUTsurance Oval",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": 14,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392198,
+      "season": "2009",
+      "date": "2009-04-28",
+      "venue": "SuperSport Park",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 336038,
+      "season": "2007/08",
+      "date": "2008-05-30",
+      "venue": "Wankhede Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 105,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 336015,
+      "season": "2007/08",
+      "date": "2008-05-11",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 335984,
+      "season": "2007/08",
+      "date": "2008-04-19",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    }
+  ]
+}

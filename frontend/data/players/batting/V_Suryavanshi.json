@@ -1,0 +1,124 @@
+{
+  "name": "V Suryavanshi",
+  "overall": {
+    "runs": 1028,
+    "matches": 23,
+    "fours": 81,
+    "sixes": 96,
+    "balls": 449,
+    "dismissals": 23,
+    "fifties": 6,
+    "hundreds": 2
+  },
+  "seasons": [
+    {
+      "season": "2025",
+      "runs": 252,
+      "matches": 7,
+      "fours": 18,
+      "sixes": 24,
+      "balls": 122,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 1
+    },
+    {
+      "season": "2026",
+      "runs": 776,
+      "matches": 16,
+      "fours": 63,
+      "sixes": 72,
+      "balls": 327,
+      "dismissals": 16,
+      "fifties": 5,
+      "hundreds": 1
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 264,
+      "matches": 4,
+      "balls": 119,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 200,
+      "matches": 3,
+      "balls": 67,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 135,
+      "matches": 3,
+      "balls": 69,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 109,
+      "matches": 2,
+      "balls": 50,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 94,
+      "matches": 2,
+      "balls": 38,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 83,
+      "matches": 2,
+      "balls": 31,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 50,
+      "matches": 2,
+      "balls": 30,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 50,
+      "matches": 2,
+      "balls": 23,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 43,
+      "matches": 3,
+      "balls": 22,
+      "dismissals": 3
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 18,
+      "bowler": "DL Chahar"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3,
+      "bowler": "B Kumar"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "AK Markram"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "Sakib Hussain"
+    }
+  ]
+}

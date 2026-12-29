@@ -1,0 +1,135 @@
+{
+  "name": "DP Conway",
+  "overall": {
+    "runs": 1080,
+    "matches": 28,
+    "fours": 117,
+    "sixes": 34,
+    "balls": 773,
+    "dismissals": 24,
+    "fifties": 11,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "runs": 252,
+      "matches": 7,
+      "fours": 23,
+      "sixes": 12,
+      "balls": 173,
+      "dismissals": 6,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 672,
+      "matches": 15,
+      "fours": 77,
+      "sixes": 18,
+      "balls": 481,
+      "dismissals": 13,
+      "fifties": 6,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 156,
+      "matches": 6,
+      "fours": 17,
+      "sixes": 4,
+      "balls": 119,
+      "dismissals": 5,
+      "fifties": 2,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 197,
+      "matches": 4,
+      "balls": 128,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 162,
+      "matches": 2,
+      "balls": 112,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 161,
+      "matches": 2,
+      "balls": 101,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 145,
+      "matches": 5,
+      "balls": 109,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 139,
+      "matches": 2,
+      "balls": 82,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 101,
+      "matches": 5,
+      "balls": 89,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 84,
+      "matches": 4,
+      "balls": 76,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 47,
+      "matches": 1,
+      "balls": 29,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 44,
+      "matches": 3,
+      "balls": 47,
+      "dismissals": 3
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 14,
+      "bowler": "UT Yadav"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 5,
+      "bowler": "DR Sams"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5,
+      "bowler": "Mohammed Shami"
+    },
+    {
+      "wicket_kind": "retired out",
+      "count": 1,
+      "bowler": "LH Ferguson"
+    }
+  ]
+}

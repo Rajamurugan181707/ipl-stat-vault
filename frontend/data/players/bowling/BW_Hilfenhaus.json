@@ -1,0 +1,92 @@
+{
+  "name": "BW Hilfenhaus",
+  "overall": {
+    "wickets": 22,
+    "matches": 17,
+    "runs_conceded": 479,
+    "balls": 372,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2012",
+      "matches": 9,
+      "wickets": 14,
+      "runs_conceded": 233,
+      "balls": 204
+    },
+    {
+      "season": "2014",
+      "matches": 8,
+      "wickets": 8,
+      "runs_conceded": 246,
+      "balls": 168
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 4,
+      "wickets": 6,
+      "runs_conceded": 87,
+      "balls": 78
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 3,
+      "wickets": 5,
+      "runs_conceded": 118,
+      "balls": 72
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 40,
+      "balls": 48
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 115,
+      "balls": 78
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 32,
+      "balls": 24
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 56,
+      "balls": 48
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 31,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 16
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    }
+  ]
+}

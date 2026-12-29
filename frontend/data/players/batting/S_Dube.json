@@ -1,0 +1,216 @@
+{
+  "name": "S Dube",
+  "overall": {
+    "runs": 2129,
+    "matches": 87,
+    "fours": 132,
+    "sixes": 137,
+    "balls": 1464,
+    "dismissals": 67,
+    "fifties": 10,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "runs": 40,
+      "matches": 4,
+      "fours": 1,
+      "sixes": 3,
+      "balls": 33,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 129,
+      "matches": 9,
+      "fours": 5,
+      "sixes": 9,
+      "balls": 105,
+      "dismissals": 7,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 230,
+      "matches": 9,
+      "fours": 18,
+      "sixes": 10,
+      "balls": 193,
+      "dismissals": 8,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 289,
+      "matches": 11,
+      "fours": 22,
+      "sixes": 16,
+      "balls": 185,
+      "dismissals": 9,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 418,
+      "matches": 14,
+      "fours": 12,
+      "sixes": 35,
+      "balls": 264,
+      "dismissals": 11,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 396,
+      "matches": 14,
+      "fours": 28,
+      "sixes": 28,
+      "balls": 244,
+      "dismissals": 11,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 357,
+      "matches": 14,
+      "fours": 22,
+      "sixes": 21,
+      "balls": 270,
+      "dismissals": 11,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 270,
+      "matches": 12,
+      "fours": 24,
+      "sixes": 15,
+      "balls": 170,
+      "dismissals": 7,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 283,
+      "matches": 13,
+      "balls": 212,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 258,
+      "matches": 9,
+      "balls": 198,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 235,
+      "matches": 7,
+      "balls": 141,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 229,
+      "matches": 10,
+      "balls": 139,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 209,
+      "matches": 9,
+      "balls": 131,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 193,
+      "matches": 3,
+      "balls": 105,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 189,
+      "matches": 10,
+      "balls": 128,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 166,
+      "matches": 9,
+      "balls": 125,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 141,
+      "matches": 6,
+      "balls": 99,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 105,
+      "matches": 4,
+      "balls": 81,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 86,
+      "matches": 5,
+      "balls": 74,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 35,
+      "matches": 2,
+      "balls": 31,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 47,
+      "bowler": "Imran Tahir"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 14,
+      "bowler": "GJ Maxwell"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 3,
+      "bowler": "B Kumar"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3,
+      "bowler": "RA Jadeja"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "JJ Bumrah"
+    }
+  ]
+}

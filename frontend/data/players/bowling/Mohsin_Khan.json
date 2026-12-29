@@ -1,0 +1,109 @@
+{
+  "name": "Mohsin Khan",
+  "overall": {
+    "wickets": 38,
+    "matches": 30,
+    "runs_conceded": 917,
+    "balls": 654,
+    "four_w": 1,
+    "five_w": 1
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "matches": 9,
+      "wickets": 14,
+      "runs_conceded": 197,
+      "balls": 198
+    },
+    {
+      "season": "2023",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 107,
+      "balls": 60
+    },
+    {
+      "season": "2024",
+      "matches": 10,
+      "wickets": 10,
+      "runs_conceded": 385,
+      "balls": 228
+    },
+    {
+      "season": "2026",
+      "matches": 7,
+      "wickets": 11,
+      "runs_conceded": 228,
+      "balls": 168
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 6,
+      "wickets": 11,
+      "runs_conceded": 121,
+      "balls": 108
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 6,
+      "wickets": 7,
+      "runs_conceded": 205,
+      "balls": 132
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 4,
+      "wickets": 6,
+      "runs_conceded": 149,
+      "balls": 96
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 3,
+      "wickets": 5,
+      "runs_conceded": 64,
+      "balls": 72
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 188,
+      "balls": 120
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 78,
+      "balls": 54
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 87,
+      "balls": 48
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 25,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 35
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3
+    }
+  ]
+}

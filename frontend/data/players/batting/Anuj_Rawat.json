@@ -1,0 +1,146 @@
+{
+  "name": "Anuj Rawat",
+  "overall": {
+    "runs": 318,
+    "matches": 21,
+    "fours": 26,
+    "sixes": 14,
+    "balls": 267,
+    "dismissals": 14,
+    "fifties": 1,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2021",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 1,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 129,
+      "matches": 8,
+      "fours": 10,
+      "sixes": 7,
+      "balls": 118,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 91,
+      "matches": 7,
+      "fours": 6,
+      "sixes": 4,
+      "balls": 71,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 98,
+      "matches": 5,
+      "fours": 10,
+      "sixes": 3,
+      "balls": 77,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 72,
+      "matches": 2,
+      "balls": 51,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 60,
+      "matches": 2,
+      "balls": 41,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 55,
+      "matches": 2,
+      "balls": 36,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 32,
+      "matches": 2,
+      "balls": 34,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 25,
+      "matches": 2,
+      "balls": 16,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 24,
+      "matches": 3,
+      "balls": 37,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 23,
+      "matches": 1,
+      "balls": 15,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 23,
+      "matches": 3,
+      "balls": 26,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 4,
+      "matches": 4,
+      "balls": 11,
+      "dismissals": 4
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 9,
+      "bowler": "UT Yadav"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 4,
+      "bowler": "LH Ferguson"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "JD Unadkat"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "RD Chahar"
+    }
+  ]
+}

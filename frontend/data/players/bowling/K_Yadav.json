@@ -1,0 +1,56 @@
+{
+  "name": "K Yadav",
+  "overall": {
+    "wickets": 2,
+    "matches": 3,
+    "runs_conceded": 84,
+    "balls": 54,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2021",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 16,
+      "balls": 12
+    },
+    {
+      "season": "2023",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 68,
+      "balls": 42
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 50,
+      "balls": 24
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 18,
+      "balls": 18
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 16,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "team1": "Gujarat Titans",
+  "team2": "Sunrisers Hyderabad",
+  "total_matches": 7,
+  "t1_wins": 6,
+  "t2_wins": 1,
+  "draws": 0,
+  "t1_avg": 180.3,
+  "t2_avg": 157.6,
+  "t1_max": 224,
+  "t2_max": 195,
+  "matches_list": [
+    {
+      "id": 1529299,
+      "season": "2026",
+      "date": "2026-05-12",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": 82,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473488,
+      "season": "2025",
+      "date": "2025-05-02",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": 38,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473457,
+      "season": "2025",
+      "date": "2025-04-06",
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1422130,
+      "season": "2024",
+      "date": "2024-03-31",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1359536,
+      "season": "2023",
+      "date": "2023-05-15",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": 34,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304086,
+      "season": "2022",
+      "date": "2022-04-27",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1304067,
+      "season": "2022",
+      "date": "2022-04-11",
+      "venue": "Dr DY Patil Sports Academy, Mumbai",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    }
+  ]
+}

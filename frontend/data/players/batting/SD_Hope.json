@@ -1,0 +1,94 @@
+{
+  "name": "SD Hope",
+  "overall": {
+    "runs": 183,
+    "matches": 9,
+    "fours": 12,
+    "sixes": 12,
+    "balls": 122,
+    "dismissals": 7,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "runs": 183,
+      "matches": 9,
+      "fours": 12,
+      "sixes": 12,
+      "balls": 122,
+      "dismissals": 7,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 49,
+      "matches": 2,
+      "balls": 37,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 41,
+      "matches": 1,
+      "balls": 17,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 33,
+      "matches": 1,
+      "balls": 25,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 29,
+      "matches": 1,
+      "balls": 23,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 24,
+      "matches": 2,
+      "balls": 16,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 6,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 1,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6,
+      "bowler": "K Rabada"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "Sandeep Sharma"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "VG Arora"
+    }
+  ]
+}

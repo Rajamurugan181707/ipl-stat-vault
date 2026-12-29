@@ -1,0 +1,215 @@
+{
+  "name": "K Rabada",
+  "overall": {
+    "runs": 262,
+    "matches": 34,
+    "fours": 21,
+    "sixes": 11,
+    "balls": 239,
+    "dismissals": 18,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2017",
+      "runs": 55,
+      "matches": 3,
+      "fours": 5,
+      "sixes": 1,
+      "balls": 64,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 14,
+      "matches": 4,
+      "fours": 0,
+      "sixes": 1,
+      "balls": 15,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 56,
+      "matches": 6,
+      "fours": 4,
+      "sixes": 2,
+      "balls": 49,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 13,
+      "matches": 3,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 6,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 48,
+      "matches": 7,
+      "fours": 5,
+      "sixes": 2,
+      "balls": 43,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 0,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 2,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 20,
+      "matches": 3,
+      "fours": 0,
+      "sixes": 2,
+      "balls": 14,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 9,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 1,
+      "balls": 8,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 47,
+      "matches": 4,
+      "fours": 5,
+      "sixes": 2,
+      "balls": 38,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 107,
+      "matches": 8,
+      "balls": 96,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 34,
+      "matches": 3,
+      "balls": 23,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 34,
+      "matches": 3,
+      "balls": 27,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 27,
+      "matches": 3,
+      "balls": 23,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 23,
+      "matches": 4,
+      "balls": 20,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 12,
+      "matches": 2,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 11,
+      "matches": 2,
+      "balls": 21,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 8,
+      "matches": 2,
+      "balls": 8,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 4,
+      "matches": 4,
+      "balls": 10,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 2,
+      "matches": 2,
+      "balls": 2,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 9,
+      "bowler": "Sandeep Sharma"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 6,
+      "bowler": "JJ Bumrah"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 4,
+      "bowler": "JJ Bumrah"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "AM Ghazanfar"
+    }
+  ]
+}

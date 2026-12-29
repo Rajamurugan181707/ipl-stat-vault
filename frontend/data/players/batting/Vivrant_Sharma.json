@@ -1,0 +1,42 @@
+{
+  "name": "Vivrant Sharma",
+  "overall": {
+    "runs": 69,
+    "matches": 1,
+    "fours": 9,
+    "sixes": 2,
+    "balls": 47,
+    "dismissals": 1,
+    "fifties": 1,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "runs": 69,
+      "matches": 1,
+      "fours": 9,
+      "sixes": 2,
+      "balls": 47,
+      "dismissals": 1,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 69,
+      "matches": 1,
+      "balls": 47,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "Akash Madhwal"
+    }
+  ]
+}

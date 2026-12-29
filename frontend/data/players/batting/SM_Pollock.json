@@ -1,0 +1,82 @@
+{
+  "name": "SM Pollock",
+  "overall": {
+    "runs": 147,
+    "matches": 8,
+    "fours": 12,
+    "sixes": 8,
+    "balls": 111,
+    "dismissals": 8,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 147,
+      "matches": 8,
+      "fours": 12,
+      "sixes": 8,
+      "balls": 111,
+      "dismissals": 8,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 49,
+      "matches": 2,
+      "balls": 30,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 31,
+      "matches": 1,
+      "balls": 31,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 28,
+      "matches": 1,
+      "balls": 12,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 22,
+      "matches": 2,
+      "balls": 22,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 17,
+      "matches": 1,
+      "balls": 15,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 4,
+      "bowler": "S Sreesanth"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 4,
+      "bowler": "Z Khan"
+    }
+  ]
+}

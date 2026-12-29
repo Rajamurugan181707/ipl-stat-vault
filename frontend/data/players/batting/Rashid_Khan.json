@@ -1,0 +1,243 @@
+{
+  "name": "Rashid Khan",
+  "overall": {
+    "runs": 635,
+    "matches": 72,
+    "fours": 45,
+    "sixes": 43,
+    "balls": 406,
+    "dismissals": 46,
+    "fifties": 1,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2017",
+      "runs": 11,
+      "matches": 3,
+      "fours": 0,
+      "sixes": 1,
+      "balls": 9,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 59,
+      "matches": 7,
+      "fours": 3,
+      "sixes": 6,
+      "balls": 31,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 34,
+      "matches": 7,
+      "fours": 2,
+      "sixes": 2,
+      "balls": 23,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 35,
+      "matches": 6,
+      "fours": 3,
+      "sixes": 2,
+      "balls": 30,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 83,
+      "matches": 10,
+      "fours": 9,
+      "sixes": 2,
+      "balls": 69,
+      "dismissals": 8,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 91,
+      "matches": 8,
+      "fours": 3,
+      "sixes": 9,
+      "balls": 44,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 130,
+      "matches": 9,
+      "fours": 8,
+      "sixes": 13,
+      "balls": 60,
+      "dismissals": 4,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 102,
+      "matches": 8,
+      "fours": 11,
+      "sixes": 3,
+      "balls": 71,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 40,
+      "matches": 8,
+      "fours": 2,
+      "sixes": 3,
+      "balls": 28,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 50,
+      "matches": 6,
+      "fours": 4,
+      "sixes": 2,
+      "balls": 41,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 141,
+      "matches": 9,
+      "balls": 77,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 123,
+      "matches": 16,
+      "balls": 82,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 94,
+      "matches": 8,
+      "balls": 53,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 88,
+      "matches": 9,
+      "balls": 67,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 51,
+      "matches": 6,
+      "balls": 34,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 43,
+      "matches": 5,
+      "balls": 21,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 40,
+      "matches": 4,
+      "balls": 32,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 31,
+      "matches": 4,
+      "balls": 14,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 8,
+      "matches": 3,
+      "balls": 9,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 7,
+      "matches": 3,
+      "balls": 4,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 6,
+      "matches": 4,
+      "balls": 9,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 3,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 28,
+      "bowler": "JJ Bumrah"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 6,
+      "bowler": "JJ Bumrah"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 4,
+      "bowler": "TG Southee"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 4,
+      "bowler": "Arshdeep Singh"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3,
+      "bowler": "TA Boult"
+    },
+    {
+      "wicket_kind": "hit wicket",
+      "count": 1,
+      "bowler": "SN Thakur"
+    }
+  ]
+}

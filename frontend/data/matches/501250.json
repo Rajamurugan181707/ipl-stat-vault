@@ -1,0 +1,522 @@
+{
+  "info": {
+    "id": 501250,
+    "season": "2011",
+    "date": "2011-05-10",
+    "team1": "Deccan Chargers",
+    "team2": "Pune Warriors",
+    "venue": "Rajiv Gandhi International Stadium, Uppal",
+    "city": "Hyderabad",
+    "toss_winner": "Deccan Chargers",
+    "toss_decision": "bat",
+    "winner": "Pune Warriors",
+    "outcome_by_runs": null,
+    "outcome_by_wickets": 6,
+    "outcome_result": null,
+    "player_of_match": "MR Marsh"
+  },
+  "squads": {
+    "Deccan Chargers": [
+      "A Mishra",
+      "B Chipli",
+      "DB Ravi Teja",
+      "DT Christian",
+      "DW Steyn",
+      "I Sharma",
+      "JP Duminy",
+      "KC Sangakkara",
+      "PP Ojha",
+      "S Dhawan",
+      "S Sohal"
+    ],
+    "Pune Warriors": [
+      "B Kumar",
+      "CJ Ferguson",
+      "JD Ryder",
+      "MK Pandey",
+      "MR Marsh",
+      "R Sharma",
+      "RV Uthappa",
+      "SB Wagh",
+      "SC Ganguly",
+      "WD Parnell",
+      "Yuvraj Singh"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "S Dhawan",
+          "runs": 24,
+          "balls": 17,
+          "fours": 1,
+          "sixes": 2,
+          "dismissal": "c JD Ryder b Yuvraj Singh",
+          "strike_rate": 141.18
+        },
+        {
+          "batter": "DB Ravi Teja",
+          "runs": 30,
+          "balls": 27,
+          "fours": 4,
+          "sixes": 0,
+          "dismissal": "b MR Marsh",
+          "strike_rate": 111.11
+        },
+        {
+          "batter": "KC Sangakkara",
+          "runs": 12,
+          "balls": 13,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "lbw b R Sharma",
+          "strike_rate": 92.31
+        },
+        {
+          "batter": "JP Duminy",
+          "runs": 30,
+          "balls": 30,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c R Sharma b MR Marsh",
+          "strike_rate": 100.0
+        },
+        {
+          "batter": "DT Christian",
+          "runs": 10,
+          "balls": 11,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "lbw b Yuvraj Singh",
+          "strike_rate": 90.91
+        },
+        {
+          "batter": "B Chipli",
+          "runs": 18,
+          "balls": 14,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 128.57
+        },
+        {
+          "batter": "S Sohal",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c RV Uthappa b MR Marsh",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "A Mishra",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c B Kumar b MR Marsh",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "DW Steyn",
+          "runs": 11,
+          "balls": 6,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c CJ Ferguson b WD Parnell",
+          "strike_rate": 183.33
+        }
+      ],
+      "2": [
+        {
+          "batter": "JD Ryder",
+          "runs": 35,
+          "balls": 20,
+          "fours": 5,
+          "sixes": 2,
+          "dismissal": "b PP Ojha",
+          "strike_rate": 175.0
+        },
+        {
+          "batter": "MK Pandey",
+          "runs": 49,
+          "balls": 42,
+          "fours": 6,
+          "sixes": 2,
+          "dismissal": "lbw b A Mishra",
+          "strike_rate": 116.67
+        },
+        {
+          "batter": "SC Ganguly",
+          "runs": 32,
+          "balls": 32,
+          "fours": 3,
+          "sixes": 1,
+          "dismissal": "not out",
+          "strike_rate": 100.0
+        },
+        {
+          "batter": "RV Uthappa",
+          "runs": 1,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c KC Sangakkara b DT Christian",
+          "strike_rate": 33.33
+        },
+        {
+          "batter": "Yuvraj Singh",
+          "runs": 2,
+          "balls": 6,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "b DT Christian",
+          "strike_rate": 33.33
+        },
+        {
+          "batter": "CJ Ferguson",
+          "runs": 15,
+          "balls": 8,
+          "fours": 3,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 187.5
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "B Kumar",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 24,
+          "wickets": 0,
+          "economy": 8.0
+        },
+        {
+          "bowler": "SB Wagh",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 8,
+          "wickets": 0,
+          "economy": 8.0
+        },
+        {
+          "bowler": "WD Parnell",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 38,
+          "wickets": 1,
+          "economy": 9.5
+        },
+        {
+          "bowler": "R Sharma",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 24,
+          "wickets": 1,
+          "economy": 6.0
+        },
+        {
+          "bowler": "Yuvraj Singh",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 17,
+          "wickets": 2,
+          "economy": 4.25
+        },
+        {
+          "bowler": "MR Marsh",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 25,
+          "wickets": 4,
+          "economy": 6.25
+        }
+      ],
+      "2": [
+        {
+          "bowler": "DW Steyn",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 30,
+          "wickets": 0,
+          "economy": 7.5
+        },
+        {
+          "bowler": "I Sharma",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 25,
+          "wickets": 0,
+          "economy": 8.33
+        },
+        {
+          "bowler": "PP Ojha",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 13,
+          "wickets": 1,
+          "economy": 4.33
+        },
+        {
+          "bowler": "JP Duminy",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 22,
+          "wickets": 0,
+          "economy": 11.0
+        },
+        {
+          "bowler": "DT Christian",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 21,
+          "wickets": 2,
+          "economy": 7.0
+        },
+        {
+          "bowler": "A Mishra",
+          "overs": "3.2",
+          "maidens": 0,
+          "runs": 26,
+          "wickets": 1,
+          "economy": 7.8
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 1,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 0,
+        "penalty": 0,
+        "total": 1
+      },
+      "2": {
+        "wides": 2,
+        "noballs": 1,
+        "byes": 0,
+        "legbyes": 0,
+        "penalty": 0,
+        "total": 3
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 136,
+        "wickets": 8,
+        "overs": "20.0"
+      },
+      "2": {
+        "runs": 137,
+        "wickets": 4,
+        "overs": "18.2"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 4,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 12,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 20,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 29,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 39,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 50,
+        "wickets": 0
+      },
+      {
+        "over": 7,
+        "runs": 54,
+        "wickets": 1
+      },
+      {
+        "over": 8,
+        "runs": 59,
+        "wickets": 2
+      },
+      {
+        "over": 9,
+        "runs": 65,
+        "wickets": 2
+      },
+      {
+        "over": 10,
+        "runs": 72,
+        "wickets": 2
+      },
+      {
+        "over": 11,
+        "runs": 76,
+        "wickets": 3
+      },
+      {
+        "over": 12,
+        "runs": 81,
+        "wickets": 3
+      },
+      {
+        "over": 13,
+        "runs": 86,
+        "wickets": 3
+      },
+      {
+        "over": 14,
+        "runs": 98,
+        "wickets": 3
+      },
+      {
+        "over": 15,
+        "runs": 100,
+        "wickets": 4
+      },
+      {
+        "over": 16,
+        "runs": 107,
+        "wickets": 4
+      },
+      {
+        "over": 17,
+        "runs": 112,
+        "wickets": 4
+      },
+      {
+        "over": 18,
+        "runs": 119,
+        "wickets": 4
+      },
+      {
+        "over": 19,
+        "runs": 125,
+        "wickets": 7
+      },
+      {
+        "over": 20,
+        "runs": 136,
+        "wickets": 8
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 15,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 24,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 30,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 38,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 43,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 52,
+        "wickets": 0
+      },
+      {
+        "over": 7,
+        "runs": 55,
+        "wickets": 1
+      },
+      {
+        "over": 8,
+        "runs": 69,
+        "wickets": 1
+      },
+      {
+        "over": 9,
+        "runs": 73,
+        "wickets": 1
+      },
+      {
+        "over": 10,
+        "runs": 82,
+        "wickets": 1
+      },
+      {
+        "over": 11,
+        "runs": 87,
+        "wickets": 1
+      },
+      {
+        "over": 12,
+        "runs": 93,
+        "wickets": 2
+      },
+      {
+        "over": 13,
+        "runs": 96,
+        "wickets": 3
+      },
+      {
+        "over": 14,
+        "runs": 106,
+        "wickets": 3
+      },
+      {
+        "over": 15,
+        "runs": 112,
+        "wickets": 3
+      },
+      {
+        "over": 16,
+        "runs": 119,
+        "wickets": 3
+      },
+      {
+        "over": 17,
+        "runs": 132,
+        "wickets": 4
+      },
+      {
+        "over": 18,
+        "runs": 136,
+        "wickets": 4
+      },
+      {
+        "over": 19,
+        "runs": 137,
+        "wickets": 4
+      }
+    ]
+  }
+}

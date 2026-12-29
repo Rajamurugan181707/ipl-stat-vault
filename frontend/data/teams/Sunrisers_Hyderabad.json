@@ -1,0 +1,346 @@
+{
+  "team": "Sunrisers Hyderabad",
+  "seasons": [
+    {
+      "season": "2013",
+      "matches": 17,
+      "wins": 18,
+      "losses": 14,
+      "tied_nr": 2
+    },
+    {
+      "season": "2014",
+      "matches": 14,
+      "wins": 12,
+      "losses": 16,
+      "tied_nr": 0
+    },
+    {
+      "season": "2015",
+      "matches": 14,
+      "wins": 14,
+      "losses": 14,
+      "tied_nr": 0
+    },
+    {
+      "season": "2016",
+      "matches": 17,
+      "wins": 22,
+      "losses": 12,
+      "tied_nr": 0
+    },
+    {
+      "season": "2017",
+      "matches": 14,
+      "wins": 16,
+      "losses": 12,
+      "tied_nr": 0
+    },
+    {
+      "season": "2018",
+      "matches": 17,
+      "wins": 20,
+      "losses": 14,
+      "tied_nr": 0
+    },
+    {
+      "season": "2019",
+      "matches": 15,
+      "wins": 12,
+      "losses": 16,
+      "tied_nr": 2
+    },
+    {
+      "season": "2020/21",
+      "matches": 16,
+      "wins": 16,
+      "losses": 14,
+      "tied_nr": 2
+    },
+    {
+      "season": "2021",
+      "matches": 14,
+      "wins": 6,
+      "losses": 20,
+      "tied_nr": 2
+    },
+    {
+      "season": "2022",
+      "matches": 14,
+      "wins": 12,
+      "losses": 16,
+      "tied_nr": 0
+    },
+    {
+      "season": "2023",
+      "matches": 14,
+      "wins": 8,
+      "losses": 20,
+      "tied_nr": 0
+    },
+    {
+      "season": "2024",
+      "matches": 16,
+      "wins": 18,
+      "losses": 14,
+      "tied_nr": 0
+    },
+    {
+      "season": "2025",
+      "matches": 14,
+      "wins": 12,
+      "losses": 14,
+      "tied_nr": 2
+    },
+    {
+      "season": "2026",
+      "matches": 15,
+      "wins": 18,
+      "losses": 12,
+      "tied_nr": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 24,
+      "wins": 9,
+      "losses": 15,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 15,
+      "wins": 6,
+      "losses": 7,
+      "tied_nr": 2
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 12,
+      "wins": 8,
+      "losses": 4,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 5,
+      "wins": 5,
+      "losses": 0,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 7,
+      "wins": 1,
+      "losses": 6,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 16,
+      "wins": 11,
+      "losses": 5,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 32,
+      "wins": 11,
+      "losses": 20,
+      "tied_nr": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 7,
+      "wins": 2,
+      "losses": 5,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 26,
+      "wins": 11,
+      "losses": 14,
+      "tied_nr": 1
+    },
+    {
+      "opponent": "Pune Warriors",
+      "matches": 2,
+      "wins": 2,
+      "losses": 0,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 10,
+      "wins": 7,
+      "losses": 3,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 24,
+      "wins": 14,
+      "losses": 10,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "matches": 2,
+      "wins": 0,
+      "losses": 2,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "matches": 2,
+      "wins": 1,
+      "losses": 1,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 22,
+      "wins": 11,
+      "losses": 10,
+      "tied_nr": 1
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 5,
+      "wins": 3,
+      "losses": 2,
+      "tied_nr": 0
+    }
+  ],
+  "roster": [
+    "A Ashish Reddy",
+    "A Manohar",
+    "A Mishra",
+    "A Nehra",
+    "A Zampa",
+    "AD Hales",
+    "AJ Finch",
+    "AJ Hosein",
+    "AK Markram",
+    "AP Tare",
+    "AU Rashid",
+    "Abdul Samad",
+    "Abhishek Sharma",
+    "Anand Rajan",
+    "Aniket Verma",
+    "Ankit Sharma",
+    "Anmolpreet Singh",
+    "Atharva Taide",
+    "B Kumar",
+    "B Stanlake",
+    "BB Samantray",
+    "BB Sran",
+    "BCJ Cutting",
+    "Basil Thampi",
+    "Bipul Sharma",
+    "CJ Jordan",
+    "CL White",
+    "CR Brathwaite",
+    "D Madushanka",
+    "DA Payne",
+    "DA Warner",
+    "DB Ravi Teja",
+    "DJ Hooda",
+    "DJG Sammy",
+    "DW Steyn",
+    "E Malinga",
+    "EJG Morgan",
+    "Fazalhaq Farooqi",
+    "GD Phillips",
+    "GH Vihari",
+    "H Klaasen",
+    "HC Brook",
+    "HV Patel",
+    "Harsh Dubey",
+    "I Sharma",
+    "IK Pathan",
+    "Ishan Kishan",
+    "J Suchith",
+    "JD Unadkat",
+    "JJ Roy",
+    "JM Bairstow",
+    "JO Holder",
+    "KC Sangakkara",
+    "KK Ahmed",
+    "KL Rahul",
+    "KM Jadhav",
+    "KS Williamson",
+    "KV Sharma",
+    "Kartik Tyagi",
+    "LS Livingstone",
+    "M Jansen",
+    "M Markande",
+    "MA Agarwal",
+    "MC Henriques",
+    "MJ Guptill",
+    "MK Pandey",
+    "MR Marsh",
+    "Mayank Dagar",
+    "Mohammad Nabi",
+    "Mohammed Shami",
+    "Mohammed Siraj",
+    "Mujeeb Ur Rahman",
+    "Mustafizur Rahman",
+    "N Pooran",
+    "NLTC Perera",
+    "NV Ojha",
+    "Nithish Kumar Reddy",
+    "P Kumar",
+    "PA Patel",
+    "PA Reddy",
+    "PHKD Mendis",
+    "PJ Cummins",
+    "PK Garg",
+    "PP Hinge",
+    "PWA Mulder",
+    "Parvez Rasool",
+    "Q de Kock",
+    "R Shepherd",
+    "R Smaran",
+    "RA Tripathi",
+    "RD Chahar",
+    "RK Bhui",
+    "RS Bopara",
+    "Rashid Khan",
+    "S Anirudha",
+    "S Arora",
+    "S Dhawan",
+    "S Gopal",
+    "S Kaul",
+    "S Nadeem",
+    "SA Abbott",
+    "SP Goswami",
+    "Sachin Baby",
+    "Sakib Hussain",
+    "Salil Arora",
+    "Sandeep Sharma",
+    "Sanvir Singh",
+    "Shahbaz Ahmed",
+    "Shakib Al Hasan",
+    "Shashank Singh",
+    "Shivang Kumar",
+    "Simarjeet Singh",
+    "T Natarajan",
+    "TA Boult",
+    "TM Head",
+    "Umran Malik",
+    "V Shankar",
+    "V Viyaskanth",
+    "Virat Singh",
+    "Vivrant Sharma",
+    "WP Saha",
+    "Washington Sundar",
+    "X Thalaivan Sargunam",
+    "Y Venugopal Rao",
+    "YK Pathan",
+    "Yuvraj Singh",
+    "Zeeshan Ansari"
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "team1": "Delhi Daredevils",
+  "team2": "Kings XI Punjab",
+  "total_matches": 22,
+  "t1_wins": 9,
+  "t2_wins": 13,
+  "draws": 0,
+  "t1_avg": 139.3,
+  "t2_avg": 138.7,
+  "t1_max": 231,
+  "t2_max": 202,
+  "matches_list": [
+    {
+      "id": 1136582,
+      "season": "2018",
+      "date": "2018-04-23",
+      "venue": "Arun Jaitley Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 4,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136562,
+      "season": "2018",
+      "date": "2018-04-08",
+      "venue": "Punjab Cricket Association IS Bindra Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1082626,
+      "season": "2017",
+      "date": "2017-04-30",
+      "venue": "Punjab Cricket Association IS Bindra Stadium, Mohali",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 10
+    },
+    {
+      "id": 1082605,
+      "season": "2017",
+      "date": "2017-04-15",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": 51,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 980971,
+      "season": "2016",
+      "date": "2016-05-07",
+      "venue": "Punjab Cricket Association IS Bindra Stadium, Mohali",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 9,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 980913,
+      "season": "2016",
+      "date": "2016-04-15",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 829767,
+      "season": "2015",
+      "date": "2015-05-01",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 829725,
+      "season": "2015",
+      "date": "2015-04-15",
+      "venue": "Maharashtra Cricket Association Stadium",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 734039,
+      "season": "2014",
+      "date": "2014-05-25",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 734019,
+      "season": "2014",
+      "date": "2014-05-19",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 598028,
+      "season": "2013",
+      "date": "2013-05-16",
+      "venue": "Himachal Pradesh Cricket Association Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 7,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598059,
+      "season": "2013",
+      "date": "2013-04-23",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 548374,
+      "season": "2012",
+      "date": "2012-05-19",
+      "venue": "Himachal Pradesh Cricket Association Stadium",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 548369,
+      "season": "2012",
+      "date": "2012-05-15",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 501257,
+      "season": "2011",
+      "date": "2011-05-15",
+      "venue": "Himachal Pradesh Cricket Association Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 29,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501223,
+      "season": "2011",
+      "date": "2011-04-23",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": 29,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419149,
+      "season": "2009/10",
+      "date": "2010-04-11",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 419108,
+      "season": "2009/10",
+      "date": "2010-03-13",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 392226,
+      "season": "2009",
+      "date": "2009-05-15",
+      "venue": "OUTsurance Oval",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 392183,
+      "season": "2009",
+      "date": "2009-04-19",
+      "venue": "Newlands",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 10
+    },
+    {
+      "id": 336022,
+      "season": "2007/08",
+      "date": "2008-05-17",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 6,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 335995,
+      "season": "2007/08",
+      "date": "2008-04-27",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    }
+  ]
+}

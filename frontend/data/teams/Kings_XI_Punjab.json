@@ -1,0 +1,320 @@
+{
+  "team": "Kings XI Punjab",
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 15,
+      "wins": 20,
+      "losses": 10,
+      "tied_nr": 0
+    },
+    {
+      "season": "2009",
+      "matches": 14,
+      "wins": 14,
+      "losses": 14,
+      "tied_nr": 0
+    },
+    {
+      "season": "2009/10",
+      "matches": 14,
+      "wins": 6,
+      "losses": 20,
+      "tied_nr": 2
+    },
+    {
+      "season": "2011",
+      "matches": 14,
+      "wins": 14,
+      "losses": 14,
+      "tied_nr": 0
+    },
+    {
+      "season": "2012",
+      "matches": 16,
+      "wins": 16,
+      "losses": 16,
+      "tied_nr": 0
+    },
+    {
+      "season": "2013",
+      "matches": 16,
+      "wins": 16,
+      "losses": 16,
+      "tied_nr": 0
+    },
+    {
+      "season": "2014",
+      "matches": 17,
+      "wins": 24,
+      "losses": 10,
+      "tied_nr": 0
+    },
+    {
+      "season": "2015",
+      "matches": 14,
+      "wins": 4,
+      "losses": 22,
+      "tied_nr": 2
+    },
+    {
+      "season": "2016",
+      "matches": 14,
+      "wins": 8,
+      "losses": 20,
+      "tied_nr": 0
+    },
+    {
+      "season": "2017",
+      "matches": 14,
+      "wins": 14,
+      "losses": 14,
+      "tied_nr": 0
+    },
+    {
+      "season": "2018",
+      "matches": 14,
+      "wins": 12,
+      "losses": 16,
+      "tied_nr": 0
+    },
+    {
+      "season": "2019",
+      "matches": 14,
+      "wins": 12,
+      "losses": 16,
+      "tied_nr": 0
+    },
+    {
+      "season": "2020/21",
+      "matches": 14,
+      "wins": 10,
+      "losses": 14,
+      "tied_nr": 4
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 23,
+      "wins": 8,
+      "losses": 14,
+      "tied_nr": 1
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 10,
+      "wins": 7,
+      "losses": 3,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 4,
+      "wins": 2,
+      "losses": 1,
+      "tied_nr": 1
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 22,
+      "wins": 13,
+      "losses": 9,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 4,
+      "wins": 2,
+      "losses": 2,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "matches": 1,
+      "wins": 1,
+      "losses": 0,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 27,
+      "wins": 9,
+      "losses": 18,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 26,
+      "wins": 11,
+      "losses": 14,
+      "tied_nr": 1
+    },
+    {
+      "opponent": "Pune Warriors",
+      "matches": 6,
+      "wins": 3,
+      "losses": 3,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 21,
+      "wins": 8,
+      "losses": 12,
+      "tied_nr": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "matches": 2,
+      "wins": 1,
+      "losses": 1,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "matches": 2,
+      "wins": 1,
+      "losses": 1,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 26,
+      "wins": 14,
+      "losses": 12,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 16,
+      "wins": 5,
+      "losses": 11,
+      "tied_nr": 0
+    }
+  ],
+  "roster": [
+    "AB Barath",
+    "AC Gilchrist",
+    "AD Mascarenhas",
+    "AD Nath",
+    "AJ Finch",
+    "AJ Tye",
+    "AM Nayar",
+    "AR Patel",
+    "AS Rajpoot",
+    "Anureet Singh",
+    "Arshdeep Singh",
+    "Azhar Mahmood",
+    "B Lee",
+    "BA Bhatt",
+    "BB Sran",
+    "BE Hendricks",
+    "Bipul Sharma",
+    "CA Pujara",
+    "CH Gayle",
+    "CJ Jordan",
+    "CV Varun",
+    "DA Miller",
+    "DJ Hooda",
+    "DJ Hussey",
+    "DPMD Jayawardene",
+    "EJG Morgan",
+    "F Behardien",
+    "GC Viljoen",
+    "GJ Bailey",
+    "GJ Maxwell",
+    "Gagandeep Singh",
+    "Gurkeerat Singh",
+    "HM Amla",
+    "Harmeet Singh",
+    "Harpreet Brar",
+    "I Sharma",
+    "IK Pathan",
+    "J Theron",
+    "JDS Neesham",
+    "JP Faulkner",
+    "JR Hopes",
+    "K Goel",
+    "K Gowtham",
+    "KC Cariappa",
+    "KC Sangakkara",
+    "KD Karthik",
+    "KJ Abbott",
+    "KK Nair",
+    "KL Rahul",
+    "Karanveer Singh",
+    "L Ablish",
+    "L Balaji",
+    "LA Pomersbach",
+    "M Ashwin",
+    "M Kaif",
+    "M Kartik",
+    "M Vijay",
+    "M Vohra",
+    "MA Agarwal",
+    "MG Johnson",
+    "MG Neser",
+    "MJ Guptill",
+    "MJ Henry",
+    "MK Tiwary",
+    "MM Sharma",
+    "MP Stoinis",
+    "MS Bisla",
+    "MS Gony",
+    "Mandeep Singh",
+    "Mohammed Shami",
+    "Mujeeb Ur Rahman",
+    "N Pooran",
+    "N Saini",
+    "NJ Rimmington",
+    "NLTC Perera",
+    "NS Naik",
+    "P Awana",
+    "P Dharmani",
+    "P Dogra",
+    "P Kumar",
+    "P Sahu",
+    "P Simran Singh",
+    "PC Valthaty",
+    "PP Chawla",
+    "R Ashwin",
+    "R Dhawan",
+    "R McLaren",
+    "R Sathish",
+    "R Tewatia",
+    "RJ Harris",
+    "RR Bose",
+    "RR Powar",
+    "RR Sarwan",
+    "RS Bopara",
+    "RS Sodhi",
+    "Ravi Bishnoi",
+    "S Sohal",
+    "S Sreesanth",
+    "SD Chitnis",
+    "SE Marsh",
+    "SJ Srivastava",
+    "SM Curran",
+    "SM Katich",
+    "SN Khan",
+    "SN Thakur",
+    "SS Cottrell",
+    "Sandeep Sharma",
+    "Shivam Sharma",
+    "Sunny Singh",
+    "Swapnil Singh",
+    "T Kohli",
+    "T Natarajan",
+    "TM Srivastava",
+    "U Kaul",
+    "V Sehwag",
+    "VR Aaron",
+    "VRV Singh",
+    "VS Malik",
+    "WA Mota",
+    "WP Saha",
+    "YA Abdulla",
+    "Yuvraj Singh"
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "team": "Gujarat Titans",
+  "seasons": [
+    {
+      "season": "2022",
+      "matches": 16,
+      "wins": 24,
+      "losses": 8,
+      "tied_nr": 0
+    },
+    {
+      "season": "2023",
+      "matches": 17,
+      "wins": 22,
+      "losses": 12,
+      "tied_nr": 0
+    },
+    {
+      "season": "2024",
+      "matches": 12,
+      "wins": 10,
+      "losses": 14,
+      "tied_nr": 0
+    },
+    {
+      "season": "2025",
+      "matches": 15,
+      "wins": 18,
+      "losses": 12,
+      "tied_nr": 0
+    },
+    {
+      "season": "2026",
+      "matches": 17,
+      "wins": 20,
+      "losses": 14,
+      "tied_nr": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 10,
+      "wins": 6,
+      "losses": 4,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 8,
+      "wins": 5,
+      "losses": 3,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 6,
+      "wins": 4,
+      "losses": 2,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 8,
+      "wins": 5,
+      "losses": 3,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 9,
+      "wins": 5,
+      "losses": 4,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 8,
+      "wins": 4,
+      "losses": 4,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 11,
+      "wins": 8,
+      "losses": 3,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 3,
+      "wins": 2,
+      "losses": 1,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 7,
+      "wins": 2,
+      "losses": 5,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 7,
+      "wins": 6,
+      "losses": 1,
+      "tied_nr": 0
+    }
+  ],
+  "roster": [
+    "A Manohar",
+    "AS Joseph",
+    "Arshad Khan",
+    "Ashok Sharma",
+    "Azmatullah Omarzai",
+    "B Sai Sudharsan",
+    "BKG Mendis",
+    "BR Sharath",
+    "DA Miller",
+    "DG Nalkande",
+    "G Coetzee",
+    "GD Phillips",
+    "HH Pandya",
+    "I Sharma",
+    "J Little",
+    "J Yadav",
+    "JC Buttler",
+    "JO Holder",
+    "K Khejroliya",
+    "K Rabada",
+    "KS Williamson",
+    "Karim Janat",
+    "Kartik Tyagi",
+    "Kumar Kushagra",
+    "LH Ferguson",
+    "M Prasidh Krishna",
+    "M Shahrukh Khan",
+    "MD Shanaka",
+    "MJ Suthar",
+    "MM Sharma",
+    "MS Wade",
+    "Mohammed Shami",
+    "Mohammed Siraj",
+    "N Sindhu",
+    "Noor Ahmad",
+    "PJ Sangwan",
+    "R Sai Kishore",
+    "R Tewatia",
+    "Rashid Khan",
+    "S Sandeep Warrier",
+    "SE Rutherford",
+    "SH Johnson",
+    "Shubman Gill",
+    "UT Yadav",
+    "V Shankar",
+    "VR Aaron",
+    "WP Saha",
+    "Washington Sundar",
+    "Yash Dayal"
+  ]
+}

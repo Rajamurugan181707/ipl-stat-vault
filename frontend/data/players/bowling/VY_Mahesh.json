@@ -1,0 +1,109 @@
+{
+  "name": "VY Mahesh",
+  "overall": {
+    "wickets": 21,
+    "matches": 17,
+    "runs_conceded": 499,
+    "balls": 339,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 11,
+      "wickets": 16,
+      "runs_conceded": 370,
+      "balls": 253
+    },
+    {
+      "season": "2009",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 25,
+      "balls": 12
+    },
+    {
+      "season": "2009/10",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 23,
+      "balls": 18
+    },
+    {
+      "season": "2012",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 81,
+      "balls": 56
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 7,
+      "runs_conceded": 69,
+      "balls": 48
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 106,
+      "balls": 61
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 98,
+      "balls": 66
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 71,
+      "balls": 48
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 45,
+      "balls": 30
+    },
+    {
+      "opponent": "Pune Warriors",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 22,
+      "balls": 14
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 35,
+      "balls": 24
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 53,
+      "balls": 48
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 16
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Y Gnaneswara Rao",
+  "overall": {
+    "runs": 19,
+    "matches": 1,
+    "fours": 3,
+    "sixes": 0,
+    "balls": 17,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2011",
+      "runs": 19,
+      "matches": 1,
+      "fours": 3,
+      "sixes": 0,
+      "balls": 17,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 19,
+      "matches": 1,
+      "balls": 17,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "DJ Bravo"
+    }
+  ]
+}

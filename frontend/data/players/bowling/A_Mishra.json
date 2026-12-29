@@ -1,0 +1,261 @@
+{
+  "name": "A Mishra",
+  "overall": {
+    "wickets": 174,
+    "matches": 162,
+    "runs_conceded": 4145,
+    "balls": 3371,
+    "four_w": 4,
+    "five_w": 1
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 6,
+      "wickets": 11,
+      "runs_conceded": 138,
+      "balls": 119
+    },
+    {
+      "season": "2009",
+      "matches": 11,
+      "wickets": 14,
+      "runs_conceded": 294,
+      "balls": 253
+    },
+    {
+      "season": "2009/10",
+      "matches": 14,
+      "wickets": 17,
+      "runs_conceded": 363,
+      "balls": 318
+    },
+    {
+      "season": "2011",
+      "matches": 14,
+      "wickets": 19,
+      "runs_conceded": 358,
+      "balls": 320
+    },
+    {
+      "season": "2012",
+      "matches": 14,
+      "wickets": 13,
+      "runs_conceded": 377,
+      "balls": 282
+    },
+    {
+      "season": "2013",
+      "matches": 17,
+      "wickets": 21,
+      "runs_conceded": 394,
+      "balls": 372
+    },
+    {
+      "season": "2014",
+      "matches": 10,
+      "wickets": 7,
+      "runs_conceded": 340,
+      "balls": 225
+    },
+    {
+      "season": "2015",
+      "matches": 12,
+      "wickets": 9,
+      "runs_conceded": 310,
+      "balls": 241
+    },
+    {
+      "season": "2016",
+      "matches": 14,
+      "wickets": 13,
+      "runs_conceded": 344,
+      "balls": 276
+    },
+    {
+      "season": "2017",
+      "matches": 14,
+      "wickets": 10,
+      "runs_conceded": 343,
+      "balls": 233
+    },
+    {
+      "season": "2018",
+      "matches": 10,
+      "wickets": 12,
+      "runs_conceded": 264,
+      "balls": 222
+    },
+    {
+      "season": "2019",
+      "matches": 11,
+      "wickets": 11,
+      "runs_conceded": 270,
+      "balls": 240
+    },
+    {
+      "season": "2020/21",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 72,
+      "balls": 60
+    },
+    {
+      "season": "2021",
+      "matches": 4,
+      "wickets": 6,
+      "runs_conceded": 109,
+      "balls": 84
+    },
+    {
+      "season": "2023",
+      "matches": 7,
+      "wickets": 7,
+      "runs_conceded": 149,
+      "balls": 114
+    },
+    {
+      "season": "2024",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 20,
+      "balls": 12
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 21,
+      "wickets": 31,
+      "runs_conceded": 518,
+      "balls": 444
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 22,
+      "wickets": 25,
+      "runs_conceded": 637,
+      "balls": 504
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 20,
+      "wickets": 22,
+      "runs_conceded": 521,
+      "balls": 396
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 18,
+      "wickets": 19,
+      "runs_conceded": 496,
+      "balls": 366
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 20,
+      "wickets": 17,
+      "runs_conceded": 482,
+      "balls": 420
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 16,
+      "wickets": 13,
+      "runs_conceded": 401,
+      "balls": 339
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 14,
+      "wickets": 12,
+      "runs_conceded": 350,
+      "balls": 288
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 6,
+      "wickets": 11,
+      "runs_conceded": 147,
+      "balls": 132
+    },
+    {
+      "opponent": "Pune Warriors",
+      "matches": 6,
+      "wickets": 10,
+      "runs_conceded": 135,
+      "balls": 128
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 8,
+      "wickets": 6,
+      "runs_conceded": 243,
+      "balls": 174
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 37,
+      "balls": 36
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 96,
+      "balls": 60
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 38,
+      "balls": 36
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 12,
+      "balls": 24
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 9,
+      "balls": 12
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 23,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 102
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 28
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 26
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 14
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 4
+    }
+  ]
+}

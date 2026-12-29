@@ -1,0 +1,176 @@
+{
+  "name": "AB Dinda",
+  "overall": {
+    "wickets": 69,
+    "matches": 75,
+    "runs_conceded": 2073,
+    "balls": 1516,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 12,
+      "wickets": 9,
+      "runs_conceded": 260,
+      "balls": 234
+    },
+    {
+      "season": "2009",
+      "matches": 8,
+      "wickets": 4,
+      "runs_conceded": 193,
+      "balls": 144
+    },
+    {
+      "season": "2009/10",
+      "matches": 7,
+      "wickets": 9,
+      "runs_conceded": 152,
+      "balls": 139
+    },
+    {
+      "season": "2011",
+      "matches": 5,
+      "wickets": 5,
+      "runs_conceded": 152,
+      "balls": 102
+    },
+    {
+      "season": "2012",
+      "matches": 7,
+      "wickets": 9,
+      "runs_conceded": 169,
+      "balls": 144
+    },
+    {
+      "season": "2013",
+      "matches": 13,
+      "wickets": 16,
+      "runs_conceded": 465,
+      "balls": 294
+    },
+    {
+      "season": "2014",
+      "matches": 9,
+      "wickets": 5,
+      "runs_conceded": 270,
+      "balls": 186
+    },
+    {
+      "season": "2015",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 62,
+      "balls": 30
+    },
+    {
+      "season": "2016",
+      "matches": 9,
+      "wickets": 11,
+      "runs_conceded": 231,
+      "balls": 183
+    },
+    {
+      "season": "2017",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 119,
+      "balls": 60
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 13,
+      "wickets": 13,
+      "runs_conceded": 382,
+      "balls": 270
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 10,
+      "wickets": 12,
+      "runs_conceded": 299,
+      "balls": 216
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 8,
+      "wickets": 10,
+      "runs_conceded": 234,
+      "balls": 169
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 6,
+      "wickets": 7,
+      "runs_conceded": 165,
+      "balls": 132
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 12,
+      "wickets": 7,
+      "runs_conceded": 278,
+      "balls": 204
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 4,
+      "wickets": 6,
+      "runs_conceded": 108,
+      "balls": 84
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 9,
+      "wickets": 5,
+      "runs_conceded": 226,
+      "balls": 189
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 7,
+      "wickets": 4,
+      "runs_conceded": 194,
+      "balls": 138
+    },
+    {
+      "opponent": "Pune Warriors",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 42,
+      "balls": 24
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 40,
+      "balls": 24
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 105,
+      "balls": 66
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 52
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 14
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3
+    }
+  ]
+}

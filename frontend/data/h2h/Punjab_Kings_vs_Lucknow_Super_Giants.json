@@ -1,0 +1,94 @@
+{
+  "team1": "Lucknow Super Giants",
+  "team2": "Punjab Kings",
+  "total_matches": 8,
+  "t1_wins": 3,
+  "t2_wins": 5,
+  "draws": 0,
+  "t1_avg": 191.8,
+  "t2_avg": 192.5,
+  "t1_max": 257,
+  "t2_max": 254,
+  "matches_list": [
+    {
+      "id": 1529311,
+      "season": "2026",
+      "date": "2026-05-23",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1529272,
+      "season": "2026",
+      "date": "2026-04-19",
+      "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 54,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473491,
+      "season": "2025",
+      "date": "2025-05-04",
+      "venue": "Himachal Pradesh Cricket Association Stadium, Dharamsala",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 37,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473450,
+      "season": "2025",
+      "date": "2025-04-01",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1422129,
+      "season": "2024",
+      "date": "2024-03-30",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": 21,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359512,
+      "season": "2023",
+      "date": "2023-04-28",
+      "venue": "Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": 56,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359495,
+      "season": "2023",
+      "date": "2023-04-15",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 2
+    },
+    {
+      "id": 1304088,
+      "season": "2022",
+      "date": "2022-04-29",
+      "venue": "Maharashtra Cricket Association Stadium, Pune",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": 20,
+      "outcome_by_wickets": null
+    }
+  ]
+}

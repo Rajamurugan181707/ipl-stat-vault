@@ -1,0 +1,81 @@
+{
+  "name": "S Randiv",
+  "overall": {
+    "wickets": 6,
+    "matches": 8,
+    "runs_conceded": 223,
+    "balls": 174,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2011",
+      "matches": 8,
+      "wickets": 6,
+      "runs_conceded": 223,
+      "balls": 174
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 24,
+      "balls": 24
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 32,
+      "balls": 24
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 31,
+      "balls": 18
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 47,
+      "balls": 36
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 32,
+      "balls": 24
+    },
+    {
+      "opponent": "Pune Warriors",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 23,
+      "balls": 24
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 34,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 4
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2
+    }
+  ]
+}

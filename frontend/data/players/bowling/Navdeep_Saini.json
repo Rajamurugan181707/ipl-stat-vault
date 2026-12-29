@@ -1,0 +1,137 @@
+{
+  "name": "Navdeep Saini",
+  "overall": {
+    "wickets": 24,
+    "matches": 32,
+    "runs_conceded": 983,
+    "balls": 670,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "matches": 13,
+      "wickets": 11,
+      "runs_conceded": 397,
+      "balls": 288
+    },
+    {
+      "season": "2020/21",
+      "matches": 13,
+      "wickets": 7,
+      "runs_conceded": 385,
+      "balls": 280
+    },
+    {
+      "season": "2021",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 52,
+      "balls": 24
+    },
+    {
+      "season": "2022",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 72,
+      "balls": 36
+    },
+    {
+      "season": "2023",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 40,
+      "balls": 24
+    },
+    {
+      "season": "2026",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 37,
+      "balls": 18
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 4,
+      "wickets": 5,
+      "runs_conceded": 125,
+      "balls": 82
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 4,
+      "wickets": 5,
+      "runs_conceded": 105,
+      "balls": 84
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 40,
+      "balls": 24
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 159,
+      "balls": 90
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 116,
+      "balls": 66
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 114,
+      "balls": 96
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 36,
+      "balls": 18
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 114,
+      "balls": 78
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 6,
+      "wickets": 1,
+      "runs_conceded": 137,
+      "balls": 114
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 37,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 20
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 4
+    }
+  ]
+}

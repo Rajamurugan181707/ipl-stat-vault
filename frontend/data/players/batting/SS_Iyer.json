@@ -1,0 +1,275 @@
+{
+  "name": "SS Iyer",
+  "overall": {
+    "runs": 4233,
+    "matches": 144,
+    "fours": 354,
+    "sixes": 182,
+    "balls": 3095,
+    "dismissals": 118,
+    "fifties": 32,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2015",
+      "runs": 439,
+      "matches": 14,
+      "fours": 41,
+      "sixes": 21,
+      "balls": 342,
+      "dismissals": 13,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 30,
+      "matches": 6,
+      "fours": 2,
+      "sixes": 1,
+      "balls": 43,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 338,
+      "matches": 12,
+      "fours": 36,
+      "sixes": 10,
+      "balls": 243,
+      "dismissals": 10,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 411,
+      "matches": 13,
+      "fours": 29,
+      "sixes": 21,
+      "balls": 310,
+      "dismissals": 10,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 467,
+      "matches": 16,
+      "fours": 42,
+      "sixes": 14,
+      "balls": 388,
+      "dismissals": 16,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 519,
+      "matches": 17,
+      "fours": 40,
+      "sixes": 16,
+      "balls": 421,
+      "dismissals": 15,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 175,
+      "matches": 8,
+      "fours": 7,
+      "sixes": 5,
+      "balls": 171,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 401,
+      "matches": 14,
+      "fours": 41,
+      "sixes": 11,
+      "balls": 298,
+      "dismissals": 13,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 351,
+      "matches": 14,
+      "fours": 34,
+      "sixes": 14,
+      "balls": 239,
+      "dismissals": 9,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 604,
+      "matches": 17,
+      "fours": 43,
+      "sixes": 39,
+      "balls": 345,
+      "dismissals": 12,
+      "fifties": 6,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 498,
+      "matches": 13,
+      "fours": 39,
+      "sixes": 30,
+      "balls": 295,
+      "dismissals": 9,
+      "fifties": 5,
+      "hundreds": 1
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 641,
+      "matches": 21,
+      "balls": 469,
+      "dismissals": 15
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 571,
+      "matches": 22,
+      "balls": 428,
+      "dismissals": 17
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 485,
+      "matches": 16,
+      "balls": 323,
+      "dismissals": 13
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 436,
+      "matches": 14,
+      "balls": 331,
+      "dismissals": 14
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 421,
+      "matches": 16,
+      "balls": 349,
+      "dismissals": 14
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 330,
+      "matches": 7,
+      "balls": 210,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 320,
+      "matches": 8,
+      "balls": 203,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 304,
+      "matches": 12,
+      "balls": 256,
+      "dismissals": 12
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 298,
+      "matches": 11,
+      "balls": 245,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 146,
+      "matches": 4,
+      "balls": 89,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 110,
+      "matches": 2,
+      "balls": 65,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 106,
+      "matches": 7,
+      "balls": 88,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 54,
+      "matches": 2,
+      "balls": 25,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 8,
+      "matches": 1,
+      "balls": 10,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 3,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 85,
+      "bowler": "MM Sharma"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 17,
+      "bowler": "Basil Thampi"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 7,
+      "bowler": "NM Coulter-Nile"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 4,
+      "bowler": "RA Jadeja"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 4,
+      "bowler": "SP Narine"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2,
+      "bowler": "Sandeep Sharma"
+    }
+  ]
+}

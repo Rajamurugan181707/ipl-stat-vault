@@ -1,0 +1,114 @@
+{
+  "team1": "Chennai Super Kings",
+  "team2": "Gujarat Titans",
+  "total_matches": 10,
+  "t1_wins": 4,
+  "t2_wins": 6,
+  "draws": 0,
+  "t1_avg": 175.3,
+  "t2_avg": 177.2,
+  "t1_max": 230,
+  "t2_max": 231,
+  "matches_list": [
+    {
+      "id": 1529309,
+      "season": "2026",
+      "date": "2026-05-21",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": 89,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1529280,
+      "season": "2026",
+      "date": "2026-04-26",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1473504,
+      "season": "2025",
+      "date": "2025-05-25",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 83,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1426297,
+      "season": "2024",
+      "date": "2024-05-10",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": 35,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1422125,
+      "season": "2024",
+      "date": "2024-03-26",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 63,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1370353,
+      "season": "2023",
+      "date": "2023-05-29",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1370350,
+      "season": "2023",
+      "date": "2023-05-23",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 15,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359475,
+      "season": "2023",
+      "date": "2023-03-31",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1304108,
+      "season": "2022",
+      "date": "2022-05-15",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1304075,
+      "season": "2022",
+      "date": "2022-04-17",
+      "venue": "Maharashtra Cricket Association Stadium, Pune",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    }
+  ]
+}

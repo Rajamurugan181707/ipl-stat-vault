@@ -1,0 +1,49 @@
+{
+  "name": "JJ van der Wath",
+  "overall": {
+    "wickets": 3,
+    "matches": 3,
+    "runs_conceded": 129,
+    "balls": 72,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2011",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 129,
+      "balls": 72
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 49,
+      "balls": 24
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 30,
+      "balls": 24
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 50,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3
+    }
+  ]
+}

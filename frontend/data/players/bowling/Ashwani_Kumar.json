@@ -1,0 +1,85 @@
+{
+  "name": "Ashwani Kumar",
+  "overall": {
+    "wickets": 17,
+    "matches": 10,
+    "runs_conceded": 334,
+    "balls": 183,
+    "four_w": 2,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2025",
+      "matches": 7,
+      "wickets": 11,
+      "runs_conceded": 232,
+      "balls": 123
+    },
+    {
+      "season": "2026",
+      "matches": 3,
+      "wickets": 6,
+      "runs_conceded": 102,
+      "balls": 60
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 3,
+      "wickets": 7,
+      "runs_conceded": 80,
+      "balls": 69
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 4,
+      "runs_conceded": 24,
+      "balls": 18
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 79,
+      "balls": 36
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 71,
+      "balls": 30
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 39,
+      "balls": 18
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 41,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 14
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "name": "Akash Deep",
+  "overall": {
+    "wickets": 10,
+    "matches": 14,
+    "runs_conceded": 548,
+    "balls": 278,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "matches": 5,
+      "wickets": 5,
+      "runs_conceded": 205,
+      "balls": 113
+    },
+    {
+      "season": "2023",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 59,
+      "balls": 30
+    },
+    {
+      "season": "2024",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 55,
+      "balls": 21
+    },
+    {
+      "season": "2025",
+      "matches": 6,
+      "wickets": 3,
+      "runs_conceded": 229,
+      "balls": 114
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 3,
+      "wickets": 5,
+      "runs_conceded": 130,
+      "balls": 59
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 150,
+      "balls": 87
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 38,
+      "balls": 18
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 33,
+      "balls": 18
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 44,
+      "balls": 24
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 82,
+      "balls": 42
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 71,
+      "balls": 30
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 7
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

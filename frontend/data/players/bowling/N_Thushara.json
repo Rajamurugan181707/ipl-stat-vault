@@ -1,0 +1,78 @@
+{
+  "name": "N Thushara",
+  "overall": {
+    "wickets": 9,
+    "matches": 8,
+    "runs_conceded": 283,
+    "balls": 180,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "matches": 7,
+      "wickets": 8,
+      "runs_conceded": 257,
+      "balls": 156
+    },
+    {
+      "season": "2025",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 26,
+      "balls": 24
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 3,
+      "wickets": 5,
+      "runs_conceded": 84,
+      "balls": 72
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 4,
+      "runs_conceded": 73,
+      "balls": 42
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 42,
+      "balls": 24
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 28,
+      "balls": 18
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 56,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

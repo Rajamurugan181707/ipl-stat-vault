@@ -1,0 +1,42 @@
+{
+  "name": "BJ Haddin",
+  "overall": {
+    "runs": 18,
+    "matches": 1,
+    "fours": 2,
+    "sixes": 1,
+    "balls": 11,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2011",
+      "runs": 18,
+      "matches": 1,
+      "fours": 2,
+      "sixes": 1,
+      "balls": 11,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 18,
+      "matches": 1,
+      "balls": 11,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "J Syed Mohammad"
+    }
+  ]
+}

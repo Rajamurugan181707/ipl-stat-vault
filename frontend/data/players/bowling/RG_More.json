@@ -1,0 +1,42 @@
+{
+  "name": "RG More",
+  "overall": {
+    "wickets": 1,
+    "matches": 2,
+    "runs_conceded": 59,
+    "balls": 35,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2015",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 59,
+      "balls": 35
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 31,
+      "balls": 23
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 28,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 1
+    }
+  ]
+}

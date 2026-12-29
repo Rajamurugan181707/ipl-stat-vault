@@ -1,0 +1,84 @@
+{
+  "name": "R Sai Kishore",
+  "overall": {
+    "runs": 18,
+    "matches": 4,
+    "fours": 0,
+    "sixes": 2,
+    "balls": 16,
+    "dismissals": 3,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "runs": 13,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 2,
+      "balls": 6,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 5,
+      "matches": 3,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 10,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 13,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 3,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 1,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 1,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "bowled",
+      "count": 2,
+      "bowler": "Rasikh Salam"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "PVSN Raju"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "A Kamboj"
+    }
+  ]
+}

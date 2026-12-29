@@ -1,0 +1,87 @@
+{
+  "name": "Salman Butt",
+  "overall": {
+    "runs": 193,
+    "matches": 7,
+    "fours": 30,
+    "sixes": 2,
+    "balls": 161,
+    "dismissals": 7,
+    "fifties": 1,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 193,
+      "matches": 7,
+      "fours": 30,
+      "sixes": 2,
+      "balls": 161,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 73,
+      "matches": 1,
+      "balls": 54,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 48,
+      "matches": 1,
+      "balls": 44,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 31,
+      "matches": 2,
+      "balls": 27,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 24,
+      "matches": 1,
+      "balls": 19,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 13,
+      "matches": 1,
+      "balls": 13,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 4,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 4,
+      "bowler": "WPUJC Vaas"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "L Balaji"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "Sohail Tanvir"
+    }
+  ]
+}

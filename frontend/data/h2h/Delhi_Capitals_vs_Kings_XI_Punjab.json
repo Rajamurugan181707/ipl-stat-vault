@@ -1,0 +1,54 @@
+{
+  "team1": "Delhi Capitals",
+  "team2": "Kings XI Punjab",
+  "total_matches": 4,
+  "t1_wins": 1,
+  "t2_wins": 2,
+  "draws": 1,
+  "t1_avg": 160.5,
+  "t2_avg": 163.8,
+  "t1_max": 166,
+  "t2_max": 167,
+  "matches_list": [
+    {
+      "id": 1216546,
+      "season": "2020/21",
+      "date": "2020-10-20",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1216493,
+      "season": "2020/21",
+      "date": "2020-09-20",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": null,
+      "outcome_result": "tie",
+      "outcome_by_runs": null,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1178412,
+      "season": "2019",
+      "date": "2019-04-20",
+      "venue": "Arun Jaitley Stadium",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1175368,
+      "season": "2019",
+      "date": "2019-04-01",
+      "venue": "Punjab Cricket Association IS Bindra Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 14,
+      "outcome_by_wickets": null
+    }
+  ]
+}

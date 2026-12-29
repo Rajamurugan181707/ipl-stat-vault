@@ -1,0 +1,198 @@
+{
+  "name": "DJ Hussey",
+  "overall": {
+    "runs": 1322,
+    "matches": 61,
+    "fours": 90,
+    "sixes": 60,
+    "balls": 1075,
+    "dismissals": 46,
+    "fifties": 5,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 319,
+      "matches": 13,
+      "fours": 19,
+      "sixes": 17,
+      "balls": 259,
+      "dismissals": 11,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2009",
+      "runs": 98,
+      "matches": 4,
+      "fours": 7,
+      "sixes": 6,
+      "balls": 59,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 94,
+      "matches": 6,
+      "fours": 5,
+      "sixes": 5,
+      "balls": 86,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 64,
+      "matches": 8,
+      "fours": 3,
+      "sixes": 3,
+      "balls": 63,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 396,
+      "matches": 15,
+      "fours": 28,
+      "sixes": 17,
+      "balls": 305,
+      "dismissals": 10,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 235,
+      "matches": 11,
+      "fours": 20,
+      "sixes": 6,
+      "balls": 209,
+      "dismissals": 10,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 116,
+      "matches": 4,
+      "fours": 8,
+      "sixes": 6,
+      "balls": 94,
+      "dismissals": 2,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 250,
+      "matches": 6,
+      "balls": 167,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 205,
+      "matches": 8,
+      "balls": 158,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 203,
+      "matches": 9,
+      "balls": 155,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 146,
+      "matches": 7,
+      "balls": 139,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 125,
+      "matches": 7,
+      "balls": 108,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 98,
+      "matches": 5,
+      "balls": 70,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 90,
+      "matches": 5,
+      "balls": 100,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 82,
+      "matches": 8,
+      "balls": 73,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 72,
+      "matches": 2,
+      "balls": 57,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 30,
+      "matches": 3,
+      "balls": 33,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 21,
+      "matches": 1,
+      "balls": 15,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 32,
+      "bowler": "AA Noffke"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 9,
+      "bowler": "SK Trivedi"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 6,
+      "bowler": "A Kumble"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "R Ashwin"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "Iqbal Abdulla"
+    }
+  ]
+}

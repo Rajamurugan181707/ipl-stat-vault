@@ -1,0 +1,100 @@
+{
+  "name": "KC Cariappa",
+  "overall": {
+    "wickets": 8,
+    "matches": 11,
+    "runs_conceded": 348,
+    "balls": 216,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2015",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 28,
+      "balls": 12
+    },
+    {
+      "season": "2016",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 159,
+      "balls": 102
+    },
+    {
+      "season": "2017",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 127,
+      "balls": 90
+    },
+    {
+      "season": "2019",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 34,
+      "balls": 12
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 99,
+      "balls": 48
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 39,
+      "balls": 42
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 60,
+      "balls": 42
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 114,
+      "balls": 60
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 36,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

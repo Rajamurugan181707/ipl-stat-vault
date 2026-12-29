@@ -1,0 +1,101 @@
+{
+  "name": "FH Allen",
+  "overall": {
+    "runs": 349,
+    "matches": 11,
+    "fours": 33,
+    "sixes": 28,
+    "balls": 163,
+    "dismissals": 10,
+    "fifties": 1,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "runs": 349,
+      "matches": 11,
+      "fours": 33,
+      "sixes": 28,
+      "balls": 163,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 1
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 120,
+      "matches": 2,
+      "balls": 60,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 93,
+      "matches": 1,
+      "balls": 35,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 57,
+      "matches": 2,
+      "balls": 20,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 45,
+      "matches": 2,
+      "balls": 22,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 18,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 9,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 6,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 1,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 7,
+      "bowler": "SN Thakur"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2,
+      "bowler": "DL Chahar"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "Harsh Dubey"
+    }
+  ]
+}

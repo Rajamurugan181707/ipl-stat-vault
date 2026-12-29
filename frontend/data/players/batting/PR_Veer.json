@@ -1,0 +1,68 @@
+{
+  "name": "PR Veer",
+  "overall": {
+    "runs": 90,
+    "matches": 5,
+    "fours": 10,
+    "sixes": 3,
+    "balls": 67,
+    "dismissals": 2,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "runs": 90,
+      "matches": 5,
+      "fours": 10,
+      "sixes": 3,
+      "balls": 67,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 43,
+      "matches": 1,
+      "balls": 29,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 30,
+      "matches": 2,
+      "balls": 22,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 11,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 6,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "PP Hinge"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "B Kumar"
+    }
+  ]
+}

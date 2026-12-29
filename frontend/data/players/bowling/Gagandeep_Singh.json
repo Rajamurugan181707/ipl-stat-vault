@@ -1,0 +1,53 @@
+{
+  "name": "Gagandeep Singh",
+  "overall": {
+    "wickets": 3,
+    "matches": 4,
+    "runs_conceded": 141,
+    "balls": 84,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 141,
+      "balls": 84
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 70,
+      "balls": 42
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 43,
+      "balls": 24
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 28,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 2
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

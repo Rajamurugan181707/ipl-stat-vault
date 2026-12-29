@@ -1,0 +1,95 @@
+{
+  "name": "Yudhvir Singh",
+  "overall": {
+    "wickets": 8,
+    "matches": 9,
+    "runs_conceded": 252,
+    "balls": 139,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 70,
+      "balls": 48
+    },
+    {
+      "season": "2024",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 52,
+      "balls": 24
+    },
+    {
+      "season": "2025",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 130,
+      "balls": 67
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 46,
+      "balls": 25
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 39,
+      "balls": 30
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 50,
+      "balls": 24
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 24,
+      "balls": 18
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 27,
+      "balls": 12
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 38,
+      "balls": 18
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 28,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "name": "Vijaykumar Vyshak",
+  "overall": {
+    "wickets": 26,
+    "matches": 25,
+    "runs_conceded": 906,
+    "balls": 519,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "matches": 7,
+      "wickets": 9,
+      "runs_conceded": 253,
+      "balls": 144
+    },
+    {
+      "season": "2024",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 142,
+      "balls": 87
+    },
+    {
+      "season": "2025",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 181,
+      "balls": 102
+    },
+    {
+      "season": "2026",
+      "matches": 9,
+      "wickets": 9,
+      "runs_conceded": 330,
+      "balls": 186
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 5,
+      "wickets": 8,
+      "runs_conceded": 156,
+      "balls": 111
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 5,
+      "wickets": 6,
+      "runs_conceded": 179,
+      "balls": 96
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 64,
+      "balls": 48
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 68,
+      "balls": 42
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 100,
+      "balls": 48
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 151,
+      "balls": 60
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 30,
+      "balls": 24
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 105,
+      "balls": 60
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 24,
+      "balls": 12
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 29,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 24
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    }
+  ]
+}

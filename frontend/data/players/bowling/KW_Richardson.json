@@ -1,0 +1,131 @@
+{
+  "name": "KW Richardson",
+  "overall": {
+    "wickets": 19,
+    "matches": 15,
+    "runs_conceded": 472,
+    "balls": 335,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 101,
+      "balls": 71
+    },
+    {
+      "season": "2014",
+      "matches": 7,
+      "wickets": 9,
+      "runs_conceded": 206,
+      "balls": 162
+    },
+    {
+      "season": "2016",
+      "matches": 4,
+      "wickets": 7,
+      "runs_conceded": 136,
+      "balls": 84
+    },
+    {
+      "season": "2021",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 29,
+      "balls": 18
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 98,
+      "balls": 72
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 2,
+      "wickets": 4,
+      "runs_conceded": 61,
+      "balls": 48
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 13,
+      "balls": 18
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 53,
+      "balls": 41
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 29,
+      "balls": 18
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 28,
+      "balls": 24
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 25,
+      "balls": 18
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 53,
+      "balls": 24
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 77,
+      "balls": 48
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 35,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 15
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "name": "AP Majumdar",
+  "overall": {
+    "runs": 87,
+    "matches": 4,
+    "fours": 7,
+    "sixes": 2,
+    "balls": 76,
+    "dismissals": 4,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2012",
+      "runs": 87,
+      "matches": 4,
+      "fours": 7,
+      "sixes": 2,
+      "balls": 76,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 39,
+      "matches": 2,
+      "balls": 28,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 31,
+      "matches": 1,
+      "balls": 26,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 17,
+      "matches": 1,
+      "balls": 22,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "Shakib Al Hasan"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "A Chandila"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "HV Patel"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "J Botha"
+    }
+  ]
+}

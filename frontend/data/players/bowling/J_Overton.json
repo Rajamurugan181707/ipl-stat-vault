@@ -1,0 +1,95 @@
+{
+  "name": "J Overton",
+  "overall": {
+    "wickets": 14,
+    "matches": 13,
+    "runs_conceded": 332,
+    "balls": 204,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2025",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 83,
+      "balls": 36
+    },
+    {
+      "season": "2026",
+      "matches": 10,
+      "wickets": 14,
+      "runs_conceded": 249,
+      "balls": 168
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 2,
+      "wickets": 5,
+      "runs_conceded": 23,
+      "balls": 30
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 37,
+      "balls": 24
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 60,
+      "balls": 36
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 66,
+      "balls": 48
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 42,
+      "balls": 18
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 44,
+      "balls": 18
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 32,
+      "balls": 18
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 28,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 11
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3
+    }
+  ]
+}

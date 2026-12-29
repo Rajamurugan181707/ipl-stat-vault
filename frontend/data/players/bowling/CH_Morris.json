@@ -1,0 +1,187 @@
+{
+  "name": "CH Morris",
+  "overall": {
+    "wickets": 96,
+    "matches": 81,
+    "runs_conceded": 2309,
+    "balls": 1726,
+    "four_w": 4,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "matches": 16,
+      "wickets": 15,
+      "runs_conceded": 401,
+      "balls": 300
+    },
+    {
+      "season": "2015",
+      "matches": 11,
+      "wickets": 14,
+      "runs_conceded": 325,
+      "balls": 258
+    },
+    {
+      "season": "2016",
+      "matches": 12,
+      "wickets": 13,
+      "runs_conceded": 308,
+      "balls": 264
+    },
+    {
+      "season": "2017",
+      "matches": 9,
+      "wickets": 12,
+      "runs_conceded": 240,
+      "balls": 186
+    },
+    {
+      "season": "2018",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 143,
+      "balls": 84
+    },
+    {
+      "season": "2019",
+      "matches": 9,
+      "wickets": 13,
+      "runs_conceded": 306,
+      "balls": 198
+    },
+    {
+      "season": "2020/21",
+      "matches": 9,
+      "wickets": 11,
+      "runs_conceded": 210,
+      "balls": 190
+    },
+    {
+      "season": "2021",
+      "matches": 11,
+      "wickets": 15,
+      "runs_conceded": 376,
+      "balls": 246
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 14,
+      "wickets": 20,
+      "runs_conceded": 371,
+      "balls": 312
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 11,
+      "wickets": 14,
+      "runs_conceded": 289,
+      "balls": 246
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 12,
+      "wickets": 12,
+      "runs_conceded": 313,
+      "balls": 234
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 6,
+      "wickets": 11,
+      "runs_conceded": 173,
+      "balls": 142
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 11,
+      "wickets": 10,
+      "runs_conceded": 367,
+      "balls": 234
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 10,
+      "wickets": 9,
+      "runs_conceded": 301,
+      "balls": 222
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 5,
+      "wickets": 6,
+      "runs_conceded": 169,
+      "balls": 108
+    },
+    {
+      "opponent": "Pune Warriors",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 46,
+      "balls": 42
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 67,
+      "balls": 48
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 48,
+      "balls": 36
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 88,
+      "balls": 48
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 12,
+      "balls": 12
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 19,
+      "balls": 12
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 46,
+      "balls": 30
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 66
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 22
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 6
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "team1": "Pune Warriors",
+  "team2": "Royal Challengers Bangalore",
+  "total_matches": 5,
+  "t1_wins": 0,
+  "t2_wins": 5,
+  "draws": 0,
+  "t1_avg": 155.6,
+  "t2_avg": 198.0,
+  "t1_max": 182,
+  "t2_max": 263,
+  "matches_list": [
+    {
+      "id": 598042,
+      "season": "2013",
+      "date": "2013-05-02",
+      "venue": "Subrata Roy Sahara Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 17,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598027,
+      "season": "2013",
+      "date": "2013-04-23",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 130,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548362,
+      "season": "2012",
+      "date": "2012-05-11",
+      "venue": "Subrata Roy Sahara Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 35,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548327,
+      "season": "2012",
+      "date": "2012-04-17",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 501232,
+      "season": "2011",
+      "date": "2011-04-29",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 26,
+      "outcome_by_wickets": null
+    }
+  ]
+}

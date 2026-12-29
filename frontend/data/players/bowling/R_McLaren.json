@@ -1,0 +1,102 @@
+{
+  "name": "R McLaren",
+  "overall": {
+    "wickets": 12,
+    "matches": 18,
+    "runs_conceded": 542,
+    "balls": 354,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2009/10",
+      "matches": 10,
+      "wickets": 4,
+      "runs_conceded": 270,
+      "balls": 204
+    },
+    {
+      "season": "2011",
+      "matches": 6,
+      "wickets": 5,
+      "runs_conceded": 178,
+      "balls": 108
+    },
+    {
+      "season": "2013",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 94,
+      "balls": 42
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 109,
+      "balls": 72
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 95,
+      "balls": 66
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 60,
+      "balls": 24
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 67,
+      "balls": 36
+    },
+    {
+      "opponent": "Pune Warriors",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 26,
+      "balls": 18
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 79,
+      "balls": 66
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 64,
+      "balls": 42
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 42,
+      "balls": 30
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 8
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 4
+    }
+  ]
+}

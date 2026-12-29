@@ -1,0 +1,141 @@
+{
+  "name": "J Yadav",
+  "overall": {
+    "wickets": 8,
+    "matches": 20,
+    "runs_conceded": 445,
+    "balls": 390,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2015",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 29,
+      "balls": 42
+    },
+    {
+      "season": "2016",
+      "matches": 5,
+      "wickets": 2,
+      "runs_conceded": 125,
+      "balls": 102
+    },
+    {
+      "season": "2017",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 42,
+      "balls": 36
+    },
+    {
+      "season": "2019",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 50,
+      "balls": 42
+    },
+    {
+      "season": "2020/21",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 43,
+      "balls": 42
+    },
+    {
+      "season": "2021",
+      "matches": 5,
+      "wickets": 2,
+      "runs_conceded": 130,
+      "balls": 102
+    },
+    {
+      "season": "2023",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 26,
+      "balls": 24
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 124,
+      "balls": 114
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 5,
+      "wickets": 2,
+      "runs_conceded": 130,
+      "balls": 108
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 33,
+      "balls": 30
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 23,
+      "balls": 24
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 10,
+      "balls": 12
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 25,
+      "balls": 24
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 54,
+      "balls": 30
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 20,
+      "balls": 24
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 26,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 4
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    }
+  ]
+}

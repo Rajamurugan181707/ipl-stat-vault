@@ -1,0 +1,486 @@
+{
+  "info": {
+    "id": 1359534,
+    "season": "2023",
+    "date": "2023-05-14",
+    "team1": "Royal Challengers Bangalore",
+    "team2": "Rajasthan Royals",
+    "venue": "Sawai Mansingh Stadium, Jaipur",
+    "city": "Jaipur",
+    "toss_winner": "Royal Challengers Bangalore",
+    "toss_decision": "bat",
+    "winner": "Royal Challengers Bangalore",
+    "outcome_by_runs": 112,
+    "outcome_by_wickets": null,
+    "outcome_result": null,
+    "player_of_match": "WD Parnell"
+  },
+  "squads": {
+    "Rajasthan Royals": [
+      "A Zampa",
+      "D Padikkal",
+      "Dhruv Jurel",
+      "JC Buttler",
+      "JE Root",
+      "KM Asif",
+      "R Ashwin",
+      "SO Hetmyer",
+      "SV Samson",
+      "Sandeep Sharma",
+      "YBK Jaiswal",
+      "YS Chahal"
+    ],
+    "Royal Challengers Bangalore": [
+      "Anuj Rawat",
+      "F du Plessis",
+      "GJ Maxwell",
+      "HV Patel",
+      "KD Karthik",
+      "KV Sharma",
+      "MG Bracewell",
+      "MK Lomror",
+      "Mohammed Siraj",
+      "Shahbaz Ahmed",
+      "V Kohli",
+      "WD Parnell"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "V Kohli",
+          "runs": 18,
+          "balls": 19,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c YBK Jaiswal b KM Asif",
+          "strike_rate": 94.74
+        },
+        {
+          "batter": "F du Plessis",
+          "runs": 55,
+          "balls": 44,
+          "fours": 3,
+          "sixes": 2,
+          "dismissal": "c YBK Jaiswal b KM Asif",
+          "strike_rate": 125.0
+        },
+        {
+          "batter": "GJ Maxwell",
+          "runs": 54,
+          "balls": 33,
+          "fours": 5,
+          "sixes": 3,
+          "dismissal": "b Sandeep Sharma",
+          "strike_rate": 163.64
+        },
+        {
+          "batter": "MK Lomror",
+          "runs": 1,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c Dhruv Jurel b A Zampa",
+          "strike_rate": 50.0
+        },
+        {
+          "batter": "KD Karthik",
+          "runs": 0,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "lbw b A Zampa",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "MG Bracewell",
+          "runs": 9,
+          "balls": 9,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 100.0
+        },
+        {
+          "batter": "Anuj Rawat",
+          "runs": 29,
+          "balls": 11,
+          "fours": 3,
+          "sixes": 2,
+          "dismissal": "not out",
+          "strike_rate": 263.64
+        }
+      ],
+      "2": [
+        {
+          "batter": "YBK Jaiswal",
+          "runs": 0,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c V Kohli b Mohammed Siraj",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "SV Samson",
+          "runs": 4,
+          "balls": 5,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c Anuj Rawat b WD Parnell",
+          "strike_rate": 80.0
+        },
+        {
+          "batter": "JC Buttler",
+          "runs": 0,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c Mohammed Siraj b WD Parnell",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "JE Root",
+          "runs": 10,
+          "balls": 15,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "lbw b WD Parnell",
+          "strike_rate": 66.67
+        },
+        {
+          "batter": "D Padikkal",
+          "runs": 4,
+          "balls": 4,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c Mohammed Siraj b MG Bracewell",
+          "strike_rate": 100.0
+        },
+        {
+          "batter": "SO Hetmyer",
+          "runs": 35,
+          "balls": 19,
+          "fours": 1,
+          "sixes": 4,
+          "dismissal": "c MG Bracewell b GJ Maxwell",
+          "strike_rate": 184.21
+        },
+        {
+          "batter": "Dhruv Jurel",
+          "runs": 1,
+          "balls": 7,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c MK Lomror b MG Bracewell",
+          "strike_rate": 14.29
+        },
+        {
+          "batter": "A Zampa",
+          "runs": 2,
+          "balls": 6,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "b KV Sharma",
+          "strike_rate": 33.33
+        },
+        {
+          "batter": "Sandeep Sharma",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "KM Asif",
+          "runs": 0,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c V Kohli b KV Sharma",
+          "strike_rate": 0.0
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "Sandeep Sharma",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 34,
+          "wickets": 1,
+          "economy": 8.5
+        },
+        {
+          "bowler": "A Zampa",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 25,
+          "wickets": 2,
+          "economy": 6.25
+        },
+        {
+          "bowler": "YS Chahal",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 37,
+          "wickets": 0,
+          "economy": 9.25
+        },
+        {
+          "bowler": "R Ashwin",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 33,
+          "wickets": 0,
+          "economy": 8.25
+        },
+        {
+          "bowler": "KM Asif",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 42,
+          "wickets": 2,
+          "economy": 10.5
+        }
+      ],
+      "2": [
+        {
+          "bowler": "Mohammed Siraj",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 10,
+          "wickets": 1,
+          "economy": 5.0
+        },
+        {
+          "bowler": "WD Parnell",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 10,
+          "wickets": 3,
+          "economy": 3.33
+        },
+        {
+          "bowler": "MG Bracewell",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 16,
+          "wickets": 2,
+          "economy": 5.33
+        },
+        {
+          "bowler": "KV Sharma",
+          "overs": "1.3",
+          "maidens": 0,
+          "runs": 19,
+          "wickets": 2,
+          "economy": 12.67
+        },
+        {
+          "bowler": "GJ Maxwell",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 3,
+          "wickets": 1,
+          "economy": 3.0
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 5,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 0,
+        "penalty": 0,
+        "total": 5
+      },
+      "2": {
+        "wides": 2,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 1,
+        "penalty": 0,
+        "total": 3
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 171,
+        "wickets": 5,
+        "overs": "20.0"
+      },
+      "2": {
+        "runs": 59,
+        "wickets": 10,
+        "overs": "10.3"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 9,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 12,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 17,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 29,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 34,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 42,
+        "wickets": 0
+      },
+      {
+        "over": 7,
+        "runs": 50,
+        "wickets": 1
+      },
+      {
+        "over": 8,
+        "runs": 61,
+        "wickets": 1
+      },
+      {
+        "over": 9,
+        "runs": 71,
+        "wickets": 1
+      },
+      {
+        "over": 10,
+        "runs": 78,
+        "wickets": 1
+      },
+      {
+        "over": 11,
+        "runs": 81,
+        "wickets": 1
+      },
+      {
+        "over": 12,
+        "runs": 86,
+        "wickets": 1
+      },
+      {
+        "over": 13,
+        "runs": 98,
+        "wickets": 1
+      },
+      {
+        "over": 14,
+        "runs": 107,
+        "wickets": 1
+      },
+      {
+        "over": 15,
+        "runs": 120,
+        "wickets": 2
+      },
+      {
+        "over": 16,
+        "runs": 123,
+        "wickets": 4
+      },
+      {
+        "over": 17,
+        "runs": 135,
+        "wickets": 4
+      },
+      {
+        "over": 18,
+        "runs": 143,
+        "wickets": 5
+      },
+      {
+        "over": 19,
+        "runs": 153,
+        "wickets": 5
+      },
+      {
+        "over": 20,
+        "runs": 171,
+        "wickets": 5
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 5,
+        "wickets": 1
+      },
+      {
+        "over": 2,
+        "runs": 11,
+        "wickets": 3
+      },
+      {
+        "over": 3,
+        "runs": 16,
+        "wickets": 3
+      },
+      {
+        "over": 4,
+        "runs": 19,
+        "wickets": 3
+      },
+      {
+        "over": 5,
+        "runs": 26,
+        "wickets": 4
+      },
+      {
+        "over": 6,
+        "runs": 28,
+        "wickets": 5
+      },
+      {
+        "over": 7,
+        "runs": 31,
+        "wickets": 6
+      },
+      {
+        "over": 8,
+        "runs": 50,
+        "wickets": 7
+      },
+      {
+        "over": 9,
+        "runs": 56,
+        "wickets": 7
+      },
+      {
+        "over": 10,
+        "runs": 59,
+        "wickets": 8
+      },
+      {
+        "over": 11,
+        "runs": 59,
+        "wickets": 10
+      }
+    ]
+  }
+}

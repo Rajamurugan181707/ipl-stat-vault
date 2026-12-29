@@ -1,0 +1,114 @@
+{
+  "team1": "Deccan Chargers",
+  "team2": "Mumbai Indians",
+  "total_matches": 10,
+  "t1_wins": 4,
+  "t2_wins": 6,
+  "draws": 0,
+  "t1_avg": 137.5,
+  "t2_avg": 150.4,
+  "t1_max": 168,
+  "t2_max": 178,
+  "matches_list": [
+    {
+      "id": 548346,
+      "season": "2012",
+      "date": "2012-04-29",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 548314,
+      "season": "2012",
+      "date": "2012-04-09",
+      "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 501256,
+      "season": "2011",
+      "date": "2011-05-14",
+      "venue": "Wankhede Stadium",
+      "winner": "Deccan Chargers",
+      "outcome_result": null,
+      "outcome_by_runs": 10,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501224,
+      "season": "2011",
+      "date": "2011-04-24",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 37,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419138,
+      "season": "2009/10",
+      "date": "2010-04-03",
+      "venue": "Brabourne Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 63,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419130,
+      "season": "2009/10",
+      "date": "2010-03-28",
+      "venue": "Dr DY Patil Sports Academy",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 41,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392212,
+      "season": "2009",
+      "date": "2009-05-06",
+      "venue": "SuperSport Park",
+      "winner": "Deccan Chargers",
+      "outcome_result": null,
+      "outcome_by_runs": 19,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392192,
+      "season": "2009",
+      "date": "2009-04-25",
+      "venue": "Kingsmead",
+      "winner": "Deccan Chargers",
+      "outcome_result": null,
+      "outcome_by_runs": 12,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 336024,
+      "season": "2007/08",
+      "date": "2008-05-18",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 25,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 335994,
+      "season": "2007/08",
+      "date": "2008-04-27",
+      "venue": "Dr DY Patil Sports Academy",
+      "winner": "Deccan Chargers",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 10
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "name": "M Ashwin",
+  "overall": {
+    "wickets": 35,
+    "matches": 44,
+    "runs_conceded": 1162,
+    "balls": 870,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "matches": 10,
+      "wickets": 7,
+      "runs_conceded": 241,
+      "balls": 171
+    },
+    {
+      "season": "2018",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 53,
+      "balls": 42
+    },
+    {
+      "season": "2019",
+      "matches": 10,
+      "wickets": 5,
+      "runs_conceded": 255,
+      "balls": 204
+    },
+    {
+      "season": "2020/21",
+      "matches": 9,
+      "wickets": 10,
+      "runs_conceded": 235,
+      "balls": 189
+    },
+    {
+      "season": "2021",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 97,
+      "balls": 66
+    },
+    {
+      "season": "2022",
+      "matches": 8,
+      "wickets": 9,
+      "runs_conceded": 228,
+      "balls": 174
+    },
+    {
+      "season": "2023",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 53,
+      "balls": 24
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 7,
+      "wickets": 7,
+      "runs_conceded": 192,
+      "balls": 132
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 6,
+      "wickets": 6,
+      "runs_conceded": 154,
+      "balls": 120
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 158,
+      "balls": 99
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 94,
+      "balls": 81
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 36,
+      "balls": 24
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 97,
+      "balls": 84
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 5,
+      "wickets": 2,
+      "runs_conceded": 129,
+      "balls": 96
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 29,
+      "balls": 24
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 53,
+      "balls": 42
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 5,
+      "wickets": 2,
+      "runs_conceded": 122,
+      "balls": 102
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 34,
+      "balls": 24
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 33,
+      "balls": 24
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 31,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 22
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 8
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

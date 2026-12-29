@@ -1,0 +1,124 @@
+{
+  "team1": "Delhi Capitals",
+  "team2": "Punjab Kings",
+  "total_matches": 11,
+  "t1_wins": 7,
+  "t2_wins": 3,
+  "draws": 1,
+  "t1_avg": 185.4,
+  "t2_avg": 178.5,
+  "t1_max": 264,
+  "t2_max": 265,
+  "matches_list": [
+    {
+      "id": 1529298,
+      "season": "2026",
+      "date": "2026-05-11",
+      "venue": "Himachal Pradesh Cricket Association Stadium, Dharamsala",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 1529278,
+      "season": "2026",
+      "date": "2026-04-25",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1485779,
+      "season": "2025",
+      "date": "2025-05-24",
+      "venue": "Sawai Mansingh Stadium, Jaipur",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1473495,
+      "season": "2025",
+      "date": "2025-05-08",
+      "venue": "Himachal Pradesh Cricket Association Stadium, Dharamsala",
+      "winner": null,
+      "outcome_result": "no result",
+      "outcome_by_runs": null,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1422120,
+      "season": "2024",
+      "date": "2024-03-23",
+      "venue": "Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1359538,
+      "season": "2023",
+      "date": "2023-05-17",
+      "venue": "Himachal Pradesh Cricket Association Stadium, Dharamsala",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 15,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359533,
+      "season": "2023",
+      "date": "2023-05-13",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 31,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304110,
+      "season": "2022",
+      "date": "2022-05-16",
+      "venue": "Dr DY Patil Sports Academy, Mumbai",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 17,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304078,
+      "season": "2022",
+      "date": "2022-04-20",
+      "venue": "Brabourne Stadium, Mumbai",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 1254086,
+      "season": "2021",
+      "date": "2021-05-02",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1254068,
+      "season": "2021",
+      "date": "2021-04-18",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    }
+  ]
+}

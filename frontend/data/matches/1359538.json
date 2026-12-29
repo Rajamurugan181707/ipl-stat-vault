@@ -1,0 +1,502 @@
+{
+  "info": {
+    "id": 1359538,
+    "season": "2023",
+    "date": "2023-05-17",
+    "team1": "Delhi Capitals",
+    "team2": "Punjab Kings",
+    "venue": "Himachal Pradesh Cricket Association Stadium, Dharamsala",
+    "city": "Dharamsala",
+    "toss_winner": "Punjab Kings",
+    "toss_decision": "field",
+    "winner": "Delhi Capitals",
+    "outcome_by_runs": 15,
+    "outcome_by_wickets": null,
+    "outcome_result": null,
+    "player_of_match": "RR Rossouw"
+  },
+  "squads": {
+    "Delhi Capitals": [
+      "A Nortje",
+      "AR Patel",
+      "Aman Hakim Khan",
+      "DA Warner",
+      "I Sharma",
+      "KK Ahmed",
+      "Kuldeep Yadav",
+      "Mukesh Kumar",
+      "PD Salt",
+      "PP Shaw",
+      "RR Rossouw",
+      "YV Dhull"
+    ],
+    "Punjab Kings": [
+      "Arshdeep Singh",
+      "Atharva Taide",
+      "Harpreet Brar",
+      "JM Sharma",
+      "K Rabada",
+      "LS Livingstone",
+      "M Shahrukh Khan",
+      "NT Ellis",
+      "P Simran Singh",
+      "RD Chahar",
+      "S Dhawan",
+      "SM Curran"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "DA Warner",
+          "runs": 46,
+          "balls": 31,
+          "fours": 5,
+          "sixes": 2,
+          "dismissal": "c S Dhawan b SM Curran",
+          "strike_rate": 148.39
+        },
+        {
+          "batter": "PP Shaw",
+          "runs": 54,
+          "balls": 38,
+          "fours": 7,
+          "sixes": 1,
+          "dismissal": "c Atharva Taide b SM Curran",
+          "strike_rate": 142.11
+        },
+        {
+          "batter": "RR Rossouw",
+          "runs": 82,
+          "balls": 37,
+          "fours": 6,
+          "sixes": 6,
+          "dismissal": "not out",
+          "strike_rate": 221.62
+        },
+        {
+          "batter": "PD Salt",
+          "runs": 26,
+          "balls": 14,
+          "fours": 2,
+          "sixes": 2,
+          "dismissal": "not out",
+          "strike_rate": 185.71
+        }
+      ],
+      "2": [
+        {
+          "batter": "P Simran Singh",
+          "runs": 22,
+          "balls": 19,
+          "fours": 4,
+          "sixes": 0,
+          "dismissal": "c YV Dhull b AR Patel",
+          "strike_rate": 115.79
+        },
+        {
+          "batter": "S Dhawan",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c Aman Hakim Khan b I Sharma",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "Atharva Taide",
+          "runs": 55,
+          "balls": 42,
+          "fours": 5,
+          "sixes": 2,
+          "dismissal": "retired out b Mukesh Kumar",
+          "strike_rate": 130.95
+        },
+        {
+          "batter": "LS Livingstone",
+          "runs": 94,
+          "balls": 48,
+          "fours": 5,
+          "sixes": 9,
+          "dismissal": "c AR Patel b I Sharma",
+          "strike_rate": 195.83
+        },
+        {
+          "batter": "JM Sharma",
+          "runs": 0,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c KK Ahmed b A Nortje",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "M Shahrukh Khan",
+          "runs": 6,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 1,
+          "dismissal": "c AR Patel b KK Ahmed",
+          "strike_rate": 200.0
+        },
+        {
+          "batter": "SM Curran",
+          "runs": 11,
+          "balls": 5,
+          "fours": 1,
+          "sixes": 1,
+          "dismissal": "b A Nortje",
+          "strike_rate": 220.0
+        },
+        {
+          "batter": "Harpreet Brar",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "run out (PD Salt, A Nortje)",
+          "strike_rate": 0.0
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "SM Curran",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 36,
+          "wickets": 2,
+          "economy": 9.0
+        },
+        {
+          "bowler": "K Rabada",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 36,
+          "wickets": 0,
+          "economy": 12.0
+        },
+        {
+          "bowler": "Arshdeep Singh",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 21,
+          "wickets": 0,
+          "economy": 10.5
+        },
+        {
+          "bowler": "NT Ellis",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 46,
+          "wickets": 0,
+          "economy": 11.5
+        },
+        {
+          "bowler": "RD Chahar",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 35,
+          "wickets": 0,
+          "economy": 8.75
+        },
+        {
+          "bowler": "Harpreet Brar",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 39,
+          "wickets": 0,
+          "economy": 13.0
+        }
+      ],
+      "2": [
+        {
+          "bowler": "KK Ahmed",
+          "overs": "3.0",
+          "maidens": 1,
+          "runs": 20,
+          "wickets": 1,
+          "economy": 6.67
+        },
+        {
+          "bowler": "I Sharma",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 36,
+          "wickets": 2,
+          "economy": 12.0
+        },
+        {
+          "bowler": "A Nortje",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 36,
+          "wickets": 2,
+          "economy": 9.0
+        },
+        {
+          "bowler": "Mukesh Kumar",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 52,
+          "wickets": 1,
+          "economy": 13.0
+        },
+        {
+          "bowler": "AR Patel",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 27,
+          "wickets": 1,
+          "economy": 9.0
+        },
+        {
+          "bowler": "Kuldeep Yadav",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 21,
+          "wickets": 0,
+          "economy": 7.0
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 5,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 0,
+        "penalty": 0,
+        "total": 5
+      },
+      "2": {
+        "wides": 2,
+        "noballs": 2,
+        "byes": 0,
+        "legbyes": 6,
+        "penalty": 0,
+        "total": 10
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 213,
+        "wickets": 2,
+        "overs": "20.0"
+      },
+      "2": {
+        "runs": 198,
+        "wickets": 8,
+        "overs": "20.0"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 4,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 6,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 18,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 35,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 51,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 61,
+        "wickets": 0
+      },
+      {
+        "over": 7,
+        "runs": 71,
+        "wickets": 0
+      },
+      {
+        "over": 8,
+        "runs": 76,
+        "wickets": 0
+      },
+      {
+        "over": 9,
+        "runs": 83,
+        "wickets": 0
+      },
+      {
+        "over": 10,
+        "runs": 93,
+        "wickets": 0
+      },
+      {
+        "over": 11,
+        "runs": 103,
+        "wickets": 1
+      },
+      {
+        "over": 12,
+        "runs": 108,
+        "wickets": 1
+      },
+      {
+        "over": 13,
+        "runs": 125,
+        "wickets": 1
+      },
+      {
+        "over": 14,
+        "runs": 138,
+        "wickets": 1
+      },
+      {
+        "over": 15,
+        "runs": 148,
+        "wickets": 2
+      },
+      {
+        "over": 16,
+        "runs": 154,
+        "wickets": 2
+      },
+      {
+        "over": 17,
+        "runs": 162,
+        "wickets": 2
+      },
+      {
+        "over": 18,
+        "runs": 172,
+        "wickets": 2
+      },
+      {
+        "over": 19,
+        "runs": 190,
+        "wickets": 2
+      },
+      {
+        "over": 20,
+        "runs": 213,
+        "wickets": 2
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 0,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 7,
+        "wickets": 1
+      },
+      {
+        "over": 3,
+        "runs": 10,
+        "wickets": 1
+      },
+      {
+        "over": 4,
+        "runs": 23,
+        "wickets": 1
+      },
+      {
+        "over": 5,
+        "runs": 36,
+        "wickets": 1
+      },
+      {
+        "over": 6,
+        "runs": 47,
+        "wickets": 1
+      },
+      {
+        "over": 7,
+        "runs": 51,
+        "wickets": 2
+      },
+      {
+        "over": 8,
+        "runs": 55,
+        "wickets": 2
+      },
+      {
+        "over": 9,
+        "runs": 63,
+        "wickets": 2
+      },
+      {
+        "over": 10,
+        "runs": 75,
+        "wickets": 2
+      },
+      {
+        "over": 11,
+        "runs": 85,
+        "wickets": 2
+      },
+      {
+        "over": 12,
+        "runs": 100,
+        "wickets": 2
+      },
+      {
+        "over": 13,
+        "runs": 112,
+        "wickets": 2
+      },
+      {
+        "over": 14,
+        "runs": 117,
+        "wickets": 2
+      },
+      {
+        "over": 15,
+        "runs": 128,
+        "wickets": 3
+      },
+      {
+        "over": 16,
+        "runs": 135,
+        "wickets": 4
+      },
+      {
+        "over": 17,
+        "runs": 155,
+        "wickets": 5
+      },
+      {
+        "over": 18,
+        "runs": 176,
+        "wickets": 5
+      },
+      {
+        "over": 19,
+        "runs": 181,
+        "wickets": 7
+      },
+      {
+        "over": 20,
+        "runs": 198,
+        "wickets": 8
+      }
+    ]
+  }
+}

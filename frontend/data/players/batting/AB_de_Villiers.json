@@ -1,0 +1,315 @@
+{
+  "name": "AB de Villiers",
+  "overall": {
+    "runs": 5181,
+    "matches": 170,
+    "fours": 414,
+    "sixes": 253,
+    "balls": 3411,
+    "dismissals": 122,
+    "fifties": 41,
+    "hundreds": 3
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 95,
+      "matches": 6,
+      "fours": 5,
+      "sixes": 1,
+      "balls": 98,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009",
+      "runs": 465,
+      "matches": 13,
+      "fours": 39,
+      "sixes": 12,
+      "balls": 355,
+      "dismissals": 9,
+      "fifties": 3,
+      "hundreds": 1
+    },
+    {
+      "season": "2009/10",
+      "runs": 111,
+      "matches": 7,
+      "fours": 7,
+      "sixes": 0,
+      "balls": 119,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 312,
+      "matches": 13,
+      "fours": 21,
+      "sixes": 14,
+      "balls": 243,
+      "dismissals": 8,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 319,
+      "matches": 13,
+      "fours": 26,
+      "sixes": 15,
+      "balls": 198,
+      "dismissals": 8,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 373,
+      "matches": 14,
+      "fours": 34,
+      "sixes": 17,
+      "balls": 223,
+      "dismissals": 10,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 395,
+      "matches": 13,
+      "fours": 26,
+      "sixes": 24,
+      "balls": 249,
+      "dismissals": 11,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 513,
+      "matches": 14,
+      "fours": 60,
+      "sixes": 22,
+      "balls": 293,
+      "dismissals": 8,
+      "fifties": 2,
+      "hundreds": 1
+    },
+    {
+      "season": "2016",
+      "runs": 687,
+      "matches": 16,
+      "fours": 57,
+      "sixes": 37,
+      "balls": 407,
+      "dismissals": 13,
+      "fifties": 6,
+      "hundreds": 1
+    },
+    {
+      "season": "2017",
+      "runs": 216,
+      "matches": 9,
+      "fours": 12,
+      "sixes": 16,
+      "balls": 163,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 480,
+      "matches": 11,
+      "fours": 39,
+      "sixes": 30,
+      "balls": 275,
+      "dismissals": 9,
+      "fifties": 6,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 442,
+      "matches": 13,
+      "fours": 31,
+      "sixes": 26,
+      "balls": 287,
+      "dismissals": 10,
+      "fifties": 5,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 460,
+      "matches": 14,
+      "fours": 34,
+      "sixes": 23,
+      "balls": 290,
+      "dismissals": 10,
+      "fifties": 5,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 313,
+      "matches": 14,
+      "fours": 23,
+      "sixes": 16,
+      "balls": 211,
+      "dismissals": 10,
+      "fifties": 2,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 791,
+      "matches": 24,
+      "balls": 534,
+      "dismissals": 17
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 710,
+      "matches": 21,
+      "balls": 446,
+      "dismissals": 14
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 652,
+      "matches": 20,
+      "balls": 443,
+      "dismissals": 12
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 540,
+      "matches": 17,
+      "balls": 348,
+      "dismissals": 15
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 532,
+      "matches": 25,
+      "balls": 354,
+      "dismissals": 22
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 522,
+      "matches": 21,
+      "balls": 337,
+      "dismissals": 15
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 409,
+      "matches": 9,
+      "balls": 231,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 233,
+      "matches": 4,
+      "balls": 126,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 179,
+      "matches": 6,
+      "balls": 130,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 153,
+      "matches": 7,
+      "balls": 127,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 149,
+      "matches": 5,
+      "balls": 69,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 115,
+      "matches": 4,
+      "balls": 112,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 84,
+      "matches": 2,
+      "balls": 49,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 54,
+      "matches": 1,
+      "balls": 40,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 32,
+      "matches": 2,
+      "balls": 38,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 26,
+      "matches": 2,
+      "balls": 27,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 78,
+      "bowler": "KH Pandya"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 24,
+      "bowler": "SP Narine"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 14,
+      "bowler": "Ankit Soni"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 6,
+      "bowler": "Imran Tahir"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 6,
+      "bowler": "SK Warne"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2,
+      "bowler": "S Gopal"
+    }
+  ]
+}

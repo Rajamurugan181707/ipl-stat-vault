@@ -1,0 +1,85 @@
+{
+  "team": "Rising Pune Supergiant",
+  "seasons": [
+    {
+      "season": "2017",
+      "matches": 16,
+      "wins": 20,
+      "losses": 12,
+      "tied_nr": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 2,
+      "wins": 0,
+      "losses": 2,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 2,
+      "wins": 1,
+      "losses": 1,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 2,
+      "wins": 1,
+      "losses": 1,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wins": 1,
+      "losses": 1,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 4,
+      "wins": 3,
+      "losses": 1,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 2,
+      "wins": 2,
+      "losses": 0,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 2,
+      "wins": 2,
+      "losses": 0,
+      "tied_nr": 0
+    }
+  ],
+  "roster": [
+    "A Zampa",
+    "AB Dinda",
+    "AM Rahane",
+    "Ankit Sharma",
+    "BA Stokes",
+    "DL Chahar",
+    "DT Christian",
+    "F du Plessis",
+    "Imran Tahir",
+    "JD Unadkat",
+    "LH Ferguson",
+    "MA Agarwal",
+    "MK Tiwary",
+    "MS Dhoni",
+    "R Bhatia",
+    "RA Tripathi",
+    "RD Chahar",
+    "SN Thakur",
+    "SPD Smith",
+    "Washington Sundar"
+  ]
+}

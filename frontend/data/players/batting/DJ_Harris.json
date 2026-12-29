@@ -1,0 +1,68 @@
+{
+  "name": "DJ Harris",
+  "overall": {
+    "runs": 111,
+    "matches": 4,
+    "fours": 11,
+    "sixes": 5,
+    "balls": 101,
+    "dismissals": 3,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2012",
+      "runs": 111,
+      "matches": 4,
+      "fours": 11,
+      "sixes": 5,
+      "balls": 101,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 47,
+      "matches": 1,
+      "balls": 41,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 30,
+      "matches": 1,
+      "balls": 29,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 19,
+      "matches": 1,
+      "balls": 17,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 15,
+      "matches": 1,
+      "balls": 14,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3,
+      "bowler": "DE Bollinger"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "J Syed Mohammad"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "team1": "Delhi Capitals",
+  "team2": "Sunrisers Hyderabad",
+  "total_matches": 15,
+  "t1_wins": 7,
+  "t2_wins": 6,
+  "draws": 2,
+  "t1_avg": 163.6,
+  "t2_avg": 175.2,
+  "t1_max": 207,
+  "t2_max": 266,
+  "matches_list": [
+    {
+      "id": 1529274,
+      "season": "2026",
+      "date": "2026-04-21",
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 47,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473492,
+      "season": "2025",
+      "date": "2025-05-05",
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "winner": null,
+      "outcome_result": "no result",
+      "outcome_by_runs": null,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473447,
+      "season": "2025",
+      "date": "2025-03-30",
+      "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1426273,
+      "season": "2024",
+      "date": "2024-04-20",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 67,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359514,
+      "season": "2023",
+      "date": "2023-04-29",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 9,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359508,
+      "season": "2023",
+      "date": "2023-04-24",
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 7,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304096,
+      "season": "2022",
+      "date": "2022-05-05",
+      "venue": "Brabourne Stadium, Mumbai",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 21,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1254105,
+      "season": "2021",
+      "date": "2021-09-22",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1254077,
+      "season": "2021",
+      "date": "2021-04-25",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": null,
+      "outcome_result": "tie",
+      "outcome_by_runs": null,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1237180,
+      "season": "2020/21",
+      "date": "2020-11-08",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 17,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1216524,
+      "season": "2020/21",
+      "date": "2020-10-27",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 88,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1216532,
+      "season": "2020/21",
+      "date": "2020-09-29",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 15,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1181766,
+      "season": "2019",
+      "date": "2019-05-08",
+      "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 2
+    },
+    {
+      "id": 1178405,
+      "season": "2019",
+      "date": "2019-04-14",
+      "venue": "Rajiv Gandhi International Stadium",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 39,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1175371,
+      "season": "2019",
+      "date": "2019-04-04",
+      "venue": "Arun Jaitley Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    }
+  ]
+}

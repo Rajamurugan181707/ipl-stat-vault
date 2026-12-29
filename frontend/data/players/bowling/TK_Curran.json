@@ -1,0 +1,95 @@
+{
+  "name": "TK Curran",
+  "overall": {
+    "wickets": 13,
+    "matches": 13,
+    "runs_conceded": 430,
+    "balls": 238,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2018",
+      "matches": 5,
+      "wickets": 6,
+      "runs_conceded": 118,
+      "balls": 61
+    },
+    {
+      "season": "2020/21",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 208,
+      "balls": 109
+    },
+    {
+      "season": "2021",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 104,
+      "balls": 68
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 4,
+      "wickets": 7,
+      "runs_conceded": 162,
+      "balls": 88
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 54,
+      "balls": 34
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 66,
+      "balls": 36
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 37,
+      "balls": 24
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 50,
+      "balls": 25
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 21,
+      "balls": 12
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 40,
+      "balls": 19
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 12
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

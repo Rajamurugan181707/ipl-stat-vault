@@ -1,0 +1,49 @@
+{
+  "name": "MD Shanaka",
+  "overall": {
+    "wickets": 1,
+    "matches": 3,
+    "runs_conceded": 60,
+    "balls": 36,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 60,
+      "balls": 36
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 29,
+      "balls": 18
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 21,
+      "balls": 12
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 10,
+      "balls": 6
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

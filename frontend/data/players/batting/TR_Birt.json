@@ -1,0 +1,68 @@
+{
+  "name": "TR Birt",
+  "overall": {
+    "runs": 75,
+    "matches": 5,
+    "fours": 9,
+    "sixes": 2,
+    "balls": 58,
+    "dismissals": 5,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2011",
+      "runs": 75,
+      "matches": 5,
+      "fours": 9,
+      "sixes": 2,
+      "balls": 58,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 47,
+      "matches": 2,
+      "balls": 28,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 16,
+      "matches": 1,
+      "balls": 11,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 8,
+      "matches": 1,
+      "balls": 11,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 4,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 4,
+      "bowler": "YK Pathan"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "DT Christian"
+    }
+  ]
+}

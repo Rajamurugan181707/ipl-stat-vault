@@ -1,0 +1,66 @@
+{
+  "name": "M Klinger",
+  "overall": {
+    "runs": 73,
+    "matches": 4,
+    "fours": 9,
+    "sixes": 0,
+    "balls": 77,
+    "dismissals": 4,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2011",
+      "runs": 73,
+      "matches": 4,
+      "fours": 9,
+      "sixes": 0,
+      "balls": 77,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 29,
+      "matches": 1,
+      "balls": 26,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 24,
+      "matches": 1,
+      "balls": 25,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 20,
+      "matches": 2,
+      "balls": 26,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 2,
+      "bowler": "M Morkel"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "RE van der Merwe"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "CH Gayle"
+    }
+  ]
+}

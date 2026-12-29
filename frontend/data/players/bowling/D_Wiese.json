@@ -1,0 +1,103 @@
+{
+  "name": "D Wiese",
+  "overall": {
+    "wickets": 16,
+    "matches": 15,
+    "runs_conceded": 440,
+    "balls": 296,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2015",
+      "matches": 13,
+      "wickets": 16,
+      "runs_conceded": 353,
+      "balls": 254
+    },
+    {
+      "season": "2016",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 49,
+      "balls": 24
+    },
+    {
+      "season": "2023",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 38,
+      "balls": 18
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 4,
+      "runs_conceded": 71,
+      "balls": 48
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 143,
+      "balls": 90
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 20,
+      "balls": 12
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 59,
+      "balls": 48
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 106,
+      "balls": 68
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 20,
+      "balls": 12
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 21,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 13
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "name": "AM Nayar",
+  "overall": {
+    "runs": 672,
+    "matches": 50,
+    "fours": 55,
+    "sixes": 20,
+    "balls": 577,
+    "dismissals": 36,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 206,
+      "matches": 10,
+      "fours": 16,
+      "sixes": 9,
+      "balls": 138,
+      "dismissals": 8,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009",
+      "runs": 193,
+      "matches": 11,
+      "fours": 14,
+      "sixes": 7,
+      "balls": 152,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 58,
+      "matches": 3,
+      "fours": 4,
+      "sixes": 2,
+      "balls": 51,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 61,
+      "matches": 9,
+      "fours": 9,
+      "sixes": 0,
+      "balls": 67,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 45,
+      "matches": 4,
+      "fours": 2,
+      "sixes": 1,
+      "balls": 49,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 66,
+      "matches": 9,
+      "fours": 5,
+      "sixes": 0,
+      "balls": 73,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 43,
+      "matches": 4,
+      "fours": 5,
+      "sixes": 1,
+      "balls": 47,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 147,
+      "matches": 8,
+      "balls": 100,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 99,
+      "matches": 6,
+      "balls": 70,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 95,
+      "matches": 8,
+      "balls": 86,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 94,
+      "matches": 6,
+      "balls": 84,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 92,
+      "matches": 6,
+      "balls": 70,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 42,
+      "matches": 5,
+      "balls": 54,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 36,
+      "matches": 2,
+      "balls": 46,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 31,
+      "matches": 3,
+      "balls": 30,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 23,
+      "matches": 3,
+      "balls": 19,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 13,
+      "matches": 3,
+      "balls": 18,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 21,
+      "bowler": "P Kumar"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 8,
+      "bowler": "BAW Mendis"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 5,
+      "bowler": "Sohail Tanvir"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 4,
+      "bowler": "V Sehwag"
+    }
+  ]
+}

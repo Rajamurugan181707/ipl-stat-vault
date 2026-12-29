@@ -1,0 +1,92 @@
+{
+  "name": "B Akhil",
+  "overall": {
+    "wickets": 6,
+    "matches": 13,
+    "runs_conceded": 242,
+    "balls": 188,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 6,
+      "wickets": 2,
+      "runs_conceded": 134,
+      "balls": 104
+    },
+    {
+      "season": "2009",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 80,
+      "balls": 66
+    },
+    {
+      "season": "2009/10",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 6,
+      "balls": 6
+    },
+    {
+      "season": "2011",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 22,
+      "balls": 12
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 36,
+      "balls": 36
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 63,
+      "balls": 48
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 32,
+      "balls": 18
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 71,
+      "balls": 50
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 40,
+      "balls": 36
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 4
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

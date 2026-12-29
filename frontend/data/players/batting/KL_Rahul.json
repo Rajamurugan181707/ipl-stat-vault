@@ -1,0 +1,297 @@
+{
+  "name": "KL Rahul",
+  "overall": {
+    "runs": 5828,
+    "matches": 149,
+    "fours": 509,
+    "sixes": 239,
+    "balls": 4188,
+    "dismissals": 125,
+    "fifties": 45,
+    "hundreds": 6
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "runs": 20,
+      "matches": 2,
+      "fours": 4,
+      "sixes": 0,
+      "balls": 16,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 166,
+      "matches": 8,
+      "fours": 12,
+      "sixes": 3,
+      "balls": 164,
+      "dismissals": 8,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 142,
+      "matches": 8,
+      "fours": 8,
+      "sixes": 5,
+      "balls": 126,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 397,
+      "matches": 12,
+      "fours": 37,
+      "sixes": 16,
+      "balls": 271,
+      "dismissals": 9,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 659,
+      "matches": 14,
+      "fours": 66,
+      "sixes": 32,
+      "balls": 416,
+      "dismissals": 12,
+      "fifties": 6,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 593,
+      "matches": 14,
+      "fours": 49,
+      "sixes": 25,
+      "balls": 438,
+      "dismissals": 11,
+      "fifties": 6,
+      "hundreds": 1
+    },
+    {
+      "season": "2020/21",
+      "runs": 676,
+      "matches": 14,
+      "fours": 58,
+      "sixes": 23,
+      "balls": 524,
+      "dismissals": 14,
+      "fifties": 5,
+      "hundreds": 1
+    },
+    {
+      "season": "2021",
+      "runs": 626,
+      "matches": 13,
+      "fours": 48,
+      "sixes": 30,
+      "balls": 451,
+      "dismissals": 9,
+      "fifties": 6,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 616,
+      "matches": 14,
+      "fours": 45,
+      "sixes": 30,
+      "balls": 455,
+      "dismissals": 11,
+      "fifties": 4,
+      "hundreds": 2
+    },
+    {
+      "season": "2023",
+      "runs": 274,
+      "matches": 9,
+      "fours": 28,
+      "sixes": 4,
+      "balls": 242,
+      "dismissals": 8,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 520,
+      "matches": 14,
+      "fours": 45,
+      "sixes": 19,
+      "balls": 382,
+      "dismissals": 14,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 546,
+      "matches": 13,
+      "fours": 53,
+      "sixes": 21,
+      "balls": 363,
+      "dismissals": 9,
+      "fifties": 3,
+      "hundreds": 1
+    },
+    {
+      "season": "2026",
+      "runs": 593,
+      "matches": 14,
+      "fours": 56,
+      "sixes": 31,
+      "balls": 340,
+      "dismissals": 13,
+      "fifties": 5,
+      "hundreds": 1
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 981,
+      "matches": 21,
+      "balls": 727,
+      "dismissals": 16
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 889,
+      "matches": 19,
+      "balls": 655,
+      "dismissals": 17
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 660,
+      "matches": 17,
+      "balls": 464,
+      "dismissals": 15
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 628,
+      "matches": 14,
+      "balls": 436,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 605,
+      "matches": 17,
+      "balls": 424,
+      "dismissals": 14
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 519,
+      "matches": 16,
+      "balls": 419,
+      "dismissals": 15
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 341,
+      "matches": 7,
+      "balls": 240,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 303,
+      "matches": 7,
+      "balls": 181,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 279,
+      "matches": 10,
+      "balls": 216,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 212,
+      "matches": 5,
+      "balls": 143,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 148,
+      "matches": 5,
+      "balls": 87,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 110,
+      "matches": 5,
+      "balls": 72,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 57,
+      "matches": 2,
+      "balls": 43,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 51,
+      "matches": 2,
+      "balls": 36,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 45,
+      "matches": 2,
+      "balls": 45,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 93,
+      "bowler": "TA Boult"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 19,
+      "bowler": "Rashid Khan"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 9,
+      "bowler": "Rashid Khan"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 4,
+      "bowler": "DL Chahar"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2,
+      "bowler": "YS Chahal"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "KV Sharma"
+    }
+  ]
+}

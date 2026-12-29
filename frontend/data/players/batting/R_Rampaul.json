@@ -1,0 +1,93 @@
+{
+  "name": "R Rampaul",
+  "overall": {
+    "runs": 51,
+    "matches": 7,
+    "fours": 3,
+    "sixes": 2,
+    "balls": 50,
+    "dismissals": 5,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "runs": 38,
+      "matches": 6,
+      "fours": 3,
+      "sixes": 1,
+      "balls": 37,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 13,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 1,
+      "balls": 13,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 23,
+      "matches": 1,
+      "balls": 18,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 16,
+      "matches": 2,
+      "balls": 17,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 12,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 0,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 0,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 4,
+      "bowler": "DJ Bravo"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "SP Narine"
+    }
+  ]
+}

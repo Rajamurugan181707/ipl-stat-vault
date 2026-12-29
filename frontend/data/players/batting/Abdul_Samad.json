@@ -1,0 +1,205 @@
+{
+  "name": "Abdul Samad",
+  "overall": {
+    "runs": 859,
+    "matches": 58,
+    "fours": 55,
+    "sixes": 55,
+    "balls": 578,
+    "dismissals": 44,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2020/21",
+      "runs": 113,
+      "matches": 7,
+      "fours": 8,
+      "sixes": 6,
+      "balls": 67,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 111,
+      "matches": 10,
+      "fours": 4,
+      "sixes": 8,
+      "balls": 87,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 4,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 7,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 169,
+      "matches": 8,
+      "fours": 10,
+      "sixes": 11,
+      "balls": 128,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 182,
+      "matches": 12,
+      "fours": 15,
+      "sixes": 11,
+      "balls": 108,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 164,
+      "matches": 12,
+      "fours": 8,
+      "sixes": 14,
+      "balls": 93,
+      "dismissals": 8,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 116,
+      "matches": 7,
+      "fours": 10,
+      "sixes": 5,
+      "balls": 88,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 152,
+      "matches": 7,
+      "balls": 106,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 146,
+      "matches": 6,
+      "balls": 78,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 133,
+      "matches": 9,
+      "balls": 96,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 93,
+      "matches": 6,
+      "balls": 64,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 72,
+      "matches": 5,
+      "balls": 52,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 58,
+      "matches": 3,
+      "balls": 36,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 53,
+      "matches": 4,
+      "balls": 42,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 48,
+      "matches": 4,
+      "balls": 19,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 47,
+      "matches": 7,
+      "balls": 42,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 41,
+      "matches": 3,
+      "balls": 26,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 15,
+      "matches": 2,
+      "balls": 12,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 1,
+      "matches": 2,
+      "balls": 5,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 28,
+      "bowler": "Mohammed Shami"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 7,
+      "bowler": "LH Ferguson"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 4,
+      "bowler": "TA Boult"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 4,
+      "bowler": "Shahbaz Ahmed"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "YS Chahal"
+    }
+  ]
+}

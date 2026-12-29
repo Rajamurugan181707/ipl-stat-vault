@@ -1,0 +1,42 @@
+{
+  "name": "KAJ Roach",
+  "overall": {
+    "runs": 10,
+    "matches": 1,
+    "fours": 1,
+    "sixes": 0,
+    "balls": 9,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009/10",
+      "runs": 10,
+      "matches": 1,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 9,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 10,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "Z Khan"
+    }
+  ]
+}

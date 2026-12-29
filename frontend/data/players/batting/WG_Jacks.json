@@ -1,0 +1,137 @@
+{
+  "name": "WG Jacks",
+  "overall": {
+    "runs": 602,
+    "matches": 26,
+    "fours": 50,
+    "sixes": 38,
+    "balls": 379,
+    "dismissals": 21,
+    "fifties": 2,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "runs": 230,
+      "matches": 8,
+      "fours": 16,
+      "sixes": 18,
+      "balls": 131,
+      "dismissals": 6,
+      "fifties": 1,
+      "hundreds": 1
+    },
+    {
+      "season": "2025",
+      "runs": 233,
+      "matches": 11,
+      "fours": 22,
+      "sixes": 11,
+      "balls": 172,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 139,
+      "matches": 7,
+      "fours": 12,
+      "sixes": 9,
+      "balls": 76,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 154,
+      "matches": 3,
+      "balls": 79,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 117,
+      "matches": 5,
+      "balls": 80,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 85,
+      "matches": 3,
+      "balls": 56,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 63,
+      "matches": 3,
+      "balls": 43,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 54,
+      "matches": 3,
+      "balls": 25,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 44,
+      "matches": 3,
+      "balls": 32,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 33,
+      "matches": 1,
+      "balls": 18,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 32,
+      "matches": 2,
+      "balls": 28,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 12,
+      "matches": 2,
+      "balls": 12,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 8,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 18,
+      "bowler": "Akash Madhwal"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "JD Unadkat"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2,
+      "bowler": "M Markande"
+    }
+  ]
+}

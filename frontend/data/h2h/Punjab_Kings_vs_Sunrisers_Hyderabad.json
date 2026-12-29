@@ -1,0 +1,114 @@
+{
+  "team1": "Punjab Kings",
+  "team2": "Sunrisers Hyderabad",
+  "total_matches": 10,
+  "t1_wins": 3,
+  "t2_wins": 7,
+  "draws": 0,
+  "t1_avg": 176.3,
+  "t2_avg": 179.3,
+  "t1_max": 245,
+  "t2_max": 247,
+  "matches_list": [
+    {
+      "id": 1529292,
+      "season": "2026",
+      "date": "2026-05-06",
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 33,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1527690,
+      "season": "2026",
+      "date": "2026-04-11",
+      "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1473464,
+      "season": "2025",
+      "date": "2025-04-12",
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1426307,
+      "season": "2024",
+      "date": "2024-05-19",
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1426261,
+      "season": "2024",
+      "date": "2024-04-09",
+      "venue": "Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 2,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359488,
+      "season": "2023",
+      "date": "2023-04-09",
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1304116,
+      "season": "2022",
+      "date": "2022-05-22",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1304074,
+      "season": "2022",
+      "date": "2022-04-17",
+      "venue": "Dr DY Patil Sports Academy, Mumbai",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1254107,
+      "season": "2021",
+      "date": "2021-09-25",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Punjab Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 5,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1254071,
+      "season": "2021",
+      "date": "2021-04-21",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    }
+  ]
+}

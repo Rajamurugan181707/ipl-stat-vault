@@ -1,0 +1,56 @@
+{
+  "name": "SMSM Senanayake",
+  "overall": {
+    "runs": 10,
+    "matches": 4,
+    "fours": 0,
+    "sixes": 0,
+    "balls": 17,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "runs": 10,
+      "matches": 4,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 17,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 7,
+      "matches": 1,
+      "balls": 13,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 2,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 1,
+      "matches": 2,
+      "balls": 3,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "P Kumar"
+    }
+  ]
+}

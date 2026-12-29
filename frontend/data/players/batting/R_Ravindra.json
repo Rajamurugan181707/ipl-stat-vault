@@ -1,0 +1,134 @@
+{
+  "name": "R Ravindra",
+  "overall": {
+    "runs": 413,
+    "matches": 18,
+    "fours": 40,
+    "sixes": 16,
+    "balls": 287,
+    "dismissals": 16,
+    "fifties": 2,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "runs": 222,
+      "matches": 10,
+      "fours": 22,
+      "sixes": 12,
+      "balls": 138,
+      "dismissals": 9,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 191,
+      "matches": 8,
+      "fours": 18,
+      "sixes": 4,
+      "balls": 149,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 139,
+      "matches": 3,
+      "balls": 83,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 91,
+      "matches": 3,
+      "balls": 70,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 47,
+      "matches": 2,
+      "balls": 22,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 37,
+      "matches": 2,
+      "balls": 23,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 36,
+      "matches": 1,
+      "balls": 23,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 27,
+      "matches": 2,
+      "balls": 22,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 19,
+      "matches": 2,
+      "balls": 17,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 12,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 5,
+      "matches": 2,
+      "balls": 18,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 8,
+      "bowler": "KV Sharma"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2,
+      "bowler": "Rashid Khan"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "UT Yadav"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2,
+      "bowler": "R Ashwin"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2,
+      "bowler": "Mohsin Khan"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "AK Markram"
+    }
+  ]
+}

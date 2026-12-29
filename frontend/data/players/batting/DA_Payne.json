@@ -1,0 +1,36 @@
+{
+  "name": "DA Payne",
+  "overall": {
+    "runs": 6,
+    "matches": 1,
+    "fours": 0,
+    "sixes": 0,
+    "balls": 5,
+    "dismissals": 0,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "runs": 6,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 5,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 6,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": []
+}

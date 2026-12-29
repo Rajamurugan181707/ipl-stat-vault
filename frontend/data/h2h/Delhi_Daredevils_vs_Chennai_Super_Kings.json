@@ -1,0 +1,194 @@
+{
+  "team1": "Chennai Super Kings",
+  "team2": "Delhi Daredevils",
+  "total_matches": 18,
+  "t1_wins": 12,
+  "t2_wins": 6,
+  "draws": 0,
+  "t1_avg": 162.7,
+  "t2_avg": 145.5,
+  "t1_max": 222,
+  "t2_max": 198,
+  "matches_list": [
+    {
+      "id": 1136612,
+      "season": "2018",
+      "date": "2018-05-18",
+      "venue": "Arun Jaitley Stadium",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": 34,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136590,
+      "season": "2018",
+      "date": "2018-04-30",
+      "venue": "Maharashtra Cricket Association Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 13,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829801,
+      "season": "2015",
+      "date": "2015-05-12",
+      "venue": "Shaheed Veer Narayan Singh International Stadium",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 829707,
+      "season": "2015",
+      "date": "2015-04-09",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 1,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 733981,
+      "season": "2014",
+      "date": "2014-05-05",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 729293,
+      "season": "2014",
+      "date": "2014-04-21",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 93,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598062,
+      "season": "2013",
+      "date": "2013-05-14",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 33,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598020,
+      "season": "2013",
+      "date": "2013-04-18",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 86,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548380,
+      "season": "2012",
+      "date": "2012-05-25",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 86,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548364,
+      "season": "2012",
+      "date": "2012-05-12",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 548316,
+      "season": "2012",
+      "date": "2012-04-10",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 501253,
+      "season": "2011",
+      "date": "2011-05-12",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 18,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419155,
+      "season": "2009/10",
+      "date": "2010-04-15",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 419116,
+      "season": "2009/10",
+      "date": "2010-03-19",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 392206,
+      "season": "2009",
+      "date": "2009-05-02",
+      "venue": "New Wanderers Stadium",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": 18,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392189,
+      "season": "2009",
+      "date": "2009-04-23",
+      "venue": "Kingsmead",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": 9,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 336009,
+      "season": "2007/08",
+      "date": "2008-05-08",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Chennai Super Kings",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 336001,
+      "season": "2007/08",
+      "date": "2008-05-02",
+      "venue": "MA Chidambaram Stadium, Chepauk",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    }
+  ]
+}

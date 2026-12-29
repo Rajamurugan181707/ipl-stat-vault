@@ -1,0 +1,75 @@
+{
+  "name": "Shivang Kumar",
+  "overall": {
+    "runs": 53,
+    "matches": 6,
+    "fours": 6,
+    "sixes": 1,
+    "balls": 46,
+    "dismissals": 6,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "runs": 53,
+      "matches": 6,
+      "fours": 6,
+      "sixes": 1,
+      "balls": 46,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 27,
+      "matches": 1,
+      "balls": 24,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 12,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 5,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 5,
+      "matches": 2,
+      "balls": 4,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 4,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 5,
+      "bowler": "B Muzarabani"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "Prince Yadav"
+    }
+  ]
+}

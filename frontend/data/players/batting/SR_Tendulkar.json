@@ -1,0 +1,190 @@
+{
+  "name": "SR Tendulkar",
+  "overall": {
+    "runs": 2334,
+    "matches": 78,
+    "fours": 296,
+    "sixes": 29,
+    "balls": 1948,
+    "dismissals": 67,
+    "fifties": 13,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 188,
+      "matches": 7,
+      "fours": 26,
+      "sixes": 2,
+      "balls": 177,
+      "dismissals": 5,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2009",
+      "runs": 364,
+      "matches": 13,
+      "fours": 39,
+      "sixes": 10,
+      "balls": 303,
+      "dismissals": 11,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 618,
+      "matches": 15,
+      "fours": 86,
+      "sixes": 3,
+      "balls": 466,
+      "dismissals": 13,
+      "fifties": 5,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 553,
+      "matches": 16,
+      "fours": 67,
+      "sixes": 5,
+      "balls": 488,
+      "dismissals": 13,
+      "fifties": 2,
+      "hundreds": 1
+    },
+    {
+      "season": "2012",
+      "runs": 324,
+      "matches": 13,
+      "fours": 39,
+      "sixes": 4,
+      "balls": 283,
+      "dismissals": 12,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 287,
+      "matches": 14,
+      "fours": 39,
+      "sixes": 5,
+      "balls": 231,
+      "dismissals": 13,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 368,
+      "matches": 12,
+      "balls": 308,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 326,
+      "matches": 10,
+      "balls": 241,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 294,
+      "matches": 10,
+      "balls": 249,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 273,
+      "matches": 8,
+      "balls": 230,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 270,
+      "matches": 10,
+      "balls": 237,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 269,
+      "matches": 12,
+      "balls": 236,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 230,
+      "matches": 8,
+      "balls": 198,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 152,
+      "matches": 5,
+      "balls": 140,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 100,
+      "matches": 1,
+      "balls": 66,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 52,
+      "matches": 2,
+      "balls": 43,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 36,
+      "bowler": "Shoaib Akhtar"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 12,
+      "bowler": "Joginder Sharma"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 8,
+      "bowler": "LR Shukla"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 6,
+      "bowler": "IK Pathan"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 3,
+      "bowler": "AL Menaria"
+    },
+    {
+      "wicket_kind": "retired hurt",
+      "count": 2,
+      "bowler": "DE Bollinger"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2,
+      "bowler": "SK Trivedi"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "name": "DT Christian",
+  "overall": {
+    "runs": 460,
+    "matches": 41,
+    "fours": 23,
+    "sixes": 19,
+    "balls": 398,
+    "dismissals": 27,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2011",
+      "runs": 190,
+      "matches": 13,
+      "fours": 9,
+      "sixes": 7,
+      "balls": 159,
+      "dismissals": 10,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 145,
+      "matches": 7,
+      "fours": 8,
+      "sixes": 6,
+      "balls": 118,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 6,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 15,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 79,
+      "matches": 9,
+      "fours": 5,
+      "sixes": 5,
+      "balls": 49,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 26,
+      "matches": 3,
+      "fours": 0,
+      "sixes": 1,
+      "balls": 33,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 14,
+      "matches": 7,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 24,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 101,
+      "matches": 9,
+      "balls": 110,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 90,
+      "matches": 5,
+      "balls": 56,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 60,
+      "matches": 5,
+      "balls": 40,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 57,
+      "matches": 4,
+      "balls": 57,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 55,
+      "matches": 2,
+      "balls": 38,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 33,
+      "matches": 5,
+      "balls": 33,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 24,
+      "matches": 2,
+      "balls": 23,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 17,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 13,
+      "matches": 4,
+      "balls": 17,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 9,
+      "matches": 1,
+      "balls": 11,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 1,
+      "matches": 2,
+      "balls": 4,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 17,
+      "bowler": "Sandeep Sharma"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5,
+      "bowler": "MM Sharma"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 4,
+      "bowler": "R Ashwin"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 4,
+      "bowler": "Mohammed Shami"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "MM Patel"
+    }
+  ]
+}

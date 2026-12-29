@@ -1,0 +1,77 @@
+{
+  "name": "AC Voges",
+  "overall": {
+    "runs": 181,
+    "matches": 7,
+    "fours": 15,
+    "sixes": 3,
+    "balls": 143,
+    "dismissals": 4,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009/10",
+      "runs": 181,
+      "matches": 7,
+      "fours": 15,
+      "sixes": 3,
+      "balls": 143,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 45,
+      "matches": 2,
+      "balls": 29,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 45,
+      "matches": 1,
+      "balls": 24,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 28,
+      "matches": 1,
+      "balls": 27,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 28,
+      "matches": 1,
+      "balls": 27,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 20,
+      "matches": 1,
+      "balls": 19,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 15,
+      "matches": 1,
+      "balls": 17,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 4,
+      "bowler": "JA Morkel"
+    }
+  ]
+}

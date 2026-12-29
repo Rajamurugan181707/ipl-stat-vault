@@ -1,0 +1,234 @@
+{
+  "team1": "Royal Challengers Bangalore",
+  "team2": "Sunrisers Hyderabad",
+  "total_matches": 22,
+  "t1_wins": 10,
+  "t2_wins": 11,
+  "draws": 1,
+  "t1_avg": 156.8,
+  "t2_avg": 161.5,
+  "t1_max": 227,
+  "t2_max": 231,
+  "matches_list": [
+    {
+      "id": 1359539,
+      "season": "2023",
+      "date": "2023-05-18",
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1304100,
+      "season": "2022",
+      "date": "2022-05-08",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 67,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304082,
+      "season": "2022",
+      "date": "2022-04-23",
+      "venue": "Brabourne Stadium, Mumbai",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 1254095,
+      "season": "2021",
+      "date": "2021-10-06",
+      "venue": "Zayed Cricket Stadium, Abu Dhabi",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 4,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1254063,
+      "season": "2021",
+      "date": "2021-04-14",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 6,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1237178,
+      "season": "2020/21",
+      "date": "2020-11-06",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1216502,
+      "season": "2020/21",
+      "date": "2020-10-31",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1216534,
+      "season": "2020/21",
+      "date": "2020-09-21",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 10,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1178429,
+      "season": "2019",
+      "date": "2019-05-04",
+      "venue": "M.Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1175366,
+      "season": "2019",
+      "date": "2019-03-31",
+      "venue": "Rajiv Gandhi International Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 118,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136611,
+      "season": "2018",
+      "date": "2018-05-17",
+      "venue": "M.Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 14,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136599,
+      "season": "2018",
+      "date": "2018-05-07",
+      "venue": "Rajiv Gandhi International Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 5,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1082591,
+      "season": "2017",
+      "date": "2017-04-05",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 35,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 981019,
+      "season": "2016",
+      "date": "2016-05-29",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 8,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 980953,
+      "season": "2016",
+      "date": "2016-04-30",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 15,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 980907,
+      "season": "2016",
+      "date": "2016-04-12",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 45,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829807,
+      "season": "2015",
+      "date": "2015-05-15",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 829719,
+      "season": "2015",
+      "date": "2015-04-13",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 734021,
+      "season": "2014",
+      "date": "2014-05-20",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 733977,
+      "season": "2014",
+      "date": "2014-05-04",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 598048,
+      "season": "2013",
+      "date": "2013-04-09",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 598004,
+      "season": "2013",
+      "date": "2013-04-07",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": null,
+      "outcome_result": "tie",
+      "outcome_by_runs": null,
+      "outcome_by_wickets": null
+    }
+  ]
+}

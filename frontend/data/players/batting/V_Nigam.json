@@ -1,0 +1,115 @@
+{
+  "name": "V Nigam",
+  "overall": {
+    "runs": 157,
+    "matches": 10,
+    "fours": 18,
+    "sixes": 8,
+    "balls": 89,
+    "dismissals": 6,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2025",
+      "runs": 142,
+      "matches": 8,
+      "fours": 16,
+      "sixes": 8,
+      "balls": 79,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 15,
+      "matches": 2,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 10,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 41,
+      "matches": 2,
+      "balls": 22,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 39,
+      "matches": 1,
+      "balls": 15,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 34,
+      "matches": 2,
+      "balls": 19,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 18,
+      "matches": 1,
+      "balls": 17,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 12,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 12,
+      "matches": 2,
+      "balls": 8,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 1,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3,
+      "bowler": "DS Rathi"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "B Kumar"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "MJ Santner"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "MJ Santner"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "AD Russell"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "AA Noffke",
+  "overall": {
+    "runs": 9,
+    "matches": 1,
+    "fours": 1,
+    "sixes": 0,
+    "balls": 10,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 9,
+      "matches": 1,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 10,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 9,
+      "matches": 1,
+      "balls": 10,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "SC Ganguly"
+    }
+  ]
+}

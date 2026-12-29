@@ -1,0 +1,37 @@
+{
+  "name": "Mandeep Singh",
+  "overall": {
+    "wickets": 0,
+    "matches": 2,
+    "runs_conceded": 26,
+    "balls": 12,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 26,
+      "balls": 12
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 8,
+      "balls": 6
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 18,
+      "balls": 6
+    }
+  ],
+  "dismissals": []
+}

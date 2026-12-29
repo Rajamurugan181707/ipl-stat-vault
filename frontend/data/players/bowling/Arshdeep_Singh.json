@@ -1,0 +1,159 @@
+{
+  "name": "Arshdeep Singh",
+  "overall": {
+    "wickets": 111,
+    "matches": 95,
+    "runs_conceded": 3111,
+    "balls": 2032,
+    "four_w": 2,
+    "five_w": 1
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 109,
+      "balls": 60
+    },
+    {
+      "season": "2020/21",
+      "matches": 8,
+      "wickets": 9,
+      "runs_conceded": 218,
+      "balls": 149
+    },
+    {
+      "season": "2021",
+      "matches": 12,
+      "wickets": 18,
+      "runs_conceded": 342,
+      "balls": 248
+    },
+    {
+      "season": "2022",
+      "matches": 14,
+      "wickets": 10,
+      "runs_conceded": 385,
+      "balls": 300
+    },
+    {
+      "season": "2023",
+      "matches": 14,
+      "wickets": 17,
+      "runs_conceded": 493,
+      "balls": 305
+    },
+    {
+      "season": "2024",
+      "matches": 14,
+      "wickets": 19,
+      "runs_conceded": 505,
+      "balls": 302
+    },
+    {
+      "season": "2025",
+      "matches": 16,
+      "wickets": 21,
+      "runs_conceded": 518,
+      "balls": 350
+    },
+    {
+      "season": "2026",
+      "matches": 14,
+      "wickets": 14,
+      "runs_conceded": 541,
+      "balls": 318
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 12,
+      "wickets": 19,
+      "runs_conceded": 499,
+      "balls": 281
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 13,
+      "wickets": 18,
+      "runs_conceded": 424,
+      "balls": 303
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 11,
+      "wickets": 13,
+      "runs_conceded": 374,
+      "balls": 245
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 8,
+      "wickets": 11,
+      "runs_conceded": 281,
+      "balls": 174
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 11,
+      "wickets": 11,
+      "runs_conceded": 288,
+      "balls": 202
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 10,
+      "wickets": 11,
+      "runs_conceded": 314,
+      "balls": 212
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 10,
+      "wickets": 9,
+      "runs_conceded": 292,
+      "balls": 198
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 7,
+      "wickets": 8,
+      "runs_conceded": 233,
+      "balls": 134
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 8,
+      "wickets": 7,
+      "runs_conceded": 252,
+      "balls": 181
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 154,
+      "balls": 102
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 87
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 16
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 4
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 4
+    }
+  ]
+}

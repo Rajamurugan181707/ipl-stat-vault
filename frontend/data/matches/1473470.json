@@ -1,0 +1,524 @@
+{
+  "info": {
+    "id": 1473470,
+    "season": "2025",
+    "date": "2025-04-17",
+    "team1": "Sunrisers Hyderabad",
+    "team2": "Mumbai Indians",
+    "venue": "Wankhede Stadium, Mumbai",
+    "city": "Mumbai",
+    "toss_winner": "Mumbai Indians",
+    "toss_decision": "field",
+    "winner": "Mumbai Indians",
+    "outcome_by_runs": null,
+    "outcome_by_wickets": 4,
+    "outcome_result": null,
+    "player_of_match": "WG Jacks"
+  },
+  "squads": {
+    "Mumbai Indians": [
+      "DL Chahar",
+      "HH Pandya",
+      "JJ Bumrah",
+      "KV Sharma",
+      "MJ Santner",
+      "Naman Dhir",
+      "RD Rickelton",
+      "RG Sharma",
+      "SA Yadav",
+      "TA Boult",
+      "Tilak Varma",
+      "WG Jacks"
+    ],
+    "Sunrisers Hyderabad": [
+      "Abhishek Sharma",
+      "Aniket Verma",
+      "E Malinga",
+      "H Klaasen",
+      "HV Patel",
+      "Ishan Kishan",
+      "Mohammed Shami",
+      "Nithish Kumar Reddy",
+      "PJ Cummins",
+      "RD Chahar",
+      "TM Head",
+      "Zeeshan Ansari"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "Abhishek Sharma",
+          "runs": 40,
+          "balls": 28,
+          "fours": 7,
+          "sixes": 0,
+          "dismissal": "c RA Bawa b HH Pandya",
+          "strike_rate": 142.86
+        },
+        {
+          "batter": "TM Head",
+          "runs": 28,
+          "balls": 29,
+          "fours": 3,
+          "sixes": 0,
+          "dismissal": "c MJ Santner b WG Jacks",
+          "strike_rate": 96.55
+        },
+        {
+          "batter": "Ishan Kishan",
+          "runs": 2,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "stumped RD Rickelton b WG Jacks",
+          "strike_rate": 66.67
+        },
+        {
+          "batter": "Nithish Kumar Reddy",
+          "runs": 19,
+          "balls": 21,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c Tilak Varma b TA Boult",
+          "strike_rate": 90.48
+        },
+        {
+          "batter": "H Klaasen",
+          "runs": 37,
+          "balls": 28,
+          "fours": 3,
+          "sixes": 2,
+          "dismissal": "b JJ Bumrah",
+          "strike_rate": 132.14
+        },
+        {
+          "batter": "Aniket Verma",
+          "runs": 18,
+          "balls": 8,
+          "fours": 0,
+          "sixes": 2,
+          "dismissal": "not out",
+          "strike_rate": 225.0
+        },
+        {
+          "batter": "PJ Cummins",
+          "runs": 8,
+          "balls": 4,
+          "fours": 0,
+          "sixes": 1,
+          "dismissal": "not out",
+          "strike_rate": 200.0
+        }
+      ],
+      "2": [
+        {
+          "batter": "RD Rickelton",
+          "runs": 31,
+          "balls": 23,
+          "fours": 5,
+          "sixes": 0,
+          "dismissal": "c TM Head b HV Patel",
+          "strike_rate": 134.78
+        },
+        {
+          "batter": "RG Sharma",
+          "runs": 26,
+          "balls": 16,
+          "fours": 0,
+          "sixes": 3,
+          "dismissal": "c TM Head b PJ Cummins",
+          "strike_rate": 162.5
+        },
+        {
+          "batter": "WG Jacks",
+          "runs": 36,
+          "balls": 26,
+          "fours": 3,
+          "sixes": 2,
+          "dismissal": "c Zeeshan Ansari b PJ Cummins",
+          "strike_rate": 138.46
+        },
+        {
+          "batter": "SA Yadav",
+          "runs": 26,
+          "balls": 15,
+          "fours": 2,
+          "sixes": 2,
+          "dismissal": "c Zeeshan Ansari b PJ Cummins",
+          "strike_rate": 173.33
+        },
+        {
+          "batter": "Tilak Varma",
+          "runs": 21,
+          "balls": 17,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 123.53
+        },
+        {
+          "batter": "HH Pandya",
+          "runs": 21,
+          "balls": 9,
+          "fours": 3,
+          "sixes": 1,
+          "dismissal": "c Ishan Kishan b E Malinga",
+          "strike_rate": 233.33
+        },
+        {
+          "batter": "Naman Dhir",
+          "runs": 0,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "lbw b E Malinga",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "MJ Santner",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 0.0
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "DL Chahar",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 47,
+          "wickets": 0,
+          "economy": 11.75
+        },
+        {
+          "bowler": "TA Boult",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 29,
+          "wickets": 1,
+          "economy": 7.25
+        },
+        {
+          "bowler": "JJ Bumrah",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 21,
+          "wickets": 1,
+          "economy": 5.25
+        },
+        {
+          "bowler": "WG Jacks",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 14,
+          "wickets": 2,
+          "economy": 4.67
+        },
+        {
+          "bowler": "HH Pandya",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 42,
+          "wickets": 1,
+          "economy": 10.5
+        },
+        {
+          "bowler": "MJ Santner",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 8,
+          "wickets": 0,
+          "economy": 8.0
+        }
+      ],
+      "2": [
+        {
+          "bowler": "Mohammed Shami",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 28,
+          "wickets": 0,
+          "economy": 9.33
+        },
+        {
+          "bowler": "PJ Cummins",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 26,
+          "wickets": 3,
+          "economy": 6.5
+        },
+        {
+          "bowler": "E Malinga",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 36,
+          "wickets": 2,
+          "economy": 9.0
+        },
+        {
+          "bowler": "Zeeshan Ansari",
+          "overs": "3.1",
+          "maidens": 0,
+          "runs": 35,
+          "wickets": 0,
+          "economy": 11.05
+        },
+        {
+          "bowler": "HV Patel",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 31,
+          "wickets": 1,
+          "economy": 10.33
+        },
+        {
+          "bowler": "RD Chahar",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 9,
+          "wickets": 0,
+          "economy": 9.0
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 8,
+        "noballs": 1,
+        "byes": 1,
+        "legbyes": 0,
+        "penalty": 0,
+        "total": 10
+      },
+      "2": {
+        "wides": 3,
+        "noballs": 1,
+        "byes": 0,
+        "legbyes": 1,
+        "penalty": 0,
+        "total": 5
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 162,
+        "wickets": 5,
+        "overs": "20.0"
+      },
+      "2": {
+        "runs": 166,
+        "wickets": 6,
+        "overs": "18.1"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 5,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 15,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 22,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 29,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 43,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 46,
+        "wickets": 0
+      },
+      {
+        "over": 7,
+        "runs": 53,
+        "wickets": 0
+      },
+      {
+        "over": 8,
+        "runs": 65,
+        "wickets": 1
+      },
+      {
+        "over": 9,
+        "runs": 70,
+        "wickets": 2
+      },
+      {
+        "over": 10,
+        "runs": 75,
+        "wickets": 2
+      },
+      {
+        "over": 11,
+        "runs": 81,
+        "wickets": 2
+      },
+      {
+        "over": 12,
+        "runs": 83,
+        "wickets": 3
+      },
+      {
+        "over": 13,
+        "runs": 91,
+        "wickets": 3
+      },
+      {
+        "over": 14,
+        "runs": 95,
+        "wickets": 3
+      },
+      {
+        "over": 15,
+        "runs": 105,
+        "wickets": 3
+      },
+      {
+        "over": 16,
+        "runs": 112,
+        "wickets": 3
+      },
+      {
+        "over": 17,
+        "runs": 115,
+        "wickets": 4
+      },
+      {
+        "over": 18,
+        "runs": 136,
+        "wickets": 4
+      },
+      {
+        "over": 19,
+        "runs": 140,
+        "wickets": 5
+      },
+      {
+        "over": 20,
+        "runs": 162,
+        "wickets": 5
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 4,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 7,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 24,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 32,
+        "wickets": 1
+      },
+      {
+        "over": 5,
+        "runs": 40,
+        "wickets": 1
+      },
+      {
+        "over": 6,
+        "runs": 55,
+        "wickets": 1
+      },
+      {
+        "over": 7,
+        "runs": 59,
+        "wickets": 1
+      },
+      {
+        "over": 8,
+        "runs": 70,
+        "wickets": 2
+      },
+      {
+        "over": 9,
+        "runs": 82,
+        "wickets": 2
+      },
+      {
+        "over": 10,
+        "runs": 91,
+        "wickets": 2
+      },
+      {
+        "over": 11,
+        "runs": 106,
+        "wickets": 2
+      },
+      {
+        "over": 12,
+        "runs": 117,
+        "wickets": 2
+      },
+      {
+        "over": 13,
+        "runs": 122,
+        "wickets": 3
+      },
+      {
+        "over": 14,
+        "runs": 127,
+        "wickets": 3
+      },
+      {
+        "over": 15,
+        "runs": 137,
+        "wickets": 4
+      },
+      {
+        "over": 16,
+        "runs": 146,
+        "wickets": 4
+      },
+      {
+        "over": 17,
+        "runs": 161,
+        "wickets": 4
+      },
+      {
+        "over": 18,
+        "runs": 162,
+        "wickets": 6
+      },
+      {
+        "over": 19,
+        "runs": 166,
+        "wickets": 6
+      }
+    ]
+  }
+}

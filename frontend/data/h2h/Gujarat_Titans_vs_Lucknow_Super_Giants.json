@@ -1,0 +1,94 @@
+{
+  "team1": "Gujarat Titans",
+  "team2": "Lucknow Super Giants",
+  "total_matches": 8,
+  "t1_wins": 5,
+  "t2_wins": 3,
+  "draws": 0,
+  "t1_avg": 168.0,
+  "t2_avg": 160.9,
+  "t1_max": 227,
+  "t2_max": 235,
+  "matches_list": [
+    {
+      "id": 1527692,
+      "season": "2026",
+      "date": "2026-04-12",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1473502,
+      "season": "2025",
+      "date": "2025-05-22",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": 33,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473463,
+      "season": "2025",
+      "date": "2025-04-12",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1422139,
+      "season": "2024",
+      "date": "2024-04-07",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": 33,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359525,
+      "season": "2023",
+      "date": "2023-05-07",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": 56,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359504,
+      "season": "2023",
+      "date": "2023-04-22",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": 7,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304103,
+      "season": "2022",
+      "date": "2022-05-10",
+      "venue": "Maharashtra Cricket Association Stadium, Pune",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": 62,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304050,
+      "season": "2022",
+      "date": "2022-03-28",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Gujarat Titans",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    }
+  ]
+}

@@ -1,0 +1,475 @@
+{
+  "info": {
+    "id": 980903,
+    "season": "2016",
+    "date": "2016-04-10",
+    "team1": "Kolkata Knight Riders",
+    "team2": "Delhi Daredevils",
+    "venue": "Eden Gardens",
+    "city": "Kolkata",
+    "toss_winner": "Kolkata Knight Riders",
+    "toss_decision": "field",
+    "winner": "Kolkata Knight Riders",
+    "outcome_by_runs": null,
+    "outcome_by_wickets": 9,
+    "outcome_result": null,
+    "player_of_match": "AD Russell"
+  },
+  "squads": {
+    "Delhi Daredevils": [
+      "A Mishra",
+      "CH Morris",
+      "CR Brathwaite",
+      "KK Nair",
+      "MA Agarwal",
+      "NM Coulter-Nile",
+      "P Negi",
+      "Q de Kock",
+      "SS Iyer",
+      "SV Samson",
+      "Z Khan"
+    ],
+    "Kolkata Knight Riders": [
+      "AD Russell",
+      "C Munro",
+      "G Gambhir",
+      "GB Hogg",
+      "JW Hastings",
+      "MK Pandey",
+      "PP Chawla",
+      "RV Uthappa",
+      "SA Yadav",
+      "UT Yadav",
+      "YK Pathan"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "MA Agarwal",
+          "runs": 9,
+          "balls": 11,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c GB Hogg b AD Russell",
+          "strike_rate": 81.82
+        },
+        {
+          "batter": "Q de Kock",
+          "runs": 17,
+          "balls": 10,
+          "fours": 1,
+          "sixes": 1,
+          "dismissal": "c YK Pathan b AD Russell",
+          "strike_rate": 170.0
+        },
+        {
+          "batter": "SS Iyer",
+          "runs": 0,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "lbw b AD Russell",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "KK Nair",
+          "runs": 3,
+          "balls": 8,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c MK Pandey b JW Hastings",
+          "strike_rate": 37.5
+        },
+        {
+          "batter": "SV Samson",
+          "runs": 15,
+          "balls": 13,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "c RV Uthappa b GB Hogg",
+          "strike_rate": 115.38
+        },
+        {
+          "batter": "P Negi",
+          "runs": 11,
+          "balls": 19,
+          "fours": 0,
+          "sixes": 1,
+          "dismissal": "stumped RV Uthappa b GB Hogg",
+          "strike_rate": 57.89
+        },
+        {
+          "batter": "CR Brathwaite",
+          "runs": 6,
+          "balls": 4,
+          "fours": 0,
+          "sixes": 1,
+          "dismissal": "lbw b PP Chawla",
+          "strike_rate": 150.0
+        },
+        {
+          "batter": "CH Morris",
+          "runs": 11,
+          "balls": 9,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "b PP Chawla",
+          "strike_rate": 122.22
+        },
+        {
+          "batter": "NM Coulter-Nile",
+          "runs": 7,
+          "balls": 11,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 63.64
+        },
+        {
+          "batter": "A Mishra",
+          "runs": 3,
+          "balls": 9,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c G Gambhir b GB Hogg",
+          "strike_rate": 33.33
+        },
+        {
+          "batter": "Z Khan",
+          "runs": 4,
+          "balls": 9,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c MK Pandey b JW Hastings",
+          "strike_rate": 44.44
+        }
+      ],
+      "2": [
+        {
+          "batter": "RV Uthappa",
+          "runs": 35,
+          "balls": 33,
+          "fours": 7,
+          "sixes": 0,
+          "dismissal": "c CH Morris b A Mishra",
+          "strike_rate": 106.06
+        },
+        {
+          "batter": "G Gambhir",
+          "runs": 38,
+          "balls": 41,
+          "fours": 5,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 92.68
+        },
+        {
+          "batter": "MK Pandey",
+          "runs": 15,
+          "balls": 12,
+          "fours": 3,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 125.0
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "AD Russell",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 24,
+          "wickets": 3,
+          "economy": 8.0
+        },
+        {
+          "bowler": "UT Yadav",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 21,
+          "wickets": 0,
+          "economy": 7.0
+        },
+        {
+          "bowler": "JW Hastings",
+          "overs": "2.4",
+          "maidens": 1,
+          "runs": 6,
+          "wickets": 2,
+          "economy": 2.25
+        },
+        {
+          "bowler": "C Munro",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 7,
+          "wickets": 0,
+          "economy": 7.0
+        },
+        {
+          "bowler": "GB Hogg",
+          "overs": "4.0",
+          "maidens": 1,
+          "runs": 19,
+          "wickets": 3,
+          "economy": 4.75
+        },
+        {
+          "bowler": "PP Chawla",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 21,
+          "wickets": 2,
+          "economy": 5.25
+        }
+      ],
+      "2": [
+        {
+          "bowler": "NM Coulter-Nile",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 32,
+          "wickets": 0,
+          "economy": 8.0
+        },
+        {
+          "bowler": "Z Khan",
+          "overs": "2.1",
+          "maidens": 0,
+          "runs": 24,
+          "wickets": 0,
+          "economy": 11.08
+        },
+        {
+          "bowler": "CH Morris",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 21,
+          "wickets": 0,
+          "economy": 5.25
+        },
+        {
+          "bowler": "CR Brathwaite",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 9,
+          "wickets": 0,
+          "economy": 4.5
+        },
+        {
+          "bowler": "A Mishra",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 11,
+          "wickets": 1,
+          "economy": 5.5
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 12,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 0,
+        "penalty": 0,
+        "total": 12
+      },
+      "2": {
+        "wides": 8,
+        "noballs": 1,
+        "byes": 2,
+        "legbyes": 0,
+        "penalty": 0,
+        "total": 11
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 98,
+        "wickets": 10,
+        "overs": "17.4"
+      },
+      "2": {
+        "runs": 99,
+        "wickets": 1,
+        "overs": "14.1"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 13,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 23,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 25,
+        "wickets": 2
+      },
+      {
+        "over": 4,
+        "runs": 26,
+        "wickets": 2
+      },
+      {
+        "over": 5,
+        "runs": 35,
+        "wickets": 3
+      },
+      {
+        "over": 6,
+        "runs": 35,
+        "wickets": 4
+      },
+      {
+        "over": 7,
+        "runs": 42,
+        "wickets": 4
+      },
+      {
+        "over": 8,
+        "runs": 49,
+        "wickets": 4
+      },
+      {
+        "over": 9,
+        "runs": 53,
+        "wickets": 4
+      },
+      {
+        "over": 10,
+        "runs": 55,
+        "wickets": 5
+      },
+      {
+        "over": 11,
+        "runs": 68,
+        "wickets": 6
+      },
+      {
+        "over": 12,
+        "runs": 80,
+        "wickets": 6
+      },
+      {
+        "over": 13,
+        "runs": 84,
+        "wickets": 7
+      },
+      {
+        "over": 14,
+        "runs": 89,
+        "wickets": 8
+      },
+      {
+        "over": 15,
+        "runs": 92,
+        "wickets": 8
+      },
+      {
+        "over": 16,
+        "runs": 92,
+        "wickets": 9
+      },
+      {
+        "over": 17,
+        "runs": 93,
+        "wickets": 9
+      },
+      {
+        "over": 18,
+        "runs": 98,
+        "wickets": 10
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 4,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 20,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 29,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 36,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 42,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 47,
+        "wickets": 0
+      },
+      {
+        "over": 7,
+        "runs": 49,
+        "wickets": 0
+      },
+      {
+        "over": 8,
+        "runs": 53,
+        "wickets": 0
+      },
+      {
+        "over": 9,
+        "runs": 62,
+        "wickets": 0
+      },
+      {
+        "over": 10,
+        "runs": 69,
+        "wickets": 1
+      },
+      {
+        "over": 11,
+        "runs": 76,
+        "wickets": 1
+      },
+      {
+        "over": 12,
+        "runs": 82,
+        "wickets": 1
+      },
+      {
+        "over": 13,
+        "runs": 84,
+        "wickets": 1
+      },
+      {
+        "over": 14,
+        "runs": 97,
+        "wickets": 1
+      },
+      {
+        "over": 15,
+        "runs": 99,
+        "wickets": 1
+      }
+    ]
+  }
+}

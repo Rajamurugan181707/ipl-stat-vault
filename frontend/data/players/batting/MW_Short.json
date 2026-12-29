@@ -1,0 +1,98 @@
+{
+  "name": "MW Short",
+  "overall": {
+    "runs": 177,
+    "matches": 9,
+    "fours": 21,
+    "sixes": 5,
+    "balls": 143,
+    "dismissals": 9,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "runs": 117,
+      "matches": 6,
+      "fours": 15,
+      "sixes": 4,
+      "balls": 92,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 60,
+      "matches": 3,
+      "fours": 6,
+      "sixes": 1,
+      "balls": 51,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 60,
+      "matches": 2,
+      "balls": 38,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 38,
+      "matches": 2,
+      "balls": 36,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 35,
+      "matches": 2,
+      "balls": 33,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 34,
+      "matches": 1,
+      "balls": 22,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 8,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 2,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 5,
+      "bowler": "K Gowtham"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3,
+      "bowler": "Rashid Khan"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "M Jansen"
+    }
+  ]
+}

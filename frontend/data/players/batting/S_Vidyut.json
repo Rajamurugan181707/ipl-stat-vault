@@ -1,0 +1,70 @@
+{
+  "name": "S Vidyut",
+  "overall": {
+    "runs": 145,
+    "matches": 8,
+    "fours": 21,
+    "sixes": 3,
+    "balls": 109,
+    "dismissals": 8,
+    "fifties": 1,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 145,
+      "matches": 8,
+      "fours": 21,
+      "sixes": 3,
+      "balls": 109,
+      "dismissals": 8,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 94,
+      "matches": 2,
+      "balls": 60,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 21,
+      "matches": 2,
+      "balls": 24,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 16,
+      "matches": 1,
+      "balls": 11,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 14,
+      "matches": 2,
+      "balls": 11,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 0,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 8,
+      "bowler": "GD McGrath"
+    }
+  ]
+}

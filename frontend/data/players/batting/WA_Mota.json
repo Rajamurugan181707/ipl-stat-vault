@@ -1,0 +1,89 @@
+{
+  "name": "WA Mota",
+  "overall": {
+    "runs": 56,
+    "matches": 8,
+    "fours": 2,
+    "sixes": 0,
+    "balls": 75,
+    "dismissals": 5,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 26,
+      "matches": 2,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 27,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009",
+      "runs": 30,
+      "matches": 6,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 48,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 30,
+      "matches": 2,
+      "balls": 36,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 15,
+      "matches": 2,
+      "balls": 23,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 9,
+      "matches": 2,
+      "balls": 13,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 2,
+      "matches": 2,
+      "balls": 3,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3,
+      "bowler": "JA Morkel"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "TL Suman"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "R Ashwin"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "SL Malinga"
+    }
+  ]
+}

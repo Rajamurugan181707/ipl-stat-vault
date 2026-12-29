@@ -1,0 +1,84 @@
+{
+  "team1": "Lucknow Super Giants",
+  "team2": "Sunrisers Hyderabad",
+  "total_matches": 7,
+  "t1_wins": 5,
+  "t2_wins": 2,
+  "draws": 0,
+  "t1_avg": 172.0,
+  "t2_avg": 168.4,
+  "t1_max": 205,
+  "t2_max": 206,
+  "matches_list": [
+    {
+      "id": 1527683,
+      "season": "2026",
+      "date": "2026-04-05",
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1473499,
+      "season": "2025",
+      "date": "2025-05-19",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1473444,
+      "season": "2025",
+      "date": "2025-03-27",
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1426295,
+      "season": "2024",
+      "date": "2024-05-08",
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 10
+    },
+    {
+      "id": 1359532,
+      "season": "2023",
+      "date": "2023-05-13",
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1359484,
+      "season": "2023",
+      "date": "2023-04-07",
+      "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1304058,
+      "season": "2022",
+      "date": "2022-04-04",
+      "venue": "Dr DY Patil Sports Academy, Mumbai",
+      "winner": "Lucknow Super Giants",
+      "outcome_result": null,
+      "outcome_by_runs": 12,
+      "outcome_by_wickets": null
+    }
+  ]
+}

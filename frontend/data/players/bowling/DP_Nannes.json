@@ -1,0 +1,124 @@
+{
+  "name": "DP Nannes",
+  "overall": {
+    "wickets": 28,
+    "matches": 29,
+    "runs_conceded": 785,
+    "balls": 646,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "matches": 13,
+      "wickets": 15,
+      "runs_conceded": 372,
+      "balls": 297
+    },
+    {
+      "season": "2009/10",
+      "matches": 9,
+      "wickets": 7,
+      "runs_conceded": 224,
+      "balls": 206
+    },
+    {
+      "season": "2011",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 31,
+      "balls": 24
+    },
+    {
+      "season": "2013",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 158,
+      "balls": 119
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 5,
+      "wickets": 7,
+      "runs_conceded": 113,
+      "balls": 102
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 4,
+      "wickets": 5,
+      "runs_conceded": 102,
+      "balls": 91
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 53,
+      "balls": 65
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 146,
+      "balls": 114
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 129,
+      "balls": 91
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 86,
+      "balls": 72
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 83,
+      "balls": 69
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 31,
+      "balls": 18
+    },
+    {
+      "opponent": "Pune Warriors",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 42,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 20
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

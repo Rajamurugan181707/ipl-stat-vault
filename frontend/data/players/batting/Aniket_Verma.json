@@ -1,0 +1,119 @@
+{
+  "name": "Aniket Verma",
+  "overall": {
+    "runs": 315,
+    "matches": 20,
+    "fours": 18,
+    "sixes": 25,
+    "balls": 196,
+    "dismissals": 14,
+    "fifties": 1,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2025",
+      "runs": 236,
+      "matches": 12,
+      "fours": 12,
+      "sixes": 20,
+      "balls": 142,
+      "dismissals": 9,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 79,
+      "matches": 8,
+      "fours": 6,
+      "sixes": 5,
+      "balls": 54,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 74,
+      "matches": 1,
+      "balls": 41,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 69,
+      "matches": 2,
+      "balls": 27,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 43,
+      "matches": 3,
+      "balls": 20,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 30,
+      "matches": 2,
+      "balls": 22,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 25,
+      "matches": 4,
+      "balls": 24,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 21,
+      "matches": 2,
+      "balls": 21,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 21,
+      "matches": 2,
+      "balls": 23,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 18,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 14,
+      "matches": 3,
+      "balls": 9,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 12,
+      "bowler": "TU Deshpande"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "YS Chahal"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "Mohammed Siraj"
+    }
+  ]
+}

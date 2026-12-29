@@ -1,0 +1,141 @@
+{
+  "info": {
+    "id": 1527685,
+    "season": "2026",
+    "date": "2026-04-06",
+    "team1": "Kolkata Knight Riders",
+    "team2": "Punjab Kings",
+    "venue": "Eden Gardens, Kolkata",
+    "city": "Kolkata",
+    "toss_winner": "Kolkata Knight Riders",
+    "toss_decision": "bat",
+    "winner": null,
+    "outcome_by_runs": null,
+    "outcome_by_wickets": null,
+    "outcome_result": "no result",
+    "player_of_match": null
+  },
+  "squads": {
+    "Kolkata Knight Riders": [
+      "A Raghuvanshi",
+      "AM Rahane",
+      "AS Roy",
+      "C Green",
+      "FH Allen",
+      "Kartik Tyagi",
+      "Navdeep Saini",
+      "R Powell",
+      "RK Singh",
+      "Ramandeep Singh",
+      "VG Arora"
+    ],
+    "Punjab Kings": [
+      "Arshdeep Singh",
+      "C Connolly",
+      "M Jansen",
+      "MP Stoinis",
+      "N Wadhera",
+      "P Simran Singh",
+      "SS Iyer",
+      "Shashank Singh",
+      "Vijaykumar Vyshak",
+      "XC Bartlett",
+      "YS Chahal"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "AM Rahane",
+          "runs": 8,
+          "balls": 6,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 133.33
+        },
+        {
+          "batter": "FH Allen",
+          "runs": 6,
+          "balls": 7,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c P Simran Singh b XC Bartlett",
+          "strike_rate": 85.71
+        },
+        {
+          "batter": "C Green",
+          "runs": 4,
+          "balls": 2,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c P Simran Singh b XC Bartlett",
+          "strike_rate": 200.0
+        },
+        {
+          "batter": "A Raghuvanshi",
+          "runs": 7,
+          "balls": 7,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 100.0
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "Arshdeep Singh",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 16,
+          "wickets": 0,
+          "economy": 8.0
+        },
+        {
+          "bowler": "XC Bartlett",
+          "overs": "1.4",
+          "maidens": 0,
+          "runs": 9,
+          "wickets": 2,
+          "economy": 5.4
+        }
+      ]
+    },
+    "extras": {},
+    "totals": {
+      "1": {
+        "runs": 25,
+        "wickets": 2,
+        "overs": "3.4"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 12,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 16,
+        "wickets": 2
+      },
+      {
+        "over": 3,
+        "runs": 20,
+        "wickets": 2
+      },
+      {
+        "over": 4,
+        "runs": 25,
+        "wickets": 2
+      }
+    ],
+    "2": []
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "team1": "Mumbai Indians",
+  "team2": "Sunrisers Hyderabad",
+  "total_matches": 26,
+  "t1_wins": 14,
+  "t2_wins": 11,
+  "draws": 1,
+  "t1_avg": 164.3,
+  "t2_avg": 164.3,
+  "t1_max": 246,
+  "t2_max": 277,
+  "matches_list": [
+    {
+      "id": 1529284,
+      "season": "2026",
+      "date": "2026-04-29",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1473478,
+      "season": "2025",
+      "date": "2025-04-23",
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1473470,
+      "season": "2025",
+      "date": "2025-04-17",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1426293,
+      "season": "2024",
+      "date": "2024-05-06",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1422126,
+      "season": "2024",
+      "date": "2024-03-27",
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 31,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359543,
+      "season": "2023",
+      "date": "2023-05-21",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1359499,
+      "season": "2023",
+      "date": "2023-04-18",
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 14,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304111,
+      "season": "2022",
+      "date": "2022-05-17",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 3,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1254088,
+      "season": "2021",
+      "date": "2021-10-08",
+      "venue": "Zayed Cricket Stadium, Abu Dhabi",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 42,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1254066,
+      "season": "2021",
+      "date": "2021-04-17",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 13,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1216495,
+      "season": "2020/21",
+      "date": "2020-11-03",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 10
+    },
+    {
+      "id": 1216538,
+      "season": "2020/21",
+      "date": "2020-10-04",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 34,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1178426,
+      "season": "2019",
+      "date": "2019-05-02",
+      "venue": "Wankhede Stadium",
+      "winner": null,
+      "outcome_result": "tie",
+      "outcome_by_runs": null,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1178394,
+      "season": "2019",
+      "date": "2019-04-06",
+      "venue": "Rajiv Gandhi International Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 40,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136583,
+      "season": "2018",
+      "date": "2018-04-24",
+      "venue": "Wankhede Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 31,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136567,
+      "season": "2018",
+      "date": "2018-04-12",
+      "venue": "Rajiv Gandhi International Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 1
+    },
+    {
+      "id": 1082638,
+      "season": "2017",
+      "date": "2017-05-08",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1082600,
+      "season": "2017",
+      "date": "2017-04-12",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 980973,
+      "season": "2016",
+      "date": "2016-05-08",
+      "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 85,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 980923,
+      "season": "2016",
+      "date": "2016-04-18",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 829815,
+      "season": "2015",
+      "date": "2015-05-17",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 829751,
+      "season": "2015",
+      "date": "2015-04-25",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 20,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 734001,
+      "season": "2014",
+      "date": "2014-05-12",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 729317,
+      "season": "2014",
+      "date": "2014-04-30",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 15,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598060,
+      "season": "2013",
+      "date": "2013-05-13",
+      "venue": "Wankhede Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 598039,
+      "season": "2013",
+      "date": "2013-05-01",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    }
+  ]
+}

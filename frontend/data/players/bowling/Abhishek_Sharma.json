@@ -1,0 +1,166 @@
+{
+  "name": "Abhishek Sharma",
+  "overall": {
+    "wickets": 11,
+    "matches": 36,
+    "runs_conceded": 550,
+    "balls": 365,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2019",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 21,
+      "balls": 12
+    },
+    {
+      "season": "2020/21",
+      "matches": 6,
+      "wickets": 2,
+      "runs_conceded": 91,
+      "balls": 60
+    },
+    {
+      "season": "2021",
+      "matches": 6,
+      "wickets": 4,
+      "runs_conceded": 64,
+      "balls": 60
+    },
+    {
+      "season": "2022",
+      "matches": 3,
+      "wickets": 0,
+      "runs_conceded": 38,
+      "balls": 24
+    },
+    {
+      "season": "2023",
+      "matches": 5,
+      "wickets": 2,
+      "runs_conceded": 124,
+      "balls": 72
+    },
+    {
+      "season": "2024",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 51,
+      "balls": 42
+    },
+    {
+      "season": "2025",
+      "matches": 6,
+      "wickets": 0,
+      "runs_conceded": 112,
+      "balls": 66
+    },
+    {
+      "season": "2026",
+      "matches": 4,
+      "wickets": 0,
+      "runs_conceded": 49,
+      "balls": 29
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 6,
+      "wickets": 2,
+      "runs_conceded": 90,
+      "balls": 66
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 31,
+      "balls": 29
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 19,
+      "balls": 18
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 6,
+      "wickets": 2,
+      "runs_conceded": 116,
+      "balls": 78
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 57,
+      "balls": 42
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 62,
+      "balls": 30
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 26,
+      "balls": 12
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 20,
+      "balls": 12
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 4,
+      "wickets": 0,
+      "runs_conceded": 65,
+      "balls": 36
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 31,
+      "balls": 12
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 4,
+      "wickets": 0,
+      "runs_conceded": 33,
+      "balls": 30
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 6
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

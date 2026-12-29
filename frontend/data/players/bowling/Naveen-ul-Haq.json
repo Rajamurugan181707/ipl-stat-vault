@@ -1,0 +1,106 @@
+{
+  "name": "Naveen-ul-Haq",
+  "overall": {
+    "wickets": 25,
+    "matches": 17,
+    "runs_conceded": 590,
+    "balls": 388,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "matches": 7,
+      "wickets": 11,
+      "runs_conceded": 218,
+      "balls": 169
+    },
+    {
+      "season": "2024",
+      "matches": 10,
+      "wickets": 14,
+      "runs_conceded": 372,
+      "balls": 219
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 4,
+      "wickets": 7,
+      "runs_conceded": 139,
+      "balls": 96
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 3,
+      "runs_conceded": 30,
+      "balls": 24
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 73,
+      "balls": 48
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 95,
+      "balls": 48
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 75,
+      "balls": 42
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 25,
+      "balls": 22
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 60,
+      "balls": 48
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 56,
+      "balls": 48
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 37,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 20
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 4
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "name": "Joginder Sharma",
+  "overall": {
+    "wickets": 12,
+    "matches": 15,
+    "runs_conceded": 419,
+    "balls": 256,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 7,
+      "wickets": 8,
+      "runs_conceded": 239,
+      "balls": 148
+    },
+    {
+      "season": "2009",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 57,
+      "balls": 42
+    },
+    {
+      "season": "2009/10",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 89,
+      "balls": 48
+    },
+    {
+      "season": "2011",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 34,
+      "balls": 18
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 5,
+      "wickets": 5,
+      "runs_conceded": 135,
+      "balls": 96
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 37,
+      "balls": 28
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 86,
+      "balls": 48
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 32,
+      "balls": 24
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 47,
+      "balls": 24
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 23,
+      "balls": 12
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 59,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 8
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    }
+  ]
+}

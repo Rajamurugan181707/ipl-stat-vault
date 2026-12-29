@@ -1,0 +1,159 @@
+{
+  "name": "K Gowtham",
+  "overall": {
+    "runs": 247,
+    "matches": 27,
+    "fours": 15,
+    "sixes": 17,
+    "balls": 148,
+    "dismissals": 18,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2018",
+      "runs": 126,
+      "matches": 13,
+      "fours": 9,
+      "sixes": 9,
+      "balls": 64,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 18,
+      "matches": 4,
+      "fours": 1,
+      "sixes": 1,
+      "balls": 19,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 42,
+      "matches": 2,
+      "fours": 3,
+      "sixes": 2,
+      "balls": 27,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 1,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 61,
+      "matches": 7,
+      "fours": 2,
+      "sixes": 5,
+      "balls": 37,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 57,
+      "matches": 4,
+      "balls": 28,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 41,
+      "matches": 5,
+      "balls": 28,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 37,
+      "matches": 2,
+      "balls": 18,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 35,
+      "matches": 4,
+      "balls": 23,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 32,
+      "matches": 3,
+      "balls": 21,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 20,
+      "matches": 2,
+      "balls": 7,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 16,
+      "matches": 3,
+      "balls": 13,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 8,
+      "matches": 2,
+      "balls": 7,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 1,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 14,
+      "bowler": "S Kaul"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 3,
+      "bowler": "TG Southee"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "TA Boult"
+    }
+  ]
+}

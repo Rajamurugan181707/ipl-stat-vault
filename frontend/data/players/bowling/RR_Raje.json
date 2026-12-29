@@ -1,0 +1,81 @@
+{
+  "name": "RR Raje",
+  "overall": {
+    "wickets": 6,
+    "matches": 10,
+    "runs_conceded": 209,
+    "balls": 139,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 6,
+      "wickets": 5,
+      "runs_conceded": 137,
+      "balls": 98
+    },
+    {
+      "season": "2009",
+      "matches": 4,
+      "wickets": 1,
+      "runs_conceded": 72,
+      "balls": 41
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 56,
+      "balls": 42
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 1,
+      "wickets": 2,
+      "runs_conceded": 16,
+      "balls": 14
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 44,
+      "balls": 30
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 10,
+      "balls": 6
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 35,
+      "balls": 23
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 48,
+      "balls": 24
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 4
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    }
+  ]
+}

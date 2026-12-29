@@ -1,0 +1,279 @@
+{
+  "name": "PA Patel",
+  "overall": {
+    "runs": 2848,
+    "matches": 136,
+    "fours": 365,
+    "sixes": 49,
+    "balls": 2358,
+    "dismissals": 121,
+    "fifties": 13,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 302,
+      "matches": 13,
+      "fours": 42,
+      "sixes": 3,
+      "balls": 297,
+      "dismissals": 11,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2009",
+      "runs": 142,
+      "matches": 9,
+      "fours": 19,
+      "sixes": 2,
+      "balls": 126,
+      "dismissals": 8,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 72,
+      "matches": 4,
+      "fours": 6,
+      "sixes": 2,
+      "balls": 79,
+      "dismissals": 4,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 202,
+      "matches": 13,
+      "fours": 25,
+      "sixes": 2,
+      "balls": 183,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 194,
+      "matches": 12,
+      "fours": 19,
+      "sixes": 4,
+      "balls": 165,
+      "dismissals": 11,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 294,
+      "matches": 13,
+      "fours": 37,
+      "sixes": 4,
+      "balls": 255,
+      "dismissals": 12,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 205,
+      "matches": 12,
+      "fours": 30,
+      "sixes": 1,
+      "balls": 185,
+      "dismissals": 9,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 339,
+      "matches": 14,
+      "fours": 47,
+      "sixes": 5,
+      "balls": 246,
+      "dismissals": 12,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 177,
+      "matches": 10,
+      "fours": 23,
+      "sixes": 4,
+      "balls": 152,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 395,
+      "matches": 16,
+      "fours": 49,
+      "sixes": 8,
+      "balls": 293,
+      "dismissals": 16,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 153,
+      "matches": 6,
+      "fours": 20,
+      "sixes": 4,
+      "balls": 109,
+      "dismissals": 5,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 373,
+      "matches": 14,
+      "fours": 48,
+      "sixes": 10,
+      "balls": 268,
+      "dismissals": 14,
+      "fifties": 2,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 583,
+      "matches": 17,
+      "balls": 427,
+      "dismissals": 14
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 338,
+      "matches": 16,
+      "balls": 314,
+      "dismissals": 14
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 330,
+      "matches": 13,
+      "balls": 273,
+      "dismissals": 13
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 311,
+      "matches": 16,
+      "balls": 241,
+      "dismissals": 12
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 306,
+      "matches": 16,
+      "balls": 272,
+      "dismissals": 15
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 210,
+      "matches": 16,
+      "balls": 205,
+      "dismissals": 13
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 210,
+      "matches": 11,
+      "balls": 169,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 179,
+      "matches": 12,
+      "balls": 148,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 108,
+      "matches": 4,
+      "balls": 87,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 104,
+      "matches": 3,
+      "balls": 75,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 76,
+      "matches": 5,
+      "balls": 65,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 48,
+      "matches": 2,
+      "balls": 29,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 24,
+      "matches": 4,
+      "balls": 38,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 21,
+      "matches": 1,
+      "balls": 15,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 71,
+      "bowler": "DJ Hooda"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 22,
+      "bowler": "Imran Tahir"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 12,
+      "bowler": "Kuldeep Yadav"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 10,
+      "bowler": "M Kartik"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 6,
+      "bowler": "A Mishra"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 5,
+      "bowler": "RA Jadeja"
+    }
+  ]
+}

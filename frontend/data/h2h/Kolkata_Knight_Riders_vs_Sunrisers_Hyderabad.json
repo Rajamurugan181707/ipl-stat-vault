@@ -1,0 +1,334 @@
+{
+  "team1": "Kolkata Knight Riders",
+  "team2": "Sunrisers Hyderabad",
+  "total_matches": 32,
+  "t1_wins": 20,
+  "t2_wins": 11,
+  "draws": 1,
+  "t1_avg": 158.3,
+  "t2_avg": 162.6,
+  "t1_max": 208,
+  "t2_max": 278,
+  "matches_list": [
+    {
+      "id": 1529288,
+      "season": "2026",
+      "date": "2026-05-03",
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1527679,
+      "season": "2026",
+      "date": "2026-04-02",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 65,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473505,
+      "season": "2025",
+      "date": "2025-05-25",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 110,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473452,
+      "season": "2025",
+      "date": "2025-04-03",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 80,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1426312,
+      "season": "2024",
+      "date": "2024-05-26",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1426309,
+      "season": "2024",
+      "date": "2024-05-21",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1422121,
+      "season": "2024",
+      "date": "2024-03-23",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 4,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359521,
+      "season": "2023",
+      "date": "2023-05-04",
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 5,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359493,
+      "season": "2023",
+      "date": "2023-04-14",
+      "venue": "Eden Gardens, Kolkata",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 23,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304107,
+      "season": "2022",
+      "date": "2022-05-14",
+      "venue": "Maharashtra Cricket Association Stadium, Pune",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 54,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304071,
+      "season": "2022",
+      "date": "2022-04-15",
+      "venue": "Brabourne Stadium, Mumbai",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1254109,
+      "season": "2021",
+      "date": "2021-10-03",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1254060,
+      "season": "2021",
+      "date": "2021-04-11",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 10,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1216512,
+      "season": "2020/21",
+      "date": "2020-10-18",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": null,
+      "outcome_result": "tie",
+      "outcome_by_runs": null,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1216545,
+      "season": "2020/21",
+      "date": "2020-09-26",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1178413,
+      "season": "2019",
+      "date": "2019-04-21",
+      "venue": "Rajiv Gandhi International Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 1175357,
+      "season": "2019",
+      "date": "2019-03-24",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1136619,
+      "season": "2018",
+      "date": "2018-05-25",
+      "venue": "Eden Gardens",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 14,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136614,
+      "season": "2018",
+      "date": "2018-05-19",
+      "venue": "Rajiv Gandhi International Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1136570,
+      "season": "2018",
+      "date": "2018-04-14",
+      "venue": "Eden Gardens",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1082648,
+      "season": "2017",
+      "date": "2017-05-17",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1082627,
+      "season": "2017",
+      "date": "2017-04-30",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 48,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1082604,
+      "season": "2017",
+      "date": "2017-04-15",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 17,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 981015,
+      "season": "2016",
+      "date": "2016-05-25",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 22,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 981009,
+      "season": "2016",
+      "date": "2016-05-22",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 22,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 980915,
+      "season": "2016",
+      "date": "2016-04-16",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 829781,
+      "season": "2015",
+      "date": "2015-05-04",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 35,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829743,
+      "season": "2015",
+      "date": "2015-04-22",
+      "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 16,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 734037,
+      "season": "2014",
+      "date": "2014-05-24",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 734015,
+      "season": "2014",
+      "date": "2014-05-18",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 598069,
+      "season": "2013",
+      "date": "2013-05-19",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 598013,
+      "season": "2013",
+      "date": "2013-04-14",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 48,
+      "outcome_by_wickets": null
+    }
+  ]
+}

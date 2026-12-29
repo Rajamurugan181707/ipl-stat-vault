@@ -1,0 +1,254 @@
+{
+  "team1": "Rajasthan Royals",
+  "team2": "Sunrisers Hyderabad",
+  "total_matches": 24,
+  "t1_wins": 10,
+  "t2_wins": 14,
+  "draws": 0,
+  "t1_avg": 171.6,
+  "t2_avg": 170.5,
+  "t1_max": 243,
+  "t2_max": 286,
+  "matches_list": [
+    {
+      "id": 1535463,
+      "season": "2026",
+      "date": "2026-05-27",
+      "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 47,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1529279,
+      "season": "2026",
+      "date": "2026-04-25",
+      "venue": "Sawai Mansingh Stadium, Jaipur",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1529264,
+      "season": "2026",
+      "date": "2026-04-13",
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 57,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473439,
+      "season": "2025",
+      "date": "2025-03-23",
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 44,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1426311,
+      "season": "2024",
+      "date": "2024-05-24",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 36,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1426288,
+      "season": "2024",
+      "date": "2024-05-02",
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 1,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359526,
+      "season": "2023",
+      "date": "2023-05-07",
+      "venue": "Sawai Mansingh Stadium, Jaipur",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1359478,
+      "season": "2023",
+      "date": "2023-04-02",
+      "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 72,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1304051,
+      "season": "2022",
+      "date": "2022-03-29",
+      "venue": "Maharashtra Cricket Association Stadium, Pune",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 61,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1254100,
+      "season": "2021",
+      "date": "2021-09-27",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1254085,
+      "season": "2021",
+      "date": "2021-05-02",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 55,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1216518,
+      "season": "2020/21",
+      "date": "2020-10-22",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 1216507,
+      "season": "2020/21",
+      "date": "2020-10-11",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1178420,
+      "season": "2019",
+      "date": "2019-04-27",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1175363,
+      "season": "2019",
+      "date": "2019-03-29",
+      "venue": "Rajiv Gandhi International Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1136588,
+      "season": "2018",
+      "date": "2018-04-29",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 11,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136564,
+      "season": "2018",
+      "date": "2018-04-09",
+      "venue": "Rajiv Gandhi International Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 829787,
+      "season": "2015",
+      "date": "2015-05-07",
+      "venue": "Brabourne Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 7,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829727,
+      "season": "2015",
+      "date": "2015-04-16",
+      "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 733989,
+      "season": "2014",
+      "date": "2014-05-08",
+      "venue": "Sardar Patel Stadium, Motera",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 32,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 729285,
+      "season": "2014",
+      "date": "2014-04-18",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 598071,
+      "season": "2013",
+      "date": "2013-05-22",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 598065,
+      "season": "2013",
+      "date": "2013-05-17",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 23,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598032,
+      "season": "2013",
+      "date": "2013-04-27",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    }
+  ]
+}

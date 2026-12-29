@@ -1,0 +1,54 @@
+{
+  "name": "DV Malewar",
+  "overall": {
+    "runs": 2,
+    "matches": 2,
+    "fours": 0,
+    "sixes": 0,
+    "balls": 5,
+    "dismissals": 2,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "runs": 2,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 5,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 2,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "K Rabada"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "AJ Hosein"
+    }
+  ]
+}

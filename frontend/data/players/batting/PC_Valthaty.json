@@ -1,0 +1,148 @@
+{
+  "name": "PC Valthaty",
+  "overall": {
+    "runs": 505,
+    "matches": 23,
+    "fours": 61,
+    "sixes": 20,
+    "balls": 418,
+    "dismissals": 22,
+    "fifties": 2,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "runs": 6,
+      "matches": 2,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 12,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 463,
+      "matches": 14,
+      "fours": 56,
+      "sixes": 20,
+      "balls": 338,
+      "dismissals": 13,
+      "fifties": 2,
+      "hundreds": 1
+    },
+    {
+      "season": "2012",
+      "runs": 30,
+      "matches": 6,
+      "fours": 4,
+      "sixes": 0,
+      "balls": 51,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 6,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 17,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 120,
+      "matches": 1,
+      "balls": 63,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 80,
+      "matches": 2,
+      "balls": 53,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 79,
+      "matches": 4,
+      "balls": 75,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 59,
+      "matches": 2,
+      "balls": 46,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 47,
+      "matches": 3,
+      "balls": 45,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 47,
+      "matches": 2,
+      "balls": 52,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 30,
+      "matches": 4,
+      "balls": 34,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 20,
+      "matches": 3,
+      "balls": 23,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 17,
+      "matches": 1,
+      "balls": 10,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 6,
+      "matches": 1,
+      "balls": 17,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 18,
+      "bowler": "Anureet Singh"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 3,
+      "bowler": "RP Singh"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "AB Dinda"
+    }
+  ]
+}

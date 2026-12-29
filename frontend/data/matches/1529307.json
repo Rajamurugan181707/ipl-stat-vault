@@ -1,0 +1,484 @@
+{
+  "info": {
+    "id": 1529307,
+    "season": "2026",
+    "date": "2026-05-19",
+    "team1": "Lucknow Super Giants",
+    "team2": "Rajasthan Royals",
+    "venue": "Sawai Mansingh Stadium, Jaipur",
+    "city": "Jaipur",
+    "toss_winner": "Rajasthan Royals",
+    "toss_decision": "field",
+    "winner": "Rajasthan Royals",
+    "outcome_by_runs": null,
+    "outcome_by_wickets": 7,
+    "outcome_result": null,
+    "player_of_match": "V Suryavanshi"
+  },
+  "squads": {
+    "Lucknow Super Giants": [
+      "A Badoni",
+      "Abdul Samad",
+      "Akash Singh",
+      "DS Rathi",
+      "JP Inglis",
+      "MP Yadav",
+      "MR Marsh",
+      "Mohsin Khan",
+      "N Pooran",
+      "Prince Yadav",
+      "RR Pant",
+      "Shahbaz Ahmed"
+    ],
+    "Rajasthan Royals": [
+      "Brijesh Sharma",
+      "D Ferreira",
+      "Dhruv Jurel",
+      "JC Archer",
+      "LG Pretorius",
+      "MD Shanaka",
+      "SB Dubey",
+      "SS Mishra",
+      "Sandeep Sharma",
+      "V Suryavanshi",
+      "YBK Jaiswal",
+      "Yash Raj Punja"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "MR Marsh",
+          "runs": 96,
+          "balls": 57,
+          "fours": 11,
+          "sixes": 5,
+          "dismissal": "run out (YBK Jaiswal)",
+          "strike_rate": 168.42
+        },
+        {
+          "batter": "JP Inglis",
+          "runs": 60,
+          "balls": 29,
+          "fours": 7,
+          "sixes": 3,
+          "dismissal": "b Yash Raj Punja",
+          "strike_rate": 206.9
+        },
+        {
+          "batter": "N Pooran",
+          "runs": 16,
+          "balls": 11,
+          "fours": 0,
+          "sixes": 2,
+          "dismissal": "c D Ferreira b Yash Raj Punja",
+          "strike_rate": 145.45
+        },
+        {
+          "batter": "RR Pant",
+          "runs": 35,
+          "balls": 23,
+          "fours": 2,
+          "sixes": 2,
+          "dismissal": "run out (Dhruv Jurel, JC Archer)",
+          "strike_rate": 152.17
+        },
+        {
+          "batter": "A Badoni",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "b JC Archer",
+          "strike_rate": 0.0
+        }
+      ],
+      "2": [
+        {
+          "batter": "YBK Jaiswal",
+          "runs": 43,
+          "balls": 23,
+          "fours": 8,
+          "sixes": 1,
+          "dismissal": "c RR Pant b Akash Singh",
+          "strike_rate": 186.96
+        },
+        {
+          "batter": "V Suryavanshi",
+          "runs": 93,
+          "balls": 38,
+          "fours": 7,
+          "sixes": 10,
+          "dismissal": "c Abdul Samad b Mohsin Khan",
+          "strike_rate": 244.74
+        },
+        {
+          "batter": "Dhruv Jurel",
+          "runs": 53,
+          "balls": 38,
+          "fours": 3,
+          "sixes": 3,
+          "dismissal": "not out",
+          "strike_rate": 139.47
+        },
+        {
+          "batter": "LG Pretorius",
+          "runs": 7,
+          "balls": 6,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "run out (A Badoni)",
+          "strike_rate": 116.67
+        },
+        {
+          "batter": "D Ferreira",
+          "runs": 16,
+          "balls": 10,
+          "fours": 1,
+          "sixes": 1,
+          "dismissal": "not out",
+          "strike_rate": 160.0
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "JC Archer",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 39,
+          "wickets": 1,
+          "economy": 9.75
+        },
+        {
+          "bowler": "SS Mishra",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 46,
+          "wickets": 0,
+          "economy": 11.5
+        },
+        {
+          "bowler": "Sandeep Sharma",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 43,
+          "wickets": 0,
+          "economy": 14.33
+        },
+        {
+          "bowler": "Brijesh Sharma",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 44,
+          "wickets": 0,
+          "economy": 11.0
+        },
+        {
+          "bowler": "Yash Raj Punja",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 35,
+          "wickets": 2,
+          "economy": 8.75
+        },
+        {
+          "bowler": "MD Shanaka",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 10,
+          "wickets": 0,
+          "economy": 10.0
+        }
+      ],
+      "2": [
+        {
+          "bowler": "Akash Singh",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 54,
+          "wickets": 1,
+          "economy": 18.0
+        },
+        {
+          "bowler": "Mohsin Khan",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 31,
+          "wickets": 1,
+          "economy": 7.75
+        },
+        {
+          "bowler": "MP Yadav",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 50,
+          "wickets": 0,
+          "economy": 12.5
+        },
+        {
+          "bowler": "Prince Yadav",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 43,
+          "wickets": 0,
+          "economy": 10.75
+        },
+        {
+          "bowler": "DS Rathi",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 38,
+          "wickets": 0,
+          "economy": 9.5
+        },
+        {
+          "bowler": "Shahbaz Ahmed",
+          "overs": "0.1",
+          "maidens": 0,
+          "runs": 6,
+          "wickets": 0,
+          "economy": 36.0
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 9,
+        "noballs": 1,
+        "byes": 0,
+        "legbyes": 3,
+        "penalty": 0,
+        "total": 13
+      },
+      "2": {
+        "wides": 10,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 3,
+        "penalty": 0,
+        "total": 13
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 220,
+        "wickets": 5,
+        "overs": "20.0"
+      },
+      "2": {
+        "runs": 225,
+        "wickets": 3,
+        "overs": "19.1"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 12,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 25,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 38,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 54,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 68,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 83,
+        "wickets": 0
+      },
+      {
+        "over": 7,
+        "runs": 95,
+        "wickets": 0
+      },
+      {
+        "over": 8,
+        "runs": 105,
+        "wickets": 0
+      },
+      {
+        "over": 9,
+        "runs": 116,
+        "wickets": 1
+      },
+      {
+        "over": 10,
+        "runs": 127,
+        "wickets": 1
+      },
+      {
+        "over": 11,
+        "runs": 137,
+        "wickets": 1
+      },
+      {
+        "over": 12,
+        "runs": 149,
+        "wickets": 1
+      },
+      {
+        "over": 13,
+        "runs": 156,
+        "wickets": 2
+      },
+      {
+        "over": 14,
+        "runs": 160,
+        "wickets": 2
+      },
+      {
+        "over": 15,
+        "runs": 165,
+        "wickets": 2
+      },
+      {
+        "over": 16,
+        "runs": 182,
+        "wickets": 2
+      },
+      {
+        "over": 17,
+        "runs": 194,
+        "wickets": 2
+      },
+      {
+        "over": 18,
+        "runs": 204,
+        "wickets": 2
+      },
+      {
+        "over": 19,
+        "runs": 215,
+        "wickets": 2
+      },
+      {
+        "over": 20,
+        "runs": 220,
+        "wickets": 5
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 23,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 25,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 30,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 49,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 56,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 71,
+        "wickets": 0
+      },
+      {
+        "over": 7,
+        "runs": 76,
+        "wickets": 1
+      },
+      {
+        "over": 8,
+        "runs": 84,
+        "wickets": 1
+      },
+      {
+        "over": 9,
+        "runs": 110,
+        "wickets": 1
+      },
+      {
+        "over": 10,
+        "runs": 121,
+        "wickets": 1
+      },
+      {
+        "over": 11,
+        "runs": 137,
+        "wickets": 1
+      },
+      {
+        "over": 12,
+        "runs": 166,
+        "wickets": 1
+      },
+      {
+        "over": 13,
+        "runs": 177,
+        "wickets": 1
+      },
+      {
+        "over": 14,
+        "runs": 180,
+        "wickets": 2
+      },
+      {
+        "over": 15,
+        "runs": 188,
+        "wickets": 2
+      },
+      {
+        "over": 16,
+        "runs": 196,
+        "wickets": 2
+      },
+      {
+        "over": 17,
+        "runs": 201,
+        "wickets": 3
+      },
+      {
+        "over": 18,
+        "runs": 211,
+        "wickets": 3
+      },
+      {
+        "over": 19,
+        "runs": 219,
+        "wickets": 3
+      },
+      {
+        "over": 20,
+        "runs": 225,
+        "wickets": 3
+      }
+    ]
+  }
+}

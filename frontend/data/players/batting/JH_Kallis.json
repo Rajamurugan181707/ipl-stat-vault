@@ -1,0 +1,198 @@
+{
+  "name": "JH Kallis",
+  "overall": {
+    "runs": 2427,
+    "matches": 95,
+    "fours": 255,
+    "sixes": 44,
+    "balls": 2222,
+    "dismissals": 83,
+    "fifties": 17,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 199,
+      "matches": 11,
+      "fours": 23,
+      "sixes": 4,
+      "balls": 183,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2009",
+      "runs": 361,
+      "matches": 15,
+      "fours": 37,
+      "sixes": 8,
+      "balls": 332,
+      "dismissals": 13,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 572,
+      "matches": 16,
+      "fours": 67,
+      "sixes": 9,
+      "balls": 494,
+      "dismissals": 12,
+      "fifties": 6,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 424,
+      "matches": 14,
+      "fours": 46,
+      "sixes": 6,
+      "balls": 378,
+      "dismissals": 12,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 409,
+      "matches": 17,
+      "fours": 34,
+      "sixes": 10,
+      "balls": 384,
+      "dismissals": 16,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 311,
+      "matches": 15,
+      "fours": 35,
+      "sixes": 3,
+      "balls": 322,
+      "dismissals": 14,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 151,
+      "matches": 7,
+      "fours": 13,
+      "sixes": 4,
+      "balls": 129,
+      "dismissals": 6,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 475,
+      "matches": 13,
+      "balls": 392,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 338,
+      "matches": 14,
+      "balls": 310,
+      "dismissals": 12
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 320,
+      "matches": 14,
+      "balls": 288,
+      "dismissals": 13
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 292,
+      "matches": 11,
+      "balls": 281,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 266,
+      "matches": 11,
+      "balls": 218,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 247,
+      "matches": 12,
+      "balls": 251,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 220,
+      "matches": 7,
+      "balls": 212,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 136,
+      "matches": 5,
+      "balls": 129,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 65,
+      "matches": 2,
+      "balls": 56,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 51,
+      "matches": 2,
+      "balls": 50,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 17,
+      "matches": 4,
+      "balls": 35,
+      "dismissals": 4
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 60,
+      "bowler": "AB Agarkar"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 16,
+      "bowler": "DL Vettori"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 5,
+      "bowler": "SB Bangar"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3,
+      "bowler": "JA Morkel"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "R Sharma"
+    }
+  ]
+}

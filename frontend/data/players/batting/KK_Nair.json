@@ -1,0 +1,282 @@
+{
+  "name": "KK Nair",
+  "overall": {
+    "runs": 1712,
+    "matches": 78,
+    "fours": 188,
+    "sixes": 49,
+    "balls": 1304,
+    "dismissals": 70,
+    "fifties": 11,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "runs": 9,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 12,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 330,
+      "matches": 11,
+      "fours": 38,
+      "sixes": 9,
+      "balls": 232,
+      "dismissals": 10,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 181,
+      "matches": 12,
+      "fours": 18,
+      "sixes": 5,
+      "balls": 145,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 357,
+      "matches": 12,
+      "fours": 40,
+      "sixes": 6,
+      "balls": 297,
+      "dismissals": 10,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 281,
+      "matches": 13,
+      "fours": 39,
+      "sixes": 6,
+      "balls": 226,
+      "dismissals": 12,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 301,
+      "matches": 12,
+      "fours": 23,
+      "sixes": 13,
+      "balls": 221,
+      "dismissals": 12,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 5,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 6,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 16,
+      "matches": 3,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 14,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 16,
+      "matches": 2,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 18,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 198,
+      "matches": 8,
+      "fours": 24,
+      "sixes": 10,
+      "balls": 115,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 18,
+      "matches": 2,
+      "fours": 3,
+      "sixes": 0,
+      "balls": 18,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 261,
+      "matches": 12,
+      "balls": 164,
+      "dismissals": 12
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 257,
+      "matches": 6,
+      "balls": 179,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 245,
+      "matches": 11,
+      "balls": 191,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 232,
+      "matches": 11,
+      "balls": 192,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 202,
+      "matches": 11,
+      "balls": 189,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 115,
+      "matches": 6,
+      "balls": 80,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 78,
+      "matches": 6,
+      "balls": 68,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 73,
+      "matches": 2,
+      "balls": 66,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 64,
+      "matches": 1,
+      "balls": 45,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 51,
+      "matches": 3,
+      "balls": 33,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 44,
+      "matches": 1,
+      "balls": 27,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 34,
+      "matches": 3,
+      "balls": 31,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 31,
+      "matches": 1,
+      "balls": 18,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 15,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 9,
+      "matches": 2,
+      "balls": 9,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 1,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 44,
+      "bowler": "VR Aaron"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 15,
+      "bowler": "B Stanlake"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 8,
+      "bowler": "SP Narine"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 3,
+      "bowler": "Yuvraj Singh"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2,
+      "bowler": "Shakib Al Hasan"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "RS Bopara"
+    }
+  ]
+}

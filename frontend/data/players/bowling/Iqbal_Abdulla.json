@@ -1,0 +1,191 @@
+{
+  "name": "Iqbal Abdulla",
+  "overall": {
+    "wickets": 40,
+    "matches": 48,
+    "runs_conceded": 1109,
+    "balls": 920,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 22,
+      "balls": 18
+    },
+    {
+      "season": "2009/10",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 61,
+      "balls": 51
+    },
+    {
+      "season": "2011",
+      "matches": 15,
+      "wickets": 16,
+      "runs_conceded": 305,
+      "balls": 300
+    },
+    {
+      "season": "2012",
+      "matches": 8,
+      "wickets": 4,
+      "runs_conceded": 144,
+      "balls": 132
+    },
+    {
+      "season": "2013",
+      "matches": 5,
+      "wickets": 7,
+      "runs_conceded": 142,
+      "balls": 113
+    },
+    {
+      "season": "2014",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 17,
+      "balls": 12
+    },
+    {
+      "season": "2015",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 150,
+      "balls": 114
+    },
+    {
+      "season": "2016",
+      "matches": 8,
+      "wickets": 6,
+      "runs_conceded": 213,
+      "balls": 150
+    },
+    {
+      "season": "2017",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 55,
+      "balls": 30
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 8,
+      "wickets": 8,
+      "runs_conceded": 174,
+      "balls": 150
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 7,
+      "wickets": 6,
+      "runs_conceded": 212,
+      "balls": 162
+    },
+    {
+      "opponent": "Pune Warriors",
+      "matches": 4,
+      "wickets": 5,
+      "runs_conceded": 84,
+      "balls": 84
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 2,
+      "wickets": 5,
+      "runs_conceded": 58,
+      "balls": 48
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 7,
+      "wickets": 4,
+      "runs_conceded": 159,
+      "balls": 129
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 39,
+      "balls": 29
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 5,
+      "wickets": 3,
+      "runs_conceded": 98,
+      "balls": 84
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 76,
+      "balls": 66
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 79,
+      "balls": 48
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 30,
+      "balls": 30
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 39,
+      "balls": 36
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 22,
+      "balls": 18
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 39,
+      "balls": 36
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 24
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 6
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 3
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 2
+    }
+  ]
+}

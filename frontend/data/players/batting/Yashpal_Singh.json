@@ -1,0 +1,56 @@
+{
+  "name": "Yashpal Singh",
+  "overall": {
+    "runs": 47,
+    "matches": 4,
+    "fours": 5,
+    "sixes": 0,
+    "balls": 66,
+    "dismissals": 4,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009",
+      "runs": 47,
+      "matches": 4,
+      "fours": 5,
+      "sixes": 0,
+      "balls": 66,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 26,
+      "matches": 2,
+      "balls": 38,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 13,
+      "matches": 1,
+      "balls": 20,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 8,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 4,
+      "bowler": "SK Warne"
+    }
+  ]
+}

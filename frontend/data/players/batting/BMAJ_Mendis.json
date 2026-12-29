@@ -1,0 +1,66 @@
+{
+  "name": "BMAJ Mendis",
+  "overall": {
+    "runs": 23,
+    "matches": 3,
+    "fours": 0,
+    "sixes": 0,
+    "balls": 27,
+    "dismissals": 3,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "runs": 23,
+      "matches": 3,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 27,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 12,
+      "matches": 1,
+      "balls": 17,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 11,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "RA Jadeja"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "KA Pollard"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "DJG Sammy"
+    }
+  ]
+}

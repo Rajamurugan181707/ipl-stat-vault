@@ -1,0 +1,84 @@
+{
+  "name": "AG Paunikar",
+  "overall": {
+    "runs": 49,
+    "matches": 5,
+    "fours": 9,
+    "sixes": 0,
+    "balls": 58,
+    "dismissals": 5,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009/10",
+      "runs": 0,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 1,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 49,
+      "matches": 4,
+      "fours": 9,
+      "sixes": 0,
+      "balls": 57,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 24,
+      "matches": 2,
+      "balls": 30,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 20,
+      "matches": 1,
+      "balls": 19,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 5,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3,
+      "bowler": "R Vinay Kumar"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "Iqbal Abdulla"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "AB Dinda"
+    }
+  ]
+}

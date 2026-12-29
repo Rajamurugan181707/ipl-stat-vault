@@ -1,0 +1,668 @@
+{
+  "info": {
+    "id": 1082625,
+    "season": "2017",
+    "date": "2017-04-29",
+    "team1": "Gujarat Lions",
+    "team2": "Mumbai Indians",
+    "venue": "Saurashtra Cricket Association Stadium",
+    "city": "Rajkot",
+    "toss_winner": "Gujarat Lions",
+    "toss_decision": "bat",
+    "winner": null,
+    "outcome_by_runs": null,
+    "outcome_by_wickets": null,
+    "outcome_result": "tie",
+    "player_of_match": "KH Pandya"
+  },
+  "squads": {
+    "Gujarat Lions": [
+      "AJ Finch",
+      "AJ Tye",
+      "Ankit Soni",
+      "BB McCullum",
+      "Basil Thampi",
+      "IK Pathan",
+      "Ishan Kishan",
+      "JP Faulkner",
+      "KD Karthik",
+      "RA Jadeja",
+      "SK Raina"
+    ],
+    "Mumbai Indians": [
+      "HH Pandya",
+      "Harbhajan Singh",
+      "JC Buttler",
+      "JJ Bumrah",
+      "KA Pollard",
+      "KH Pandya",
+      "MJ McClenaghan",
+      "N Rana",
+      "PA Patel",
+      "RG Sharma",
+      "SL Malinga"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "Ishan Kishan",
+          "runs": 48,
+          "balls": 35,
+          "fours": 6,
+          "sixes": 2,
+          "dismissal": "c KA Pollard b Harbhajan Singh",
+          "strike_rate": 137.14
+        },
+        {
+          "batter": "BB McCullum",
+          "runs": 6,
+          "balls": 4,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "b SL Malinga",
+          "strike_rate": 150.0
+        },
+        {
+          "batter": "SK Raina",
+          "runs": 1,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c KA Pollard b JJ Bumrah",
+          "strike_rate": 33.33
+        },
+        {
+          "batter": "AJ Finch",
+          "runs": 0,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "b SL Malinga",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "KD Karthik",
+          "runs": 2,
+          "balls": 8,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "stumped PA Patel b KH Pandya",
+          "strike_rate": 25.0
+        },
+        {
+          "batter": "RA Jadeja",
+          "runs": 28,
+          "balls": 21,
+          "fours": 2,
+          "sixes": 1,
+          "dismissal": "c & b KH Pandya",
+          "strike_rate": 133.33
+        },
+        {
+          "batter": "JP Faulkner",
+          "runs": 21,
+          "balls": 27,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "b JJ Bumrah",
+          "strike_rate": 77.78
+        },
+        {
+          "batter": "IK Pathan",
+          "runs": 2,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c HH Pandya b KH Pandya",
+          "strike_rate": 66.67
+        },
+        {
+          "batter": "AJ Tye",
+          "runs": 25,
+          "balls": 12,
+          "fours": 2,
+          "sixes": 2,
+          "dismissal": "run out (JJ Bumrah)",
+          "strike_rate": 208.33
+        },
+        {
+          "batter": "Basil Thampi",
+          "runs": 2,
+          "balls": 4,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 50.0
+        },
+        {
+          "batter": "Ankit Soni",
+          "runs": 7,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 1,
+          "dismissal": "not out",
+          "strike_rate": 350.0
+        }
+      ],
+      "2": [
+        {
+          "batter": "PA Patel",
+          "runs": 70,
+          "balls": 44,
+          "fours": 9,
+          "sixes": 1,
+          "dismissal": "c KD Karthik b JP Faulkner",
+          "strike_rate": 159.09
+        },
+        {
+          "batter": "JC Buttler",
+          "runs": 9,
+          "balls": 7,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "c Ishan Kishan b JP Faulkner",
+          "strike_rate": 128.57
+        },
+        {
+          "batter": "N Rana",
+          "runs": 19,
+          "balls": 16,
+          "fours": 1,
+          "sixes": 1,
+          "dismissal": "lbw b Ankit Soni",
+          "strike_rate": 118.75
+        },
+        {
+          "batter": "RG Sharma",
+          "runs": 5,
+          "balls": 13,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c KD Karthik b JP Faulkner",
+          "strike_rate": 38.46
+        },
+        {
+          "batter": "KA Pollard",
+          "runs": 15,
+          "balls": 11,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "c AJ Finch b JP Faulkner",
+          "strike_rate": 136.36
+        },
+        {
+          "batter": "KH Pandya",
+          "runs": 29,
+          "balls": 20,
+          "fours": 2,
+          "sixes": 1,
+          "dismissal": "run out (RA Jadeja)",
+          "strike_rate": 145.0
+        },
+        {
+          "batter": "HH Pandya",
+          "runs": 4,
+          "balls": 5,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c Ishan Kishan b Basil Thampi",
+          "strike_rate": 80.0
+        },
+        {
+          "batter": "Harbhajan Singh",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "lbw b Basil Thampi",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "MJ McClenaghan",
+          "runs": 1,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "run out (IK Pathan)",
+          "strike_rate": 100.0
+        },
+        {
+          "batter": "JJ Bumrah",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "run out (RA Jadeja)",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "SL Malinga",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 0.0
+        }
+      ],
+      "3": [
+        {
+          "batter": "JC Buttler",
+          "runs": 1,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c Ishan Kishan b JP Faulkner",
+          "strike_rate": 50.0
+        },
+        {
+          "batter": "KA Pollard",
+          "runs": 10,
+          "balls": 3,
+          "fours": 1,
+          "sixes": 1,
+          "dismissal": "c AJ Finch b JP Faulkner",
+          "strike_rate": 333.33
+        }
+      ],
+      "4": [
+        {
+          "batter": "AJ Finch",
+          "runs": 1,
+          "balls": 4,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "b SL Malinga",
+          "strike_rate": 25.0
+        },
+        {
+          "batter": "BB McCullum",
+          "runs": 1,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "b SL Malinga",
+          "strike_rate": 33.33
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "MJ McClenaghan",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 50,
+          "wickets": 0,
+          "economy": 12.5
+        },
+        {
+          "bowler": "SL Malinga",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 33,
+          "wickets": 2,
+          "economy": 8.25
+        },
+        {
+          "bowler": "Harbhajan Singh",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 23,
+          "wickets": 1,
+          "economy": 5.75
+        },
+        {
+          "bowler": "JJ Bumrah",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 32,
+          "wickets": 2,
+          "economy": 8.0
+        },
+        {
+          "bowler": "KH Pandya",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 14,
+          "wickets": 3,
+          "economy": 3.5
+        }
+      ],
+      "2": [
+        {
+          "bowler": "Basil Thampi",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 29,
+          "wickets": 3,
+          "economy": 7.25
+        },
+        {
+          "bowler": "JP Faulkner",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 34,
+          "wickets": 2,
+          "economy": 8.5
+        },
+        {
+          "bowler": "IK Pathan",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 26,
+          "wickets": 0,
+          "economy": 13.0
+        },
+        {
+          "bowler": "Ankit Soni",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 16,
+          "wickets": 1,
+          "economy": 4.0
+        },
+        {
+          "bowler": "SK Raina",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 28,
+          "wickets": 0,
+          "economy": 7.0
+        },
+        {
+          "bowler": "AJ Tye",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 9,
+          "wickets": 0,
+          "economy": 9.0
+        },
+        {
+          "bowler": "RA Jadeja",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 11,
+          "wickets": 0,
+          "economy": 11.0
+        }
+      ],
+      "3": [
+        {
+          "bowler": "JP Faulkner",
+          "overs": "0.5",
+          "maidens": 0,
+          "runs": 11,
+          "wickets": 2,
+          "economy": 13.2
+        }
+      ],
+      "4": [
+        {
+          "bowler": "JJ Bumrah",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 4,
+          "wickets": 0,
+          "economy": 4.0
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 7,
+        "noballs": 3,
+        "byes": 0,
+        "legbyes": 1,
+        "penalty": 0,
+        "total": 11
+      },
+      "2": {
+        "wides": 1,
+        "noballs": 0,
+        "byes": 0,
+        "legbyes": 0,
+        "penalty": 0,
+        "total": 1
+      },
+      "4": {
+        "wides": 1,
+        "noballs": 1,
+        "byes": 1,
+        "legbyes": 1,
+        "penalty": 0,
+        "total": 4
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 153,
+        "wickets": 9,
+        "overs": "20.0"
+      },
+      "2": {
+        "runs": 153,
+        "wickets": 10,
+        "overs": "20.0"
+      },
+      "3": {
+        "runs": 11,
+        "wickets": 2,
+        "overs": "0.5"
+      },
+      "4": {
+        "runs": 6,
+        "wickets": 0,
+        "overs": "1.0"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 7,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 21,
+        "wickets": 1
+      },
+      {
+        "over": 3,
+        "runs": 36,
+        "wickets": 1
+      },
+      {
+        "over": 4,
+        "runs": 46,
+        "wickets": 1
+      },
+      {
+        "over": 5,
+        "runs": 47,
+        "wickets": 2
+      },
+      {
+        "over": 6,
+        "runs": 48,
+        "wickets": 3
+      },
+      {
+        "over": 7,
+        "runs": 51,
+        "wickets": 3
+      },
+      {
+        "over": 8,
+        "runs": 55,
+        "wickets": 3
+      },
+      {
+        "over": 9,
+        "runs": 62,
+        "wickets": 4
+      },
+      {
+        "over": 10,
+        "runs": 70,
+        "wickets": 4
+      },
+      {
+        "over": 11,
+        "runs": 83,
+        "wickets": 4
+      },
+      {
+        "over": 12,
+        "runs": 84,
+        "wickets": 5
+      },
+      {
+        "over": 13,
+        "runs": 92,
+        "wickets": 5
+      },
+      {
+        "over": 14,
+        "runs": 95,
+        "wickets": 6
+      },
+      {
+        "over": 15,
+        "runs": 100,
+        "wickets": 6
+      },
+      {
+        "over": 16,
+        "runs": 102,
+        "wickets": 7
+      },
+      {
+        "over": 17,
+        "runs": 110,
+        "wickets": 7
+      },
+      {
+        "over": 18,
+        "runs": 129,
+        "wickets": 7
+      },
+      {
+        "over": 19,
+        "runs": 144,
+        "wickets": 9
+      },
+      {
+        "over": 20,
+        "runs": 153,
+        "wickets": 9
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 13,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 24,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 40,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 43,
+        "wickets": 1
+      },
+      {
+        "over": 5,
+        "runs": 52,
+        "wickets": 1
+      },
+      {
+        "over": 6,
+        "runs": 61,
+        "wickets": 1
+      },
+      {
+        "over": 7,
+        "runs": 68,
+        "wickets": 1
+      },
+      {
+        "over": 8,
+        "runs": 72,
+        "wickets": 1
+      },
+      {
+        "over": 9,
+        "runs": 76,
+        "wickets": 1
+      },
+      {
+        "over": 10,
+        "runs": 82,
+        "wickets": 2
+      },
+      {
+        "over": 11,
+        "runs": 90,
+        "wickets": 2
+      },
+      {
+        "over": 12,
+        "runs": 93,
+        "wickets": 2
+      },
+      {
+        "over": 13,
+        "runs": 104,
+        "wickets": 2
+      },
+      {
+        "over": 14,
+        "runs": 109,
+        "wickets": 4
+      },
+      {
+        "over": 15,
+        "runs": 114,
+        "wickets": 4
+      },
+      {
+        "over": 16,
+        "runs": 123,
+        "wickets": 4
+      },
+      {
+        "over": 17,
+        "runs": 130,
+        "wickets": 5
+      },
+      {
+        "over": 18,
+        "runs": 139,
+        "wickets": 5
+      },
+      {
+        "over": 19,
+        "runs": 143,
+        "wickets": 8
+      },
+      {
+        "over": 20,
+        "runs": 153,
+        "wickets": 10
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "team1": "Deccan Chargers",
+  "team2": "Kolkata Knight Riders",
+  "total_matches": 9,
+  "t1_wins": 2,
+  "t2_wins": 7,
+  "draws": 0,
+  "t1_avg": 144.1,
+  "t2_avg": 153.1,
+  "t1_max": 181,
+  "t2_max": 204,
+  "matches_list": [
+    {
+      "id": 548335,
+      "season": "2012",
+      "date": "2012-04-22",
+      "venue": "Barabati Stadium",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 501239,
+      "season": "2011",
+      "date": "2011-05-03",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 20,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501203,
+      "season": "2011",
+      "date": "2011-04-11",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 9,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419135,
+      "season": "2009/10",
+      "date": "2010-04-01",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 24,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419106,
+      "season": "2009/10",
+      "date": "2010-03-12",
+      "venue": "Dr DY Patil Sports Academy",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 11,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392228,
+      "season": "2009",
+      "date": "2009-05-16",
+      "venue": "New Wanderers Stadium",
+      "winner": "Deccan Chargers",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 392184,
+      "season": "2009",
+      "date": "2009-04-19",
+      "venue": "Newlands",
+      "winner": "Deccan Chargers",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 336014,
+      "season": "2007/08",
+      "date": "2008-05-11",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": 23,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 335986,
+      "season": "2007/08",
+      "date": "2008-04-20",
+      "venue": "Eden Gardens",
+      "winner": "Kolkata Knight Riders",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    }
+  ]
+}

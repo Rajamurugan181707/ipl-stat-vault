@@ -1,0 +1,298 @@
+{
+  "name": "HH Pandya",
+  "overall": {
+    "runs": 2964,
+    "matches": 150,
+    "fours": 228,
+    "sixes": 157,
+    "balls": 2025,
+    "dismissals": 104,
+    "fifties": 10,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2015",
+      "runs": 112,
+      "matches": 8,
+      "fours": 9,
+      "sixes": 8,
+      "balls": 62,
+      "dismissals": 5,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 44,
+      "matches": 9,
+      "fours": 4,
+      "sixes": 0,
+      "balls": 63,
+      "dismissals": 7,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 250,
+      "matches": 16,
+      "fours": 11,
+      "sixes": 20,
+      "balls": 160,
+      "dismissals": 7,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 260,
+      "matches": 13,
+      "fours": 20,
+      "sixes": 11,
+      "balls": 195,
+      "dismissals": 9,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 409,
+      "matches": 15,
+      "fours": 28,
+      "sixes": 30,
+      "balls": 212,
+      "dismissals": 9,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 283,
+      "matches": 13,
+      "fours": 14,
+      "sixes": 25,
+      "balls": 160,
+      "dismissals": 8,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 127,
+      "matches": 11,
+      "fours": 11,
+      "sixes": 5,
+      "balls": 112,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 487,
+      "matches": 15,
+      "fours": 49,
+      "sixes": 12,
+      "balls": 371,
+      "dismissals": 9,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 346,
+      "matches": 15,
+      "fours": 26,
+      "sixes": 15,
+      "balls": 253,
+      "dismissals": 11,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 216,
+      "matches": 13,
+      "fours": 17,
+      "sixes": 11,
+      "balls": 151,
+      "dismissals": 12,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 224,
+      "matches": 12,
+      "fours": 18,
+      "sixes": 13,
+      "balls": 137,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 206,
+      "matches": 10,
+      "fours": 21,
+      "sixes": 7,
+      "balls": 149,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 549,
+      "matches": 17,
+      "balls": 313,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 439,
+      "matches": 16,
+      "balls": 276,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 299,
+      "matches": 15,
+      "balls": 201,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 274,
+      "matches": 14,
+      "balls": 208,
+      "dismissals": 12
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 257,
+      "matches": 16,
+      "balls": 223,
+      "dismissals": 14
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 229,
+      "matches": 18,
+      "balls": 171,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 184,
+      "matches": 8,
+      "balls": 143,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 170,
+      "matches": 9,
+      "balls": 92,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 142,
+      "matches": 9,
+      "balls": 116,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 103,
+      "matches": 3,
+      "balls": 43,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 89,
+      "matches": 7,
+      "balls": 68,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 72,
+      "matches": 4,
+      "balls": 45,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 69,
+      "matches": 4,
+      "balls": 44,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 60,
+      "matches": 5,
+      "balls": 49,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 19,
+      "matches": 4,
+      "balls": 22,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 9,
+      "matches": 1,
+      "balls": 11,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 86,
+      "bowler": "JD Unadkat"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 8,
+      "bowler": "JC Archer"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 6,
+      "bowler": "DT Christian"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 4,
+      "bowler": "CH Morris"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "YS Chahal"
+    },
+    {
+      "wicket_kind": "hit wicket",
+      "count": 1,
+      "bowler": "AD Russell"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "AR Patel"
+    }
+  ]
+}

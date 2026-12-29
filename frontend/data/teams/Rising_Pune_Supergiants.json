@@ -1,0 +1,88 @@
+{
+  "team": "Rising Pune Supergiants",
+  "seasons": [
+    {
+      "season": "2016",
+      "matches": 14,
+      "wins": 10,
+      "losses": 18,
+      "tied_nr": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 2,
+      "wins": 2,
+      "losses": 0,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 2,
+      "wins": 0,
+      "losses": 2,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 2,
+      "wins": 1,
+      "losses": 1,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 2,
+      "wins": 0,
+      "losses": 2,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wins": 1,
+      "losses": 1,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 2,
+      "wins": 0,
+      "losses": 2,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 2,
+      "wins": 1,
+      "losses": 1,
+      "tied_nr": 0
+    }
+  ],
+  "roster": [
+    "A Zampa",
+    "AB Dinda",
+    "AM Rahane",
+    "Ankit Sharma",
+    "DL Chahar",
+    "F du Plessis",
+    "GJ Bailey",
+    "I Sharma",
+    "IK Pathan",
+    "JA Morkel",
+    "KP Pietersen",
+    "M Ashwin",
+    "MR Marsh",
+    "MS Dhoni",
+    "NLTC Perera",
+    "PSP Handscomb",
+    "R Ashwin",
+    "R Bhatia",
+    "RP Singh",
+    "SM Boland",
+    "SPD Smith",
+    "SS Tiwary",
+    "UT Khawaja"
+  ]
+}

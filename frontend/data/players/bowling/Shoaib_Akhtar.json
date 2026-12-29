@@ -1,0 +1,53 @@
+{
+  "name": "Shoaib Akhtar",
+  "overall": {
+    "wickets": 5,
+    "matches": 3,
+    "runs_conceded": 54,
+    "balls": 42,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "matches": 3,
+      "wickets": 5,
+      "runs_conceded": 54,
+      "balls": 42
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 1,
+      "wickets": 4,
+      "runs_conceded": 11,
+      "balls": 18
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 29,
+      "balls": 12
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 14,
+      "balls": 12
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 4
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1
+    }
+  ]
+}

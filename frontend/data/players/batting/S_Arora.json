@@ -1,0 +1,89 @@
+{
+  "name": "S Arora",
+  "overall": {
+    "runs": 121,
+    "matches": 10,
+    "fours": 9,
+    "sixes": 9,
+    "balls": 77,
+    "dismissals": 6,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2026",
+      "runs": 121,
+      "matches": 10,
+      "fours": 9,
+      "sixes": 9,
+      "balls": 77,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 32,
+      "matches": 2,
+      "balls": 16,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 30,
+      "matches": 1,
+      "balls": 10,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 23,
+      "matches": 2,
+      "balls": 17,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 16,
+      "matches": 1,
+      "balls": 13,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 9,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 9,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 2,
+      "matches": 2,
+      "balls": 7,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 4,
+      "bowler": "Suyash Sharma"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2,
+      "bowler": "VG Arora"
+    }
+  ]
+}

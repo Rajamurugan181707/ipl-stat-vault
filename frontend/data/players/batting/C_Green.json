@@ -1,0 +1,154 @@
+{
+  "name": "C Green",
+  "overall": {
+    "runs": 1029,
+    "matches": 42,
+    "fours": 84,
+    "sixes": 49,
+    "balls": 681,
+    "dismissals": 26,
+    "fifties": 4,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "runs": 452,
+      "matches": 16,
+      "fours": 40,
+      "sixes": 22,
+      "balls": 282,
+      "dismissals": 9,
+      "fifties": 2,
+      "hundreds": 1
+    },
+    {
+      "season": "2024",
+      "runs": 255,
+      "matches": 12,
+      "fours": 22,
+      "sixes": 10,
+      "balls": 178,
+      "dismissals": 8,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 322,
+      "matches": 14,
+      "fours": 22,
+      "sixes": 17,
+      "balls": 221,
+      "dismissals": 9,
+      "fifties": 2,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 206,
+      "matches": 5,
+      "balls": 112,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 198,
+      "matches": 6,
+      "balls": 134,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 143,
+      "matches": 5,
+      "balls": 95,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 120,
+      "matches": 5,
+      "balls": 83,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 103,
+      "matches": 4,
+      "balls": 66,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 84,
+      "matches": 4,
+      "balls": 62,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 74,
+      "matches": 5,
+      "balls": 55,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 40,
+      "matches": 3,
+      "balls": 26,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 32,
+      "matches": 1,
+      "balls": 24,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 22,
+      "matches": 2,
+      "balls": 18,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 7,
+      "matches": 2,
+      "balls": 6,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 14,
+      "bowler": "NT Ellis"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 10,
+      "bowler": "RJW Topley"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "Ravi Bishnoi"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "E Malinga"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "RA Jadeja"
+    }
+  ]
+}

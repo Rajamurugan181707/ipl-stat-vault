@@ -1,0 +1,109 @@
+{
+  "name": "N Jagadeesan",
+  "overall": {
+    "runs": 162,
+    "matches": 10,
+    "fours": 21,
+    "sixes": 2,
+    "balls": 147,
+    "dismissals": 9,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2020/21",
+      "runs": 33,
+      "matches": 2,
+      "fours": 4,
+      "sixes": 0,
+      "balls": 29,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 40,
+      "matches": 2,
+      "fours": 3,
+      "sixes": 1,
+      "balls": 37,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 89,
+      "matches": 6,
+      "fours": 14,
+      "sixes": 1,
+      "balls": 81,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 64,
+      "matches": 3,
+      "balls": 56,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 60,
+      "matches": 2,
+      "balls": 57,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 36,
+      "matches": 1,
+      "balls": 21,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 1,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 1,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 0,
+      "matches": 2,
+      "balls": 6,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 7,
+      "bowler": "JJ Bumrah"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "Navdeep Saini"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "Mohammed Shami"
+    }
+  ]
+}

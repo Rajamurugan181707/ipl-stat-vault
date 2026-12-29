@@ -1,0 +1,174 @@
+{
+  "team1": "Delhi Capitals",
+  "team2": "Mumbai Indians",
+  "total_matches": 16,
+  "t1_wins": 6,
+  "t2_wins": 10,
+  "draws": 0,
+  "t1_avg": 164.5,
+  "t2_avg": 173.9,
+  "t1_max": 257,
+  "t2_max": 247,
+  "matches_list": [
+    {
+      "id": 1527681,
+      "season": "2026",
+      "date": "2026-04-04",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1473501,
+      "season": "2025",
+      "date": "2025-05-21",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 59,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1473466,
+      "season": "2025",
+      "date": "2025-04-13",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 12,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1426281,
+      "season": "2024",
+      "date": "2024-04-27",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 10,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1422138,
+      "season": "2024",
+      "date": "2024-04-07",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 29,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1359490,
+      "season": "2023",
+      "date": "2023-04-11",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1304115,
+      "season": "2022",
+      "date": "2022-05-21",
+      "venue": "Wankhede Stadium, Mumbai",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1304048,
+      "season": "2022",
+      "date": "2022-03-27",
+      "venue": "Brabourne Stadium, Mumbai",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1254112,
+      "season": "2021",
+      "date": "2021-10-02",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1254070,
+      "season": "2021",
+      "date": "2021-04-20",
+      "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1237181,
+      "season": "2020/21",
+      "date": "2020-11-10",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1237177,
+      "season": "2020/21",
+      "date": "2020-11-05",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 57,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1216535,
+      "season": "2020/21",
+      "date": "2020-10-31",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 1216529,
+      "season": "2020/21",
+      "date": "2020-10-11",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 1178409,
+      "season": "2019",
+      "date": "2019-04-18",
+      "venue": "Arun Jaitley Stadium",
+      "winner": "Mumbai Indians",
+      "outcome_result": null,
+      "outcome_by_runs": 40,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1175358,
+      "season": "2019",
+      "date": "2019-03-24",
+      "venue": "Wankhede Stadium",
+      "winner": "Delhi Capitals",
+      "outcome_result": null,
+      "outcome_by_runs": 37,
+      "outcome_by_wickets": null
+    }
+  ]
+}

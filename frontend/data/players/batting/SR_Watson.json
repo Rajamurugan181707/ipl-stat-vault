@@ -1,0 +1,286 @@
+{
+  "name": "SR Watson",
+  "overall": {
+    "runs": 3880,
+    "matches": 141,
+    "fours": 377,
+    "sixes": 190,
+    "balls": 2813,
+    "dismissals": 124,
+    "fifties": 21,
+    "hundreds": 4
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 472,
+      "matches": 15,
+      "fours": 47,
+      "sixes": 19,
+      "balls": 311,
+      "dismissals": 9,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 185,
+      "matches": 5,
+      "fours": 18,
+      "sixes": 9,
+      "balls": 114,
+      "dismissals": 5,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2011",
+      "runs": 330,
+      "matches": 11,
+      "fours": 31,
+      "sixes": 17,
+      "balls": 253,
+      "dismissals": 10,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 255,
+      "matches": 7,
+      "fours": 26,
+      "sixes": 14,
+      "balls": 168,
+      "dismissals": 6,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 543,
+      "matches": 16,
+      "fours": 59,
+      "sixes": 22,
+      "balls": 380,
+      "dismissals": 14,
+      "fifties": 2,
+      "hundreds": 1
+    },
+    {
+      "season": "2014",
+      "runs": 246,
+      "matches": 13,
+      "fours": 20,
+      "sixes": 14,
+      "balls": 199,
+      "dismissals": 12,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 347,
+      "matches": 9,
+      "fours": 37,
+      "sixes": 14,
+      "balls": 258,
+      "dismissals": 9,
+      "fifties": 1,
+      "hundreds": 1
+    },
+    {
+      "season": "2016",
+      "runs": 179,
+      "matches": 15,
+      "fours": 14,
+      "sixes": 12,
+      "balls": 134,
+      "dismissals": 13,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 71,
+      "matches": 7,
+      "fours": 6,
+      "sixes": 1,
+      "balls": 78,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 555,
+      "matches": 15,
+      "fours": 44,
+      "sixes": 35,
+      "balls": 359,
+      "dismissals": 13,
+      "fifties": 2,
+      "hundreds": 2
+    },
+    {
+      "season": "2019",
+      "runs": 398,
+      "matches": 17,
+      "fours": 42,
+      "sixes": 20,
+      "balls": 312,
+      "dismissals": 17,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 299,
+      "matches": 11,
+      "fours": 33,
+      "sixes": 13,
+      "balls": 247,
+      "dismissals": 10,
+      "fifties": 2,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 566,
+      "matches": 18,
+      "balls": 392,
+      "dismissals": 15
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 509,
+      "matches": 17,
+      "balls": 359,
+      "dismissals": 16
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 480,
+      "matches": 12,
+      "balls": 313,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 466,
+      "matches": 22,
+      "balls": 393,
+      "dismissals": 21
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 449,
+      "matches": 17,
+      "balls": 323,
+      "dismissals": 15
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 387,
+      "matches": 13,
+      "balls": 269,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 308,
+      "matches": 15,
+      "balls": 268,
+      "dismissals": 13
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 199,
+      "matches": 6,
+      "balls": 129,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 165,
+      "matches": 4,
+      "balls": 101,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 144,
+      "matches": 5,
+      "balls": 111,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 80,
+      "matches": 4,
+      "balls": 57,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 69,
+      "matches": 2,
+      "balls": 53,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 37,
+      "matches": 2,
+      "balls": 14,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 14,
+      "matches": 1,
+      "balls": 18,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 7,
+      "matches": 3,
+      "balls": 13,
+      "dismissals": 3
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 70,
+      "bowler": "A Nehra"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 36,
+      "bowler": "AR Patel"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 9,
+      "bowler": "Shakib Al Hasan"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 6,
+      "bowler": "HF Gurney"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 4,
+      "bowler": "S Nadeem"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "SB Jakati"
+    }
+  ]
+}

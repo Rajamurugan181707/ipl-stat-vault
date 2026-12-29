@@ -1,0 +1,193 @@
+{
+  "team": "Punjab Kings",
+  "seasons": [
+    {
+      "season": "2021",
+      "matches": 14,
+      "wins": 12,
+      "losses": 16,
+      "tied_nr": 0
+    },
+    {
+      "season": "2022",
+      "matches": 14,
+      "wins": 14,
+      "losses": 14,
+      "tied_nr": 0
+    },
+    {
+      "season": "2023",
+      "matches": 14,
+      "wins": 12,
+      "losses": 16,
+      "tied_nr": 0
+    },
+    {
+      "season": "2024",
+      "matches": 14,
+      "wins": 10,
+      "losses": 18,
+      "tied_nr": 0
+    },
+    {
+      "season": "2025",
+      "matches": 18,
+      "wins": 20,
+      "losses": 12,
+      "tied_nr": 4
+    },
+    {
+      "season": "2026",
+      "matches": 14,
+      "wins": 14,
+      "losses": 12,
+      "tied_nr": 2
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 10,
+      "wins": 8,
+      "losses": 2,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 11,
+      "wins": 3,
+      "losses": 7,
+      "tied_nr": 1
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 8,
+      "wins": 4,
+      "losses": 4,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 9,
+      "wins": 4,
+      "losses": 3,
+      "tied_nr": 2
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 8,
+      "wins": 5,
+      "losses": 3,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 10,
+      "wins": 6,
+      "losses": 4,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 10,
+      "wins": 4,
+      "losses": 6,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 5,
+      "wins": 3,
+      "losses": 2,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 7,
+      "wins": 1,
+      "losses": 6,
+      "tied_nr": 0
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 10,
+      "wins": 3,
+      "losses": 7,
+      "tied_nr": 0
+    }
+  ],
+  "roster": [
+    "AK Markram",
+    "AU Rashid",
+    "Arshdeep Singh",
+    "Ashutosh Sharma",
+    "Atharva Taide",
+    "Azmatullah Omarzai",
+    "BJ Dwarshuis",
+    "C Connolly",
+    "CH Gayle",
+    "CJ Jordan",
+    "DJ Hooda",
+    "DJ Malan",
+    "FA Allen",
+    "GJ Maxwell",
+    "Gurnoor Brar",
+    "HV Patel",
+    "Harpreet Brar",
+    "Harpreet Singh",
+    "IC Porel",
+    "JA Richardson",
+    "JM Bairstow",
+    "JM Sharma",
+    "JP Inglis",
+    "Jalaj S Saxena",
+    "K Rabada",
+    "KA Jamieson",
+    "KL Rahul",
+    "LH Ferguson",
+    "LS Livingstone",
+    "M Ashwin",
+    "M Jansen",
+    "M Shahrukh Khan",
+    "MA Agarwal",
+    "MC Henriques",
+    "MJ Owen",
+    "MP Stoinis",
+    "MW Short",
+    "Mandeep Singh",
+    "Mohammed Shami",
+    "Mohit Rathee",
+    "Musheer Khan",
+    "N Pooran",
+    "N Wadhera",
+    "NT Ellis",
+    "OF Smith",
+    "P Dubey",
+    "P Simran Singh",
+    "PBB Rajapaksa",
+    "PN Mankad",
+    "Priyansh Arya",
+    "R Dhawan",
+    "RA Bawa",
+    "RD Chahar",
+    "RP Meredith",
+    "RR Rossouw",
+    "Ravi Bishnoi",
+    "S Dhawan",
+    "SM Curran",
+    "SN Khan",
+    "SS Iyer",
+    "Sandeep Sharma",
+    "Shashank Singh",
+    "Shivam Singh",
+    "Sikandar Raza",
+    "Suryansh Shedge",
+    "V Kaverappa",
+    "VG Arora",
+    "Vijaykumar Vyshak",
+    "Vishnu Vinod",
+    "XC Bartlett",
+    "YS Chahal",
+    "Yash Thakur"
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "team1": "Deccan Chargers",
+  "team2": "Royal Challengers Bangalore",
+  "total_matches": 11,
+  "t1_wins": 6,
+  "t2_wins": 5,
+  "draws": 0,
+  "t1_avg": 155.5,
+  "t2_avg": 150.2,
+  "t1_max": 186,
+  "t2_max": 185,
+  "matches_list": [
+    {
+      "id": 548376,
+      "season": "2012",
+      "date": "2012-05-20",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Deccan Chargers",
+      "outcome_result": null,
+      "outcome_by_runs": 9,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548356,
+      "season": "2012",
+      "date": "2012-05-06",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 501208,
+      "season": "2011",
+      "date": "2011-04-14",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Deccan Chargers",
+      "outcome_result": null,
+      "outcome_by_runs": 33,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419164,
+      "season": "2009/10",
+      "date": "2010-04-24",
+      "venue": "Dr DY Patil Sports Academy",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 419151,
+      "season": "2009/10",
+      "date": "2010-04-12",
+      "venue": "Vidarbha Cricket Association Stadium, Jamtha",
+      "winner": "Deccan Chargers",
+      "outcome_result": null,
+      "outcome_by_runs": 13,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419145,
+      "season": "2009/10",
+      "date": "2010-04-08",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Deccan Chargers",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 392239,
+      "season": "2009",
+      "date": "2009-05-24",
+      "venue": "New Wanderers Stadium",
+      "winner": "Deccan Chargers",
+      "outcome_result": null,
+      "outcome_by_runs": 6,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392236,
+      "season": "2009",
+      "date": "2009-05-21",
+      "venue": "SuperSport Park",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 12,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392188,
+      "season": "2009",
+      "date": "2009-04-22",
+      "venue": "Newlands",
+      "winner": "Deccan Chargers",
+      "outcome_result": null,
+      "outcome_by_runs": 24,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 336002,
+      "season": "2007/08",
+      "date": "2008-05-25",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 336034,
+      "season": "2007/08",
+      "date": "2008-05-03",
+      "venue": "M Chinnaswamy Stadium",
+      "winner": "Royal Challengers Bangalore",
+      "outcome_result": null,
+      "outcome_by_runs": 3,
+      "outcome_by_wickets": null
+    }
+  ]
+}

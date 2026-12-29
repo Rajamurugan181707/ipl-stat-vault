@@ -1,0 +1,134 @@
+{
+  "name": "A Ashish Reddy",
+  "overall": {
+    "runs": 280,
+    "matches": 23,
+    "fours": 16,
+    "sixes": 15,
+    "balls": 193,
+    "dismissals": 15,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2012",
+      "runs": 35,
+      "matches": 5,
+      "fours": 3,
+      "sixes": 1,
+      "balls": 29,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 125,
+      "matches": 10,
+      "fours": 8,
+      "sixes": 5,
+      "balls": 89,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 73,
+      "matches": 5,
+      "fours": 3,
+      "sixes": 5,
+      "balls": 46,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 47,
+      "matches": 3,
+      "fours": 2,
+      "sixes": 4,
+      "balls": 29,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 55,
+      "matches": 5,
+      "balls": 41,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 45,
+      "matches": 3,
+      "balls": 25,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 37,
+      "matches": 3,
+      "balls": 24,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 37,
+      "matches": 3,
+      "balls": 23,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 36,
+      "matches": 3,
+      "balls": 23,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 27,
+      "matches": 2,
+      "balls": 25,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 26,
+      "matches": 2,
+      "balls": 19,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 17,
+      "matches": 2,
+      "balls": 13,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 8,
+      "bowler": "MM Patel"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5,
+      "bowler": "R Vinay Kumar"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "NM Coulter-Nile"
+    }
+  ]
+}

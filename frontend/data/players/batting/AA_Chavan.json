@@ -1,0 +1,72 @@
+{
+  "name": "AA Chavan",
+  "overall": {
+    "runs": 12,
+    "matches": 3,
+    "fours": 2,
+    "sixes": 0,
+    "balls": 11,
+    "dismissals": 1,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2011",
+      "runs": 1,
+      "matches": 1,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 3,
+      "dismissals": 0,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2012",
+      "runs": 11,
+      "matches": 2,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 8,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 7,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 4,
+      "matches": 1,
+      "balls": 2,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kochi Tuskers Kerala",
+      "runs": 1,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "BJ Hodge"
+    },
+    {
+      "wicket_kind": "caught",
+      "count": 1,
+      "bowler": "KA Pollard"
+    }
+  ]
+}

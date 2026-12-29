@@ -1,0 +1,169 @@
+{
+  "name": "MR Marsh",
+  "overall": {
+    "wickets": 37,
+    "matches": 34,
+    "runs_conceded": 795,
+    "balls": 560,
+    "four_w": 2,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2009/10",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 88,
+      "balls": 60
+    },
+    {
+      "season": "2011",
+      "matches": 5,
+      "wickets": 7,
+      "runs_conceded": 99,
+      "balls": 85
+    },
+    {
+      "season": "2013",
+      "matches": 7,
+      "wickets": 7,
+      "runs_conceded": 182,
+      "balls": 116
+    },
+    {
+      "season": "2016",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 45,
+      "balls": 54
+    },
+    {
+      "season": "2020/21",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 6,
+      "balls": 4
+    },
+    {
+      "season": "2022",
+      "matches": 4,
+      "wickets": 4,
+      "runs_conceded": 102,
+      "balls": 72
+    },
+    {
+      "season": "2023",
+      "matches": 8,
+      "wickets": 12,
+      "runs_conceded": 170,
+      "balls": 121
+    },
+    {
+      "season": "2024",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 103,
+      "balls": 48
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 5,
+      "wickets": 8,
+      "runs_conceded": 119,
+      "balls": 108
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 5,
+      "wickets": 6,
+      "runs_conceded": 138,
+      "balls": 76
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 5,
+      "wickets": 6,
+      "runs_conceded": 108,
+      "balls": 72
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "matches": 2,
+      "wickets": 4,
+      "runs_conceded": 55,
+      "balls": 42
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 52,
+      "balls": 48
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 69,
+      "balls": 42
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 35,
+      "balls": 24
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 82,
+      "balls": 68
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 30,
+      "balls": 25
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 24,
+      "balls": 19
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 73,
+      "balls": 30
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 10,
+      "balls": 6
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 33
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2
+    }
+  ]
+}

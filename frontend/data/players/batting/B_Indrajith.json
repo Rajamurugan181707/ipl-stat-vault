@@ -1,0 +1,56 @@
+{
+  "name": "B Indrajith",
+  "overall": {
+    "runs": 21,
+    "matches": 3,
+    "fours": 2,
+    "sixes": 0,
+    "balls": 30,
+    "dismissals": 3,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "runs": 21,
+      "matches": 3,
+      "fours": 2,
+      "sixes": 0,
+      "balls": 30,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 15,
+      "matches": 1,
+      "balls": 16,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 6,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 0,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 3,
+      "bowler": "Kuldeep Yadav"
+    }
+  ]
+}

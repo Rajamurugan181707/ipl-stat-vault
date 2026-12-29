@@ -1,0 +1,182 @@
+{
+  "name": "JP Faulkner",
+  "overall": {
+    "runs": 527,
+    "matches": 45,
+    "fours": 36,
+    "sixes": 23,
+    "balls": 390,
+    "dismissals": 26,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2012",
+      "runs": 14,
+      "matches": 2,
+      "fours": 0,
+      "sixes": 0,
+      "balls": 13,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2013",
+      "runs": 57,
+      "matches": 9,
+      "fours": 5,
+      "sixes": 2,
+      "balls": 57,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 181,
+      "matches": 12,
+      "fours": 8,
+      "sixes": 16,
+      "balls": 94,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 144,
+      "matches": 11,
+      "fours": 12,
+      "sixes": 5,
+      "balls": 110,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 77,
+      "matches": 5,
+      "fours": 7,
+      "sixes": 0,
+      "balls": 59,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 54,
+      "matches": 6,
+      "fours": 4,
+      "sixes": 0,
+      "balls": 57,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 122,
+      "matches": 5,
+      "balls": 84,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 100,
+      "matches": 6,
+      "balls": 87,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 92,
+      "matches": 7,
+      "balls": 53,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 73,
+      "matches": 7,
+      "balls": 56,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 53,
+      "matches": 5,
+      "balls": 34,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 25,
+      "matches": 3,
+      "balls": 20,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 22,
+      "matches": 4,
+      "balls": 21,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 14,
+      "matches": 5,
+      "balls": 14,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 11,
+      "matches": 1,
+      "balls": 9,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 9,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 6,
+      "matches": 1,
+      "balls": 7,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 18,
+      "bowler": "JD Unadkat"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 6,
+      "bowler": "JJ Bumrah"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "MG Johnson"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "S Aravind"
+    }
+  ]
+}

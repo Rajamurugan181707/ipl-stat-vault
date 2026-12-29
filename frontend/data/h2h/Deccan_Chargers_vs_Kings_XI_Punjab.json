@@ -1,0 +1,114 @@
+{
+  "team1": "Deccan Chargers",
+  "team2": "Kings XI Punjab",
+  "total_matches": 10,
+  "t1_wins": 3,
+  "t2_wins": 7,
+  "draws": 0,
+  "t1_avg": 168.6,
+  "t2_avg": 163.2,
+  "t1_max": 198,
+  "t2_max": 194,
+  "matches_list": [
+    {
+      "id": 548366,
+      "season": "2012",
+      "date": "2012-05-13",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 548359,
+      "season": "2012",
+      "date": "2012-05-08",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 25,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501264,
+      "season": "2011",
+      "date": "2011-05-21",
+      "venue": "Himachal Pradesh Cricket Association Stadium",
+      "winner": "Deccan Chargers",
+      "outcome_result": null,
+      "outcome_by_runs": 82,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501212,
+      "season": "2011",
+      "date": "2011-04-16",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 419156,
+      "season": "2009/10",
+      "date": "2010-04-16",
+      "venue": "Himachal Pradesh Cricket Association Stadium",
+      "winner": "Deccan Chargers",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 5
+    },
+    {
+      "id": 419117,
+      "season": "2009/10",
+      "date": "2010-03-19",
+      "venue": "Barabati Stadium",
+      "winner": "Deccan Chargers",
+      "outcome_result": null,
+      "outcome_by_runs": 6,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392229,
+      "season": "2009",
+      "date": "2009-05-17",
+      "venue": "New Wanderers Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 1,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392216,
+      "season": "2009",
+      "date": "2009-05-09",
+      "venue": "De Beers Diamond Oval",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    },
+    {
+      "id": 336031,
+      "season": "2007/08",
+      "date": "2008-05-23",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 335999,
+      "season": "2007/08",
+      "date": "2008-05-01",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    }
+  ]
+}

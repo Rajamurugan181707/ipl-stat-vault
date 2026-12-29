@@ -1,0 +1,134 @@
+{
+  "team1": "Delhi Daredevils",
+  "team2": "Sunrisers Hyderabad",
+  "total_matches": 12,
+  "t1_wins": 4,
+  "t2_wins": 8,
+  "draws": 0,
+  "t1_avg": 155.6,
+  "t2_avg": 148.8,
+  "t1_max": 189,
+  "t2_max": 191,
+  "matches_list": [
+    {
+      "id": 1136602,
+      "season": "2018",
+      "date": "2018-05-10",
+      "venue": "Arun Jaitley Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 1136596,
+      "season": "2018",
+      "date": "2018-05-05",
+      "venue": "Rajiv Gandhi International Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1082630,
+      "season": "2017",
+      "date": "2017-05-02",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 1082611,
+      "season": "2017",
+      "date": "2017-04-19",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 15,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 981003,
+      "season": "2016",
+      "date": "2016-05-20",
+      "venue": "Shaheed Veer Narayan Singh International Stadium",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 980983,
+      "season": "2016",
+      "date": "2016-05-12",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 829793,
+      "season": "2015",
+      "date": "2015-05-09",
+      "venue": "Shaheed Veer Narayan Singh International Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 6,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829731,
+      "season": "2015",
+      "date": "2015-04-18",
+      "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium",
+      "winner": "Delhi Daredevils",
+      "outcome_result": null,
+      "outcome_by_runs": 4,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 733993,
+      "season": "2014",
+      "date": "2014-05-10",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 729301,
+      "season": "2014",
+      "date": "2014-04-25",
+      "venue": "Dubai International Cricket Stadium",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": 4,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 598044,
+      "season": "2013",
+      "date": "2013-05-04",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 598010,
+      "season": "2013",
+      "date": "2013-04-12",
+      "venue": "Feroz Shah Kotla",
+      "winner": "Sunrisers Hyderabad",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 3
+    }
+  ]
+}

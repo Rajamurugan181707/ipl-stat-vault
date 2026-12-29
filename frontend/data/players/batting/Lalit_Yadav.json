@@ -1,0 +1,146 @@
+{
+  "name": "Lalit Yadav",
+  "overall": {
+    "runs": 305,
+    "matches": 21,
+    "fours": 27,
+    "sixes": 7,
+    "balls": 290,
+    "dismissals": 15,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2021",
+      "runs": 68,
+      "matches": 5,
+      "fours": 7,
+      "sixes": 0,
+      "balls": 73,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 161,
+      "matches": 8,
+      "fours": 11,
+      "sixes": 7,
+      "balls": 146,
+      "dismissals": 6,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 66,
+      "matches": 6,
+      "fours": 8,
+      "sixes": 0,
+      "balls": 59,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 10,
+      "matches": 2,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 12,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 109,
+      "matches": 4,
+      "balls": 87,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 75,
+      "matches": 4,
+      "balls": 71,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 36,
+      "matches": 2,
+      "balls": 27,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 27,
+      "matches": 4,
+      "balls": 43,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 25,
+      "matches": 1,
+      "balls": 22,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 18,
+      "matches": 2,
+      "balls": 17,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 7,
+      "matches": 1,
+      "balls": 8,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 5,
+      "matches": 2,
+      "balls": 11,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 3,
+      "matches": 1,
+      "balls": 4,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 7,
+      "bowler": "CH Morris"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5,
+      "bowler": "Ravi Bishnoi"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3,
+      "bowler": "SP Narine"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "V Shankar"
+    }
+  ]
+}

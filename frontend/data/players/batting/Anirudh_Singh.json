@@ -1,0 +1,73 @@
+{
+  "name": "Anirudh Singh",
+  "overall": {
+    "runs": 63,
+    "matches": 4,
+    "fours": 6,
+    "sixes": 1,
+    "balls": 66,
+    "dismissals": 4,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2009/10",
+      "runs": 63,
+      "matches": 4,
+      "fours": 6,
+      "sixes": 1,
+      "balls": 66,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 40,
+      "matches": 1,
+      "balls": 39,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 14,
+      "matches": 1,
+      "balls": 14,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 9,
+      "matches": 1,
+      "balls": 12,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 0,
+      "matches": 1,
+      "balls": 1,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 2,
+      "bowler": "Bipul Sharma"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "LR Shukla"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "JH Kallis"
+    }
+  ]
+}

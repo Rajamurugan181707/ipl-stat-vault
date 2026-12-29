@@ -1,0 +1,207 @@
+{
+  "name": "MP Stoinis",
+  "overall": {
+    "wickets": 46,
+    "matches": 75,
+    "runs_conceded": 1547,
+    "balls": 935,
+    "four_w": 1,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "matches": 7,
+      "wickets": 8,
+      "runs_conceded": 194,
+      "balls": 138
+    },
+    {
+      "season": "2017",
+      "matches": 5,
+      "wickets": 2,
+      "runs_conceded": 110,
+      "balls": 63
+    },
+    {
+      "season": "2018",
+      "matches": 6,
+      "wickets": 3,
+      "runs_conceded": 120,
+      "balls": 66
+    },
+    {
+      "season": "2019",
+      "matches": 6,
+      "wickets": 2,
+      "runs_conceded": 145,
+      "balls": 100
+    },
+    {
+      "season": "2020/21",
+      "matches": 13,
+      "wickets": 13,
+      "runs_conceded": 283,
+      "balls": 178
+    },
+    {
+      "season": "2021",
+      "matches": 8,
+      "wickets": 2,
+      "runs_conceded": 117,
+      "balls": 67
+    },
+    {
+      "season": "2022",
+      "matches": 5,
+      "wickets": 4,
+      "runs_conceded": 79,
+      "balls": 42
+    },
+    {
+      "season": "2023",
+      "matches": 5,
+      "wickets": 5,
+      "runs_conceded": 100,
+      "balls": 65
+    },
+    {
+      "season": "2024",
+      "matches": 7,
+      "wickets": 4,
+      "runs_conceded": 126,
+      "balls": 84
+    },
+    {
+      "season": "2025",
+      "matches": 9,
+      "wickets": 1,
+      "runs_conceded": 175,
+      "balls": 85
+    },
+    {
+      "season": "2026",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 98,
+      "balls": 47
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 12,
+      "wickets": 14,
+      "runs_conceded": 252,
+      "balls": 166
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 9,
+      "wickets": 8,
+      "runs_conceded": 246,
+      "balls": 139
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 9,
+      "wickets": 6,
+      "runs_conceded": 175,
+      "balls": 114
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 7,
+      "wickets": 3,
+      "runs_conceded": 117,
+      "balls": 83
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 56,
+      "balls": 36
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 4,
+      "wickets": 3,
+      "runs_conceded": 97,
+      "balls": 53
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "matches": 2,
+      "wickets": 3,
+      "runs_conceded": 47,
+      "balls": 30
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 22,
+      "balls": 12
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "matches": 1,
+      "wickets": 1,
+      "runs_conceded": 28,
+      "balls": 18
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 27,
+      "balls": 17
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 62,
+      "balls": 42
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 6,
+      "wickets": 1,
+      "runs_conceded": 124,
+      "balls": 63
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 7,
+      "wickets": 1,
+      "runs_conceded": 139,
+      "balls": 84
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 6,
+      "wickets": 0,
+      "runs_conceded": 123,
+      "balls": 60
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 32,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 40
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 6
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "name": "F du Plessis",
+  "overall": {
+    "runs": 4773,
+    "matches": 147,
+    "fours": 440,
+    "sixes": 174,
+    "balls": 3515,
+    "dismissals": 128,
+    "fifties": 39,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2012",
+      "runs": 398,
+      "matches": 12,
+      "fours": 29,
+      "sixes": 17,
+      "balls": 304,
+      "dismissals": 10,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2014",
+      "runs": 303,
+      "matches": 12,
+      "fours": 26,
+      "sixes": 7,
+      "balls": 235,
+      "dismissals": 9,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2015",
+      "runs": 380,
+      "matches": 15,
+      "fours": 37,
+      "sixes": 5,
+      "balls": 304,
+      "dismissals": 11,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2016",
+      "runs": 206,
+      "matches": 6,
+      "fours": 17,
+      "sixes": 9,
+      "balls": 162,
+      "dismissals": 6,
+      "fifties": 2,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 8,
+      "matches": 1,
+      "fours": 1,
+      "sixes": 0,
+      "balls": 7,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2018",
+      "runs": 162,
+      "matches": 6,
+      "fours": 17,
+      "sixes": 6,
+      "balls": 129,
+      "dismissals": 5,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2019",
+      "runs": 396,
+      "matches": 12,
+      "fours": 36,
+      "sixes": 15,
+      "balls": 321,
+      "dismissals": 11,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2020/21",
+      "runs": 449,
+      "matches": 13,
+      "fours": 42,
+      "sixes": 14,
+      "balls": 319,
+      "dismissals": 10,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2021",
+      "runs": 633,
+      "matches": 16,
+      "fours": 61,
+      "sixes": 23,
+      "balls": 458,
+      "dismissals": 14,
+      "fifties": 6,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 468,
+      "matches": 16,
+      "fours": 49,
+      "sixes": 13,
+      "balls": 367,
+      "dismissals": 15,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 730,
+      "matches": 14,
+      "fours": 60,
+      "sixes": 36,
+      "balls": 475,
+      "dismissals": 13,
+      "fifties": 8,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 438,
+      "matches": 15,
+      "fours": 47,
+      "sixes": 21,
+      "balls": 271,
+      "dismissals": 14,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 202,
+      "matches": 9,
+      "fours": 18,
+      "sixes": 8,
+      "balls": 163,
+      "dismissals": 9,
+      "fifties": 2,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 624,
+      "matches": 20,
+      "balls": 432,
+      "dismissals": 15
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 568,
+      "matches": 21,
+      "balls": 442,
+      "dismissals": 18
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 550,
+      "matches": 17,
+      "balls": 418,
+      "dismissals": 15
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 549,
+      "matches": 19,
+      "balls": 405,
+      "dismissals": 16
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 502,
+      "matches": 10,
+      "balls": 335,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 329,
+      "matches": 8,
+      "balls": 238,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 324,
+      "matches": 11,
+      "balls": 257,
+      "dismissals": 9
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 282,
+      "matches": 11,
+      "balls": 241,
+      "dismissals": 11
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 267,
+      "matches": 6,
+      "balls": 182,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 197,
+      "matches": 5,
+      "balls": 126,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 165,
+      "matches": 6,
+      "balls": 106,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 141,
+      "matches": 6,
+      "balls": 116,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Pune Warriors",
+      "runs": 101,
+      "matches": 2,
+      "balls": 81,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 81,
+      "matches": 2,
+      "balls": 60,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 69,
+      "matches": 1,
+      "balls": 43,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 24,
+      "matches": 2,
+      "balls": 33,
+      "dismissals": 2
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 97,
+      "bowler": "S Nadeem"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 15,
+      "bowler": "PP Chawla"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 12,
+      "bowler": "B Kumar"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 7,
+      "bowler": "Rashid Khan"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 3,
+      "bowler": "Sandeep Sharma"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2,
+      "bowler": "Avesh Khan"
+    }
+  ]
+}

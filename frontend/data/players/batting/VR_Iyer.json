@@ -1,0 +1,185 @@
+{
+  "name": "VR Iyer",
+  "overall": {
+    "runs": 1677,
+    "matches": 62,
+    "fours": 157,
+    "sixes": 78,
+    "balls": 1181,
+    "dismissals": 53,
+    "fifties": 13,
+    "hundreds": 1
+  },
+  "seasons": [
+    {
+      "season": "2021",
+      "runs": 370,
+      "matches": 10,
+      "fours": 37,
+      "sixes": 14,
+      "balls": 288,
+      "dismissals": 9,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 182,
+      "matches": 12,
+      "fours": 17,
+      "sixes": 7,
+      "balls": 169,
+      "dismissals": 11,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 404,
+      "matches": 14,
+      "fours": 32,
+      "sixes": 21,
+      "balls": 277,
+      "dismissals": 14,
+      "fifties": 2,
+      "hundreds": 1
+    },
+    {
+      "season": "2024",
+      "runs": 370,
+      "matches": 13,
+      "fours": 35,
+      "sixes": 19,
+      "balls": 233,
+      "dismissals": 8,
+      "fifties": 4,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 142,
+      "matches": 7,
+      "fours": 15,
+      "sixes": 4,
+      "balls": 102,
+      "dismissals": 7,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 209,
+      "matches": 6,
+      "fours": 21,
+      "sixes": 13,
+      "balls": 112,
+      "dismissals": 4,
+      "fifties": 1,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 365,
+      "matches": 7,
+      "balls": 228,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 252,
+      "matches": 10,
+      "balls": 155,
+      "dismissals": 8
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 234,
+      "matches": 7,
+      "balls": 164,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 188,
+      "matches": 7,
+      "balls": 128,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 138,
+      "matches": 5,
+      "balls": 105,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 131,
+      "matches": 8,
+      "balls": 108,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 116,
+      "matches": 6,
+      "balls": 95,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 111,
+      "matches": 5,
+      "balls": 104,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 72,
+      "matches": 3,
+      "balls": 45,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 70,
+      "matches": 4,
+      "balls": 49,
+      "dismissals": 3
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 39,
+      "bowler": "SN Thakur"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 8,
+      "bowler": "Lalit Yadav"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3,
+      "bowler": "MM Ali"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 1,
+      "bowler": "YS Chahal"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "HV Patel"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "Akash Deep"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "team1": "Rising Pune Supergiant",
+  "team2": "Sunrisers Hyderabad",
+  "total_matches": 2,
+  "t1_wins": 2,
+  "t2_wins": 0,
+  "draws": 0,
+  "t1_avg": 163.5,
+  "t2_avg": 156.0,
+  "t1_max": 179,
+  "t2_max": 176,
+  "matches_list": [
+    {
+      "id": 1082634,
+      "season": "2017",
+      "date": "2017-05-06",
+      "venue": "Rajiv Gandhi International Stadium, Uppal",
+      "winner": "Rising Pune Supergiant",
+      "outcome_result": null,
+      "outcome_by_runs": 12,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1082615,
+      "season": "2017",
+      "date": "2017-04-22",
+      "venue": "Maharashtra Cricket Association Stadium",
+      "winner": "Rising Pune Supergiant",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    }
+  ]
+}

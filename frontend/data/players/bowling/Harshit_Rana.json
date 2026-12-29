@@ -1,0 +1,124 @@
+{
+  "name": "Harshit Rana",
+  "overall": {
+    "wickets": 40,
+    "matches": 32,
+    "runs_conceded": 1029,
+    "balls": 649,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2022",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 51,
+      "balls": 30
+    },
+    {
+      "season": "2023",
+      "matches": 6,
+      "wickets": 5,
+      "runs_conceded": 147,
+      "balls": 102
+    },
+    {
+      "season": "2024",
+      "matches": 11,
+      "wickets": 19,
+      "runs_conceded": 383,
+      "balls": 253
+    },
+    {
+      "season": "2025",
+      "matches": 13,
+      "wickets": 15,
+      "runs_conceded": 448,
+      "balls": 264
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "matches": 6,
+      "wickets": 8,
+      "runs_conceded": 166,
+      "balls": 132
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 4,
+      "wickets": 6,
+      "runs_conceded": 144,
+      "balls": 84
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 5,
+      "wickets": 6,
+      "runs_conceded": 158,
+      "balls": 97
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 4,
+      "wickets": 5,
+      "runs_conceded": 146,
+      "balls": 72
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 104,
+      "balls": 66
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 3,
+      "wickets": 4,
+      "runs_conceded": 78,
+      "balls": 60
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 3,
+      "wickets": 3,
+      "runs_conceded": 101,
+      "balls": 66
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 62,
+      "balls": 30
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 70,
+      "balls": 42
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 32
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 5
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 2
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    }
+  ]
+}

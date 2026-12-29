@@ -1,0 +1,117 @@
+{
+  "name": "HM Amla",
+  "overall": {
+    "runs": 577,
+    "matches": 16,
+    "fours": 60,
+    "sixes": 21,
+    "balls": 407,
+    "dismissals": 13,
+    "fifties": 3,
+    "hundreds": 2
+  },
+  "seasons": [
+    {
+      "season": "2016",
+      "runs": 157,
+      "matches": 6,
+      "fours": 20,
+      "sixes": 4,
+      "balls": 119,
+      "dismissals": 6,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2017",
+      "runs": 420,
+      "matches": 10,
+      "fours": 40,
+      "sixes": 17,
+      "balls": 288,
+      "dismissals": 7,
+      "fifties": 2,
+      "hundreds": 2
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Gujarat Lions",
+      "runs": 169,
+      "matches": 2,
+      "balls": 100,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 104,
+      "matches": 2,
+      "balls": 65,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 96,
+      "matches": 2,
+      "balls": 57,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 89,
+      "matches": 4,
+      "balls": 67,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 36,
+      "matches": 3,
+      "balls": 37,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Rising Pune Supergiants",
+      "runs": 30,
+      "matches": 1,
+      "balls": 27,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Rising Pune Supergiant",
+      "runs": 28,
+      "matches": 1,
+      "balls": 27,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 25,
+      "matches": 1,
+      "balls": 27,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 8,
+      "bowler": "RD Chahar"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3,
+      "bowler": "B Kumar"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "S Nadeem"
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1,
+      "bowler": "SS Agarwal"
+    }
+  ]
+}

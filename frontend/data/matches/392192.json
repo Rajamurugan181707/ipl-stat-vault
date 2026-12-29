@@ -1,0 +1,571 @@
+{
+  "info": {
+    "id": 392192,
+    "season": "2009",
+    "date": "2009-04-25",
+    "team1": "Deccan Chargers",
+    "team2": "Mumbai Indians",
+    "venue": "Kingsmead",
+    "city": "Durban",
+    "toss_winner": "Deccan Chargers",
+    "toss_decision": "bat",
+    "winner": "Deccan Chargers",
+    "outcome_by_runs": 12,
+    "outcome_by_wickets": null,
+    "outcome_result": null,
+    "player_of_match": "PP Ojha"
+  },
+  "squads": {
+    "Deccan Chargers": [
+      "AC Gilchrist",
+      "DB Ravi Teja",
+      "DR Smith",
+      "FH Edwards",
+      "HH Gibbs",
+      "Harmeet Singh",
+      "PP Ojha",
+      "RG Sharma",
+      "RP Singh",
+      "VVS Laxman",
+      "Y Venugopal Rao"
+    ],
+    "Mumbai Indians": [
+      "AM Nayar",
+      "DJ Bravo",
+      "DS Kulkarni",
+      "Harbhajan Singh",
+      "JP Duminy",
+      "PR Shah",
+      "S Dhawan",
+      "SL Malinga",
+      "SR Tendulkar",
+      "ST Jayasuriya",
+      "Z Khan"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "AC Gilchrist",
+          "runs": 35,
+          "balls": 20,
+          "fours": 3,
+          "sixes": 3,
+          "dismissal": "c PR Shah b DJ Bravo",
+          "strike_rate": 175.0
+        },
+        {
+          "batter": "HH Gibbs",
+          "runs": 58,
+          "balls": 44,
+          "fours": 6,
+          "sixes": 2,
+          "dismissal": "run out (DJ Bravo, Z Khan)",
+          "strike_rate": 131.82
+        },
+        {
+          "batter": "DR Smith",
+          "runs": 35,
+          "balls": 22,
+          "fours": 2,
+          "sixes": 2,
+          "dismissal": "b ST Jayasuriya",
+          "strike_rate": 159.09
+        },
+        {
+          "batter": "RG Sharma",
+          "runs": 3,
+          "balls": 5,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c S Dhawan b DJ Bravo",
+          "strike_rate": 60.0
+        },
+        {
+          "batter": "VVS Laxman",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c AM Nayar b DJ Bravo",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "Y Venugopal Rao",
+          "runs": 9,
+          "balls": 10,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "b SL Malinga",
+          "strike_rate": 90.0
+        },
+        {
+          "batter": "DB Ravi Teja",
+          "runs": 9,
+          "balls": 9,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "lbw b SL Malinga",
+          "strike_rate": 100.0
+        },
+        {
+          "batter": "RP Singh",
+          "runs": 4,
+          "balls": 4,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c ST Jayasuriya b Harbhajan Singh",
+          "strike_rate": 100.0
+        },
+        {
+          "batter": "FH Edwards",
+          "runs": 1,
+          "balls": 3,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "b SL Malinga",
+          "strike_rate": 33.33
+        },
+        {
+          "batter": "PP Ojha",
+          "runs": 0,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 0.0
+        }
+      ],
+      "2": [
+        {
+          "batter": "ST Jayasuriya",
+          "runs": 1,
+          "balls": 8,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c AC Gilchrist b RP Singh",
+          "strike_rate": 12.5
+        },
+        {
+          "batter": "SR Tendulkar",
+          "runs": 36,
+          "balls": 27,
+          "fours": 3,
+          "sixes": 2,
+          "dismissal": "c HH Gibbs b PP Ojha",
+          "strike_rate": 133.33
+        },
+        {
+          "batter": "JP Duminy",
+          "runs": 47,
+          "balls": 40,
+          "fours": 4,
+          "sixes": 2,
+          "dismissal": "c DR Smith b PP Ojha",
+          "strike_rate": 117.5
+        },
+        {
+          "batter": "S Dhawan",
+          "runs": 3,
+          "balls": 7,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "b PP Ojha",
+          "strike_rate": 42.86
+        },
+        {
+          "batter": "DJ Bravo",
+          "runs": 21,
+          "balls": 18,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "lbw b FH Edwards",
+          "strike_rate": 116.67
+        },
+        {
+          "batter": "AM Nayar",
+          "runs": 10,
+          "balls": 6,
+          "fours": 0,
+          "sixes": 1,
+          "dismissal": "c AC Gilchrist b FH Edwards",
+          "strike_rate": 166.67
+        },
+        {
+          "batter": "Harbhajan Singh",
+          "runs": 20,
+          "balls": 8,
+          "fours": 1,
+          "sixes": 2,
+          "dismissal": "c DR Smith b RP Singh",
+          "strike_rate": 250.0
+        },
+        {
+          "batter": "Z Khan",
+          "runs": 4,
+          "balls": 6,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 66.67
+        },
+        {
+          "batter": "PR Shah",
+          "runs": 1,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 100.0
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "SL Malinga",
+          "overs": "4.0",
+          "maidens": 1,
+          "runs": 19,
+          "wickets": 3,
+          "economy": 4.75
+        },
+        {
+          "bowler": "Z Khan",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 32,
+          "wickets": 0,
+          "economy": 8.0
+        },
+        {
+          "bowler": "DJ Bravo",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 34,
+          "wickets": 3,
+          "economy": 8.5
+        },
+        {
+          "bowler": "Harbhajan Singh",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 27,
+          "wickets": 1,
+          "economy": 6.75
+        },
+        {
+          "bowler": "ST Jayasuriya",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 29,
+          "wickets": 1,
+          "economy": 9.67
+        },
+        {
+          "bowler": "DS Kulkarni",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 18,
+          "wickets": 0,
+          "economy": 18.0
+        }
+      ],
+      "2": [
+        {
+          "bowler": "FH Edwards",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 27,
+          "wickets": 2,
+          "economy": 6.75
+        },
+        {
+          "bowler": "RP Singh",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 27,
+          "wickets": 2,
+          "economy": 6.75
+        },
+        {
+          "bowler": "Harmeet Singh",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 19,
+          "wickets": 0,
+          "economy": 19.0
+        },
+        {
+          "bowler": "DR Smith",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 15,
+          "wickets": 0,
+          "economy": 7.5
+        },
+        {
+          "bowler": "PP Ojha",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 21,
+          "wickets": 3,
+          "economy": 5.25
+        },
+        {
+          "bowler": "RG Sharma",
+          "overs": "1.0",
+          "maidens": 0,
+          "runs": 8,
+          "wickets": 0,
+          "economy": 8.0
+        },
+        {
+          "bowler": "Y Venugopal Rao",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 33,
+          "wickets": 0,
+          "economy": 8.25
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 5,
+        "noballs": 0,
+        "byes": 2,
+        "legbyes": 7,
+        "penalty": 0,
+        "total": 14
+      },
+      "2": {
+        "wides": 6,
+        "noballs": 1,
+        "byes": 0,
+        "legbyes": 6,
+        "penalty": 0,
+        "total": 13
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 168,
+        "wickets": 9,
+        "overs": "20.0"
+      },
+      "2": {
+        "runs": 156,
+        "wickets": 7,
+        "overs": "20.0"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 6,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 15,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 22,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 36,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 44,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 55,
+        "wickets": 0
+      },
+      {
+        "over": 7,
+        "runs": 67,
+        "wickets": 1
+      },
+      {
+        "over": 8,
+        "runs": 72,
+        "wickets": 1
+      },
+      {
+        "over": 9,
+        "runs": 76,
+        "wickets": 1
+      },
+      {
+        "over": 10,
+        "runs": 88,
+        "wickets": 1
+      },
+      {
+        "over": 11,
+        "runs": 95,
+        "wickets": 1
+      },
+      {
+        "over": 12,
+        "runs": 113,
+        "wickets": 1
+      },
+      {
+        "over": 13,
+        "runs": 125,
+        "wickets": 2
+      },
+      {
+        "over": 14,
+        "runs": 131,
+        "wickets": 2
+      },
+      {
+        "over": 15,
+        "runs": 137,
+        "wickets": 4
+      },
+      {
+        "over": 16,
+        "runs": 142,
+        "wickets": 5
+      },
+      {
+        "over": 17,
+        "runs": 151,
+        "wickets": 5
+      },
+      {
+        "over": 18,
+        "runs": 157,
+        "wickets": 6
+      },
+      {
+        "over": 19,
+        "runs": 163,
+        "wickets": 7
+      },
+      {
+        "over": 20,
+        "runs": 168,
+        "wickets": 9
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 3,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 4,
+        "wickets": 1
+      },
+      {
+        "over": 3,
+        "runs": 12,
+        "wickets": 1
+      },
+      {
+        "over": 4,
+        "runs": 23,
+        "wickets": 1
+      },
+      {
+        "over": 5,
+        "runs": 42,
+        "wickets": 1
+      },
+      {
+        "over": 6,
+        "runs": 50,
+        "wickets": 1
+      },
+      {
+        "over": 7,
+        "runs": 57,
+        "wickets": 1
+      },
+      {
+        "over": 8,
+        "runs": 67,
+        "wickets": 1
+      },
+      {
+        "over": 9,
+        "runs": 76,
+        "wickets": 1
+      },
+      {
+        "over": 10,
+        "runs": 84,
+        "wickets": 1
+      },
+      {
+        "over": 11,
+        "runs": 86,
+        "wickets": 2
+      },
+      {
+        "over": 12,
+        "runs": 90,
+        "wickets": 2
+      },
+      {
+        "over": 13,
+        "runs": 96,
+        "wickets": 3
+      },
+      {
+        "over": 14,
+        "runs": 103,
+        "wickets": 3
+      },
+      {
+        "over": 15,
+        "runs": 108,
+        "wickets": 4
+      },
+      {
+        "over": 16,
+        "runs": 119,
+        "wickets": 4
+      },
+      {
+        "over": 17,
+        "runs": 131,
+        "wickets": 5
+      },
+      {
+        "over": 18,
+        "runs": 143,
+        "wickets": 5
+      },
+      {
+        "over": 19,
+        "runs": 147,
+        "wickets": 6
+      },
+      {
+        "over": 20,
+        "runs": 156,
+        "wickets": 7
+      }
+    ]
+  }
+}

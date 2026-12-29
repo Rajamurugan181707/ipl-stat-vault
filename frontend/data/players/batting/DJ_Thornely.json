@@ -1,0 +1,73 @@
+{
+  "name": "DJ Thornely",
+  "overall": {
+    "runs": 39,
+    "matches": 4,
+    "fours": 2,
+    "sixes": 2,
+    "balls": 53,
+    "dismissals": 3,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 39,
+      "matches": 4,
+      "fours": 2,
+      "sixes": 2,
+      "balls": 53,
+      "dismissals": 3,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 30,
+      "matches": 1,
+      "balls": 24,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Deccan Chargers",
+      "runs": 8,
+      "matches": 1,
+      "balls": 18,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 1,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 0
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 0,
+      "matches": 1,
+      "balls": 5,
+      "dismissals": 1
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "retired hurt",
+      "count": 1,
+      "bowler": "Z Khan"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 1,
+      "bowler": "Shahid Afridi"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1,
+      "bowler": "R Bhatia"
+    }
+  ]
+}

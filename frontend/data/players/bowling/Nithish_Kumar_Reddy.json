@@ -1,0 +1,127 @@
+{
+  "name": "Nithish Kumar Reddy",
+  "overall": {
+    "wickets": 13,
+    "matches": 26,
+    "runs_conceded": 577,
+    "balls": 325,
+    "four_w": 0,
+    "five_w": 0
+  },
+  "seasons": [
+    {
+      "season": "2023",
+      "matches": 2,
+      "wickets": 0,
+      "runs_conceded": 54,
+      "balls": 30
+    },
+    {
+      "season": "2024",
+      "matches": 7,
+      "wickets": 3,
+      "runs_conceded": 153,
+      "balls": 79
+    },
+    {
+      "season": "2025",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 47,
+      "balls": 30
+    },
+    {
+      "season": "2026",
+      "matches": 14,
+      "wickets": 8,
+      "runs_conceded": 323,
+      "balls": 186
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 63,
+      "balls": 42
+    },
+    {
+      "opponent": "Punjab Kings",
+      "matches": 4,
+      "wickets": 2,
+      "runs_conceded": 118,
+      "balls": 60
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 36,
+      "balls": 24
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "matches": 2,
+      "wickets": 2,
+      "runs_conceded": 74,
+      "balls": 37
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "matches": 3,
+      "wickets": 2,
+      "runs_conceded": 74,
+      "balls": 42
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 42,
+      "balls": 30
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "matches": 3,
+      "wickets": 1,
+      "runs_conceded": 82,
+      "balls": 42
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "matches": 2,
+      "wickets": 1,
+      "runs_conceded": 42,
+      "balls": 18
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 19,
+      "balls": 12
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "matches": 1,
+      "wickets": 0,
+      "runs_conceded": 27,
+      "balls": 18
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 11
+    },
+    {
+      "wicket_kind": "caught and bowled",
+      "count": 1
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 1
+    }
+  ]
+}

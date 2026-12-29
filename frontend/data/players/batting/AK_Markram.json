@@ -1,0 +1,187 @@
+{
+  "name": "AK Markram",
+  "overall": {
+    "runs": 1671,
+    "matches": 66,
+    "fours": 131,
+    "sixes": 68,
+    "balls": 1234,
+    "dismissals": 55,
+    "fifties": 10,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2021",
+      "runs": 146,
+      "matches": 6,
+      "fours": 12,
+      "sixes": 4,
+      "balls": 119,
+      "dismissals": 5,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2022",
+      "runs": 381,
+      "matches": 12,
+      "fours": 25,
+      "sixes": 19,
+      "balls": 274,
+      "dismissals": 8,
+      "fifties": 3,
+      "hundreds": 0
+    },
+    {
+      "season": "2023",
+      "runs": 248,
+      "matches": 13,
+      "fours": 18,
+      "sixes": 8,
+      "balls": 197,
+      "dismissals": 11,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2024",
+      "runs": 220,
+      "matches": 11,
+      "fours": 18,
+      "sixes": 4,
+      "balls": 177,
+      "dismissals": 9,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 445,
+      "matches": 13,
+      "fours": 38,
+      "sixes": 22,
+      "balls": 299,
+      "dismissals": 13,
+      "fifties": 5,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 231,
+      "matches": 11,
+      "fours": 20,
+      "sixes": 11,
+      "balls": 168,
+      "dismissals": 9,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 347,
+      "matches": 10,
+      "balls": 250,
+      "dismissals": 10
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 219,
+      "matches": 7,
+      "balls": 153,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Mumbai Indians",
+      "runs": 214,
+      "matches": 8,
+      "balls": 159,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 182,
+      "matches": 7,
+      "balls": 117,
+      "dismissals": 5
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 156,
+      "matches": 6,
+      "balls": 119,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 136,
+      "matches": 7,
+      "balls": 105,
+      "dismissals": 6
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 134,
+      "matches": 4,
+      "balls": 101,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 132,
+      "matches": 7,
+      "balls": 100,
+      "dismissals": 7
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 59,
+      "matches": 3,
+      "balls": 61,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 52,
+      "matches": 4,
+      "balls": 34,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 40,
+      "matches": 3,
+      "balls": 35,
+      "dismissals": 3
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 39,
+      "bowler": "GHS Garton"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 11,
+      "bowler": "RD Chahar"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3,
+      "bowler": "YS Chahal"
+    },
+    {
+      "wicket_kind": "stumped",
+      "count": 2,
+      "bowler": "Harpreet Brar"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "AJ Hosein"
+    }
+  ]
+}

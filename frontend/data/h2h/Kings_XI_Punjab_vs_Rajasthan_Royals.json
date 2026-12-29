@@ -1,0 +1,224 @@
+{
+  "team1": "Kings XI Punjab",
+  "team2": "Rajasthan Royals",
+  "total_matches": 21,
+  "t1_wins": 8,
+  "t2_wins": 12,
+  "draws": 1,
+  "t1_avg": 167.0,
+  "t2_avg": 170.2,
+  "t1_max": 223,
+  "t2_max": 226,
+  "matches_list": [
+    {
+      "id": 1216537,
+      "season": "2020/21",
+      "date": "2020-10-30",
+      "venue": "Sheikh Zayed Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 1216527,
+      "season": "2020/21",
+      "date": "2020-09-27",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 4
+    },
+    {
+      "id": 1178407,
+      "season": "2019",
+      "date": "2019-04-16",
+      "venue": "Punjab Cricket Association IS Bindra Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 12,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1175359,
+      "season": "2019",
+      "date": "2019-03-25",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 14,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136600,
+      "season": "2018",
+      "date": "2018-05-08",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 15,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 1136598,
+      "season": "2018",
+      "date": "2018-05-06",
+      "venue": "Holkar Cricket Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 829741,
+      "season": "2015",
+      "date": "2015-04-21",
+      "venue": "Sardar Patel Stadium, Motera",
+      "winner": null,
+      "outcome_result": "tie",
+      "outcome_by_runs": null,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 829709,
+      "season": "2015",
+      "date": "2015-04-10",
+      "venue": "Maharashtra Cricket Association Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 26,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 734033,
+      "season": "2014",
+      "date": "2014-05-23",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 16,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 729291,
+      "season": "2014",
+      "date": "2014-04-20",
+      "venue": "Sharjah Cricket Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 7
+    },
+    {
+      "id": 598052,
+      "season": "2013",
+      "date": "2013-05-09",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 8
+    },
+    {
+      "id": 598014,
+      "season": "2013",
+      "date": "2013-04-14",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    },
+    {
+      "id": 548354,
+      "season": "2012",
+      "date": "2012-05-05",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 43,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 548309,
+      "season": "2012",
+      "date": "2012-04-06",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 31,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 501220,
+      "season": "2011",
+      "date": "2011-04-21",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 48,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 419143,
+      "season": "2009/10",
+      "date": "2010-04-07",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 9
+    },
+    {
+      "id": 419124,
+      "season": "2009/10",
+      "date": "2010-03-24",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 31,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392210,
+      "season": "2009",
+      "date": "2009-05-05",
+      "venue": "Kingsmead",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": 78,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 392195,
+      "season": "2009",
+      "date": "2009-04-26",
+      "venue": "Newlands",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 27,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 336019,
+      "season": "2007/08",
+      "date": "2008-05-28",
+      "venue": "Punjab Cricket Association Stadium, Mohali",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": 41,
+      "outcome_by_wickets": null
+    },
+    {
+      "id": 335987,
+      "season": "2007/08",
+      "date": "2008-04-21",
+      "venue": "Sawai Mansingh Stadium",
+      "winner": "Rajasthan Royals",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    }
+  ]
+}

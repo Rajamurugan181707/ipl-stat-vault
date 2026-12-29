@@ -1,0 +1,505 @@
+{
+  "info": {
+    "id": 598031,
+    "season": "2013",
+    "date": "2013-04-26",
+    "team1": "Kolkata Knight Riders",
+    "team2": "Kings XI Punjab",
+    "venue": "Eden Gardens",
+    "city": "Kolkata",
+    "toss_winner": "Kings XI Punjab",
+    "toss_decision": "bat",
+    "winner": "Kolkata Knight Riders",
+    "outcome_by_runs": null,
+    "outcome_by_wickets": 6,
+    "outcome_result": null,
+    "player_of_match": "JH Kallis"
+  },
+  "squads": {
+    "Kings XI Punjab": [
+      "AC Gilchrist",
+      "Azhar Mahmood",
+      "BA Bhatt",
+      "DA Miller",
+      "DJ Hussey",
+      "Gurkeerat Singh",
+      "Harmeet Singh",
+      "M Vohra",
+      "Mandeep Singh",
+      "P Kumar",
+      "PP Chawla"
+    ],
+    "Kolkata Knight Riders": [
+      "DB Das",
+      "EJG Morgan",
+      "G Gambhir",
+      "JH Kallis",
+      "L Balaji",
+      "MS Bisla",
+      "R Bhatia",
+      "S Ladda",
+      "SMSM Senanayake",
+      "SP Narine",
+      "YK Pathan"
+    ]
+  },
+  "scorecard": {
+    "batting": {
+      "1": [
+        {
+          "batter": "AC Gilchrist",
+          "runs": 27,
+          "balls": 27,
+          "fours": 4,
+          "sixes": 0,
+          "dismissal": "c EJG Morgan b R Bhatia",
+          "strike_rate": 100.0
+        },
+        {
+          "batter": "Mandeep Singh",
+          "runs": 25,
+          "balls": 20,
+          "fours": 5,
+          "sixes": 0,
+          "dismissal": "c EJG Morgan b JH Kallis",
+          "strike_rate": 125.0
+        },
+        {
+          "batter": "M Vohra",
+          "runs": 31,
+          "balls": 21,
+          "fours": 3,
+          "sixes": 1,
+          "dismissal": "c DB Das b L Balaji",
+          "strike_rate": 147.62
+        },
+        {
+          "batter": "DJ Hussey",
+          "runs": 21,
+          "balls": 20,
+          "fours": 1,
+          "sixes": 0,
+          "dismissal": "c SMSM Senanayake b JH Kallis",
+          "strike_rate": 105.0
+        },
+        {
+          "batter": "DA Miller",
+          "runs": 10,
+          "balls": 8,
+          "fours": 0,
+          "sixes": 1,
+          "dismissal": "b S Ladda",
+          "strike_rate": 125.0
+        },
+        {
+          "batter": "Gurkeerat Singh",
+          "runs": 28,
+          "balls": 15,
+          "fours": 2,
+          "sixes": 2,
+          "dismissal": "not out",
+          "strike_rate": 186.67
+        },
+        {
+          "batter": "Azhar Mahmood",
+          "runs": 2,
+          "balls": 7,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "run out (JH Kallis, MS Bisla)",
+          "strike_rate": 28.57
+        },
+        {
+          "batter": "PP Chawla",
+          "runs": 0,
+          "balls": 2,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 0.0
+        }
+      ],
+      "2": [
+        {
+          "batter": "MS Bisla",
+          "runs": 51,
+          "balls": 44,
+          "fours": 3,
+          "sixes": 3,
+          "dismissal": "not out",
+          "strike_rate": 115.91
+        },
+        {
+          "batter": "G Gambhir",
+          "runs": 8,
+          "balls": 6,
+          "fours": 2,
+          "sixes": 0,
+          "dismissal": "b Azhar Mahmood",
+          "strike_rate": 133.33
+        },
+        {
+          "batter": "YK Pathan",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "c AC Gilchrist b Azhar Mahmood",
+          "strike_rate": 0.0
+        },
+        {
+          "batter": "JH Kallis",
+          "runs": 37,
+          "balls": 33,
+          "fours": 6,
+          "sixes": 0,
+          "dismissal": "c AC Gilchrist b Harmeet Singh",
+          "strike_rate": 112.12
+        },
+        {
+          "batter": "EJG Morgan",
+          "runs": 42,
+          "balls": 26,
+          "fours": 3,
+          "sixes": 4,
+          "dismissal": "c Gurkeerat Singh b Azhar Mahmood",
+          "strike_rate": 161.54
+        },
+        {
+          "batter": "SMSM Senanayake",
+          "runs": 0,
+          "balls": 1,
+          "fours": 0,
+          "sixes": 0,
+          "dismissal": "not out",
+          "strike_rate": 0.0
+        }
+      ]
+    },
+    "bowling": {
+      "1": [
+        {
+          "bowler": "L Balaji",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 44,
+          "wickets": 1,
+          "economy": 11.0
+        },
+        {
+          "bowler": "SMSM Senanayake",
+          "overs": "4.0",
+          "maidens": 1,
+          "runs": 29,
+          "wickets": 0,
+          "economy": 7.25
+        },
+        {
+          "bowler": "SP Narine",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 22,
+          "wickets": 0,
+          "economy": 5.5
+        },
+        {
+          "bowler": "JH Kallis",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 14,
+          "wickets": 2,
+          "economy": 3.5
+        },
+        {
+          "bowler": "S Ladda",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 18,
+          "wickets": 1,
+          "economy": 9.0
+        },
+        {
+          "bowler": "R Bhatia",
+          "overs": "2.0",
+          "maidens": 0,
+          "runs": 17,
+          "wickets": 1,
+          "economy": 8.5
+        }
+      ],
+      "2": [
+        {
+          "bowler": "P Kumar",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 28,
+          "wickets": 0,
+          "economy": 7.0
+        },
+        {
+          "bowler": "Azhar Mahmood",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 35,
+          "wickets": 3,
+          "economy": 8.75
+        },
+        {
+          "bowler": "BA Bhatt",
+          "overs": "3.0",
+          "maidens": 0,
+          "runs": 21,
+          "wickets": 0,
+          "economy": 7.0
+        },
+        {
+          "bowler": "PP Chawla",
+          "overs": "4.0",
+          "maidens": 0,
+          "runs": 33,
+          "wickets": 0,
+          "economy": 8.25
+        },
+        {
+          "bowler": "Harmeet Singh",
+          "overs": "3.2",
+          "maidens": 0,
+          "runs": 24,
+          "wickets": 1,
+          "economy": 7.2
+        }
+      ]
+    },
+    "extras": {
+      "1": {
+        "wides": 0,
+        "noballs": 0,
+        "byes": 1,
+        "legbyes": 4,
+        "penalty": 0,
+        "total": 5
+      },
+      "2": {
+        "wides": 2,
+        "noballs": 1,
+        "byes": 4,
+        "legbyes": 5,
+        "penalty": 0,
+        "total": 12
+      }
+    },
+    "totals": {
+      "1": {
+        "runs": 149,
+        "wickets": 6,
+        "overs": "20.0"
+      },
+      "2": {
+        "runs": 150,
+        "wickets": 4,
+        "overs": "18.2"
+      }
+    }
+  },
+  "flow": {
+    "1": [
+      {
+        "over": 1,
+        "runs": 5,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 5,
+        "wickets": 0
+      },
+      {
+        "over": 3,
+        "runs": 15,
+        "wickets": 0
+      },
+      {
+        "over": 4,
+        "runs": 23,
+        "wickets": 0
+      },
+      {
+        "over": 5,
+        "runs": 33,
+        "wickets": 0
+      },
+      {
+        "over": 6,
+        "runs": 45,
+        "wickets": 0
+      },
+      {
+        "over": 7,
+        "runs": 50,
+        "wickets": 1
+      },
+      {
+        "over": 8,
+        "runs": 60,
+        "wickets": 1
+      },
+      {
+        "over": 9,
+        "runs": 64,
+        "wickets": 1
+      },
+      {
+        "over": 10,
+        "runs": 72,
+        "wickets": 2
+      },
+      {
+        "over": 11,
+        "runs": 76,
+        "wickets": 2
+      },
+      {
+        "over": 12,
+        "runs": 85,
+        "wickets": 2
+      },
+      {
+        "over": 13,
+        "runs": 98,
+        "wickets": 3
+      },
+      {
+        "over": 14,
+        "runs": 103,
+        "wickets": 3
+      },
+      {
+        "over": 15,
+        "runs": 111,
+        "wickets": 4
+      },
+      {
+        "over": 16,
+        "runs": 120,
+        "wickets": 4
+      },
+      {
+        "over": 17,
+        "runs": 126,
+        "wickets": 4
+      },
+      {
+        "over": 18,
+        "runs": 129,
+        "wickets": 5
+      },
+      {
+        "over": 19,
+        "runs": 131,
+        "wickets": 6
+      },
+      {
+        "over": 20,
+        "runs": 149,
+        "wickets": 6
+      }
+    ],
+    "2": [
+      {
+        "over": 1,
+        "runs": 9,
+        "wickets": 0
+      },
+      {
+        "over": 2,
+        "runs": 14,
+        "wickets": 2
+      },
+      {
+        "over": 3,
+        "runs": 16,
+        "wickets": 2
+      },
+      {
+        "over": 4,
+        "runs": 28,
+        "wickets": 2
+      },
+      {
+        "over": 5,
+        "runs": 36,
+        "wickets": 2
+      },
+      {
+        "over": 6,
+        "runs": 45,
+        "wickets": 2
+      },
+      {
+        "over": 7,
+        "runs": 52,
+        "wickets": 2
+      },
+      {
+        "over": 8,
+        "runs": 55,
+        "wickets": 2
+      },
+      {
+        "over": 9,
+        "runs": 66,
+        "wickets": 2
+      },
+      {
+        "over": 10,
+        "runs": 75,
+        "wickets": 2
+      },
+      {
+        "over": 11,
+        "runs": 76,
+        "wickets": 3
+      },
+      {
+        "over": 12,
+        "runs": 87,
+        "wickets": 3
+      },
+      {
+        "over": 13,
+        "runs": 101,
+        "wickets": 3
+      },
+      {
+        "over": 14,
+        "runs": 106,
+        "wickets": 3
+      },
+      {
+        "over": 15,
+        "runs": 118,
+        "wickets": 3
+      },
+      {
+        "over": 16,
+        "runs": 127,
+        "wickets": 3
+      },
+      {
+        "over": 17,
+        "runs": 135,
+        "wickets": 3
+      },
+      {
+        "over": 18,
+        "runs": 148,
+        "wickets": 4
+      },
+      {
+        "over": 19,
+        "runs": 150,
+        "wickets": 4
+      }
+    ]
+  }
+}

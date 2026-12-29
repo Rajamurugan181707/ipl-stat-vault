@@ -1,0 +1,130 @@
+{
+  "name": "Naman Dhir",
+  "overall": {
+    "runs": 710,
+    "matches": 33,
+    "fours": 68,
+    "sixes": 36,
+    "balls": 433,
+    "dismissals": 26,
+    "fifties": 3,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2024",
+      "runs": 140,
+      "matches": 7,
+      "fours": 12,
+      "sixes": 10,
+      "balls": 79,
+      "dismissals": 6,
+      "fifties": 1,
+      "hundreds": 0
+    },
+    {
+      "season": "2025",
+      "runs": 252,
+      "matches": 12,
+      "fours": 25,
+      "sixes": 13,
+      "balls": 138,
+      "dismissals": 8,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2026",
+      "runs": 318,
+      "matches": 14,
+      "fours": 31,
+      "sixes": 13,
+      "balls": 216,
+      "dismissals": 12,
+      "fifties": 2,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Lucknow Super Giants",
+      "runs": 156,
+      "matches": 4,
+      "balls": 75,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Punjab Kings",
+      "runs": 116,
+      "matches": 4,
+      "balls": 67,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Gujarat Titans",
+      "runs": 99,
+      "matches": 5,
+      "balls": 69,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Delhi Capitals",
+      "runs": 90,
+      "matches": 3,
+      "balls": 46,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 74,
+      "matches": 3,
+      "balls": 52,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Royal Challengers Bengaluru",
+      "runs": 59,
+      "matches": 3,
+      "balls": 40,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Sunrisers Hyderabad",
+      "runs": 52,
+      "matches": 4,
+      "balls": 43,
+      "dismissals": 4
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 33,
+      "matches": 4,
+      "balls": 22,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 31,
+      "matches": 3,
+      "balls": 19,
+      "dismissals": 3
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 17,
+      "bowler": "JD Unadkat"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 6,
+      "bowler": "CV Varun"
+    },
+    {
+      "wicket_kind": "lbw",
+      "count": 3,
+      "bowler": "Azmatullah Omarzai"
+    }
+  ]
+}

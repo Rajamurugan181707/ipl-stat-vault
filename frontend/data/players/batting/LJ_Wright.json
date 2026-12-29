@@ -1,0 +1,68 @@
+{
+  "name": "LJ Wright",
+  "overall": {
+    "runs": 106,
+    "matches": 5,
+    "fours": 16,
+    "sixes": 3,
+    "balls": 60,
+    "dismissals": 4,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2013",
+      "runs": 106,
+      "matches": 5,
+      "fours": 16,
+      "sixes": 3,
+      "balls": 60,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 63,
+      "matches": 2,
+      "balls": 41,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 34,
+      "matches": 1,
+      "balls": 10,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 7,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Chennai Super Kings",
+      "runs": 2,
+      "matches": 1,
+      "balls": 6,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 4,
+      "bowler": "Azhar Mahmood"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 1,
+      "bowler": "JA Morkel"
+    }
+  ]
+}

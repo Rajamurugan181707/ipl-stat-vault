@@ -1,0 +1,102 @@
+{
+  "name": "WPUJC Vaas",
+  "overall": {
+    "runs": 81,
+    "matches": 11,
+    "fours": 2,
+    "sixes": 3,
+    "balls": 73,
+    "dismissals": 7,
+    "fifties": 0,
+    "hundreds": 0
+  },
+  "seasons": [
+    {
+      "season": "2007/08",
+      "runs": 21,
+      "matches": 4,
+      "fours": 0,
+      "sixes": 1,
+      "balls": 18,
+      "dismissals": 2,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009",
+      "runs": 30,
+      "matches": 2,
+      "fours": 1,
+      "sixes": 1,
+      "balls": 21,
+      "dismissals": 1,
+      "fifties": 0,
+      "hundreds": 0
+    },
+    {
+      "season": "2009/10",
+      "runs": 30,
+      "matches": 5,
+      "fours": 1,
+      "sixes": 1,
+      "balls": 34,
+      "dismissals": 4,
+      "fifties": 0,
+      "hundreds": 0
+    }
+  ],
+  "opponents": [
+    {
+      "opponent": "Rajasthan Royals",
+      "runs": 28,
+      "matches": 2,
+      "balls": 28,
+      "dismissals": 2
+    },
+    {
+      "opponent": "Delhi Daredevils",
+      "runs": 28,
+      "matches": 4,
+      "balls": 22,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kings XI Punjab",
+      "runs": 16,
+      "matches": 1,
+      "balls": 10,
+      "dismissals": 1
+    },
+    {
+      "opponent": "Kolkata Knight Riders",
+      "runs": 9,
+      "matches": 3,
+      "balls": 10,
+      "dismissals": 3
+    },
+    {
+      "opponent": "Royal Challengers Bangalore",
+      "runs": 0,
+      "matches": 1,
+      "balls": 3,
+      "dismissals": 0
+    }
+  ],
+  "dismissals": [
+    {
+      "wicket_kind": "caught",
+      "count": 4,
+      "bowler": "AB Agarkar"
+    },
+    {
+      "wicket_kind": "run out",
+      "count": 2,
+      "bowler": "DW Steyn"
+    },
+    {
+      "wicket_kind": "bowled",
+      "count": 2,
+      "bowler": "LR Shukla"
+    }
+  ]
+}

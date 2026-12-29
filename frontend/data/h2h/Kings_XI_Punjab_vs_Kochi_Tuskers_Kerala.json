@@ -1,0 +1,24 @@
+{
+  "team1": "Kings XI Punjab",
+  "team2": "Kochi Tuskers Kerala",
+  "total_matches": 1,
+  "t1_wins": 1,
+  "t2_wins": 0,
+  "draws": 0,
+  "t1_avg": 181.0,
+  "t2_avg": 178.0,
+  "t1_max": 181,
+  "t2_max": 178,
+  "matches_list": [
+    {
+      "id": 501254,
+      "season": "2011",
+      "date": "2011-05-13",
+      "venue": "Holkar Cricket Stadium",
+      "winner": "Kings XI Punjab",
+      "outcome_result": null,
+      "outcome_by_runs": null,
+      "outcome_by_wickets": 6
+    }
+  ]
+}
