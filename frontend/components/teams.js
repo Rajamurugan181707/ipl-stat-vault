@@ -141,7 +141,7 @@ async function renderTeamDetails(teamName) {
                       <td class="text-right">${m}</td>
                       <td class="text-right" style="color: var(--accent-green)">${w}</td>
                       <td class="text-right" style="color: var(--accent-red)">${o.losses}</td>
-                      <td class="text-right" style="font-weight: 700; color: var(--primary-gold)">${ratio}%</td>
+                      <td class="text-right" style="font-weight: 600; color: var(--primary-gold)">${ratio}%</td>
                     </tr>
                   `;
                 }).join('')}
@@ -212,10 +212,10 @@ function renderSeasonCharts(seasons) {
       height: 300,
       toolbar: { show: false },
       background: 'transparent',
-      foreColor: '#8a9ba8',
+      foreColor: '#a1a1aa',
       stacked: false
     },
-    colors: ['#9d4edd', '#00d2ff'],
+    colors: ['#8b8b93', '#d4d4d8'],
     plotOptions: {
       bar: {
         borderRadius: 4,

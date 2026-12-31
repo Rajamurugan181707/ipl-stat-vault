@@ -28,7 +28,7 @@ export async function renderPlayers(container) {
 
         <!-- Sort selector -->
         <div style="display: flex; align-items: center; gap: 10px;">
-          <span style="font-family: var(--font-display); font-size:12px; font-weight:600; color:var(--text-secondary); text-transform:uppercase;">Sort By:</span>
+          <span style="font-family: var(--font-display); font-size:12px; font-weight:600; color:var(--text-secondary);">Sort By:</span>
           <div class="select-wrapper" id="sort-selector-wrapper">
             <!-- Dynamic sorting options based on tab selection -->
           </div>
@@ -242,10 +242,10 @@ function renderTable() {
           <tbody>
             ${pageData.map((p, idx) => `
               <tr class="player-row" data-name="${p.name}" style="cursor: pointer;">
-                <td style="font-weight: 700; color: var(--text-muted);">${startIdx + idx + 1}</td>
+                <td style="font-weight: 600; color: var(--text-muted);">${startIdx + idx + 1}</td>
                 <td style="font-weight: 600; color: #fff;">${p.name}</td>
                 <td class="text-right">${p.matches}</td>
-                <td class="text-right" style="color: var(--primary-gold); font-weight:700;">${p.runs}</td>
+                <td class="text-right" style="color: var(--primary-gold); font-weight: 600;">${p.runs}</td>
                 <td class="text-right">${p.average || '0.00'}</td>
                 <td class="text-right">${p.strike_rate || '0.00'}</td>
                 <td class="text-right">${p.hundreds} / ${p.fifties}</td>
@@ -278,10 +278,10 @@ function renderTable() {
           <tbody>
             ${pageData.map((p, idx) => `
               <tr class="player-row" data-name="${p.name}" style="cursor: pointer;">
-                <td style="font-weight: 700; color: var(--text-muted);">${startIdx + idx + 1}</td>
+                <td style="font-weight: 600; color: var(--text-muted);">${startIdx + idx + 1}</td>
                 <td style="font-weight: 600; color: #fff;">${p.name}</td>
                 <td class="text-right">${p.matches}</td>
-                <td class="text-right" style="color: var(--primary-purple); font-weight:700;">${p.wickets}</td>
+                <td class="text-right" style="color: var(--primary-purple); font-weight: 600;">${p.wickets}</td>
                 <td class="text-right">${p.economy || '0.00'}</td>
                 <td class="text-right">${p.average || '0.00'}</td>
                 <td class="text-right">${p.strike_rate || '0.00'}</td>

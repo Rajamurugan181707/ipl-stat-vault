@@ -4,11 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>IPL Stat Vault | All-Time Analytics (2008 - Present)</title>
-  <!-- Google Fonts (Outfit + Plus Jakarta Sans + JetBrains Mono for tabular metrics) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600&display=swap" rel="stylesheet">
+
   <!-- CSS Stylesheet -->
   <link rel="stylesheet" href="/style.css">
   
@@ -18,32 +15,14 @@
   <!-- Lucide Icons CDN -->
   <script src="https://unpkg.com/lucide@latest"></script>
 
-  <!-- Three.js + Vanta.js (3D Interactive WebGL Background) -->
-  <script src="https://cdn.jsdelivr.net/npm/three@0.134.0/build/three.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.net.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.fog.min.js"></script>
-
-  <!-- Lenis Smooth Scroll CDN -->
-  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
 </head>
 <body>
-  <!-- Vanta.js 3D WebGL Interactive Background Layer -->
-  <div id="vanta-bg" aria-hidden="true"></div>
-  <!-- Top Scroll Progress Indicator (driven by Lenis) -->
-  <div id="scroll-progress-bar" aria-hidden="true"></div>
-  <!-- Background glowing orbs for Aurora UI mesh gradient -->
-  <div class="aurora-blue-orb" aria-hidden="true"></div>
-
   <div class="app-container">
     <!-- Sidebar Navigation -->
     <aside class="sidebar">
       <div class="sidebar-brand">
-        <div class="brand-logo">
-          <i data-lucide="trophy"></i>
-        </div>
         <div class="brand-text">
-          <h1>IPL STAT</h1>
-          <span>VAULT</span>
+          <h1>IPL Stat Vault</h1>
         </div>
       </div>
       
@@ -80,8 +59,7 @@
       
       <div class="sidebar-footer">
         <div class="data-badge">
-          <span class="pulse-dot"></span>
-          <span>Data Live: 2008 - 2026</span>
+          <span>Seasons 2008 to 2026</span>
         </div>
       </div>
     </aside>
@@ -91,18 +69,8 @@
       <!-- Top Header -->
       <header class="top-header">
         <div class="header-left">
-          <h2 id="view-title">Dashboard Overview</h2>
-          <p id="view-subtitle">High-level statistics and chronological trends of the Indian Premier League.</p>
-        </div>
-        <div class="header-right">
-          <button id="fx-toggle-btn" class="fx-toggle-pill" type="button" title="Switch 3D Vanta Background">
-            <i data-lucide="sparkles" style="width: 14px; height: 14px;"></i>
-            <span id="fx-toggle-label">3D Net</span>
-          </button>
-          <div class="profile-badge">
-            <span class="user-avatar">IPL</span>
-            <span class="user-status">Analytics Hub</span>
-          </div>
+          <h2 id="view-title">Dashboard</h2>
+          <p id="view-subtitle">Every Indian Premier League season in numbers</p>
         </div>
       </header>
 
@@ -116,10 +84,8 @@
   <!-- Global Loading Indicator -->
   <div id="global-loader" class="global-loader">
     <div class="loader-content">
-      <div class="cricket-ball-spinner">
-        <div class="seam"></div>
-      </div>
-      <p>Retrieving statistics from the database...</p>
+      <div class="over" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <p>Loading stats</p>
     </div>
   </div>
 

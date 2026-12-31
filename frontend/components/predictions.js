@@ -95,12 +95,12 @@ function loadVaultPanel() {
       <div class="glassmorphic" style="align-self: start;">
         <div class="chart-header" style="margin-bottom: 20px; display: flex; align-items: center; gap: 10px;">
           <i data-lucide="plus-circle" style="color: var(--ipl-gold); width: 22px; height: 22px;"></i>
-          <h3 style="font-family: var(--font-display); font-size: 19px; font-weight: 800; color: #fff;">Cast New Prediction</h3>
+          <h3 style="font-family: var(--font-display); font-size: 19px; font-weight: 600; color: #fff;">Cast New Prediction</h3>
         </div>
         
         <form id="prediction-form" style="display: flex; flex-direction: column; gap: 18px;">
           <div style="display: flex; flex-direction: column; gap: 6px;">
-            <label for="pred-player-select" style="font-size: 12px; font-weight: 700; color: var(--ipl-gold); text-transform: uppercase; letter-spacing: 0.8px;">Select Player</label>
+            <label for="pred-player-select" style="font-size: 12px; font-weight: 600; color: var(--ipl-gold);">Select Player</label>
             <div class="select-wrapper" style="width: 100%;">
               <select id="pred-player-select" class="custom-select" style="width: 100%;" required>
                 <option value="" disabled selected>-- Choose a Player --</option>
@@ -110,12 +110,12 @@ function loadVaultPanel() {
           </div>
           
           <div style="display: flex; flex-direction: column; gap: 6px;">
-            <label for="pred-text" style="font-size: 12px; font-weight: 700; color: var(--ipl-gold); text-transform: uppercase; letter-spacing: 0.8px;">Your Prediction</label>
+            <label for="pred-text" style="font-size: 12px; font-weight: 600; color: var(--ipl-gold);">Your Prediction</label>
             <textarea id="pred-text" placeholder="e.g. Will hit 500+ runs in 2027 or win the Orange Cap..." 
               style="width: 100%; height: 120px; background: rgba(6,7,10,0.6); border: 1px solid rgba(255,255,255,0.06); border-radius: 12px; padding: 15px; color: #fff; font-family: var(--font-body); font-size: 14px; outline: none; resize: none; transition: var(--transition-fast);" required></textarea>
           </div>
           
-          <button type="submit" class="custom-select" style="align-self: flex-start; background: linear-gradient(135deg, var(--ipl-gold) 0%, var(--ipl-purple) 100%); color: #000; font-weight: 800; padding: 12px 28px; border: none; border-radius: 10px; display: flex; align-items: center; gap: 8px; box-shadow: 0 5px 15px rgba(var(--ipl-gold-rgb), 0.25);">
+          <button type="submit" class="custom-select" style="align-self: flex-start; background: var(--ipl-gold); color: #000; font-weight: 600; padding: 12px 28px; border: none; border-radius: 10px; display: flex; align-items: center; gap: 8px; box-shadow: 0 5px 15px rgba(var(--ipl-gold-rgb), 0.25);">
             <i data-lucide="check-circle" style="width: 18px; height: 18px; color: #000;"></i>
             Save Prediction
           </button>
@@ -127,7 +127,7 @@ function loadVaultPanel() {
         <div class="chart-header" style="margin-bottom: 20px; display: flex; align-items: center; justify-content: space-between;">
           <div style="display: flex; align-items: center; gap: 10px;">
             <i data-lucide="folder-heart" style="color: var(--ipl-purple); width: 22px; height: 22px;"></i>
-            <h3 style="font-family: var(--font-display); font-size: 19px; font-weight: 800; color: #fff;">Predictions Vault</h3>
+            <h3 style="font-family: var(--font-display); font-size: 19px; font-weight: 600; color: #fff;">Predictions Vault</h3>
           </div>
           <span class="badge badge-purple" id="predictions-count-badge">0 Active</span>
         </div>
@@ -277,13 +277,13 @@ function loadSimulatorPanel() {
       <div class="glassmorphic" style="align-self: start;">
         <div class="chart-header" style="margin-bottom: 20px; display: flex; align-items: center; gap: 10px;">
           <i data-lucide="sliders" style="color: var(--ipl-gold); width: 22px; height: 22px;"></i>
-          <h3 style="font-family: var(--font-display); font-size: 19px; font-weight: 800; color: #fff;">Simulator Parameters</h3>
+          <h3 style="font-family: var(--font-display); font-size: 19px; font-weight: 600; color: #fff;">Simulator Parameters</h3>
         </div>
 
         <div style="display: flex; flex-direction: column; gap: 18px;">
           <!-- Batsman -->
           <div style="display: flex; flex-direction: column; gap: 6px;">
-            <label for="sim-batsman-select" style="font-size: 12px; font-weight: 700; color: var(--ipl-gold); text-transform: uppercase; letter-spacing: 0.8px;">Select Batsman</label>
+            <label for="sim-batsman-select" style="font-size: 12px; font-weight: 600; color: var(--ipl-gold);">Select Batsman</label>
             <div class="select-wrapper" style="width: 100%;">
               <select id="sim-batsman-select" class="custom-select" style="width: 100%;">
                 <option value="" disabled selected>-- Select a Batsman --</option>
@@ -294,7 +294,7 @@ function loadSimulatorPanel() {
 
           <!-- Opponent -->
           <div style="display: flex; flex-direction: column; gap: 6px;">
-            <label for="sim-opponent-select" style="font-size: 12px; font-weight: 700; color: var(--ipl-gold); text-transform: uppercase; letter-spacing: 0.8px;">Opponent Team</label>
+            <label for="sim-opponent-select" style="font-size: 12px; font-weight: 600; color: var(--ipl-gold);">Opponent Team</label>
             <div class="select-wrapper" style="width: 100%;">
               <select id="sim-opponent-select" class="custom-select" style="width: 100%;">
                 ${franchises.map(team => `<option value="${team}">${team}</option>`).join('')}
@@ -304,33 +304,33 @@ function loadSimulatorPanel() {
 
           <!-- Pitch Conditions -->
           <div style="display: flex; flex-direction: column; gap: 6px;">
-            <label style="font-size: 12px; font-weight: 700; color: var(--ipl-gold); text-transform: uppercase; letter-spacing: 0.8px;">Pitch / Venue Type</label>
+            <label style="font-size: 12px; font-weight: 600; color: var(--ipl-gold);">Pitch / Venue Type</label>
             <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;" id="pitch-selectors">
-              <button class="custom-select pitch-btn active" data-pitch="flat" style="padding: 10px; text-align: center; justify-content: center;">Flat Track 🏏</button>
-              <button class="custom-select pitch-btn" data-pitch="slow" style="padding: 10px; text-align: center; justify-content: center;">Slow / Spin-Friendly 🌀</button>
-              <button class="custom-select pitch-btn" data-pitch="green" style="padding: 10px; text-align: center; justify-content: center;">Green Top / Seam 🟢</button>
-              <button class="custom-select pitch-btn" data-pitch="balanced" style="padding: 10px; text-align: center; justify-content: center;">Balanced ⚖️</button>
+              <button class="custom-select pitch-btn active" data-pitch="flat" style="padding: 10px; text-align: center; justify-content: center;">Flat Track</button>
+              <button class="custom-select pitch-btn" data-pitch="slow" style="padding: 10px; text-align: center; justify-content: center;">Slow / Spin-Friendly</button>
+              <button class="custom-select pitch-btn" data-pitch="green" style="padding: 10px; text-align: center; justify-content: center;">Green Top / Seam</button>
+              <button class="custom-select pitch-btn" data-pitch="balanced" style="padding: 10px; text-align: center; justify-content: center;">Balanced</button>
             </div>
           </div>
 
           <!-- Form Slider -->
           <div style="display: flex; flex-direction: column; gap: 6px;">
             <div style="display: flex; justify-content: space-between; align-items: center;">
-              <label style="font-size: 12px; font-weight: 700; color: var(--ipl-gold); text-transform: uppercase; letter-spacing: 0.8px;">Recent Form Index</label>
-              <span id="form-display-label" style="font-size: 12px; font-weight: 800; color: var(--ipl-purple);">Good Form (1.1x)</span>
+              <label style="font-size: 12px; font-weight: 600; color: var(--ipl-gold);">Recent Form Index</label>
+              <span id="form-display-label" style="font-size: 12px; font-weight: 600; color: var(--ipl-purple);">Good Form (1.1x)</span>
             </div>
             <input type="range" id="form-slider" min="1" max="5" value="4" 
               style="width: 100%; height: 6px; background: rgba(255,255,255,0.08); border-radius: 4px; outline: none; appearance: none; cursor: pointer; transition: background 0.3s;">
-            <div style="display: flex; justify-content: space-between; font-size: 10px; color: var(--txt-muted); font-weight: 700;">
-              <span>Slumping ❄️</span>
+            <div style="display: flex; justify-content: space-between; font-size: 10px; color: var(--txt-muted); font-weight: 600;">
+              <span>Slumping</span>
               <span>Cold</span>
               <span>Normal</span>
               <span>Hot</span>
-              <span>In The Zone 🔥</span>
+              <span>In The Zone</span>
             </div>
           </div>
 
-          <button id="run-simulation-btn" class="custom-select" style="margin-top: 10px; background: linear-gradient(135deg, var(--ipl-gold) 0%, var(--ipl-purple) 100%); color: #000; font-weight: 800; padding: 14px; border: none; border-radius: 12px; display: flex; align-items: center; justify-content: center; gap: 8px; box-shadow: 0 5px 20px rgba(var(--ipl-gold-rgb), 0.35);">
+          <button id="run-simulation-btn" class="custom-select" style="margin-top: 10px; background: var(--ipl-gold); color: #000; font-weight: 600; padding: 14px; border: none; border-radius: 12px; display: flex; align-items: center; justify-content: center; gap: 8px; box-shadow: 0 5px 20px rgba(var(--ipl-gold-rgb), 0.35);">
             <i data-lucide="play" style="width: 18px; height: 18px; fill: #000; color: #000;"></i>
             Run AI Match Projection
           </button>
@@ -341,7 +341,7 @@ function loadSimulatorPanel() {
       <div id="projection-results-container">
         <div class="glassmorphic" style="height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; border-style: dashed; border-color: rgba(255, 255, 255, 0.08); min-height: 450px;">
           <i data-lucide="bot" style="width: 58px; height: 58px; color: var(--txt-muted); margin-bottom: 20px; stroke-width: 1.5;"></i>
-          <h4 style="font-family: var(--font-display); font-size: 18px; color: #fff; font-weight: 700;">AI Run Predictor</h4>
+          <h4 style="font-family: var(--font-display); font-size: 18px; color: #fff; font-weight: 600;">AI Run Predictor</h4>
           <p style="color: var(--txt-body); font-size: 14px; margin-top: 8px; max-width: 310px; line-height: 1.5;">Select a batsman, choose the matchup parameters, and click "Run AI Match Projection" to simulate his runs score, strike rate, milestone probabilities, and impact score!</p>
         </div>
       </div>
@@ -361,11 +361,11 @@ function loadSimulatorPanel() {
   const formSlider = document.getElementById('form-slider');
   const formLabel = document.getElementById('form-display-label');
   const formStates = {
-    1: { label: 'Slumping ❄️ (0.65x)', color: 'var(--neon-red)' },
-    2: { label: 'Cold (0.85x)', color: '#ff8c00' },
+    1: { label: 'Slumping (0.65x)', color: 'var(--neon-red)' },
+    2: { label: 'Cold (0.85x)', color: '#f2b632' },
     3: { label: 'Average Form (1.00x)', color: 'var(--txt-body)' },
-    4: { label: 'Good Form 🔥 (1.12x)', color: 'var(--ipl-purple)' },
-    5: { label: 'In The Zone ⚡ (1.30x)', color: 'var(--ipl-gold)' }
+    4: { label: 'Good Form (1.12x)', color: 'var(--ipl-purple)' },
+    5: { label: 'In The Zone (1.30x)', color: 'var(--ipl-gold)' }
   };
 
   formSlider.addEventListener('input', (e) => {
@@ -407,7 +407,7 @@ async function calculateProjection(batsmanName, opponent, pitch, formIndex) {
       <div class="cricket-ball-spinner" style="margin-bottom: 20px;">
         <div class="seam"></div>
       </div>
-      <h4 style="font-family: var(--font-display); font-size: 15px; color: #fff; font-weight:700;">Simulating Innings Projection...</h4>
+      <h4 style="font-family: var(--font-display); font-size: 15px; color: #fff; font-weight: 600;">Simulating Innings Projection...</h4>
       <p style="color: var(--txt-body); font-size: 12px; margin-top: 6px;">Querying historical matchups & head-to-head records</p>
     </div>
   `;
@@ -485,29 +485,29 @@ async function calculateProjection(batsmanName, opponent, pitch, formIndex) {
     impactRating = Math.max(20, Math.min(impactRating, 99));
 
     // Pitch icon tag helper
-    const pitchLabels = { flat: 'Flat Track 🏏', slow: 'Slow Deck 🌀', green: 'Green Top 🟢', balanced: 'Balanced ⚖️' };
+    const pitchLabels = { flat: 'Flat Track', slow: 'Slow Deck', green: 'Green Top', balanced: 'Balanced' };
 
     // Format output HTML with animations & custom gauges
     container.innerHTML = `
       <div class="glassmorphic animate-fade-in" style="display: flex; flex-direction: column; gap: 24px;">
         <!-- Simulated Scoreboard Card (Futuristic Neon scoreboard) -->
-        <div class="glassmorphic" style="background: linear-gradient(135deg, rgba(16, 22, 33, 0.9) 0%, rgba(6, 7, 10, 0.98) 100%); border: 1px solid rgba(var(--ipl-gold-rgb), 0.35); padding: 22px; position: relative;">
+        <div class="glassmorphic" style="background: var(--bg-surface-hover); border: 1px solid rgba(var(--ipl-gold-rgb), 0.35); padding: 22px; position: relative;">
           <!-- Glowing Tag -->
           <div style="position: absolute; top: 12px; right: 12px;">
-            <span class="badge badge-gold" style="box-shadow: 0 0 15px rgba(var(--ipl-gold-rgb), 0.35);">AI PROJECTION</span>
+            <span class="badge badge-gold" style="">AI PROJECTION</span>
           </div>
 
-          <span style="font-size: 11px; color: var(--txt-muted); text-transform: uppercase; font-weight: 700; letter-spacing: 1.5px;">PROJECTED SCORECARD</span>
-          <h3 style="font-family: var(--font-display); font-size: 26px; font-weight: 900; color: #fff; margin-top: 8px;">
+          <span style="font-size: 11px; color: var(--txt-muted); font-weight: 600;">PROJECTED SCORECARD</span>
+          <h3 style="font-family: var(--font-display); font-size: 26px; font-weight: 600; color: #fff; margin-top: 8px;">
             ${batsmanName}
           </h3>
-          <span style="font-size: 12px; color: var(--ipl-purple); font-weight: 700;">vs ${opponent}</span>
+          <span style="font-size: 12px; color: var(--ipl-purple); font-weight: 600;">vs ${opponent}</span>
           
           <div style="display: flex; align-items: baseline; gap: 15px; margin-top: 15px; border-top: 1px dashed rgba(255,255,255,0.06); padding-top: 15px;">
-            <div style="font-size: 58px; font-family: var(--font-display); font-weight: 900; color: var(--ipl-gold); line-height: 1; text-shadow: 0 0 25px rgba(var(--ipl-gold-rgb), 0.45);">
+            <div style="font-size: 58px; font-family: var(--font-display); font-weight: 600; color: var(--ipl-gold); line-height: 1;">
               ${projectedRuns}
             </div>
-            <div style="font-size: 18px; color: var(--txt-body); font-weight: 700;">
+            <div style="font-size: 18px; color: var(--txt-body); font-weight: 600;">
               runs off ${projectedBalls} balls
             </div>
           </div>
@@ -515,50 +515,50 @@ async function calculateProjection(batsmanName, opponent, pitch, formIndex) {
           <div style="display: flex; justify-content: space-between; margin-top: 15px; font-size: 12px; background: rgba(255,255,255,0.02); padding: 10px 14px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.03);">
             <div>
               <span style="color: var(--txt-muted); font-weight: 600;">Projected Strike Rate:</span>
-              <strong style="color: #fff; font-weight: 700; margin-left: 4px;">${projectedSR}</strong>
+              <strong style="color: #fff; font-weight: 600; margin-left: 4px;">${projectedSR}</strong>
             </div>
             <div>
               <span style="color: var(--txt-muted); font-weight: 600;">Innings Impact:</span>
-              <strong style="color: var(--ipl-purple); font-weight: 700; margin-left: 4px;">${impactRating}/100</strong>
+              <strong style="color: var(--ipl-purple); font-weight: 600; margin-left: 4px;">${impactRating}/100</strong>
             </div>
           </div>
         </div>
 
         <!-- Milestone Probabilities (Glowing Progress bars) -->
         <div>
-          <h4 style="font-family: var(--font-display); font-size: 14.5px; font-weight: 800; color: #fff; margin-bottom: 15px;">Performance Probability Breakdown</h4>
+          <h4 style="font-family: var(--font-display); font-size: 14.5px; font-weight: 600; color: #fff; margin-bottom: 15px;">Performance Probability Breakdown</h4>
           <div style="display: flex; flex-direction: column; gap: 14px;">
             
             <!-- 30+ Score -->
             <div>
-              <div style="display: flex; justify-content: space-between; font-size: 12.5px; margin-bottom: 5px; font-weight: 700;">
+              <div style="display: flex; justify-content: space-between; font-size: 12.5px; margin-bottom: 5px; font-weight: 600;">
                 <span style="color: var(--txt-body);">Probability of scoring 30+ Runs</span>
                 <span style="color: var(--ipl-blue);">${prob30}%</span>
               </div>
               <div class="h2h-bar-bg">
-                <div style="height: 100%; width: ${prob30}%; background: linear-gradient(90deg, var(--ipl-blue) 0%, var(--ipl-purple) 100%); border-radius: 6px; box-shadow: 0 0 10px rgba(var(--ipl-blue-rgb), 0.45); transition: width 1.2s ease-out;"></div>
+                <div style="height: 100%; width: ${prob30}%; background: var(--ipl-gold); border-radius: 6px; transition: width 1.2s ease-out;"></div>
               </div>
             </div>
 
             <!-- 50+ Score -->
             <div>
-              <div style="display: flex; justify-content: space-between; font-size: 12.5px; margin-bottom: 5px; font-weight: 700;">
+              <div style="display: flex; justify-content: space-between; font-size: 12.5px; margin-bottom: 5px; font-weight: 600;">
                 <span style="color: var(--txt-body);">Probability of scoring 50+ (Half Century)</span>
                 <span style="color: var(--ipl-gold);">${prob50}%</span>
               </div>
               <div class="h2h-bar-bg">
-                <div style="height: 100%; width: ${prob50}%; background: linear-gradient(90deg, var(--ipl-purple) 0%, var(--ipl-gold) 100%); border-radius: 6px; box-shadow: 0 0 10px rgba(var(--ipl-purple-rgb), 0.45); transition: width 1.2s ease-out;"></div>
+                <div style="height: 100%; width: ${prob50}%; background: var(--ipl-gold); border-radius: 6px; transition: width 1.2s ease-out;"></div>
               </div>
             </div>
 
             <!-- 100+ Score -->
             <div>
-              <div style="display: flex; justify-content: space-between; font-size: 12.5px; margin-bottom: 5px; font-weight: 700;">
+              <div style="display: flex; justify-content: space-between; font-size: 12.5px; margin-bottom: 5px; font-weight: 600;">
                 <span style="color: var(--txt-body);">Probability of scoring 100+ (Century)</span>
                 <span style="color: var(--neon-green);">${prob100}%</span>
               </div>
               <div class="h2h-bar-bg">
-                <div style="height: 100%; width: ${prob100}%; background: linear-gradient(90deg, var(--ipl-purple) 0%, var(--neon-green) 100%); border-radius: 6px; box-shadow: 0 0 10px rgba(57, 255, 20, 0.45); transition: width 1.2s ease-out;"></div>
+                <div style="height: 100%; width: ${prob100}%; background: var(--ipl-gold); border-radius: 6px; transition: width 1.2s ease-out;"></div>
               </div>
             </div>
             
@@ -567,7 +567,7 @@ async function calculateProjection(batsmanName, opponent, pitch, formIndex) {
 
         <!-- Matchup Notes (AI rationale) -->
         <div style="background: rgba(255,255,255,0.01); border: 1px solid rgba(255,255,255,0.03); border-radius: 12px; padding: 15px 18px;">
-          <h5 style="font-family: var(--font-display); font-size: 13px; font-weight: 800; color: var(--ipl-gold); text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 8px;">AI Simulation Rationale</h5>
+          <h5 style="font-family: var(--font-display); font-size: 13px; font-weight: 600; color: var(--ipl-gold); margin-bottom: 8px;">AI Simulation Rationale</h5>
           <ul style="font-size: 13px; line-height: 1.5; color: var(--txt-body); padding-left: 15px; display: flex; flex-direction: column; gap: 8px;">
             <li>Batsman career stats: average of <strong>${careerAvg.toFixed(1)}</strong>, strike rate of <strong>${careerSR.toFixed(1)}</strong>.</li>
             ${hasPlayedOpp ? 

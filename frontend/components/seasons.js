@@ -56,13 +56,13 @@ async function renderSeasonDetails(season) {
     // Build Standings HTML
     const standingsHtml = standings.map((s, idx) => `
       <tr>
-        <td style="font-weight: 700; color: ${idx < 4 ? 'var(--primary-gold)' : 'var(--text-muted)'}">${idx + 1}</td>
+        <td style="font-weight: 600; color: ${idx < 4 ? 'var(--primary-gold)' : 'var(--text-muted)'}">${idx + 1}</td>
         <td style="font-weight: 600; color: #fff;">${s.team}</td>
         <td class="text-right">${s.played}</td>
         <td class="text-right" style="color: var(--accent-green)">${s.won}</td>
         <td class="text-right" style="color: var(--accent-red)">${s.lost}</td>
         <td class="text-right">${s.tied + s.nr}</td>
-        <td class="text-right" style="font-weight: 700; color: var(--primary-gold)">${s.points}</td>
+        <td class="text-right" style="font-weight: 600; color: var(--primary-gold)">${s.points}</td>
         <td class="text-right" style="font-weight: 600; color: ${s.nrr >= 0 ? 'var(--accent-green)' : 'var(--accent-red)'}">
           ${s.nrr >= 0 ? '+' : ''}${s.nrr.toFixed(3)}
         </td>

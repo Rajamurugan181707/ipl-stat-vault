@@ -38,7 +38,7 @@ export async function openPlayerProfileModal(playerName) {
             ${bowlData ? 'Bowler' : ''}
           </span>
           ${batData ? `
-            <button id="modal-trigger-ai-sim" class="custom-select" style="font-size: 11px; padding: 6px 12px; background: linear-gradient(135deg, var(--ipl-purple) 0%, var(--ipl-blue) 100%); color: #fff; font-weight: 800; border: none; border-radius: 8px; cursor: pointer; display: flex; align-items: center; gap: 5px; box-shadow: 0 4px 10px rgba(var(--ipl-purple-rgb), 0.2);">
+            <button id="modal-trigger-ai-sim" class="custom-select" style="font-size: 11px; padding: 6px 12px; background: var(--bg-surface-hover); color: #fff; font-weight: 600; border: none; border-radius: 8px; cursor: pointer; display: flex; align-items: center; gap: 5px; box-shadow: 0 4px 10px rgba(var(--ipl-purple-rgb), 0.2);">
               <i data-lucide="cpu" style="width: 12px; height: 12px; color: #fff;"></i>
               Run AI Predictor
             </button>
@@ -63,44 +63,44 @@ export async function openPlayerProfileModal(playerName) {
           <h4 class="modal-section-title" style="margin-top:0;">Batting Statistics</h4>
           <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 15px;">
             <div style="background: rgba(255,255,255,0.02); padding: 8px; border-radius: 6px; text-align: center; border: 1px solid var(--border-color);">
-              <span style="font-size: 10px; color: var(--text-secondary); text-transform: uppercase;">Matches</span>
-              <div style="font-size: 16px; font-weight: 700; color: #fff; margin-top: 2px;">${ov.matches}</div>
+              <span style="font-size: 10px; color: var(--text-secondary);">Matches</span>
+              <div style="font-size: 16px; font-weight: 600; color: #fff; margin-top: 2px;">${ov.matches}</div>
             </div>
             <div style="background: rgba(255,255,255,0.02); padding: 8px; border-radius: 6px; text-align: center; border: 1px solid var(--border-color);">
-              <span style="font-size: 10px; color: var(--text-secondary); text-transform: uppercase;">Runs</span>
-              <div style="font-size: 16px; font-weight: 700; color: var(--primary-gold); margin-top: 2px;">${ov.runs}</div>
+              <span style="font-size: 10px; color: var(--text-secondary);">Runs</span>
+              <div style="font-size: 16px; font-weight: 600; color: var(--primary-gold); margin-top: 2px;">${ov.runs}</div>
             </div>
             <div style="background: rgba(255,255,255,0.02); padding: 8px; border-radius: 6px; text-align: center; border: 1px solid var(--border-color);">
-              <span style="font-size: 10px; color: var(--text-secondary); text-transform: uppercase;">Average</span>
-              <div style="font-size: 16px; font-weight: 700; color: #fff; margin-top: 2px;">${batAvg}</div>
+              <span style="font-size: 10px; color: var(--text-secondary);">Average</span>
+              <div style="font-size: 16px; font-weight: 600; color: #fff; margin-top: 2px;">${batAvg}</div>
             </div>
             <div style="background: rgba(255,255,255,0.02); padding: 8px; border-radius: 6px; text-align: center; border: 1px solid var(--border-color);">
-              <span style="font-size: 10px; color: var(--text-secondary); text-transform: uppercase;">SR</span>
-              <div style="font-size: 16px; font-weight: 700; color: #fff; margin-top: 2px;">${batSr}</div>
+              <span style="font-size: 10px; color: var(--text-secondary);">SR</span>
+              <div style="font-size: 16px; font-weight: 600; color: #fff; margin-top: 2px;">${batSr}</div>
             </div>
           </div>
           
           <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 20px;">
             <div style="background: rgba(255,255,255,0.02); padding: 8px; border-radius: 6px; text-align: center; border: 1px solid var(--border-color);">
-              <span style="font-size: 10px; color: var(--text-secondary); text-transform: uppercase;">100s / 50s</span>
+              <span style="font-size: 10px; color: var(--text-secondary);">100s / 50s</span>
               <div style="font-size: 14px; font-weight: 600; color: #fff; margin-top: 2px;">${ov.hundreds} / ${ov.fifties}</div>
             </div>
             <div style="background: rgba(255,255,255,0.02); padding: 8px; border-radius: 6px; text-align: center; border: 1px solid var(--border-color);">
-              <span style="font-size: 10px; color: var(--text-secondary); text-transform: uppercase;">4s / 6s</span>
+              <span style="font-size: 10px; color: var(--text-secondary);">4s / 6s</span>
               <div style="font-size: 14px; font-weight: 600; color: #fff; margin-top: 2px;">${ov.fours} / ${ov.sixes}</div>
             </div>
             <div style="background: rgba(255,255,255,0.02); padding: 8px; border-radius: 6px; text-align: center; border: 1px solid var(--border-color);">
-              <span style="font-size: 10px; color: var(--text-secondary); text-transform: uppercase;">Balls</span>
+              <span style="font-size: 10px; color: var(--text-secondary);">Balls</span>
               <div style="font-size: 14px; font-weight: 600; color: #fff; margin-top: 2px;">${ov.balls}</div>
             </div>
             <div style="background: rgba(255,255,255,0.02); padding: 8px; border-radius: 6px; text-align: center; border: 1px solid var(--border-color);">
-              <span style="font-size: 10px; color: var(--text-secondary); text-transform: uppercase;">Outs</span>
+              <span style="font-size: 10px; color: var(--text-secondary);">Outs</span>
               <div style="font-size: 14px; font-weight: 600; color: #fff; margin-top: 2px;">${ov.dismissals}</div>
             </div>
           </div>
 
           <!-- Season Wise Batting Table -->
-          <span style="font-size: 11px; font-weight:700; color: var(--text-secondary); margin-bottom: 6px; display:block;">Season Breakdown</span>
+          <span style="font-size: 11px; font-weight: 600; color: var(--text-secondary); margin-bottom: 6px; display:block;">Season Breakdown</span>
           <div class="table-container" style="max-height: 200px; overflow-y: auto; margin-top: 0;">
             <table class="custom-table" style="font-size: 12px;">
               <thead>
@@ -121,7 +121,7 @@ export async function openPlayerProfileModal(playerName) {
                     <tr>
                       <td style="font-weight: 600; color: #fff;">${s.season}</td>
                       <td class="text-right">${s.matches}</td>
-                      <td class="text-right" style="color: var(--primary-gold); font-weight:700;">${s.runs}</td>
+                      <td class="text-right" style="color: var(--primary-gold); font-weight: 600;">${s.runs}</td>
                       <td class="text-right">${avg}</td>
                       <td class="text-right">${sr}</td>
                       <td class="text-right">${s.fifties}/${s.hundreds}</td>
@@ -147,44 +147,44 @@ export async function openPlayerProfileModal(playerName) {
           <h4 class="modal-section-title" style="margin-top:0;">Bowling Statistics</h4>
           <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 15px;">
             <div style="background: rgba(255,255,255,0.02); padding: 8px; border-radius: 6px; text-align: center; border: 1px solid var(--border-color);">
-              <span style="font-size: 10px; color: var(--text-secondary); text-transform: uppercase;">Matches</span>
-              <div style="font-size: 16px; font-weight: 700; color: #fff; margin-top: 2px;">${ov.matches}</div>
+              <span style="font-size: 10px; color: var(--text-secondary);">Matches</span>
+              <div style="font-size: 16px; font-weight: 600; color: #fff; margin-top: 2px;">${ov.matches}</div>
             </div>
             <div style="background: rgba(255,255,255,0.02); padding: 8px; border-radius: 6px; text-align: center; border: 1px solid var(--border-color);">
-              <span style="font-size: 10px; color: var(--text-secondary); text-transform: uppercase;">Wickets</span>
-              <div style="font-size: 16px; font-weight: 700; color: var(--primary-purple); margin-top: 2px;">${ov.wickets}</div>
+              <span style="font-size: 10px; color: var(--text-secondary);">Wickets</span>
+              <div style="font-size: 16px; font-weight: 600; color: var(--primary-purple); margin-top: 2px;">${ov.wickets}</div>
             </div>
             <div style="background: rgba(255,255,255,0.02); padding: 8px; border-radius: 6px; text-align: center; border: 1px solid var(--border-color);">
-              <span style="font-size: 10px; color: var(--text-secondary); text-transform: uppercase;">Economy</span>
-              <div style="font-size: 16px; font-weight: 700; color: #fff; margin-top: 2px;">${economy}</div>
+              <span style="font-size: 10px; color: var(--text-secondary);">Economy</span>
+              <div style="font-size: 16px; font-weight: 600; color: #fff; margin-top: 2px;">${economy}</div>
             </div>
             <div style="background: rgba(255,255,255,0.02); padding: 8px; border-radius: 6px; text-align: center; border: 1px solid var(--border-color);">
-              <span style="font-size: 10px; color: var(--text-secondary); text-transform: uppercase;">Average</span>
-              <div style="font-size: 16px; font-weight: 700; color: #fff; margin-top: 2px;">${bowlAvg}</div>
+              <span style="font-size: 10px; color: var(--text-secondary);">Average</span>
+              <div style="font-size: 16px; font-weight: 600; color: #fff; margin-top: 2px;">${bowlAvg}</div>
             </div>
           </div>
 
           <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 20px;">
             <div style="background: rgba(255,255,255,0.02); padding: 8px; border-radius: 6px; text-align: center; border: 1px solid var(--border-color);">
-              <span style="font-size: 10px; color: var(--text-secondary); text-transform: uppercase;">Overs</span>
+              <span style="font-size: 10px; color: var(--text-secondary);">Overs</span>
               <div style="font-size: 14px; font-weight: 600; color: #fff; margin-top: 2px;">${overs}</div>
             </div>
             <div style="background: rgba(255,255,255,0.02); padding: 8px; border-radius: 6px; text-align: center; border: 1px solid var(--border-color);">
-              <span style="font-size: 10px; color: var(--text-secondary); text-transform: uppercase;">Runs Conc</span>
+              <span style="font-size: 10px; color: var(--text-secondary);">Runs Conc</span>
               <div style="font-size: 14px; font-weight: 600; color: #fff; margin-top: 2px;">${ov.runs_conceded}</div>
             </div>
             <div style="background: rgba(255,255,255,0.02); padding: 8px; border-radius: 6px; text-align: center; border: 1px solid var(--border-color);">
-              <span style="font-size: 10px; color: var(--text-secondary); text-transform: uppercase;">4w / 5w</span>
+              <span style="font-size: 10px; color: var(--text-secondary);">4w / 5w</span>
               <div style="font-size: 14px; font-weight: 600; color: #fff; margin-top: 2px;">${ov.four_w} / ${ov.five_w}</div>
             </div>
             <div style="background: rgba(255,255,255,0.02); padding: 8px; border-radius: 6px; text-align: center; border: 1px solid var(--border-color);">
-              <span style="font-size: 10px; color: var(--text-secondary); text-transform: uppercase;">SR</span>
+              <span style="font-size: 10px; color: var(--text-secondary);">SR</span>
               <div style="font-size: 14px; font-weight: 600; color: #fff; margin-top: 2px;">${bowlSr}</div>
             </div>
           </div>
 
           <!-- Season Wise Bowling Table -->
-          <span style="font-size: 11px; font-weight:700; color: var(--text-secondary); margin-bottom: 6px; display:block;">Season Breakdown</span>
+          <span style="font-size: 11px; font-weight: 600; color: var(--text-secondary); margin-bottom: 6px; display:block;">Season Breakdown</span>
           <div class="table-container" style="max-height: 200px; overflow-y: auto; margin-top: 0;">
             <table class="custom-table" style="font-size: 12px;">
               <thead>
@@ -206,7 +206,7 @@ export async function openPlayerProfileModal(playerName) {
                     <tr>
                       <td style="font-weight: 600; color: #fff;">${s.season}</td>
                       <td class="text-right">${s.matches}</td>
-                      <td class="text-right" style="color: var(--primary-purple); font-weight:700;">${s.wickets}</td>
+                      <td class="text-right" style="color: var(--primary-purple); font-weight: 600;">${s.wickets}</td>
                       <td class="text-right">${econ}</td>
                       <td class="text-right">${avg}</td>
                       <td class="text-right">${o}</td>
@@ -299,7 +299,7 @@ export async function openPlayerProfileModal(playerName) {
     // Predictions Section (Full Width, below the stats)
     modalHtml += `
       <div style="margin-top: 30px; border-top: 1px solid rgba(255,255,255,0.06); padding-top: 25px;">
-        <h4 style="font-family: var(--font-display); font-size: 16px; font-weight: 800; color: #fff; margin-top: 0; display: flex; align-items: center; gap: 8px;">
+        <h4 style="font-family: var(--font-display); font-size: 16px; font-weight: 600; color: #fff; margin-top: 0; display: flex; align-items: center; gap: 8px;">
           <i data-lucide="message-square" style="color: var(--ipl-gold); width: 18px; height: 18px;"></i>
           My Predictions for ${playerName}
         </h4>
@@ -313,7 +313,7 @@ export async function openPlayerProfileModal(playerName) {
         <div style="display: flex; gap: 12px; align-items: stretch;">
           <input type="text" id="modal-pred-input" placeholder="Type a prediction (e.g. Will hit the fastest fifty in 2027)..." 
             style="flex: 1; background: rgba(6,7,10,0.6); border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; padding: 12px 18px; color: #fff; font-family: var(--font-body); font-size: 13.5px; outline: none; transition: var(--transition-fast);">
-          <button id="modal-pred-save-btn" class="custom-select" style="background: linear-gradient(135deg, var(--ipl-gold) 0%, var(--ipl-purple) 100%); color: #000; font-weight: 800; border: none; border-radius: 10px; padding: 0 24px; cursor: pointer; display: flex; align-items: center; gap: 6px;">
+          <button id="modal-pred-save-btn" class="custom-select" style="background: var(--ipl-gold); color: #000; font-weight: 600; border: none; border-radius: 10px; padding: 0 24px; cursor: pointer; display: flex; align-items: center; gap: 6px;">
             <i data-lucide="plus" style="width: 16px; height: 16px; color: #000;"></i>
             Save
           </button>

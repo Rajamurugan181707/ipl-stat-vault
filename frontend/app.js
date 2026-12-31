@@ -6,7 +6,7 @@ import { renderHeadToHead } from './components/headtohead.js';
 import { renderMatchDetail } from './components/matchdetail.js';
 import { renderPredictions } from './components/predictions.js';
 import { renderInsights } from './components/insights.js';
-import { initFX, resetScroll, observeReveals } from './components/fx.js';
+import { resetScroll } from './components/fx.js';
 
 // Configuration
 export const API_BASE = ''; // Relative path because frontend is served on the same host
@@ -149,8 +149,8 @@ async function handleRouting() {
   try {
     switch (view) {
       case 'dashboard':
-        viewTitle.innerText = 'Dashboard Overview';
-        viewSubtitle.innerText = 'Chronological statistics and historical trends of the Indian Premier League.';
+        viewTitle.innerText = 'Dashboard';
+        viewSubtitle.innerText = 'Every Indian Premier League season in numbers';
         await renderDashboard(viewport);
         break;
       case 'seasons':
@@ -204,7 +204,6 @@ async function handleRouting() {
     `;
     refreshIcons();
   } finally {
-    observeReveals(viewport);
     hideLoader();
   }
 }
@@ -224,7 +223,6 @@ function closePlayerModal() {
 // Event Listeners
 window.addEventListener('hashchange', handleRouting);
 window.addEventListener('DOMContentLoaded', () => {
-  initFX();
   handleRouting();
   refreshIcons();
 });

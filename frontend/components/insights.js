@@ -147,7 +147,7 @@ async function renderVenuesTab(root) {
                   <tr class="venue-row-click" data-idx="${idx}" style="cursor: pointer;">
                     <td style="font-weight: 600; color: #fff;">${v.venue.split(',')[0]}</td>
                     <td class="text-right">${v.matches}</td>
-                    <td class="text-right" style="color: var(--ipl-gold); font-weight: 700;">${v.avg_1st_innings}</td>
+                    <td class="text-right" style="color: var(--ipl-gold); font-weight: 600;">${v.avg_1st_innings}</td>
                     <td class="text-right" style="color: ${v.chase_pct >= 55 ? 'var(--neon-green)' : 'var(--txt-body)'}; font-weight: 600;">${v.chase_pct}%</td>
                     <td class="text-right">${v.sixes_per_match}</td>
                     <td>
@@ -173,23 +173,23 @@ async function renderVenuesTab(root) {
     spotEl.innerHTML = `
       <div class="grid-container grid-cols-4" style="gap: 14px; margin-bottom: 18px;">
         <div style="background: rgba(255,255,255,0.025); border: 1px solid var(--border-color); border-radius: 10px; padding: 14px;">
-          <div style="font-size: 11px; color: var(--txt-body); text-transform: uppercase;">Avg 1st / 2nd Inn</div>
-          <div style="font-size: 20px; font-weight: 700; color: var(--ipl-gold); margin-top: 4px;">${v.avg_1st_innings} / ${v.avg_2nd_innings}</div>
+          <div style="font-size: 11px; color: var(--txt-body);">Avg 1st / 2nd Inn</div>
+          <div style="font-size: 20px; font-weight: 600; color: var(--ipl-gold); margin-top: 4px;">${v.avg_1st_innings} / ${v.avg_2nd_innings}</div>
           <div style="font-size: 11px; color: var(--txt-body); margin-top: 2px;">Highest Total: <strong style="color:#fff;">${v.highest_total}</strong></div>
         </div>
         <div style="background: rgba(255,255,255,0.025); border: 1px solid var(--border-color); border-radius: 10px; padding: 14px;">
-          <div style="font-size: 11px; color: var(--txt-body); text-transform: uppercase;">Pitch Bias</div>
-          <div style="font-size: 18px; font-weight: 700; color: var(--ipl-blue); margin-top: 4px;">${v.pitch_profile}</div>
+          <div style="font-size: 11px; color: var(--txt-body);">Pitch Bias</div>
+          <div style="font-size: 18px; font-weight: 600; color: var(--ipl-blue); margin-top: 4px;">${v.pitch_profile}</div>
           <div style="font-size: 11px; color: var(--txt-body); margin-top: 2px;">Bat 1st: ${v.bat_first_pct}% • Chase: ${v.chase_pct}%</div>
         </div>
         <div style="background: rgba(255,255,255,0.025); border: 1px solid var(--border-color); border-radius: 10px; padding: 14px;">
-          <div style="font-size: 11px; color: var(--txt-body); text-transform: uppercase;">Venue Top Scorer</div>
-          <div class="insight-player-link" data-player="${v.top_batter.name}" style="font-size: 16px; font-weight: 700; color: #fff; margin-top: 4px; cursor: pointer; text-decoration: underline dotted var(--ipl-gold);">${v.top_batter.name}</div>
+          <div style="font-size: 11px; color: var(--txt-body);">Venue Top Scorer</div>
+          <div class="insight-player-link" data-player="${v.top_batter.name}" style="font-size: 16px; font-weight: 600; color: #fff; margin-top: 4px; cursor: pointer; text-decoration: underline dotted var(--ipl-gold);">${v.top_batter.name}</div>
           <div style="font-size: 11px; color: var(--ipl-gold); margin-top: 2px;">${v.top_batter.runs} runs at this venue</div>
         </div>
         <div style="background: rgba(255,255,255,0.025); border: 1px solid var(--border-color); border-radius: 10px; padding: 14px;">
-          <div style="font-size: 11px; color: var(--txt-body); text-transform: uppercase;">Venue Top Bowler</div>
-          <div class="insight-player-link" data-player="${v.top_bowler.name}" style="font-size: 16px; font-weight: 700; color: #fff; margin-top: 4px; cursor: pointer; text-decoration: underline dotted var(--ipl-purple);">${v.top_bowler.name}</div>
+          <div style="font-size: 11px; color: var(--txt-body);">Venue Top Bowler</div>
+          <div class="insight-player-link" data-player="${v.top_bowler.name}" style="font-size: 16px; font-weight: 600; color: #fff; margin-top: 4px; cursor: pointer; text-decoration: underline dotted var(--ipl-purple);">${v.top_bowler.name}</div>
           <div style="font-size: 11px; color: var(--ipl-purple); margin-top: 2px;">${v.top_bowler.wickets} wickets at this venue</div>
         </div>
       </div>
@@ -201,8 +201,8 @@ async function renderVenuesTab(root) {
           <span style="color: var(--ipl-blue); font-weight: 600;">Chasing (${v.chase_wins} wins • ${v.chase_pct}%)</span>
         </div>
         <div style="height: 10px; border-radius: 999px; overflow: hidden; display: flex; background: rgba(255,255,255,0.06);">
-          <div style="width: ${v.bat_first_pct}%; background: linear-gradient(90deg, #f6c042, #ff9f1c);"></div>
-          <div style="width: ${v.chase_pct}%; background: linear-gradient(90deg, #00b4d8, #9d4edd);"></div>
+          <div style="width: ${v.bat_first_pct}%; background: var(--ipl-gold);"></div>
+          <div style="width: ${v.chase_pct}%; background: var(--ipl-blue);"></div>
         </div>
       </div>
     `;
@@ -230,8 +230,8 @@ async function renderVenuesTab(root) {
   // Render Top 10 Venues Chart
   const top10 = venues.slice(0, 10);
   const chart = new ApexCharts(document.querySelector('#venue-scores-chart'), {
-    chart: { type: 'bar', height: 340, toolbar: { show: false }, background: 'transparent', foreColor: '#8a9ba8' },
-    colors: ['#f6c042', '#00b4d8'],
+    chart: { type: 'bar', height: 340, toolbar: { show: false }, background: 'transparent', foreColor: '#a1a1aa' },
+    colors: ['#f2b632', '#d4d4d8'],
     plotOptions: { bar: { borderRadius: 4, columnWidth: '62%' } },
     dataLabels: { enabled: false },
     series: [
@@ -270,20 +270,20 @@ async function renderPhasesTab(root) {
             <div class="glassmorphic" style="padding: 20px 22px; border-top: 3px solid ${accent};">
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
                 <h4 style="font-family: var(--font-display); font-size: 16px; color: #fff;">${p.phase}</h4>
-                <span style="font-size: 20px; font-weight: 800; color: ${accent};">${p.run_rate} <span style="font-size: 11px; font-weight: 500; color: var(--txt-body);">RPO</span></span>
+                <span style="font-size: 20px; font-weight: 600; color: ${accent};">${p.run_rate} <span style="font-size: 11px; font-weight: 500; color: var(--txt-body);">RPO</span></span>
               </div>
               <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; text-align: center;">
                 <div style="background: rgba(255,255,255,0.025); padding: 8px; border-radius: 8px;">
                   <div style="font-size: 10px; color: var(--txt-body);">Boundary %</div>
-                  <div style="font-size: 14px; font-weight: 700; color: #fff; margin-top: 2px;">${p.boundary_pct}%</div>
+                  <div style="font-size: 14px; font-weight: 600; color: #fff; margin-top: 2px;">${p.boundary_pct}%</div>
                 </div>
                 <div style="background: rgba(255,255,255,0.025); padding: 8px; border-radius: 8px;">
                   <div style="font-size: 10px; color: var(--txt-body);">Dot Ball %</div>
-                  <div style="font-size: 14px; font-weight: 700; color: #fff; margin-top: 2px;">${p.dot_pct}%</div>
+                  <div style="font-size: 14px; font-weight: 600; color: #fff; margin-top: 2px;">${p.dot_pct}%</div>
                 </div>
                 <div style="background: rgba(255,255,255,0.025); padding: 8px; border-radius: 8px;">
                   <div style="font-size: 10px; color: var(--txt-body);">Balls/Wkt</div>
-                  <div style="font-size: 14px; font-weight: 700; color: #fff; margin-top: 2px;">${p.balls_per_wicket}</div>
+                  <div style="font-size: 14px; font-weight: 600; color: #fff; margin-top: 2px;">${p.balls_per_wicket}</div>
                 </div>
               </div>
             </div>
@@ -347,12 +347,12 @@ async function renderPhasesTab(root) {
             <tbody>
               ${list.map((p, i) => `
                 <tr class="phase-player-row" data-player="${p.name}" style="cursor: pointer;">
-                  <td style="font-weight: 700; color: ${i < 3 ? 'var(--ipl-purple)' : 'var(--txt-body)'};">${i + 1}</td>
+                  <td style="font-weight: 600; color: ${i < 3 ? 'var(--ipl-purple)' : 'var(--txt-body)'};">${i + 1}</td>
                   <td style="font-weight: 600; color: #fff;">${p.name}</td>
                   <td><span class="badge badge-purple" style="font-size: 10px;">${p.archetype}</span></td>
                   <td class="text-right">${p.overs}</td>
-                  <td class="text-right" style="color: var(--ipl-purple); font-weight: 700;">${p.wickets}</td>
-                  <td class="text-right" style="color: var(--neon-green); font-weight: 700;">${p.economy}</td>
+                  <td class="text-right" style="color: var(--ipl-purple); font-weight: 600;">${p.wickets}</td>
+                  <td class="text-right" style="color: var(--neon-green); font-weight: 600;">${p.economy}</td>
                   <td class="text-right">${p.dot_pct}%</td>
                   <td class="text-right">${p.strike_rate || '-'}</td>
                 </tr>
@@ -380,12 +380,12 @@ async function renderPhasesTab(root) {
             <tbody>
               ${list.map((p, i) => `
                 <tr class="phase-player-row" data-player="${p.name}" style="cursor: pointer;">
-                  <td style="font-weight: 700; color: ${i < 3 ? 'var(--ipl-gold)' : 'var(--txt-body)'};">${i + 1}</td>
+                  <td style="font-weight: 600; color: ${i < 3 ? 'var(--ipl-gold)' : 'var(--txt-body)'};">${i + 1}</td>
                   <td style="font-weight: 600; color: #fff;">${p.name}</td>
                   <td><span class="badge badge-gold" style="font-size: 10px;">${p.archetype}</span></td>
                   <td class="text-right">${p.innings}</td>
-                  <td class="text-right" style="font-weight: 700; color: #fff;">${p.runs}</td>
-                  <td class="text-right" style="color: var(--ipl-gold); font-weight: 700;">${p.strike_rate}</td>
+                  <td class="text-right" style="font-weight: 600; color: #fff;">${p.runs}</td>
+                  <td class="text-right" style="color: var(--ipl-gold); font-weight: 600;">${p.strike_rate}</td>
                   <td class="text-right" style="color: var(--ipl-blue);">${p.boundary_pct}%</td>
                   <td class="text-right">${p.sixes}</td>
                 </tr>
@@ -407,8 +407,8 @@ async function renderPhasesTab(root) {
 
   // Over-by-over dual chart
   const chart = new ApexCharts(document.querySelector('#over-by-over-chart'), {
-    chart: { type: 'line', height: 320, toolbar: { show: false }, background: 'transparent', foreColor: '#8a9ba8' },
-    colors: ['#f6c042', '#ff3860'],
+    chart: { type: 'line', height: 320, toolbar: { show: false }, background: 'transparent', foreColor: '#a1a1aa' },
+    colors: ['#f2b632', '#ff3860'],
     stroke: { width: [3, 2], curve: 'smooth' },
     series: [
       { name: 'Avg Run Rate (RPO)', type: 'area', data: over_by_over.map(o => o.run_rate) },
@@ -460,14 +460,14 @@ async function renderMatchupsTab(root) {
 
         <div style="display: grid; grid-template-columns: 1fr auto 1fr; gap: 16px; align-items: center;">
           <div>
-            <label style="display: block; font-size: 11px; color: var(--ipl-gold); text-transform: uppercase; margin-bottom: 6px; font-weight: 600;">Select Batter</label>
+            <label style="display: block; font-size: 11px; color: var(--ipl-gold); margin-bottom: 6px; font-weight: 600;">Select Batter</label>
             <select id="duel-batter-select" class="custom-select" style="width: 100%;">
               ${batters.map(b => `<option value="${b}" ${defaultRivalry && b === defaultRivalry.batter ? 'selected' : ''}>${b}</option>`).join('')}
             </select>
           </div>
-          <div style="font-family: var(--font-display); font-weight: 800; color: var(--ipl-purple); font-size: 18px; padding-top: 18px;">VS</div>
+          <div style="font-family: var(--font-display); font-weight: 600; color: var(--ipl-purple); font-size: 18px; padding-top: 18px;">VS</div>
           <div>
-            <label style="display: block; font-size: 11px; color: var(--ipl-purple); text-transform: uppercase; margin-bottom: 6px; font-weight: 600;">Select Bowler</label>
+            <label style="display: block; font-size: 11px; color: var(--ipl-purple); margin-bottom: 6px; font-weight: 600;">Select Bowler</label>
             <select id="duel-bowler-select" class="custom-select" style="width: 100%;">
               ${bowlers.map(b => `<option value="${b}" ${defaultRivalry && b === defaultRivalry.bowler ? 'selected' : ''}>${b}</option>`).join('')}
             </select>
@@ -488,9 +488,9 @@ async function renderMatchupsTab(root) {
           ${iconic_rivalries.map(r => `
             <div class="rivalry-quick-card" data-batter="${r.batter}" data-bowler="${r.bowler}" style="background: rgba(255,255,255,0.025); border: 1px solid var(--border-color); border-radius: 10px; padding: 14px; cursor: pointer; transition: 0.2s;">
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
-                <span style="font-weight: 700; color: var(--ipl-gold); font-size: 13px;">${r.batter}</span>
+                <span style="font-weight: 600; color: var(--ipl-gold); font-size: 13px;">${r.batter}</span>
                 <span style="font-size: 10px; color: var(--txt-body);">vs</span>
-                <span style="font-weight: 700; color: var(--ipl-purple); font-size: 13px;">${r.bowler}</span>
+                <span style="font-weight: 600; color: var(--ipl-purple); font-size: 13px;">${r.bowler}</span>
               </div>
               <div style="display: flex; justify-content: space-between; font-size: 11px; color: var(--txt-body);">
                 <span><strong style="color:#fff;">${r.runs}</strong> runs (${r.balls}b)</span>
@@ -548,7 +548,7 @@ async function renderMatchupsTab(root) {
       <div class="glassmorphic" style="padding: 24px; border-left: 4px solid ${verdictColor};">
         <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 20px;">
           <div>
-            <div style="font-size: 12px; color: var(--txt-body); text-transform: uppercase;">Head-to-Head Micro-Matchup (${rec.innings} Innings)</div>
+            <div style="font-size: 12px; color: var(--txt-body);">Head-to-Head Micro-Matchup (${rec.innings} Innings)</div>
             <h3 style="font-family: var(--font-display); font-size: 22px; color: #fff; margin-top: 4px;">
               <span class="duel-open-player" data-player="${bat}" style="color: var(--ipl-gold); cursor: pointer; text-decoration: underline dotted;">${bat}</span>
               <span style="color: var(--txt-body); font-size: 15px; margin: 0 8px;">vs</span>
@@ -562,20 +562,20 @@ async function renderMatchupsTab(root) {
 
         <div class="grid-container grid-cols-4" style="gap: 14px;">
           <div style="background: rgba(255,255,255,0.025); padding: 14px; border-radius: 10px; text-align: center; border: 1px solid var(--border-color);">
-            <div style="font-size: 11px; color: var(--txt-body); text-transform: uppercase;">Runs / Balls</div>
-            <div style="font-size: 22px; font-weight: 800; color: var(--ipl-gold); margin-top: 4px;">${rec.runs} <span style="font-size: 13px; color: var(--txt-body);">(${rec.balls}b)</span></div>
+            <div style="font-size: 11px; color: var(--txt-body);">Runs / Balls</div>
+            <div style="font-size: 22px; font-weight: 600; color: var(--ipl-gold); margin-top: 4px;">${rec.runs} <span style="font-size: 13px; color: var(--txt-body);">(${rec.balls}b)</span></div>
           </div>
           <div style="background: rgba(255,255,255,0.025); padding: 14px; border-radius: 10px; text-align: center; border: 1px solid var(--border-color);">
-            <div style="font-size: 11px; color: var(--txt-body); text-transform: uppercase;">Strike Rate</div>
-            <div style="font-size: 22px; font-weight: 800; color: var(--ipl-blue); margin-top: 4px;">${rec.strike_rate}</div>
+            <div style="font-size: 11px; color: var(--txt-body);">Strike Rate</div>
+            <div style="font-size: 22px; font-weight: 600; color: var(--ipl-blue); margin-top: 4px;">${rec.strike_rate}</div>
           </div>
           <div style="background: rgba(255,255,255,0.025); padding: 14px; border-radius: 10px; text-align: center; border: 1px solid var(--border-color);">
-            <div style="font-size: 11px; color: var(--txt-body); text-transform: uppercase;">Dismissals / Avg</div>
-            <div style="font-size: 22px; font-weight: 800; color: var(--neon-red); margin-top: 4px;">${rec.dismissals} <span style="font-size: 13px; color: var(--txt-body);">(${rec.average !== null ? rec.average : '∞'})</span></div>
+            <div style="font-size: 11px; color: var(--txt-body);">Dismissals / Avg</div>
+            <div style="font-size: 22px; font-weight: 600; color: var(--neon-red); margin-top: 4px;">${rec.dismissals} <span style="font-size: 13px; color: var(--txt-body);">(${rec.average !== null ? rec.average : '∞'})</span></div>
           </div>
           <div style="background: rgba(255,255,255,0.025); padding: 14px; border-radius: 10px; text-align: center; border: 1px solid var(--border-color);">
-            <div style="font-size: 11px; color: var(--txt-body); text-transform: uppercase;">4s / 6s • Dot %</div>
-            <div style="font-size: 20px; font-weight: 800; color: #fff; margin-top: 4px;">${rec.fours}/${rec.sixes} <span style="font-size: 13px; color: var(--txt-body);">• ${rec.dot_pct}%</span></div>
+            <div style="font-size: 11px; color: var(--txt-body);">4s / 6s • Dot %</div>
+            <div style="font-size: 20px; font-weight: 600; color: #fff; margin-top: 4px;">${rec.fours}/${rec.sixes} <span style="font-size: 13px; color: var(--txt-body);">• ${rec.dot_pct}%</span></div>
           </div>
         </div>
       </div>

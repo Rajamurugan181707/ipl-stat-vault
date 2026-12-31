@@ -142,7 +142,7 @@ function renderInningsScorecard(innNum, scorecard, battingTeam) {
                 <tr>
                   <td style="font-weight: 600; color: #fff;">${b.batter}</td>
                   <td style="color: var(--text-secondary); font-style: italic;">${b.dismissal}</td>
-                  <td class="text-right" style="font-weight: 700; color: var(--primary-gold);">${b.runs}</td>
+                  <td class="text-right" style="font-weight: 600; color: var(--primary-gold);">${b.runs}</td>
                   <td class="text-right">${b.balls}</td>
                   <td class="text-right">${b.fours}</td>
                   <td class="text-right">${b.sixes}</td>
@@ -184,7 +184,7 @@ function renderInningsScorecard(innNum, scorecard, battingTeam) {
                   <td class="text-right">${b.overs}</td>
                   <td class="text-right">${b.maidens}</td>
                   <td class="text-right">${b.runs}</td>
-                  <td class="text-right" style="font-weight: 700; color: var(--primary-purple);">${b.wickets}</td>
+                  <td class="text-right" style="font-weight: 600; color: var(--primary-purple);">${b.wickets}</td>
                   <td class="text-right" style="font-weight: 600;">${b.economy}</td>
                 </tr>
               `).join('')}
@@ -235,9 +235,9 @@ function renderMatchFlow(flow, team1, team2) {
       height: 350,
       toolbar: { show: false },
       background: 'transparent',
-      foreColor: '#8a9ba8'
+      foreColor: '#a1a1aa'
     },
-    colors: ['#00d2ff', '#f4be41'],
+    colors: ['#d4d4d8', '#f2b632'],
     stroke: {
       curve: 'straight',
       width: 3

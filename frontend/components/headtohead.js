@@ -43,7 +43,7 @@ export async function renderHeadToHead(container) {
       document.getElementById('h2h-results-wrapper').innerHTML = `
         <div class="glassmorphic" style="text-align: center; padding: 50px 20px; border-style: dashed; border-color: rgba(255, 255, 255, 0.08);">
           <i data-lucide="shield-alert" style="width: 58px; height: 58px; color: var(--ipl-purple); margin-bottom: 20px; stroke-width: 1.5;"></i>
-          <h4 style="font-family: var(--font-display); font-size: 17px; color: #fff; font-weight: 700;">Identical Franchises Selected</h4>
+          <h4 style="font-family: var(--font-display); font-size: 17px; color: #fff; font-weight: 600;">Identical Franchises Selected</h4>
           <p style="color: var(--txt-body); font-size: 13.5px; margin-top: 6px; max-width: 320px; margin-left: auto; margin-right: auto; line-height: 1.5;">Please select two different teams from the selectors above to run a side-by-side head-to-head comparison.</p>
         </div>
       `;
@@ -89,7 +89,7 @@ async function loadMatchupComparison(t1, t2) {
       wrapper.innerHTML = `
         <div class="glassmorphic animate-fade-in" style="text-align: center; padding: 60px 40px; border-style: dashed; border-color: rgba(255, 255, 255, 0.08);">
           <i data-lucide="shield-alert" style="width: 58px; height: 58px; color: var(--ipl-gold); margin-bottom: 20px; opacity: 0.85;"></i>
-          <h4 style="font-family: var(--font-display); font-size: 18px; color: #fff; font-weight: 700;">No Historical Matchups Found</h4>
+          <h4 style="font-family: var(--font-display); font-size: 18px; color: #fff; font-weight: 600;">No Historical Matchups Found</h4>
           <p style="color: var(--txt-body); font-size: 14px; margin-top: 8px; max-width: 400px; margin-left: auto; margin-right: auto; line-height: 1.5;">
             <strong>${t1}</strong> and <strong>${t2}</strong> have never faced each other in the history of the IPL (2008 - 2026). This occurs if they played in different eras (e.g. Pune Warriors, Kochi Tuskers, or Gujarat Titans).
           </p>
@@ -200,7 +200,7 @@ async function loadMatchupComparison(t1, t2) {
 
                 return `
                   <tr class="h2h-match-row" data-id="${m.id}" style="cursor: pointer; transition: var(--transition-fast);">
-                    <td style="font-weight: 700; color: #fff;">${m.season}</td>
+                    <td style="font-weight: 600; color: #fff;">${m.season}</td>
                     <td>${m.date}</td>
                     <td style="color: var(--text-secondary);">${m.venue.split(',')[0]}</td>
                     <td style="font-weight: 600; color: ${m.winner === t1 ? 'var(--primary-blue)' : 'var(--primary-gold)'}">${m.winner || 'Tied/NR'}</td>
