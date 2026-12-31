@@ -39,6 +39,11 @@ export function hideLoader() {
   }, 200);
 }
 
+// Text typed by a visitor must be escaped before it goes into innerHTML.
+export function esc(value) {
+  return String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+}
+
 function cleanFilename(name) {
   return name.replace(/\//g, '_').replace(/ /g, '_').replace(/\(/g, '').replace(/\)/g, '').replace(/\./g, '');
 }

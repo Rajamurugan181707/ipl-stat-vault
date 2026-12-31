@@ -1,4 +1,4 @@
-import { fetchApi, showLoader, hideLoader, openPlayerModal } from '../app.js';
+import { fetchApi, showLoader, hideLoader, openPlayerModal, esc } from '../app.js';
 import { selectBatsmanForSimulator, renderPredictions } from './predictions.js';
 
 export async function openPlayerProfileModal(playerName) {
@@ -342,8 +342,8 @@ export async function openPlayerProfileModal(playerName) {
       
       listContainer.innerHTML = playerPreds.map(pred => `
         <div style="background: rgba(255,255,255,0.015); border: 1px solid rgba(255,255,255,0.03); border-radius: 8px; padding: 12px 16px; display: flex; align-items: center; justify-content: space-between; gap: 15px;">
-          <p style="font-size: 13.5px; color: #fff; margin: 0; line-height: 1.4; font-weight: 500;">"${pred.text}"</p>
-          <button class="delete-modal-pred-btn" data-id="${pred.id}" style="background: none; border: none; cursor: pointer; color: var(--txt-muted); display: flex; align-items: center; justify-content: center; padding: 4px; border-radius: 4px; transition: var(--transition-fast);">
+          <p style="font-size: 13.5px; color: #fff; margin: 0; line-height: 1.4; font-weight: 500;">"${esc(pred.text)}"</p>
+          <button class="delete-modal-pred-btn" data-id="${esc(pred.id)}" style="background: none; border: none; cursor: pointer; color: var(--txt-muted); display: flex; align-items: center; justify-content: center; padding: 4px; border-radius: 4px; transition: var(--transition-fast);">
             <i data-lucide="trash-2" style="width: 14px; height: 14px;"></i>
           </button>
         </div>

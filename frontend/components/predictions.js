@@ -1,4 +1,4 @@
-import { fetchApi, showLoader, hideLoader, refreshIcons } from '../app.js';
+import { fetchApi, showLoader, hideLoader, refreshIcons, esc } from '../app.js';
 import { openPlayerProfileModal } from './playermodal.js';
 
 // Local storage helper for predictions
@@ -211,19 +211,19 @@ function renderVaultList() {
       <div class="glassmorphic animate-fade-in" style="padding: 20px; display: flex; flex-direction: column; gap: 12px; border-left: 3px solid var(--ipl-purple);">
         <div style="display: flex; align-items: flex-start; justify-content: space-between;">
           <div>
-            <span class="badge badge-gold player-link" data-player="${pred.playerName}" style="cursor: pointer;">
-              ${pred.playerName}
+            <span class="badge badge-gold player-link" data-player="${esc(pred.playerName)}" style="cursor: pointer;">
+              ${esc(pred.playerName)}
             </span>
             <span style="font-size: 11px; color: var(--txt-muted); display: block; margin-top: 6px;">
               Cast on ${dateStr}
             </span>
           </div>
-          <button class="delete-pred-btn" data-id="${pred.id}" style="background: none; border: none; cursor: pointer; color: var(--txt-muted); padding: 5px; border-radius: 6px; transition: var(--transition-fast);">
+          <button class="delete-pred-btn" data-id="${esc(pred.id)}" style="background: none; border: none; cursor: pointer; color: var(--txt-muted); padding: 5px; border-radius: 6px; transition: var(--transition-fast);">
             <i data-lucide="trash-2" style="width: 16px; height: 16px;"></i>
           </button>
         </div>
         <p style="font-size: 14.5px; line-height: 1.5; color: #fff; font-weight: 500;">
-          "${pred.text}"
+          "${esc(pred.text)}"
         </p>
       </div>
     `;
