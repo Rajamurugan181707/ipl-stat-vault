@@ -572,8 +572,8 @@ async function calculateProjection(batsmanName, opponent, pitch, formIndex) {
           <ul style="font-size: 13px; line-height: 1.5; color: var(--txt-body); padding-left: 15px; display: flex; flex-direction: column; gap: 8px;">
             <li>Batsman career stats: average of <strong>${careerAvg.toFixed(1)}</strong>, strike rate of <strong>${careerSR.toFixed(1)}</strong>.</li>
             ${hasPlayedOpp ? 
-              `<li>Head-to-Head record vs <strong>${opponent}</strong>: averages <strong>${vsOppAvg.toFixed(1)}</strong> runs in matches against them. This record forms 60% of the prediction base.</li>` :
-              `<li>No previous career outings recorded vs <strong>${opponent}</strong>. Calculation defaulted to overall career indexes.</li>`
+              `<li>Head-to-Head record vs <strong>${esc(opponent)}</strong>: averages <strong>${vsOppAvg.toFixed(1)}</strong> runs in matches against them. This record forms 60% of the prediction base.</li>` :
+              `<li>No previous career outings recorded vs <strong>${esc(opponent)}</strong>. Calculation defaulted to overall career indexes.</li>`
             }
             <li>Pitch type adjustment: <strong>${pMult.text}</strong></li>
             <li>Recent form index: <strong>${formStates[formIndex].label}</strong> is applied as a performance weight scale.</li>

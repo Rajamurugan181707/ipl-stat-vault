@@ -1107,15 +1107,8 @@ class IPLStatsHandler(BaseHTTPRequestHandler):
 def run():
     print(f"Starting secured IPL Stats server on http://localhost:{PORT}...")
     if API_KEY_EPHEMERAL:
-        key_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".ephemeral-api-key")
-        with open(key_file, "w", encoding="utf-8") as kf:
-            kf.write(API_KEY)
-        try:
-            os.chmod(key_file, 0o600)
-        except OSError:
-            pass
-        print(f"[SECURITY] No IPL_API_KEY found in .env. Generated ephemeral API key saved to {key_file}")
-        print(f"[SECURITY] Tip: Copy backend/.env.example to backend/.env to set a persistent key.")
+        print("[SECURITY] No IPL_API_KEY found in .env. Using in-memory ephemeral session key.")
+        print("[SECURITY] Tip: Copy backend/.env.example to backend/.env to set a persistent key.")
     else:
         print(f"[SECURITY] API key protection enabled (loaded from IPL_API_KEY).")
     server = HTTPServer(('0.0.0.0', PORT), IPLStatsHandler)

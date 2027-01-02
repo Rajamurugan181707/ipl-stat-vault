@@ -107,7 +107,7 @@ async function loadMatchupComparison(t1, t2) {
       <div class="glassmorphic h2h-results-panel" style="margin-bottom: 24px;">
         <div class="h2h-hero-stats">
           <div class="h2h-hero-team t1">
-            <h3>${t1}</h3>
+            <h3>${safeT1}</h3>
             <div class="h2h-hero-wins"><span>${data.t1_wins}</span> wins</div>
           </div>
           
@@ -118,7 +118,7 @@ async function loadMatchupComparison(t1, t2) {
           </div>
           
           <div class="h2h-hero-team t2">
-            <h3>${t2}</h3>
+            <h3>${safeT2}</h3>
             <div class="h2h-hero-wins"><span>${data.t2_wins}</span> wins</div>
           </div>
         </div>

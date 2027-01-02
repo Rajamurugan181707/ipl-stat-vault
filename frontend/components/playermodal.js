@@ -31,7 +31,7 @@ export async function openPlayerProfileModal(playerName) {
           <i data-lucide="user"></i>
         </div>
         <div class="player-profile-title">
-          <h3>${playerName}</h3>
+          <h3>${esc(playerName)}</h3>
           <span style="display:block; margin-bottom: 6px;">
             ${batData ? 'Batter' : ''} 
             ${batData && bowlData ? '•' : ''} 
