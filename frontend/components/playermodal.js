@@ -301,7 +301,7 @@ export async function openPlayerProfileModal(playerName) {
       <div style="margin-top: 30px; border-top: 1px solid rgba(255,255,255,0.06); padding-top: 25px;">
         <h4 style="font-family: var(--font-display); font-size: 16px; font-weight: 600; color: #fff; margin-top: 0; display: flex; align-items: center; gap: 8px;">
           <i data-lucide="message-square" style="color: var(--ipl-gold); width: 18px; height: 18px;"></i>
-          My Predictions for ${playerName}
+          My Predictions for ${esc(playerName)}
         </h4>
         
         <!-- List of predictions for this specific player -->
