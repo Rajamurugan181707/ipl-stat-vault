@@ -1,4 +1,4 @@
-import { fetchApi, refreshIcons, showLoader, hideLoader } from '../app.js';
+import { fetchApi, refreshIcons, showLoader, hideLoader, escapeHtml } from '../app.js';
 import { openPlayerProfileModal } from './playermodal.js';
 
 export async function renderTeams(container, activeTeam = null) {
@@ -137,7 +137,7 @@ async function renderTeamDetails(teamName) {
                   const ratio = m > 0 ? ((w / m) * 100).toFixed(0) : '0';
                   return `
                     <tr>
-                      <td style="font-weight: 600; color: #fff;">${o.opponent}</td>
+                      <td style="font-weight: 600; color: #fff;">${escapeHtml(o.opponent)}</td>
                       <td class="text-right">${m}</td>
                       <td class="text-right" style="color: var(--accent-green)">${w}</td>
                       <td class="text-right" style="color: var(--accent-red)">${o.losses}</td>
@@ -158,12 +158,12 @@ async function renderTeamDetails(teamName) {
           <span class="badge badge-gold">${roster.length} Players</span>
         </div>
         <p style="font-size: 12px; color: var(--text-secondary); margin-bottom: 16px;">
-          Below are all players who have played at least one match representing <strong>${teamName}</strong> in the IPL since 2008.
+          Below are all players who have played at least one match representing <strong>${escapeHtml(teamName)}</strong> in the IPL since 2008.
         </p>
         <div class="roster-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; max-height: 250px; overflow-y: auto; padding-right: 6px;">
           ${roster.map(p => `
-            <div class="roster-player-badge" style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-color); padding: 10px 14px; border-radius: 8px; font-size: 12px; font-weight: 500; text-align: center; color: #fff; cursor: pointer; transition: var(--transition-fast);" data-name="${p}">
-              ${p}
+            <div class="roster-player-badge" style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-color); padding: 10px 14px; border-radius: 8px; font-size: 12px; font-weight: 500; text-align: center; color: #fff; cursor: pointer; transition: var(--transition-fast);" data-name="${escapeHtml(p)}">
+              ${escapeHtml(p)}
             </div>
           `).join('')}
         </div>

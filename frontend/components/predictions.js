@@ -487,6 +487,7 @@ async function calculateProjection(batsmanName, opponent, pitch, formIndex) {
     // Pitch icon tag helper
     const pitchLabels = { flat: 'Flat Track', slow: 'Slow Deck', green: 'Green Top', balanced: 'Balanced' };
 
+    const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     // Format output HTML with animations & custom gauges
     container.innerHTML = `
       <div class="glassmorphic animate-fade-in" style="display: flex; flex-direction: column; gap: 24px;">
@@ -499,9 +500,9 @@ async function calculateProjection(batsmanName, opponent, pitch, formIndex) {
 
           <span style="font-size: 11px; color: var(--txt-muted); font-weight: 600;">PROJECTED SCORECARD</span>
           <h3 style="font-family: var(--font-display); font-size: 26px; font-weight: 600; color: #fff; margin-top: 8px;">
-            ${batsmanName}
+            ${esc(batsmanName)}
           </h3>
-          <span style="font-size: 12px; color: var(--ipl-purple); font-weight: 600;">vs ${opponent}</span>
+          <span style="font-size: 12px; color: var(--ipl-purple); font-weight: 600;">vs ${esc(opponent)}</span>
           
           <div style="display: flex; align-items: baseline; gap: 15px; margin-top: 15px; border-top: 1px dashed rgba(255,255,255,0.06); padding-top: 15px;">
             <div style="font-size: 58px; font-family: var(--font-display); font-weight: 600; color: var(--ipl-gold); line-height: 1;">

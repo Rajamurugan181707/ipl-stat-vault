@@ -1,4 +1,4 @@
-import { fetchApi, showLoader, hideLoader, refreshIcons } from '../app.js';
+import { fetchApi, showLoader, hideLoader, refreshIcons, escapeHtml } from '../app.js';
 import { openPlayerProfileModal } from './playermodal.js';
 
 // State management for players leaderboard view
@@ -23,7 +23,7 @@ export async function renderPlayers(container) {
         <!-- Search bar -->
         <div class="search-input-wrapper">
           <i data-lucide="search"></i>
-          <input type="text" id="player-search-input" placeholder="Search batsman or bowler by name..." value="${playerViewState.searchQuery}">
+          <input type="text" id="player-search-input" placeholder="Search batsman or bowler by name..." value="${escapeHtml(playerViewState.searchQuery)}">
         </div>
 
         <!-- Sort selector -->

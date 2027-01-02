@@ -160,27 +160,40 @@ class IPLStatsHandler(BaseHTTPRequestHandler):
             path = '/index.html'
 
         # Build absolute path to frontend file with path traversal protection
-        local_path = os.path.realpath(os.path.join(FRONTEND_DIR, path.lstrip('/')))
-        if not (local_path == FRONTEND_REAL_DIR or local_path.startswith(FRONTEND_REAL_DIR + os.sep)):
+        rel = path.lstrip('/')
+        local_path = os.path.realpath(os.path.join(FRONTEND_REAL_DIR, rel))
+        if not local_path.startswith(FRONTEND_REAL_DIR + os.sep):
             self.send_response(403)
             self.end_headers()
             self.wfile.write(b"403 Forbidden")
             return
-        
-        # If static file doesn't exist, fall back to index.html (supports SPA routing)
-        if not os.path.exists(local_path) or os.path.isdir(local_path):
-            local_path = os.path.join(FRONTEND_DIR, 'index.html')
 
-        if not os.path.exists(local_path):
+        # If static file doesn't exist, fall back to index.html (supports SPA routing)
+        if not os.path.isfile(local_path):
+            local_path = os.path.realpath(os.path.join(FRONTEND_REAL_DIR, 'index.html'))
+
+        if not local_path.startswith(FRONTEND_REAL_DIR + os.sep) or not os.path.isfile(local_path):
             self.send_response(404)
             self.end_headers()
             self.wfile.write(b"404 Not Found")
             return
 
-        # Guess MIME type
-        mime_type, _ = mimetypes.guess_type(local_path)
-        if not mime_type:
-            mime_type = 'application/octet-stream'
+        # Safe static MIME allowlist (prevents header injection from path)
+        ext = os.path.splitext(local_path)[1].lower()
+        mime_type = {
+            '.html': 'text/html; charset=utf-8',
+            '.js': 'application/javascript; charset=utf-8',
+            '.mjs': 'application/javascript; charset=utf-8',
+            '.css': 'text/css; charset=utf-8',
+            '.json': 'application/json; charset=utf-8',
+            '.svg': 'image/svg+xml',
+            '.png': 'image/png',
+            '.jpg': 'image/jpeg',
+            '.jpeg': 'image/jpeg',
+            '.webp': 'image/webp',
+            '.ico': 'image/x-icon',
+            '.woff2': 'font/woff2',
+        }.get(ext, 'application/octet-stream')
 
         try:
             with open(local_path, 'rb') as f:
@@ -190,10 +203,10 @@ class IPLStatsHandler(BaseHTTPRequestHandler):
             self.send_header('Content-Length', str(len(content)))
             self.end_headers()
             self.wfile.write(content)
-        except Exception as e:
+        except Exception:
             self.send_response(500)
             self.end_headers()
-            self.wfile.write(f"Server Error: {e}".encode())
+            self.wfile.write(b"Server Error")
 
     def send_json(self, data, status=200):
         try:
@@ -1094,8 +1107,14 @@ class IPLStatsHandler(BaseHTTPRequestHandler):
 def run():
     print(f"Starting secured IPL Stats server on http://localhost:{PORT}...")
     if API_KEY_EPHEMERAL:
-        print(f"[SECURITY] No IPL_API_KEY found in .env. Generated ephemeral API key for this session:")
-        print(f"[SECURITY] X-API-Key: {API_KEY}")
+        key_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".ephemeral-api-key")
+        with open(key_file, "w", encoding="utf-8") as kf:
+            kf.write(API_KEY)
+        try:
+            os.chmod(key_file, 0o600)
+        except OSError:
+            pass
+        print(f"[SECURITY] No IPL_API_KEY found in .env. Generated ephemeral API key saved to {key_file}")
         print(f"[SECURITY] Tip: Copy backend/.env.example to backend/.env to set a persistent key.")
     else:
         print(f"[SECURITY] API key protection enabled (loaded from IPL_API_KEY).")

@@ -1,4 +1,4 @@
-import { fetchApi, refreshIcons, showLoader, hideLoader } from '../app.js';
+import { fetchApi, refreshIcons, showLoader, hideLoader, escapeHtml } from '../app.js';
 
 export async function renderSeasons(container, activeSeason = null) {
   // 1. Fetch seasons list
@@ -6,7 +6,8 @@ export async function renderSeasons(container, activeSeason = null) {
   if (!seasons || seasons.length === 0) return;
 
   // Set default season if none active
-  const selectedSeason = activeSeason || seasons[0];
+  const selectedSeason = seasons.includes(activeSeason) ? activeSeason : seasons[0];
+  const safeSelected = escapeHtml(selectedSeason);
 
   container.innerHTML = `
     <!-- Season Selection Bar -->
@@ -15,12 +16,12 @@ export async function renderSeasons(container, activeSeason = null) {
         <span style="font-family: var(--font-display); font-weight: 600; font-size: 14px; color: var(--text-secondary);">Select Tournament Season:</span>
         <div class="select-wrapper">
           <select id="season-selector" class="custom-select">
-            ${seasons.map(s => `<option value="${s}" ${s === selectedSeason ? 'selected' : ''}>Season ${s}</option>`).join('')}
+            ${seasons.map(s => `<option value="${escapeHtml(s)}" ${s === selectedSeason ? 'selected' : ''}>Season ${escapeHtml(s)}</option>`).join('')}
           </select>
         </div>
       </div>
       <div class="badge badge-gold" style="font-size: 12px; padding: 6px 12px;">
-        Active Season: ${selectedSeason}
+        Active Season: ${safeSelected}
       </div>
     </div>
 

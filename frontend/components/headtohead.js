@@ -85,13 +85,16 @@ async function loadMatchupComparison(t1, t2) {
     const t1MaxPct = sumMax > 0 ? (data.t1_max / sumMax * 100) : 50;
     const t2MaxPct = sumMax > 0 ? (data.t2_max / sumMax * 100) : 50;
 
+    const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const safeT1 = esc(t1);
+    const safeT2 = esc(t2);
     if (total === 0) {
       wrapper.innerHTML = `
         <div class="glassmorphic animate-fade-in" style="text-align: center; padding: 60px 40px; border-style: dashed; border-color: rgba(255, 255, 255, 0.08);">
           <i data-lucide="shield-alert" style="width: 58px; height: 58px; color: var(--ipl-gold); margin-bottom: 20px; opacity: 0.85;"></i>
           <h4 style="font-family: var(--font-display); font-size: 18px; color: #fff; font-weight: 600;">No Historical Matchups Found</h4>
           <p style="color: var(--txt-body); font-size: 14px; margin-top: 8px; max-width: 400px; margin-left: auto; margin-right: auto; line-height: 1.5;">
-            <strong>${t1}</strong> and <strong>${t2}</strong> have never faced each other in the history of the IPL (2008 - 2026). This occurs if they played in different eras (e.g. Pune Warriors, Kochi Tuskers, or Gujarat Titans).
+            <strong>${safeT1}</strong> and <strong>${safeT2}</strong> have never faced each other in the history of the IPL (2008 - 2026). This occurs if they played in different eras (e.g. Pune Warriors, Kochi Tuskers, or Gujarat Titans).
           </p>
         </div>
       `;
@@ -202,9 +205,9 @@ async function loadMatchupComparison(t1, t2) {
                   <tr class="h2h-match-row" data-id="${m.id}" style="cursor: pointer; transition: var(--transition-fast);">
                     <td style="font-weight: 600; color: #fff;">${m.season}</td>
                     <td>${m.date}</td>
-                    <td style="color: var(--text-secondary);">${m.venue.split(',')[0]}</td>
-                    <td style="font-weight: 600; color: ${m.winner === t1 ? 'var(--primary-blue)' : 'var(--primary-gold)'}">${m.winner || 'Tied/NR'}</td>
-                    <td style="font-weight: 600; color: var(--primary-gold);">${resultDesc}</td>
+                    <td style="color: var(--text-secondary);">${esc(m.venue.split(',')[0])}</td>
+                    <td style="font-weight: 600; color: ${m.winner === t1 ? 'var(--primary-blue)' : 'var(--primary-gold)'}">${esc(m.winner || 'Tied/NR')}</td>
+                    <td style="font-weight: 600; color: var(--primary-gold);">${esc(resultDesc)}</td>
                   </tr>
                 `;
               }).join('')}

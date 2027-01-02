@@ -198,20 +198,35 @@ async function handleRouting() {
       <div class="glassmorphic" style="text-align: center; padding: 40px;">
         <i data-lucide="alert-triangle" style="width: 48px; height: 48px; color: var(--accent-red); margin-bottom: 16px;"></i>
         <h3 style="font-family: var(--font-display); font-size: 20px; color: #fff;">Navigation Failed</h3>
-        <p style="color: var(--text-secondary); margin-top: 8px;">Error loading view: ${error.message}</p>
+        <p id="nav-error-msg" style="color: var(--text-secondary); margin-top: 8px;"></p>
         <button onclick="window.location.reload()" class="custom-select" style="margin-top: 20px;">Retry Load</button>
       </div>
     `;
+    const errEl = document.getElementById('nav-error-msg');
+    if (errEl) errEl.textContent = `Error loading view: ${error?.message || 'Unknown error'}`;
     refreshIcons();
   } finally {
     hideLoader();
   }
 }
 
+export function escapeHtml(value) {
+  return String(value ?? '').replace(/[&<>"']/g, (ch) => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;',
+  }[ch]));
+}
+
 // Global modal helpers
 export function openPlayerModal(contentHtml) {
   const contentContainer = document.getElementById('player-modal-content');
-  contentContainer.innerHTML = contentHtml;
+  const parser = new DOMParser();
+  const doc = parser.parseFromString(String(contentHtml ?? ''), 'text/html');
+  doc.querySelectorAll('script, iframe, object, embed').forEach((el) => el.remove());
+  contentContainer.replaceChildren(...doc.body.childNodes);
   playerModal.style.display = 'flex';
   refreshIcons();
 }

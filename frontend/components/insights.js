@@ -509,8 +509,11 @@ async function renderMatchupsTab(root) {
   const resultEl = document.getElementById('duel-result-card');
 
   const renderDuel = () => {
+    const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     const bat = batterSel.value;
     const bowl = bowlerSel.value;
+    const safeBat = esc(bat);
+    const safeBowl = esc(bowl);
     const rec = lookup.get(`${bat}|||${bowl}`);
 
     if (!rec) {
@@ -519,7 +522,7 @@ async function renderMatchupsTab(root) {
           <i data-lucide="shield-alert" style="width: 44px; height: 44px; color: var(--ipl-gold); margin-bottom: 12px;"></i>
           <h4 style="color: #fff; font-family: var(--font-display);">Insufficient Head-to-Head Sample</h4>
           <p style="color: var(--txt-body); font-size: 13px; margin-top: 6px;">
-            <strong>${bat}</strong> and <strong>${bowl}</strong> have faced fewer than 10 deliveries against each other in the IPL. Try one of the iconic rivalries below!
+            <strong>${safeBat}</strong> and <strong>${safeBowl}</strong> have faced fewer than 10 deliveries against each other in the IPL. Try one of the iconic rivalries below!
           </p>
         </div>
       `;
@@ -531,16 +534,16 @@ async function renderMatchupsTab(root) {
     let verdict = 'Evenly Contested Battle';
     let verdictColor = 'var(--ipl-blue)';
     if (rec.dismissals >= 4 && rec.strike_rate < 125) {
-      verdict = `${bowl} Dominates (${rec.dismissals} Dismissals)`;
+      verdict = `${safeBowl} Dominates (${rec.dismissals} Dismissals)`;
       verdictColor = 'var(--ipl-purple)';
     } else if (rec.strike_rate >= 145 && rec.dismissals <= 2) {
-      verdict = `${bat} Dominates (SR ${rec.strike_rate})`;
+      verdict = `${safeBat} Dominates (SR ${rec.strike_rate})`;
       verdictColor = 'var(--ipl-gold)';
     } else if (rec.dismissals >= 3 && (rec.average !== null && rec.average < 22)) {
-      verdict = `Edge to ${bowl} (Avg ${rec.average})`;
+      verdict = `Edge to ${safeBowl} (Avg ${rec.average})`;
       verdictColor = 'var(--ipl-purple)';
     } else if (rec.strike_rate >= 135) {
-      verdict = `Edge to ${bat} (SR ${rec.strike_rate})`;
+      verdict = `Edge to ${safeBat} (SR ${rec.strike_rate})`;
       verdictColor = 'var(--ipl-gold)';
     }
 
@@ -550,9 +553,9 @@ async function renderMatchupsTab(root) {
           <div>
             <div style="font-size: 12px; color: var(--txt-body);">Head-to-Head Micro-Matchup (${rec.innings} Innings)</div>
             <h3 style="font-family: var(--font-display); font-size: 22px; color: #fff; margin-top: 4px;">
-              <span class="duel-open-player" data-player="${bat}" style="color: var(--ipl-gold); cursor: pointer; text-decoration: underline dotted;">${bat}</span>
+              <span class="duel-open-player" data-player="${safeBat}" style="color: var(--ipl-gold); cursor: pointer; text-decoration: underline dotted;">${safeBat}</span>
               <span style="color: var(--txt-body); font-size: 15px; margin: 0 8px;">vs</span>
-              <span class="duel-open-player" data-player="${bowl}" style="color: var(--ipl-purple); cursor: pointer; text-decoration: underline dotted;">${bowl}</span>
+              <span class="duel-open-player" data-player="${safeBowl}" style="color: var(--ipl-purple); cursor: pointer; text-decoration: underline dotted;">${safeBowl}</span>
             </h3>
           </div>
           <span class="badge" style="background: rgba(255,255,255,0.06); color: ${verdictColor}; border: 1px solid ${verdictColor}; padding: 8px 14px; font-size: 12px;">

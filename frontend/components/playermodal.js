@@ -334,7 +334,7 @@ export async function openPlayerProfileModal(playerName) {
       if (playerPreds.length === 0) {
         listContainer.innerHTML = `
           <div style="font-size: 13px; color: var(--txt-body); font-style: italic; padding: 5px 0;">
-            No predictions saved for ${playerName} yet. Cast your first prediction below!
+            No predictions saved for ${esc(playerName)} yet. Cast your first prediction below!
           </div>
         `;
         return;
